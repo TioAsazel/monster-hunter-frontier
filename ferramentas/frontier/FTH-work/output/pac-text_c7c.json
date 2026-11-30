@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c7c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Ears",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Eyes",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Fur",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Tail",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Color",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Choose a pair of Ears",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Choose a pair of Eyes",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Choose the Fur Pattern",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Choose the Tail type",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Choose Fur Color",
+      "target": ""
+    }
+  ]
+}

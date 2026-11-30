@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_490",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Appraisal Ticket",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Decor Derby Ticket",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Decor Derby Ticket G",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lucky Watering Can★★",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Lucky Watering Can★★★",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Lucky Broom★★",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Lucky Broom★★★",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Lucky Bugnet★★",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Lucky Bugnet★★★",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Lucky BBQ Set★★",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Lucky BBQ Set★★★",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Lucky Pickaxe★★",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Lucky Pickaxe★★★",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Lucky Meowka Pot★★",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Lucky Meowka Pot★★★",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Furniture Shop Display★",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Furniture Shop Display★★",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Furniture Shop Display★★★",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Furniture Shop Display★★★★",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Furniture Shop Display★★★★★",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Garden Coupon",
+      "target": ""
+    }
+  ]
+}

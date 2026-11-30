@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_980",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Norm S.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Pierce S.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Pellet S.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Crag S.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Cluster S.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Rec S.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Psn S.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Para S.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Slp S.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Flaming S",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Water S",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Thunder S",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Freeze S",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Dragon S",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Tranq S",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Paint S",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Demon S.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Armor S.",
+      "target": ""
+    }
+  ]
+}

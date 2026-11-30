@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_578",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【!Warning!】If there is no activity within 20 min you'll be",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "automatically logged out or moved to another World/Land.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Automatic log out or displacement will occur in 10 min.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "※Guild Hall and Beauty Salon are excluded. Automatic log out only not applied to Mezeporta Square.",
+      "target": ""
+    }
+  ]
+}

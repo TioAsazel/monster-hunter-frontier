@@ -1,0 +1,244 @@
+index,source,target
+0,None,
+1,HR2 or Higher Required,
+2,HR2 or Higher Required,
+3,HR2 or Higher Required,
+4,HR2 or Higher Required,
+5,HR3 or Higher Required,
+6,HR4 or Higher Required,
+7,HR5 or Higher Required,
+8,HR5 or Higher Required,
+9,HR6 or Higher Required,
+10,HR6 or Higher Required,
+11,HR6 or Higher Required,
+12,HR7 or Higher Required,
+13,HR2 or Higher Required,
+14,HR2 or Higher Required,
+15,HR2 or Higher Required,
+16,HR2 or Higher Required,
+17,HR2 or Higher Required,
+18,HR3 or Higher Required,
+19,HR3 or Higher Required,
+20,HR1 or Higher Required,
+21,HR1-2 Required,
+22,HR1-2 Required,
+23,HR1-2 Required,
+24,HR1-2 Required,
+25,HR1-3 Required,
+26,HR1-3 Required,
+27,HR3 or Higher Required,
+28,HR3 or Higher Required,
+29,"Limited to those who posses
+the ""UnexploredRegionSet""",
+30,"Limited to those who posses
+the ""Wht Dragon Book"" and
+has HR4 or Higher",
+31,"Limited to those who posses
+the ""Song of Origin"" and
+Know the Song",
+32,"Limited to those who posses
+the ""Centenarian Dagger"" Weapon",
+33,Have All Symbol Colors,
+34,Red Symbol Color Unlocked,
+35,"HR3 or Higher
+Red Symbol Color Unlocked",
+36,White Symbol Color Unlocked,
+37,"HR3 or Higher
+White Symbol Color Unlocked",
+38,Green Symbol Color Unlocked,
+39,"HR3 or Higher
+Green Symbol Color Unlocked",
+40,Male Limited Quest,
+41,Female Limited Quest,
+42,Great Sword Limited Quest,
+43,Lance Limited Quest,
+44,Hammer Limited Quest,
+45,Sword & Shield Limited Quest,
+46,Dual Swords Limited Quest,
+47,Light Bowgun Limited Quest,
+48,Heavy Bowgun Limited Quest,
+49,Long Sword Limited Quest,
+50,Hunting Horn Limited Quest,
+51,Bow Limited Quest,
+52,Gunlance Limited Quest,
+53,"Sword & Shield & Dual Swords
+Limited Quest",
+54,"Great Sword & Long Sword
+Limited Quest",
+55,"Lance & Gunlance
+Limited Quest",
+56,"Hammer & Hunting Horn
+Limited Quest",
+57,Bowgun Limited Quest,
+58,"Bowgun & Bow
+Limited Quest",
+59,Only Ammo and Bottles Allowed,
+60,No Items Allowed,
+61,HR2 or Higher Required,
+62,No Armor Required,
+63,Hunter Knife Required,
+64,"100z or Less Required
+You Poor Hunter!",
+65,Netcafe or N Course,
+66,"HR2 or Higher
+Netcafe or N Course",
+67,"HR2 or Higher
+Netcafe or N Course",
+68,HR4 or Higher Required,
+69,HR4 or Higher Required,
+70,HR4 or Higher Required,
+71,HR4 or Higher Required,
+72,HR6 or Higher Required,
+73,HR6 or Higher Required,
+74,HR6 or Higher Required,
+75,HR6 or Higher Required,
+76,Ice Res -15 or Less Required,
+77,Dragon Res 15 or Higher Required,
+78,Dragon Res -15 or Less Required,
+79,"50000z or Higher Required
+You Rich Hunter!",
+80,"100000z or Higher Required
+You Rich Hunter!",
+81,"200000z or Higher Required
+You Rich Hunter!",
+82,HR2 or Higher Required,
+83,HR2 or Higher Required,
+84,HR2 or Higher Required,
+85,HR3 or Higher Required,
+86,HR3 or Higher Required,
+87,HR3 or Higher Required,
+88,HR2 or Higher Required,
+89,HR2 or Higher Required,
+90,HR3 or Higher Required,
+91,HR3 or Higher Required,
+92,HR4 or Higher Required,
+93,HR3 or Higher Required,
+94,Capture Items Prohibited,
+95,Event Code Authentication,
+96,HR2 or Higher Required,
+97,HR2 or Higher Required,
+98,HR2 or Higher Required,
+99,Hunter Festival Winners Team Only,
+100,"Hunter Festival Winners Only
+Consumes 1 Festi Tkt",
+101,"Hunter Festival Winners Only
+Consumes 2 Festi Tkt",
+102,"Hunter Festival Winners Only
+Consumes 3 Festi Tkt",
+103,Consumes 1 Capture Proof,
+104,Consumes 2 Capture Proof,
+105,Consumes 3 Capture Proof,
+106,Consumes 1 Part Dstrction Proof,
+107,Consumes 2 Part Dstrction Proof,
+108,Consumes 3 Part Dstrction Proof,
+109,None,
+110,None,
+111,None,
+112,None,
+113,None,
+114,SP Weapon Required,
+115,"Hunter Festival Winners Only
+Consumes 4 Festi Tkt",
+116,"Hunter Festival Winners Only
+Consumes 5 Festi Tkt",
+117,"Hunter Festival Winners Only
+Consumes 10 Festi Tkt",
+118,None,
+119,Consumes 1 Event Assist Tkt,
+120,Consumes 2 Event Assist Tkt,
+121,Consumes 3 Event Assist Tkt,
+122,Progress and Timer,
+123,"Progress, Timer and Ammo
+Only Bottles Items Allowed",
+124,None,
+125,None,
+126,None,
+127,None,
+128,None,
+129,None,
+130,"Rasta and Legendary Rasta
+Not Allowed",
+131,Goushu Weapon Required,
+132,HC Weapon Required,
+133,Evolution Weapons Required,
+134,RNGoushu Weapon Required,
+135,Master's Weapon Required,
+136,Required 1 or More Goushu Armour Parts,
+137,Required 5 Goushu Armour Parts,
+138,G Rank Hunters Limited,
+139,G Weapons Prohibited,
+140,HC Weapons Prohibited,
+141,Evolution Weapons Prohibited,
+142,Evolution・HC Weapons Prohibited,
+143,Evolution・HC・G Weapons Prohibited,
+144,Tenshou Weapon Limited,
+145,Supremacy Weapon Limited,
+146,"Bottle, Ammo and
+Sword Crystal Allowed",
+147,Blademaster Limited,
+148,Gunner Limited,
+149,No Hiden Armour,
+150,Full Hiden Armour Limited,
+151,Full Hiden FX Armour Limited,
+152,Have two Hiden FX Armour,
+153,Tenshou Armour Limited,
+154,Supremacy Armour Limited,
+155,"GR Guild Request
+GR1 Higher Required",
+156,"GR2 Guild Request
+Required ＧＲ1+",
+157,"GR3 Guild Request
+Required ＧＲ2+",
+158,"GR4 Guild Request
+Required ＧＲ3+",
+159,"GR5 Guild Request
+Required ＧＲ4+",
+160,"GR6 Guild Request
+Required ＧＲ5+",
+161,"GR7 Guild Request
+Required ＧＲ6+",
+162,"GR8 Guild Request
+Required ＧＲ7+",
+163,,
+164,,
+165,,
+166,,
+167,,
+168,,
+169,,
+170,,
+171,"Hunter Festival Winners Only
+Consumes 1 Festi Gem",
+172,"Hunter Festival Winners Only
+Consumes 2 Festi Gem",
+173,"Hunter Festival Winners Only
+Consumes 3 Festi Gem",
+174,"Hunter Festival Winners Only
+Consumes 4 Festi Gem",
+175,"Hunter Festival Winners Only
+Consumes 5 Festi Gem",
+176,"Hunter Festival Winners Only
+Consumes 10 Festi Gem",
+177,"No Support Hunters
+No Items Allowed",
+178,"No Support Hunters
+Blademaster Only",
+179,Tonfa Limited Quest,
+180,"No G Weapons
+Blademaster Only",
+181,G Lv50 Weapon Possessed,
+182,Must go with Rasta,
+183,Must go with Legendary Rasta,
+184,Must go with Partner,
+185,Must go with Partnya,
+186,"Must go with Partnya 
+Blademaster Only",
+187,Consumes 1 Preparation Tkt,
+188,GR500 or Higher Required,
+189,No NPCs,
+190,Male Limited Quest,
+191,Female Limited Quest,
+192,Mixed Gender Party Limited,
+193,Once per Character,
+194,Departure Limit,
+195,Success Limit,

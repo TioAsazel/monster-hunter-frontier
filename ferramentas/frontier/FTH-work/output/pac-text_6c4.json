@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c02}%sスティック{/c}の{c02}%s{/c}を入力したまま\nゲームパッドのボタン１、または\nキーボードの{i00}を押してください。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "設定を終了しました。\nゲームパッドのボタン１、または\nキーボードの{i00}を押してください。",
+      "target": ""
+    }
+  ]
+}

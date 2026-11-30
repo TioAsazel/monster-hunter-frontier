@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_51c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Target Practce",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Jungle Explrer",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Desert Explrer",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Swamp Explorer",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Mntain Explrer",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Volcano Explrr",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "POINT ：%5d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Ammo Left: %d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exit",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "POINT ：%04d",
+      "target": ""
+    }
+  ]
+}

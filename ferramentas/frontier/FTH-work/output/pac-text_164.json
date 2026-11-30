@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_164",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "（…なんだこのパーティーは？）",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "（マジメにやる気があるのかしら？）",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "（どいつもこいつも使えなさそうだぜ。）",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "（まったく貧乏くじを引いてしまったな。ここは…、）",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "（オレが頑張るしかないな！）",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "（アタシがリードしてあげないとダメね！）",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "（まぁ、本気だしてやっかな！）",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "（…主導権はしっかり握ってやるか！）",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "（…それにしてもこの人たち無口ね。）",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "（みんな、恥ずかしがり屋さんか？）",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "（お互い見つめ合ってるだけだな…。）",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "（いや、この雰囲気もしや…）",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "（オレの装備に見とれているのか！）",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "（アタシの装備にメロメロなのね！）",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "（オレのファッションにくぎ付けか！？）",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "（この装備がそれほど人を引き付けるとは！）",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/interaction_action",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "なでまわす",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "なでまわす",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "なでまわす",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Talk",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Talk",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Talk",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "おしえる",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "おしえる",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "おしえる",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "歌をうたう",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "歌をうたう",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "歌をうたう",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "イタズラ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "イタズラ",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "イタズラ",
+      "target": ""
+    }
+  ]
+}

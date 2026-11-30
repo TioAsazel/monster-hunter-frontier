@@ -1,0 +1,6 @@
+index,source,target
+0,Floor/Wall/Ceiling{j}Table (S){j}Table (L){j}Kitchen{j}Bed{j}Bookshelf,
+1,Purchase Theme{j}Change Theme{j}Change Furniture,
+2,"Purchase Complete{j}Renovation is not complete,
+so this cannot be used.{j}That'll be %d points.
+Does that sound reasonable?{j}Purchase for %d Points?",

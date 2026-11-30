@@ -1,0 +1,1591 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_344",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Free Quests",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Official Quests",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Training Quests",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Deathmatch Quests",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Tutorial Quests",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Frontier Quests",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Time Attack Quests",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Winners Quests",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Elder Dragon Quests",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Luxury Quests",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "VS. Quests",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "EX Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Hunter Quests",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "First Quests",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Premium Quests",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "《Hunting Intel》",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "《Search Quest》",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "《Practice Quest》",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "《Guide Quest》",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "《Area Search》",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "《Event Quest》",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "《Special Event》",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "《HR2 Tasks》",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "《HR3-4 Tasks》",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "《HR4-5 Tasks》",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "《HR5+Tasks》",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "≪ %s ≫",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Basic",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "HRP Based",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Zenny Based",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Luxury",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "《Basic Operations》",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "《Practice》",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Basics",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Operation",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Hunter Life Basics",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Melee Usage",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Ranged Usage",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Start with a minion",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Destroy the large monster!",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Delivery is also important!",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Target：",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Reward:",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Main P:",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Sub-A Reward:",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Sub-A P:",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Sub-B Reward:",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Sub-B P:",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Sub-A：",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Sub-B：",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Conditions：",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Contract：",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Time:",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Area:",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Grade：",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Success:",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Failure:",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Client:",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Commission Details",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Speed：",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "%d分以内",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "High Score：",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Time：",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Reward：",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Objective P：",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Sub-A P：",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Sub-B P：",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Required Goal：",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Reward：",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Recruitment Details",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Max Players：",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Password：",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Hunting Info",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Monster Info：",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Item Info：",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Conditions：",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Friend Limit：",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "<Alphanumeric Chars>",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Official Quest",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Special Quest",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Urgent Quest",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Elder Dragon Quest",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Luxury Quests",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Post Quest",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Ranking",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Frontier Quests",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Race",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Winners Quests",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Listing 1",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Listing 2",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Listing 3",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Elder Dragon Quests",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Tickets ：",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "%7dx",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "枚",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "% 6dx",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "%s x",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Season / Time",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Join：",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Post：",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Requirements",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "[Head]",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "[Chest]",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "[Arms]",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "[Waist]",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "[Legs]",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "[Weapon]",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "[Allowed Weapons]",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "[Banned Weapons]",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Condition List",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "：Provided",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Above %d",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Below %d",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Armor Rarity below %d",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Weapon Rarity below %d",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Unprepared",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Free",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Heavy Bowgun",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Sword & Shield",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Light Bowgun",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Dual Swords",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Long Sword",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Hunting Horn",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Gunlance",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Bow",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Tonfa",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Switch Axe F",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Magnet Spike",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Breeding／",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Warm／",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Cold／",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Day Time",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Night Time",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Based on time in square",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "[HR Reqs]",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "～",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Only allowed equipment",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "≪Search for Quests≫",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "HR1-2 Quests",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "HR3-4 Quests",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "HR4 Quests",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "HR5+ Quests",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Tower Weap",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Evolution Weapons",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Master's Weap",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "HC Weap",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "SP Weap",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "RNGou Weap",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Gou Weap",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "Heaven Weap",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "Supremacy Weap",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "G Supremacy Weap",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "Burst Weap",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "G Rank Weap",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "G Level Weap",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Origin Weap",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Other Weap",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Exotic Weap",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Prayer Weap",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Zenith Weap",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Camp Quest",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "《VS.Quest》",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "1vs1",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "2vs2",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "3vs3",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "4vs4",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "VS. Quests",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Terms：",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "The money of the loser will\nbe given to the winner.",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Times Invalid:",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Participation in VS quests is\nrestricted by invalid quest count.",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Invalid Limit:",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "No Limit",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Don't Limit",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "%d or less",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "VS. Tickets x%d",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Same Guild",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Same Alliance",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Season and Time",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "HR Reqs",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "《Gou Quests》",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "《Honor Quest》",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "1-2 Hunters",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "3-4 Hunters",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "《Select Quest》",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Task Name：",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "Time:",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "Contract：",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "CP Reward：",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Reward：",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Success:",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Failure:",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Restrictions：",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Join：HR%d+",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Post：HR%d+",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Route Info（%d/%d）",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "＝＝↓＝＝＝＝↓＝＝",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "＝＝＝＝START＝＝＝＝",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "＝＝＝＝FINISH＝＝＝＝",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "Caravan Quest",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "《Quest Team》",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "Post：★%d+",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "《Guild Assistance》",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Confirm Points",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "Monthly Gift",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "《Current Pts》",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "《Previous Pts》",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "Name　　　　　　　　Given RP",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "Listing 1",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "Listing 2",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "Listing 3",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "Listing 4",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Listing 5",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "Listing 6",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Listing 7",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "Listing 8",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Listing 9",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "Listing 10",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Listing 11",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "Listing 12",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Listing 13",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Listing 14",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "Listing 15",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Pioneer ：",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Fee：",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Reward：",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Conditions：",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "Put the payment in\nitem pouch",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Change Mode：",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "Casual",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "{c02}Hardcore",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "{c25}Unlimited",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "<%s Safety Assured,\ncan alter difficulty.>",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "<You need one HC ticket \nto make it hardcore>",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "<Cannot change difficulty\non special quests.>",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "[SR Reqs]",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "SR Reqs",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Join：HR%d+",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Post：HR%d+",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Pioneer Message：",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Seek Help：",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Skill test：",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "無効",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "有効",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Use %s%sx",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Use %s%sx",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "HC",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "GR",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "GR Reqs",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "GR Reqs",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "<No equipment for the\n　Mission>",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "ＧＳＲ",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "GSR Reqs",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "GSR Reqs",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "<You need two HC ticket \nto make it hardcore>",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "★1",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "★2",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "★3",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "★4",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "★5",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "★6",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "★7",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "★8",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "★9",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "{k04}{k07}\nAlter Difficulty.\n{c05}※Lowering difficulty also\nlowers rewards and carves.{c01}",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "{k04}{k07}\nAlter Difficulty.",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "Cannot alter difficulty on HC quests.",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "Difficulty is fixed for\nthis quest.",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "Difficulty is fixed.",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "Fixed",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "If you alter difficulty,\nquest mode can't be changed.",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "≪   Select Route   ≫",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "Post：GSR%d+",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "Join：GSR%d+",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "Post：GR%d+",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "Join：GR%d+",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "Only Now!",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "[Breakthrough %4d]",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "Get P：",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "[Fixed Weapon Class]",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "[Requires SR]",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "Zenith★1",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "Zenith★2",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "Zenith★3",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "Zenith★4",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "Zenith★5",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "Zenith★6",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "Zenith★7",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "Zenith★8",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "Zenith★9",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "Other Settings",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "Task Assignment",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "Success P:",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "ＵＬクエストは【難易度】変更不可。",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "アンリミテッド専用",
+      "target": ""
+    }
+  ]
+}

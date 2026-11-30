@@ -1,0 +1,173 @@
+index,source,target
+0,Adventure Instructions{j}Adventure Support,
+1,Adventure Departure{j}Adventure Support,
+2,Reward Slot +1{j}Reward Slot +1{j}The adventure will surely succeed{j}The adventure will surely be a great success,
+3,"<<Adventure Locale>>{j}【発生中の冒険支援効果】{j}冒険ネコに支援物資費用として
+≪猟団チケット≫を送りますか？{j}{c05}[%s]{/c}を発生させる
+なら、あと{c05}%d枚{/c}必要ニャ！{j}猟団チケットを持っていません",
+4,"【Adventure Rank】{j}プレイヤーのHR%dから可能{j}冒険先を選択してください。{j}{c05}%s{/c}へ出発させます。
+よろしいですか？{j}冒険には%dRPが必要です。
+出発させますか？",
+5,Cooking{j}Chef's Wisdom,
+6,Start Cooking{j}Stop Cooking,
+7,Food Choice{j}Ingredient Choice{j}Chef's Wisdom{j}Prepared Food,
+8,"Are you sure you want this recipe?{j}From 1 to 4 people can cook.
+{c05}※ After a certain amount of time,
+The process gets interrupted.{/c}{j}You can borrow some wisdom for 
+cooking from the Chef Cat.{j}Would you like to receive
+ this advice?{j}Do you want to start cooking 
+without utilizing the Chef's Wisdom?{j}Do you want to close the 
+recruitment and start cooking?{j}Are you sure you want to disband
+the participants and stop cooking?{j}Do you want to replace the selected dish?{j}料理を作り置きしません。{j}By using different ingredients 
+with colored letters, you'll surely
+complete the dish you chose.{j}Current Participant(s)
+%dP",
+9,Guild's Yaminabe{j}Spicy bakudandon{j}Pioneer exciting meal{j}Lucky pancakes{j}Ultimate sashimi{j}Brothers grill{j}Fiery tongs feast pot{j}Medicinal porridge{j}Heaven and Earth rice{j}Goddess Gem sweets{j}Shellfish Iso-Yaki{j}Holy seafood banquet{j}Motivated noodles{j}Hunter's freaky pot{j}Skewer dumplings{j}Crimson BBQ meat{j}Sweet wrappings{j}Dawn Sky toast{j}Five colored soup{j}Bloody Sala-Salad{j}Mori Mori meat pie{j}Fried buns{j}Latchberry cutlet,
+10,"味も香りも変幻自在。
+食べるたびに変化し
+広がる未知なる世界。{j}口の中で爆発したように
+辛さが広がる激辛料理。
+あまりの辛さに怒り心頭！{j}荒野を目指す開拓者魂を
+呼び覚ます料理。{j}その日の運否天賦を
+担う不思議な料理。{j}海鮮食材の宝石箱！
+あまりの旨さに人の話を
+聞かなくなってしまう！{j}ハンター皆兄弟！と、
+博愛精神が湧き出る料理。{j}蟹の爪をたっぷり入れた
+豪華な鍋。獲物確保の
+牽制合戦で楽しい食事。{j}吹き荒れる雨風にも
+負けない体を作る為の
+薬膳料理。{j}天を駆け、地を走るよう
+躍動する活力を与える
+秘密の料理。{j}女神が愛す宝石のように
+輝く菓子。食すと女神の
+恩恵を得られるという。{j}満腹中枢を変幻自在に
+操るワイルドな料理。{j}個性的な海の幸が豪華に
+乗る丼。様々な食材を
+食すため視野が広がる。{j}野菜満載の極太真直麺。
+太く地に足を付け
+邁進する気合が宿る。{j}大切な狩りに出る際、
+成功への祈りを込めて
+作られる料理。{j}舌が溶け出す錯覚を
+起こすほどの神秘的な
+甘さを持つ団子。{j}驚くほどに真っ赤な料理。
+一口食べれば辛さで
+眠気はスッキリ解消！{j}輝く柔らかな皮で甘味
+を包んだ菓子。口どけ
+よく胃に優しい一品。{j}明け方食すのに適した
+パン。その旨さに仰天、
+気怠さも吹き飛ぶ。{j}食材により色が変化し、
+なんらかの耐性を強める
+広く愛される人気料理。{j}食べると血のめぐりが
+サラサラになる健康食。
+体力の回復を促進！{j}ガッツがモリモリと湧き、
+気持ちを奮い立たせて
+くれるミートパイ。{j}互いに身を寄せ合い、
+支え合う同胞の友情を
+表現した饅頭。{j}ほとばしる情熱とアツい
+魂を表現したカツレツ。
+喝！喝！喝！",
+11,The host is choosing the recipe{j}Acquiring pre-made dishes・・・{j}Another hunter is cooking{j}The host is gone{j}Looking for members{j}Saving food・・・{j}There is no food{j}Remaining time: %d:%02d:%02d{j}Can't start cooking due to lack of ingredients{j}Participant canceled participation{j}The Adventure Cat is talking to another hunter{j}Remaining time%d seconds{j}Start cooking{j}Stopped cooking because too much time has passed{j}The advice effect does not apply,
+12,？？？？？{j}Great Failure{j}Failure{j}Success{j}Great Success,
+13,{c01}{j}{c01}{j}{c02}{j}{c03}{j}{c04},
+14,%s‐　　　　　%s…　{j}%s‐　　　　　%s…　{j}%s★　　　　　%s…　{j}%s★★　　　　%s!{j}%s★★★　　　%s!!,
+15,"Cooking Results：%s{j}Secret Seasoning has improved the results!{j}Dish：{c13}%s{j}{c13}Participating guild members{j}%-10s　：　%s{j}Result：　　%s%s{j}Given the effect of the cooking, different
+skills will be activated each time you eat!!{j}Given the effect of the cooking, 
+you activated ≪{c05}%s{c33}≫!!{j}Mysterious seasoning changed the food's taste!{j}{k00} Close{j}Time Left: %3d",
+16,"None{j}None{j}Secret of Success{j}Widens the green 
+success area.{j}No Failure Allowed{j}Removes the red 
+large failure area.{j}Ultimate Success{j}Doubles the size of the 
+blue great success area.{j}Cooking Technique{j}The cursor moves 
+backwards slower.{j}Secret Seasoning{j}Raises the success level by one.{j}Mysterious Seasoning{j}Randomizes the results 
+within the recipe band.",
+17,{c05}▼ Basic{c01}{j}{c13}▼ Auxiliary ①{c01}{j}{c13}▼ Auxiliary ②{c01}{j}{c13}▼ Auxiliary ③{c01}{j}《Cooking Expectations》{j}Cooking difficulty  ：{j}Cooking difficulty  ：%d{j}Great Success{j}Success{j}Failure{j}Great Failure,
+18,"Created dish{j}Result：%s{j}Skill：%s{j}Remaining save time:% 3d s{j}{c02}If the time runs out,
+ the finished dish will 
+not be saved.{/c}",
+19,% 7d枚,
+20,"Repeatedly hitting the {k0}
+button moves the cursor
+to the right on the meter.{j}Stopping the repated 
+hitting of the {k0} button lets 
+the cursor go back to the left.{j}≪Mini Game Tips≫
+It is important to repeatedly
+hit in the green area!{j}≪Mini Game Tips≫
+Depending on the recipe and
+ingredients the difficulty varies.{j}≪Mini Game Tips≫
+Pay attention to the blue area 
+that depends on the ingredients!{j}≪Mini Game Tips≫
+Be careful of the red area that 
+depends on the ingredients!",
+21,Pre-made Food{j}About Guild Cuisine,
+22,Prepared Dishes{j}About Cooking Prep,
+23,Secrets to Success{j}About Chef's Wisdom,
+24,Activated [%s] from the meal!{j}Eat selected dish?,
+25,Prepared Food,
+26,"Active Skill
+　%s
+　Time Left: %2d mins{j}Active Skill
+　None
+　Time Left: ---",
+27,Guild Cuisine functions{j}will be explained below.,
+28,About Guild Food{j}Pre-made Food{j}Chef's Wisdom,
+29,"■ What is Guild Food
+By cooking a combination of 4 ingredients
+you can create food that can grant
+different effects during a quest. 
+
+The effect of the skills gained by cooking
+lasts 90 minutes.
+However, a newly prepared food will 
+overwrite the effect of the previous one.
+※ During the official hunting competition,
+the skill obtained won't be effective.
+※ The skill effect expires if you log out.{j}【Ingredient selection】
+Ingredients can be bought at the 
+guild shop or obtained by the 
+guild adventure cats.
+
+Between the ingredients used, select one
+""basic ingredient"" and three 
+""auxiliary ingredients"". If you choose a 
+recipe other than Guild's Yaminabe the 
+ingredients will have a yellow or pink color.
+Yellow ingredients are ""basic ingredients"".
+Pink ingredients are ""auxiliary ingredients"".
+By choosing the right ingredients you'll 
+surely cook the food originally selected.
+{j}【How to cook】
+By repeatedly hitting the enter button {k0}, 
+the cursor on the gauge moves to the right.
+By hovering over the green ""success area"" 
+or the blue ""great success area"", stamps 
+will be accumulated directly under the
+cooking meter. If the color of the stamp is 
+green, it will be a ""Success"", and if it is 
+blue, it will be a ""Great success"".
+※The more participants there are, the 
+easier it will be for the cooking to succeed.
+※It is much easier to succeed in 
+a ""Special Guild Hall"".
+
+Depending of the result of the cooking, you
+will get a skill effect during a quest.{j}■ Pre-made food
+You can choose up to 6 dishes that were 
+prepared by the members of the guild.
+The prepared food remain there for 1 hour
+and, during that time, can be eaten freely.
+
+If 6 dishes have already been prepared
+you can choose which one of them will
+be replaced.{j}■ Chef's Wisdom
+・Secret of Success
+　The green area gets expanded.
+・No Failure Allowed
+　The red area gets removed.
+・Ultimate Success
+　The blue area gets doubled.
+・Cooking Technique
+　While not pressing the button,
+　the cursor's return speed is slower.
+・Secret Seasoning
+　The result will be one tier higher.
+・Mysterious Seasoning
+　The cooking result is randomized.",

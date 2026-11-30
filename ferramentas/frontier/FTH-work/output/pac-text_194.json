@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_194",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "鳥竜団、出撃！各自、全力をつくせ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "我らが連携みせてやりましょう！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ゴワッシャァァァ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "支援はまかせてね！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "みんな怪我はない？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "自分は大丈夫であります！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "無理は禁物だからね！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ウリャッシャァァァ！！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ブリツィオ！落ち着くのだ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "そうです。突撃だけが戦略ではないですからね！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "各自、異常はないか？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "はい、まだまだいけます！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ドワッシャァァァ！！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "うむ、頼もしい限りだな！",
+      "target": ""
+    }
+  ]
+}

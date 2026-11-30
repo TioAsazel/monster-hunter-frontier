@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_50c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Sleep Learning",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sound Asleep",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Dead to the World",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Go to sleep thinking about weapons.\nMaterials obtained cannot be taken\nback. Other players will be evicted.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sleep until day/night.\nIt'll cost you {c02}400z{/c}.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hibernate until the seasons\nchange.\nIt'll cost you {c02}800z{/c}.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "It'll cost you $z.\nAre you OK with that?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "武具工房で穿龍棍を生産した事がないと利用できません",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "武具工房でスラッシュアックスＦを生産した事がないと利用できません",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Simple Mode not supported.",
+      "target": ""
+    }
+  ]
+}

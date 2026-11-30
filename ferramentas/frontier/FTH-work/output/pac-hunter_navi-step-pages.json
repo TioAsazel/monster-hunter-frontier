@@ -1,0 +1,831 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/hunter_navi/step/pages",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "The purpose of this navigation is to help [MHF-Z Beginners] \nto lead a more comfortable hunter career.\n\nThe Navi also explains various functions other than [hunting], \nso use it as a reference or a goal. There are also useful \nrewards!\n\nOn the next page, there's an introduction to some facilities.{j}Firstly, the [Instructor]. You can experience hunting and \nget an explaination of the various facilities.\nThe [Apprentice Cat] will repeat the explainations for you.\nOn the bed, at [My House] in My Series, you can \n[practice] with each weapon type by Sleep Learning.\n\n※Completion of the task will be announced in the chat window.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "The Halk is a wyvern that accompanies you in a hunt.\nIt becomes a powerful ally by feeding, training and growing it.\nIt can be seen by entering at [My Support] from My Series.\nAfter hearing the explanation about the Halk from the\n[Halk Instructor], we can call the Halk and give it [food].\n\n※Regardless of the type of food, if you feed the Halk\n　the task will be achieved.{j}Halk has multiple statistics and different ways of growing.\n\nLevel: Improved via training and doing hunt with you.\nAttribute: Changes with food. There's also the Status.\nSkill Books: You can get them as a drop after a quest ends.\nThey give a special skill to the Halk.\n\n※Halk does not use a [Party Slot] when in a quest.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Here's the introduction to the Combination, that \ncreates a new item by mixing some items together.\nKnowing this will make your life much easier.\n\nStart by selecting \"Combine\" on the menu.\nSelect the items you want to mix and then \"Combine\".\n{j}Items that have been successfully created with this \nmethod can be made from the \"Combo List\".\n\nNote that, depending on the success rate, \nthe combination may fail.\nThe combination success rate can be increased by having \nthe \"Book of Combos\", sold at the general shop.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "A Rasta is a hunter who will follow you on a quest \nafter a registration. You can stipulate a contract \nwith a hunter other than yourself to accompany you.\nIt will surely be a powerful ally.\n\nTo register, talk to the Rasta receptionist at [Rasta Bar].\nGet the right to register a Rasta.\n※A Rasta occupies a [Party Slot] when in a quest.\n{j}After registering the Rasta, make use of the [Trial Rasta].\nUse it to know what the Rasta's functions are.\nYou can contract only one Rasta at a time.\nThe [Temporary Rasta] is directly contracted from \nthe status of another hunter and accompanies you \nuntil you logout.\n\n※The lender can get a reward at the bar.{j}You can also stipulate a contract at the Rasta Bar.\nA contract is signed at the bar between the helper \nand the helped. Let's sit on the side of the \nhelper, that is on the [chair with a backrest].\nThe helper can contract with 3 hunters at the same time.\n\n※A Rasta can be strengthened with the [Skill Release].\n※Always check the [Accompanying settings] at the Bar.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "A Partner is a hunter who accompanies you \nwithout a contract with another person.\nThey're introduced from a Legendary Rasta at \nthe Rasta Bar. The weapon type that the Partner will \nbegin with will be the same as the Legendary Rasta's.\nAfter deciding their gender and personality, \nyou can actually meet them at My House.\nYou can choose their name and clothes.{j}Partners will increase their partner rank by obtaining\nPartner Rank Points, earned by completing quests.\nIn addition, each equipped weapon has a skill level, \nand the attack power and attribute value depend on that.\n\n※You can give them your equipment, but once you \n　do it, you can't get it back, so be careful.\n※Skills can be acquired using [GCP].",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The Caravan Gem can be obtained at the [Pallone Caravan] \nthat's accessed from the square, and you can activate \nthe [Caravan Skill] by accumulating the Caravan Gem Points \nobtained by completing the Hunter's Quest.\nTalk to the [Chief] at the Caravan and get the Caravan Gem.\n\n※The caravan has other exclusive contents such as \n　[Caravan Quest], [Pioneer Quest], and [Great Slaying Quests].{j}The Caravan Gem will activate some skills with the [Caravan Gem\nPoints] obtained by completing [Hunter Quest] & [Event quest].\n\nThere are 7 Gem Colors + Rainbow, the points obtained in\na quest are accumulated for the current color and, when all \nthe colors reach a certain level, the Gem can be upgraded.\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "My Tore is a facility on My Series, where you can interact with \nthe [Manager], [Felynes], and [Poogie] and get various benefits.\nDecide the manager by answering the questions when \nyou first access the area. After that, you can expand \nthe facility by increasing the intimacy with the manager \nthrough conversations, gifts and by accumulating points.\n\n※Tore Points can be exchanged for [GCP].{j}The [Felyne Square] will hire the visiting Felynes and entrust \nthe [management] of the stores expanded with Tore points.\nStores have a reputation and popular stores earn a lot of z.\n\nAt the [Adventure Shop], the hired Felyne goes on an \nadventure and comes back with some materials.\n[Special Request] is a function that allows you to defeat \nthe monster specified in the request and receive a reward.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "If you collect Tore Points, you can get a Poogie.\n\nPoogies can be trained in facilities made with Tore Points \nwhere a Poogie's [Intelligence], [Strength] and [Motivation] \nwill be trained, and support ability during quests will improve.\n\nThe Poogie follows you on quests with the [Departure Facility].\n{j}Poogie can give skill points with the [Skill Cuff] by \nputting them on the clothes obtained with Tore Points.\n\nSkill cuffs function in addition to the skills that the \nhunter activates, so they allow you to use more skills.\n\n※Skill cuffs can be made at the Blacksmith.\n※Send the Poogie in a quest at the Departure Facility.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Aim to achieve Hunter Rank 5!\n\nIf you obtain [Trascend Proof 1 (or 2)], you can make \n[Transcendent Piercings 1 (or 2)], that have useful skills.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Produce one piece of SP armor and [equip it].\nAny type or piece of SP armor can be used.\n\nAn SP armor is made with [General Materials] and [Stained \nGrass] that can be obtained in HR5 quests or higher.\n[Armor Spheres] are used to upgrade the SP armors.\nEquipping one or more piece of an SP armor on HR5\nquests or higher, will give you a defense bonus.{j}SP weapons can also be forged using [General Materials] \nand [Stained Grass], available on HR5+.\nAlso, if the weapon type and aliment are the same, \nthe performance will be the same, so you can \nprioritize the appearance. Their level goes from Ⅰ to Ⅶ \nand the sharpness does not change.\n\n※In a HR5 quest or higher, they'll receive a bonus.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Unlike normal armors, SP armors do not have skill points.\nYou can activate some skills by wearing [SP decorations].\n\nSP decorations have high number of skill points and always \nactivate one or more skills by themselves, so let's wear\nthem and see their power.\n\n※You can wear the SP armor produced in ⑩.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "The quests that can be taken by hunters who reached \nHR5 include those targeting monsters such as [Henshu]\n(normal species) and [Kishu] (subspecies), and quests \nfor skilled hunters called [Gou quests].\n\n※The materials obtained on these quests are not unique \n　to the single monster species, but are systematized \n　by their Type and are called [General Materials].",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Make and equip 1 Gou weapon or 1 Gou armor piece.\nWeapon types and armor pieces do not matter \nas long as they are Gou.\nGou weapons can be produced on the [Gou Weapons] \nsection at the Blacksmith.\n\nThey require rare materials and a large amount of zenny\nbut have some unique abilities.{j}Gou armors can be made at the [Gou Armor] \nsection at the Blacksmith.\n\nThe armor itself has a special ability called [Skill Level Up] \nand, if HP and Stamina are above a certain threshold, \nthe activated skills will be upgraded by one level.\n\n※Please note that some skills are not boosted.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ハンターランク200の達成を目指しましょう！\n\nＨＲ200の【ハンターランク試練突破特典】で、\n【超絶の証Ⅱ】というアイテムを入手すれば、\n有用なスキルを持つ【超絶のピアスⅡ】が生産できます。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Aim to achieve Hunter Rank 6!\n\nIf you go to \"Special Quest\" > \"HR Ranking Rewards\" > \n\"Special Event Quest\" and get the [Transcend Proof 3 (to 9)], \nyou will be able to make the [Transcendent Piercings 3 (to 9)], \nthat have useful skills.\n",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Aim to achieve Hunter Rank 7!\n\nIf you go to \"Special Quest\" > \"HR Ranking Rewards\" > \n\"Special Event Quest\" and get the item [Transcend Proof 10], \nyou will be able to make the [Transcendent Piercings 10], \nthat have useful skills.\n",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "このナビの目的は、【Ｇ級を目指す】ハンターの皆様が、\nＳＲ帯を効率良く突破してＧ級ハンターになれるよう、\nお手伝いをすることです。\n\nさぁ！ナビを活用してＧ級ハンターを目指しましょう！\n\n※目標達成はチャットウインドウでお知らせします。\n★この目標は読めば達成です。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "When you reach HR5, you can get the [Book of Secrets] \nfrom Guild Master.\nThere is a Book of Secrets for each weapon type.\n\nCome on! Go to the Guild Master!{j}秘伝書は装備することで攻撃スタイルを選択することができます。\nはじめは【地ノ型】と【天ノ型】２種類のスタイルから選べます。\n\n天ノ型は地ノ型の攻撃動作の一部が変化したスタイルです。\n\n※秘伝書の対象武器を装備していないと効果は有効になりません。\n※特定のクエストをクリアすることで別の型が追加されます。\n★この目標は読めば達成です。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "秘伝書を装備した状態でクエストを達成すると、\nスキルランクポイント（ＳＲＰ）が得られるようになります。\n入手したＳＲＰは、その時装備している秘伝書のＳＲを上げ\nその武器種の攻撃力を増加させます。\n\n攻撃力は秘伝書ステータスで【Lv.】として確認できます。\n頑張ってＳＲＰを入手して攻撃力を上げていきましょう。\n★この目標は読めば達成です。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "デイリークエストとは、1日に限られた回数行えるクエストで、\nロビーの総合ショップで獲得する【毎日特典】を消費します。\n\nデイリークエストは、その他のクエストよりも報酬が多く貰えます。\n\n※リタイアした場合は権利は消費されません。\n※権利回数の確認は個人ステータスで確認できます。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "The HC quest is a quest that you take with the SR equipped\nand is indicated whit a red flame.\nSelect the quest you want to do and change the mode to \n[Hardcore], then you can complete the quest in Hardcore Mode.\n\nDuring a HC quest you may be able to carve the HC drop of\nthe monster you killed ( that drop changes for every monster).",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ＨＣチケットを入手するには、\n秘伝書を装備した状態で、大型モンスターが対象のクエストを\n【ノーマルモード】で達成する必要があります。\n\nですが、実はロビーの調合屋の【特別調合】でも入手ができます。\nギルドへの推薦状x1とＨＣチケットx1の調合で増やせます！\n\n★この目標は読めば達成です。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "適正武器レア度とは、装備した秘伝書でＨＣクエストを達成した際\nボーナスを得ることのできる装備武器のレア度の上限となります。\n\nこの武器のレア度は、ＳＲの成長に合わせて上限が上がるので、\nボーナスを入手したい場合は常に意識しておきましょう。\n\n※メニュー／ステータス／秘伝書ステータスで確認できます。{j}適正武器レア度以内の装備でＨＣクエストを達成すると、\nボーナスとして入手できるＳＲＰが通常の4倍になります。\n\n※クエスト達成時のリザルト画面で情報が確認できます。\n※ＨＣ武器はレア度が低くても高性能のものが多いので、\n　ＳＲが低い状態から積極的にレア度を意識してみましょう。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ＳＲを100にすることを目指しましょう。\n\n※ＳＲが100になることで秘伝書の型を追加することができます。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "If you get the SR, you will be challenged by the Guild Master.\nIf you complete that challenge, the [Storm Style] will \nbe added to your Book of Secrets.\n\nThe Storm Style adds some attacks to the Heaven Style.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "ＳＲを300にすることを目指しましょう。\n\n※ＳＲが300になることで秘伝防具を生産することができます。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Hiden armor can be produced by obtaining the Book of Secrets. \nMade for each weapon type, you need various [Weapon Souls] \nto make one armor. There are two types of armor, red and white, \nand the skills granted are different.\nIn addition, a specific [Hiden skill] is also given.\n\n※You can obtain your equipped Weapon Souls from HC quests.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ギルド優先依頼とは、価格・ＨＲ試練情報板から確認できる、\nギルドが指定した対象モンスターの狩りの依頼です。\n\nこのモンスターのＨＣクエストを達成することで、各種ＨＣ武具、\n秘伝防具生産に必要な【武器魂】が多く（3以上）入手できます。\n\n武器魂は武具生産に数を必要とするため積極的に利用しましょう。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ＳＲを500にすることを目指しましょう。\n\n※ＳＲが500になることで秘伝書育成ミッションが開放されます。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "秘伝書育成ミッションとは、\n武器種ごとに250段階ある【秘伝書を育てる】ミッションです。\n\n指定されたモンスターを制限を守ったうえで狩猟するか、\nミッション達成証を規定数納めることで達成できます。\n\nまた、きんぴか小判Ｇの使用でも達成することができます。{j}By completing My Missions, additional buffs will \nbe added to the Book of Secrets, and the effects \nwill be strengthened as you complete them.\n\n※The buffs are Damage Reduction, higher Attack Ceiling, \n　Status Recovery, and Partial HP. \n　You can check them in SR Status.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Aim to raise your SR to 700.\n\n I think you've become a fine hunter.\n Now's the time to get fired up! \nGain even more experience and head for GR!",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "The time has finally come to go for SR999!\nFor a skilled hunter who made it this far, it is no longer a distant dream.\n\nMake use of those skills you honed to achieve your goal.\nAnd then you get to experience the glorious life of a  G rank hunter!\n\n※And don't forget about raising your HR to 999, of course!",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "The purpose of this navigation is to help hunters who\nreached GR to prepare for the [front line] of hunting.\n\nThis [GR] navigation is continued by [GR 2] and [GR 3]\nand, if you clear one, the next navigation will appear.\n\n※Completion of the task will be announced in the chat window.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Firstly, let's produce all (5 pieces) of the Entora G armor.\n\nIf you mark this task, a quest for collecting materials will be \nautomatically displayed at the reception. If you clear this \nquest, you will be able to acquire the production materials \nfor 5 pieces of the Entora G armor.\n\n※Equip your armor.{j}After collecting the materials, make the Entora G armor.\n\nEquipped with the Entora G armor set produced here, \nyou will be ready for the upcoming [G Rank Gurenzeburu] hunt.\n\nYou can get upgrade materials to get up to Entora G Lv7 \nfor all 5 pieces with the navigation rewards. Make good \nuse of it with the following tasks.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Upgrade all (5 pieces) of Entora G armor to [GF Lv7].\n\nIf you mark this task, the reception will automatically display \na quest that allows you to acquire some upgrading materials.\n\n※[Equip] the armor.\n※It is okay to upgrade up to [GX].{j}G armors change from G to GF to GX as they get upgraded.\nIf you upgrade to G Lv7, the next armor level will be [GF].\n\nG Rank armor will become stronger by reaching the GF series.\nThey will be further strengthened by reaching the GX series.\n\nYou can get upgrade materials for GX Lv1 with the task\nreward, so use them to upgrade it at the blacksmith.",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "A G Rank armor can be [refined] as a decoration after\nbeing upgraded to Lv7. It can be done by the Blacksmith.\n\nYou'll be given a refined decoration as a task reward.\nUse the other rewards for future hunting.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Let's defeat the [G Rank Gurenzeburu].\nG Rank Gurenzeburu is very difficult since it's a G★7 monster, \nso try changing the [Difficulty] when taking the quest.\nAlso, reduce the damage received using a [Halk Pot] and use\nthe power of a Legendary Rasta with the [Lengendary Rasta Tkt] \nthat can be obtained in the previous task, ④.\n\n※You'll be rewarded the materials for the Guren G armor.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Let's produce the [chest piece] of the [Guren G series], \nproduced from the materials of Gurenzeburu.\n\n※In the future, this armor will be refined into a decoration.\n\n※You can complete the task if you [equip] the armor.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "[Upgrade to GF Lv7] the Guren G chest piece  made in ⑥.\n\nThe materials required for upgrading can be obtained in ⑥.\n\nIf you run out of Gz while upgrading your armor, \nsell your [Gz Cheques] to get some Gz.\n\n※You can complete the task if you [equip] the armor.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Let's [refine] the chest piece of the Guren GF, \nupgraded in ⑦, as a decoration.\n\n※Refining can be done by the blacksmith.{j}G armors can be upgraded to the GX series after GF.\n\nRefining a GX armor gives better decorations.\nAfter completing this Navigation, try such refining.\n\n※Some G Rank armors [cannot be Refined].",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Attach the Gurenzeburu BM GF decorations \nyou have obtained so far to your Entora armor.\n\nIf you attach those decorations, a special G Rank skill \nwill be activated, so check the Equipment Status.\n\n※Attach 10 Gurenzeburu BM GF decorations.\n※Equip all (5 pieces) of the Entora armor.",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "G Rank weapons can be upgraded up to Lv50.\nAttack, Element and Affinity will improve with each upgrade.\nIn addition, the sharpness gauge may change.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "From Lv11 onwards, the upgrade recipes will become 2\n(3, depending on the weapon).\n\nThe recipe 0 is the same as before while recipe 1 requires a \nsmaller amount of items and Gz, but there is a risk of failure.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Sigils are exclusive items for G Rank weapons, \nand activate a special effect by branding them on a weapon. \nWhen you reach GR, [Sigil Production] will be avaiable \nto the options of the Blacksmith Cat.\nIf you select [Sigil Production], the recipes of the Sigils and \ntheir effects will be displayed, so search for the right one.\n\n★ This task gets completed if you read it.{j}To make a sigil, choose a key item from the recipe.\nNext to the key item, select and add additional items.\n\nThe number of additional items will vary depending on the key \nitem and the additional items, but if you add them until the \nbar on the screen is full, you can make one sigil.\n\nRandom special effects will be added during production.{j}Sigil activate their effect by branding, unlike decorations.\n\nFirst, select the G Rank weapon you want \nand then the sigil to brand on it.\n\n※You can check the branded sigil on the weapon details screen.\n　Also note that Sigils can only be branded on G Rank weapons.{j}You can also take back a sigil that has been branded.\n\nSelect the weapon on which a sigil is branded, \nthen select the sigil you want to retrieve.\n{j}On the screen where you can check the recipe of a sigil, \nthe explanation of the predicted effect is also displayed.\n\n※Sigils will be sent to the item box when produced. \n　In the box, you can brand and remove a sigil, check \n　their effects and sell them. You can also get a \n　Sigil Tkt by selling one.\n　The Sigil Tkt is an additional item for sigil production.",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "If you have achieved all the tasks up to ⑫, you \nshould have understood the basics of G Rank.\n\nCompleting this task will unlock the [GR 2] navi.\nNext, learn about G Rank quests and monsters!\nYou can also get some powerful equipment, so start doing it.\n\n",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "There are sigils that enhance or change specific \ncharacteristics of specific weapon types.\nTech Boost will [increase the power] of a certain\nmove of a certain weapon type.\nTech Change [modifes the moves of a weapon type].\n\n※Check the effect of the sigil in [Predicted Effects].\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "The Length UP Sigil increases the length of the \ncorresponding weapon type.\n\nIt has the effect to [Increase the lenght of the weapon by one \nlevel] but it will slightly reduce its attack, so be careful.\n\n※Check the effect of the sigil in [Predicted Effects].\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Effects such as the addition of LBG's Super Rapid Fire and \nthe HBG's Heat Cannon, which could only be used with\nGou weapons, can be activated by branding a sigil on a \nG Rank weapon.\nThere are other gunner sigils, so go check them out!\n\n※Check the effect of the sigil in [Predicted Effects].\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Elemental is the effect that [increases the Elemental \nvalue of a weapon by 10 points] for every +1 value.\nThis effect is pretty strong, so let's give it a try!\n\nThe [Velocidrome ★] recipe, that requires the use of\n[Velocidrome Bone], gives that effect.\n\n※Check the effect of the sigil in [Predicted Effects].",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Status Attack is the effect that [increases the \nstrenght of poison, paralysis and sleep].\nThis effect is pretty strong, so let's give it a try!\n\nThe [Iodrome ★] recipe, that requires the use of\n[Iodrome Fang], gives that effect.\n\n※Check the effect of the sigil in [Predicted Effects].",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Affinity is the effect that [increases the Affinity \nvalue of the weapon it's attached to].\nFor each value of +1 [Weapon's critical rate increases by +1].\n\nThe [Bulldrome ★] recipe, that requires the use of\n[Bulldrome Great Bone], gives that effect.\n\n※Check the effect of the sigil in [Predicted Effects].",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Stun Value is the effect that [increases the stun damage]\ninflicted with weapons such as Hammer, Tonfas or HH.\nThis effect is pretty strong, so let's give it a try!\n\nThe [Velocidrome ★] recipe, that requires the use of\n[Velocidrome Bone], gives that effect.\n\n※Check the effect of the sigil in [Predicted Effects].",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "The Conquest quest is a quest where the monster has a Lv.\nThe higher the Lv, the stronger the monster's attack.\nThere are also the higher-ranking Shiten quests.\n\nIf you clear a Conquest quest, you will receive a reward \nthat can be used to upgrade [Lv30 or higher G Rank weapons] \nand [GX series or higher G Rank armors].\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Let's take and clear the Conquest quest \"Soaring in \nthe Skies\" from the G Rank Quests receptionist.\nThe level of the quest can be any.\n\nIf you mark this Task, the quests that are the conditions for \nachieving it will be automatically displayed at the reception.\n",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Let's take and clear the Conquest quest \"Purgatory's \nInfernal Flames\" from the G Rank Quests receptionist.\nThe level of the quest can be any.\n\n※With the Task reward you can get the [Green Valor Stone], \n　required for upgrading G Rank weapons of Lv31 or higher.",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Let's take and clear the Conquest quest \"Resentful Star \nof Dark Skies\" from the G Rank Quests receptionist.\nThe level of the quest can be any.\n\n※With the Task reward you can get the [Blue Valor Stone], \n　required for upgrading G Rank weapons of Lv40 or higher.",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Let's take and clear the Conquest quest \"Furious Scorching \nFlames\" from the G Rank Quests receptionist.\nThe level of the quest can be any.\n\n※With the Task reward you can get the [Radiant Armour Stone] \n　that is required for upgrading GX G Rank armors.",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Let's clear a Lv200 Conquest quest.\nThe monster faced does not matter.\n\n※With the Task reward you can get the [Red Valor Stone],\n　required for upgrading G Rank weapons of Lv46 or higher.",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Let's clear a Lv1000 Conquest quest.\nThe monster faced does not matter.\n\n※With the Task reward you can get the [Yellow Valor Stone],\n　required for upgrading G Rank weapons of Lv50, and the\n　[Komono Armour Stone] required for upgrading GX armors.",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Let's clear the Lv9999 Conquest quest \n\"Soaring in the Skies\".\n\nLv9999 monsters have been strengthened to the limit. \nIf you can't defeat one, get a better suited gear, check the \nmovement of the monster, and try to find it's weak point.\n\n※You'll get awarded some transmog materials.",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Let's clear the Lv9999 Conquest quest \n\"Purgatory's Infernal Flames\".\n\n※You'll get awarded some transmog materials.",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Let's clear the Lv9999 Conquest quest \n\"Resentful Star of Dark Skies\".\n\n※You'll get awarded some transmog materials.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Let's clear the Lv9999 Conquest quest \n\"Furious Scorching Flames\".\n\n※You'll get awarded some transmog materials.",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "The purpose of this navigation is to help you to produce a \nspecial armor (and weapon) and receive effective hunting \nbenefits by advancing the [Diva Story] of the Prayer Fountain.\n\nCome on! Use the navigation system to progress the Diva Story!\n\n※Completion of the task will be announced in the chat window.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "The story begins when you talk to the [Attending Cat] of the \nPrayer Fountain, so let's clear Chapter 1 of the Main Story.\n\nBy clearing it, you will be able to produce a [Diva Armor].\n\n※Chapter 1 is HR (before acquiring the SR), Chapter 2 is HR \n　(after acquiring the SR), and Chapter 3 and after can be\n　started after being promoted to G Rank.",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Clear Chapter 3 to listen to the Diva Song.\nFor 90 minutes, you'll get different effects like Conquest \nlevelling buff, Hunting Festival bonus, etc., depending on the \nliking of the Diva for you.\n※To listen to the song, use one [Diva Song Gem].\n※The song can be used as a [gift] to increase the liking\n　of the Diva towards you.\n※The [Side Story] will be released when Chapter 3 is cleared.",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "You'll be able to produce diva weapons when you clear Chapter 3.\nForge your favorite weapon from the G Rank weapon Trag series.\n\nThe diva weapons have the [Music] element that combines\nwater and ice. Each weapon type has its own use, \nso give them a try.\n※[Equip] the weapons you have produced.\n※Note that [Music Crystal] is limited in availability.",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "By [giving a gift] to the Diva through the Attending Cat, \nyou can increase the liking of the Diva towards you.\nAs the liking of the diva increases, the benefits of \nthe Diva Song will be [buffed].\nGive gifts and benefit from more powerful songs.\n※Gifts can be made by clearing Chapter 3.\n※If you give a gift the task will be completed, \n　regardless of the item.",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "By getting to G Rank, you will be able to use the [Tonfas].\n\nClear Chapter 8 and get to know the Tonfas!\n\n※Trag series [Tonfas] can be produced by clearing Chapter 10.",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "By clearing Chapter 10, you will be able to produce the Trag \nseries [Tonfas]. Do your best to clear Chapter 10!\n\n※Note that the [Prayer Tree Ore] received in the story \n　will be the production material.\n\nThe Diva Story at the Prayer Fountain will continue.\nContinue to receive various benefits by progressing the story.",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Get the Halk to Lv3 and maximize the following stats.\n\n[Intimacy] [Health] [Attack] [Defense] [Intellect]\n\n\n※Upgrades other than the above and the collection \n　of [Skill Books] do not count.",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Get your partner's Weapon Skill Level to MASTER.\n\n※Do this with all weapon types, excluding [Tonfa], \n　[Switch Axe F] and [Magnet Spike].",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Get the Caravan Gem to Lv7.\n\n※The Caravan Gem skills that activate when \n　you reach Lv7 will also be enhanced.\n　Let's make good use of it to gain an advantage \n　during a hunt.",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Get the title of [Legendary Hunter].\n\n※As the title increases, the facilities will be released, \n　so let's make more use of the Pallone.",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Complete all missions S and R in My Missions and make all\nthe medals, displayed in the center of the facility, golden.\n\n※Achieve all S and R up to [4 chapters with 10 quests each].",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Decorate My Mission with Hiden armor for 12 weapon types, \nexcluding Switch Axe F and Magnet Spike.\n\n※Acquire a Book of Secrets for each weapon type, set \n　up a mannequin in the room, produce the Hiden armor, \n　and put it on the mannequin.",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Upgrade all parts of the Hiden armor up to GX Lv7 and \n[equip] them.\n※The armor does not have to be in the same series.\n※While the Hiden armor is being upgraded, keep in mind that \n　from the white Hiden you can get either [White Tiger] or \n　[Military Black], and from the red Hiden you can get \n　[Crimson Sparrow] or [Blue Dragon], but it doesn't \n　matter which one you use.",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Let's complete My Mission (Weapon Series) up to [Lv170].\n\n※The SR Training Missions are [SR Upgrading] missions.\n　Let's check the growth of the four Stats in the SR Status.",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Let's upgrade [1] G Rank weapon to Lv50.\nThe weapon class is irrelevant.\n",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Let's upgrade [5] G Rank weapons to Lv50.\nThe weapon class is irrelevant.\n",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Let's upgrade [10] G Rank weapons to Lv50.\nThe weapon class is irrelevant.\n",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Get the GSR of one weapon type to 999 and \nenable the special effect [Secret Tech].\n\n※The task will be achieved when the GSR of one weapon type \n　reaches 999, so it is not necessary to actually activate the \n　special effect during a quest.",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Get the GSR of eleven weapon types to 999 and \nenable the special effect [Soul Revival].\n\n※The task will be achieved when the GSR of eleven weapon types \n　reaches 999, so it is not necessary to actually activate the \n　special effect during a quest.",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Let's clear a Conquest quest of Lv9999.\nThe particular monster does not matter.\n\nLv9999 monsters have been strengthened to the limit. \nIf you can't defeat one, get a better suited gear, check the \nmovement of the monster, and try to find it's weak point.\n",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Let's clear the Advanced Shiten quest \"Apocalyptic Red Moon\".\n\nThe Advanced Shiten quest is an extremely difficult quest \nthat is equivalent to the Conquest quest of Lv9999.\n\nThe time limit is only 10 minutes, so do your best.\n",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Let's clear the Advanced Shiten quest \"The End of Eternity\".\n\nWith this one, the tasks of [Longplay] navigation will also end.\nIf you have achieved all the tasks of this topic, \nyou are surely a very good hunter.\n\nHowever, the world of MHF-Z does not end there.\nContinue to enjoy your [Hunter Career]!",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "The purpose of this navigation is to help everyone who has \nsuccessfully completed the [Urgent Quest] and started doing \nHR4 quests to reach the next goal, HR5.\n\nFrom now on, we will introduce monsters who can now be hunted\nand the equipment produced from their material, \nso read this section thoroughly.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "These are the monsters that can be hunted and the \n[attribute] of their respective weapons.\n\n●[Akura Vashimu] weapons have the [Paralysis] status.\n●[Orange Espinas] weapons have [Fire] and [Poison].\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "[Akura Vashimu] is a carapaceon with a hard black-brown outer \nshell that circulates luminescent fluid throughout the body and \nchanges its constitution by its distribution.\nBeware of its paralyzing attacks and explosive crystals.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Vashimu Sword (GS)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "[Orange Espinas] is a subspecies of Espinas with a brown shell.\nKnown to live primarily in towers and canyons, its Breath is\npoisonous and contains strong acids that weakens the armor.\n\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Kaktus Bogen (Bow)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "These are the monsters that can be hunted and the \n[attribute] of their respective weapons.\n\n●[Kamu Orugaron] weapons have [Ice] element.\n●[White Espinas] weapons have [Fire] and [Poison].\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "[Kamu Orugaron] is a male wolf called the \"Sonic Wolf\".\nHe hunts with a female and uses bites and ranged attacks.\nIt also uses his tough lungs to shoot high-powered air bullets.\n\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Xingcai Gunlance (Gunlance)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "[White Espinas] is a rare species with a white body.\nWhen endangered, its body surface will turn purple and it will \nattack fiercely. Its breath contains a flammable poison that \ncan instantly turn one side of the arena into a sea of fire.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Perle Hammer (Hammer)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "These are the monsters that can be hunted and the \n[attribute] of their respective weapons.\n\n●[Kuarusepusu] weapons have [Thunder] element.\n●[Akura Jebia] weapons don't have an aliment.\n●[Silver Hypnocatrice] weapons have [Sleep] status.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "[Kuarusepusu] has a body covered in crystals.\nCrystals scattered on the ground are dangerous, \nbut there's the possibility to use them in your favor.\nIt is usually very difficult to find when hidden underground.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Crystal Spear (Lance)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "[Akura Jebia] is a subspecies of Akura Vashimu with a gray \nshell. The crystal part of the tail is used to attract a prey.\nCutting the tail causes red crystals \nto grow and close the wound.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Jebia Razor (Long Sword)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "[White Hypnocatrice] is a rare species of Hypnocatrice with \nblue and pure white feathers. It's been confrimed that it's \ndifferent from a normal Hypno but, given its rarity, \nresearches hardly progressed.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [White Feather (Sword & Shield)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "These are the monsters that can be hunted and the \n[attribute] of their respective weapons.\n\n●[Berukyurosu] weapons have [Thunder] element.\n●[Fatalis] weapons have [Dragon] element.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "[Berukyurosu] hunts by covering its body with electricity. \nIt lived in a canyon that was considered worthless, and its \nexistence was not noticed. Is it possible to hunt it by using \nits electrical discharge in your favor? \nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Thunderdance Sabers (Dual Blades)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "These are the monsters that can be hunted and the \n[attribute] of their respective weapons.\n\n●[Doragyurosu] weapons have [Dragon] element.\n●[Fatalis] weapons have [Dragon] element.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "[Doragyurosu] is a subspecies of Berukyurosu that has adapted\nto the harsh conditions of the snowy mountains. It is also \ncalled \"Dark Thunder Dragon\" given that it emits black thunder.\nUnlike Berukyurosu, it's very agile on ground.\nMake a weapon using the obtained items and navigation rewards.\nYou can forge the [Dark Thunder Bell (Hunting Horn)].\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "When an event is being held, the [Event Icon] will be displayed \nat the bottom of the screen when you are in the square.\n\nYou can check the description of the event indicated by \neach icon by using the [Event Detail Mode].\n\nIn addition, you can use [Move to Reception] when an\nevent is selected; do it to complete this Task.",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Only one [Raviente] appears in the entire Land, and all the\nparticipants, divided in many teams, for multiple phases need \nto deal [Cumulative Damage] to it to complete the Slaying.\n\nDuring this, you can take part in the recurring 3 phases of \nHunters' Party, receiving the rewards and [Carving Quest].\n\nYou can register from the [Pallone Caravan] starting from HR2.{j}From the Raviente material, obtained from the Carving Quest,\nyou can make some special armor and special [Evolution weapons].\nEvolution weapons can be leveled up and strengthened, but this \nrequires the [Gems] obtained from the Great Slaying Quest.\n\n※Check the event icon on the upper left of the screen to \n　see if a Great Slaying is being held!\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "The Great Slaying quest is taken from the [Chief] at the Pallone\nCaravan. The slaying can be attended by 4 to 8 people, and if \nthe required number of people is reached, it can start \nvoluntarily or will be forced to start at regular intervals.\n\nOnly one party can participate in the Great Slaying in a Land, \nso if the maximum number of participants has already\n been reached, you can participate in another Land.{j}If you have started attending, you can check the number of \nparticipants in the current party on the upper left of the HUD.\n\nWhen participating, [Registration] and [Participation] will be\nrecorded. Registration is maintained when moving to a Land \nor logging out. Participation will be dropped. In addition, \nall participants can chat utilizing the [Great Slaying Chat].\n★ You can slay any type of Raviente.",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "You can participate in the Great Slaying Quest by going to\nthe Caravan Quest Receptionist in the caravan or at the \n[Quest Board] to join the quest taken by another hunter.\nTake note that, in order to participate in a quest on the \nQuest Board, you need to be Registered.\n\nGiven the gargantuan vigor of Raviente, the Great \nSlaying is a particular type of quest.{j}Firstly, deal some damage and make use of [Temporary Return].\nIf all the participants do this, the progress will advance.\n\nCheck the progress utilizing the Clock on the board.\nPlease note that if you do not [Complete] the slaying before \nthe [Hand] of the clock makes one lap, the Great Slaying Quest \nwill result in a [Failure].\n★ You can slay any type of Raviente.",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "During participation, the [Heat-Up Gauge] will be displayed \nat the bottom left of the screen. The gauge will fill according \nto the time you participated in the slaying quest.\nEvery time a certain amount of gauge is accumulated, \nthe [Attack power] and [defense] will increase, so you will\nbe able to fight Raviente efficiently even with weak equipment.\n※Logging out reset the gauge accumulation.\n★ You can slay any type of Raviente.",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "There's a function called [Support] that helps the Slaying.\nDuring the Great Slaying Phase, a [Support Cat] will appear in  \nthe camp, so if you give the necessary items, the corresponding \nsupport will be avaiable.\n\nThere are several types of supports, and the items you need are\ndifferent. Since it is necessary to cooperate with everyone \nwhen supporting, make use of the Great Slaying Chat.{j}Support includes [Sedation] to stop Raviente's rage and \n[Resurrection] to maintain the hunter's revivals.\nFor this kind of support, the necessary items must be \nhanded over to the support cat when the Support Icon \nat the top right of the screen lights up.\nSeparately, [Recovery] does not need items and \noccurs regularly during the slaying.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "After departing for the quest, you can exchange items using \ncaravan points (CP) from [Oriol] who is on board the Balloon \nShip. You can also receive useful information for the slaying.\n\nTalk to Oriol and exchange items for CP.\n※Items will change depending on the progress of \n　the Great Slaying Quest.\n※Oriol does not show up for Berserk Raviente.",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "There are several types of quest failures, so always pay \nattention to them and aim to complete the slaying.\nDuring the slaying, you can always be revived as long as the\nResurrection support is active; but if you faint when the \nsupport is not active the Slaying will result in a failure.\nTherefore, you must check the icon carefully before the \nResurrection support becomes invalid, and perform \n[Resurrection] from the Support Cat.{j}Let's win before the hand of the [Clock] \nof the camp makes one lap.\nAlso, during the quest, the [Morale Gauge] will decrease \nover time, and if it becomes 0, the quest will fail.\n\n※From the moment of failure, the next participation \n　phase will be started.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "If you can proceed in the slaying until the Final Phase within \nthe time limit and weaken the Raviente enough, the slaying will \nbe successful.\nOnce the slaying is complete, all hunters who have registered \nto participate in the Great Slaying can proceed to the \n[Hunters' Party] phase.\nDuring the Hunters' Party, you can receive rewards from the Chief \nand participate in the Raviente's Carving quest within 24 hours.{j}The Carving Quest gives you some valuable items, but you \nfirst need to complete the Great Slaying to go in one.\nOn the other hand, as for the rewards received from the Chief, \nregardless of the completion of the slaying, you will receive \nrewards according to the Great Slaying Contribution Points \nearned, above a certain level.\n★ Complete the slaying and do a Carving Quest.\n★ You can slay any type of Raviente.",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Evolution weapons can be forged with Raviente materials.\nFirst of all, let's make one Evolution weapon.\n\n※[Equip] the forged weapon.\n※Weapon type doesn't matter.\n\n※Evolution weapons can be upgraded by [Leveling Up], but be \n　careful because there are HR restrictions on upgrading.",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Upgrade an Evolution weapon to Lv50.\n\n※[Equip] the upgraded weapon.\n※Weapon type doesn't matter.\n※Weapons evolved to G Rank can be used.\n※To upgrade use the [Geki] extracted from various [Gems]\n　obtained during a Great Slaying. You can extract it \n　at the Blacksmith.",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Evolution weapons can be [Evolved] when they reach Lv100.\nEach has individual properties such as [Flash] specializing \nin attack power, [Shine] specializing in elemental values, \nand [Glory] with more length than the others.\n\n※[Equip] the evolved weapon.\n※Weapon type doesn't matter.\n※Weapons evolved to G Rank can be used.",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "If HR5 or above, you can fight the [Violent Raviente].\nThe number of participants ranges from 4 to 8 hunters.\n\nComplete the Great Slaying and set off for the [Carving Quest].\n\n※Return from a [Carving Quest] to complete this task.\n※The Carving Quest is limited to Violent Raviente.",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "If GR1 or above, you can fight the [Berserk Raviente].\nThe number of participants ranges from 24 to 32 hunters\n(From 4 to 8 for a Berserker Raviente (Practice)).\nComplete the Great Slaying and set off for the [Carving Quest].\n\n※Return from a [Carving Quest] to complete this task.\n※The Carving Quest is limited to Berserk, Berserk practice \n　and Extreme Berserk Raviente.{j}Support during the Berserk Raviente is not delivered from the \ncaravan, but comes from the [Support Quest] and is sent from \nwithin the quest.\nItems required for support are procured locally and used. The \neffect of the support is the same as that of the normal Ravi.\nBe careful as there are perils such as small monsters during \nthe quest. Applications for support quests are made from \nthe [Support Cat].",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Let's further evolve the Evolution weapon from Lv100 \nto [G Rank].\nEvolved using materials obtained from Berserk Raviente.\nAlso, for upgrading, items that can let you extract [G Geki] \nsuch as \"Heavy Power Gems\" are required instead of the \nGeki extracted from the conventional Power Gems.\n※[Equip] the evolved weapon.\n※There are no GR restrictions to upgrading.",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "The purpose of this navigation is to help hunters who are \n[aiming for G Rank] to break through the HR efficiently.\n\nCome on! Let's make use of the navigation to become \nG Rank hunters!\n\n※Completion of the task will be announced in the chat window.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "When you reach HR5, you can get the [Book of Secrets] \nfrom Guild Master.\nThere is a Book of Secrets for each weapon type.\n\nCome on! Go to the Guild Master!{j}You can choose the Weapon Style by equipping the SR.\nInitially you can choose between [Earth Style], \n[Heaven Style] and [Storm Style].\nHeaven is a style in which a part of the Earth Style attack \nbehavior is changed. Storm is a style in which some attacks \nare added to the Heaven Style.\n※Their effects are applied only with the SR equipped.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Daily quests are quests that can be taken a limited number \nof times a day, and consume the [Daily Quest Right] \nearned at the General Shop in the Town.\n\nDaily quests are more rewarding than regular quests.\n\n※If you retire, you won't consume your Daily Quest Rights.\n※You can check the number of rights in your Personal Status.",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "The HC quest is a quest that you take with the SR equipped\nand is indicated whit a red flame.\nSelect the quest you want to do and change the mode to \n[Hardcore], then you can complete the quest in Hardcore Mode.\n\nDuring a HC quest you may be able to carve the HC drop of\nthe monster you killed ( that drop changes for every monster).",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "The appropriate weapon rarity is the upper limit of the rarity \nof the equipped weapon that can get a bonus when doing a HC \nquest with the equipped SR.\n\nThe upper limit of the rarity grows with the HR, so keep that \nin mind if you want the bonus.\n\n※You can check it in Menu / Status / SR Status.{j}If you complete the HC quest with equipment within the \nappropriate weapon rarity, you will receive more Zenny \nand GCP than usual.\n\n※You can check the information on the result screen \n　when the quest is completed.\n※Many HC weapons have high performance even\n　if their rarity is low, so keep that in mind.",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "If you get the SR, you will be challenged by the Guild Master.\nIf you complete that challenge, the [Storm Style] will \nbe added to your Book of Secrets.\n\nThe Storm Style adds some attacks to the Heaven Style.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Hiden armor can be produced by obtaining the Book of Secrets. \nMade for each weapon type, you need various [Weapon Souls] \nto make one armor. There are two types of armor, red and white, \nand the skills granted are different.\nIn addition, a specific [Hiden skill] is also given.\n\n※You can obtain your equipped Weapon Souls from HC quests.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "A Guild Priority Request is a request to hunt a specified \nmonster which can be confirmed from the Price Info Board.\nBy completing the HC quest of this monster, you'll obtain \nmany (3 or more) [Weapon Souls] required for producing \nvarious HC weapons and Hiden armor.\n\nYou need a lot of Weapon Souls to forge weapons so use \nthem with caution.",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "My Missions are the [Book of Secrets's upgrade]\nmissions, with 250 total stages.\n\nYou can achieve them by hunting the specified \nmonsters while observing the restrictions, or by \npaying the specified number of \"My Mission Tkt\".\n\nYou can also achieve it by using \"Premium Gacha Coins\".{j}By completing My Missions, additional buffs will \nbe added to the Book of Secrets, and the effects \nwill be strengthened as you complete them.\n\n※The buffs are Damage Reduction, higher Attack Ceiling, \n　Status Recovery, and Partial HP. \n　You can check them in SR Status.",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "The higher the number of ★, the higher the difficulty \nlevel of the G Rank quest.\nWith some exception, the difficulty of G Rank quests can \nbe changed. However, if you lower the difficulty level, \nthe rewards that can be obtained will decrease.\n\n※Completion of the task will be announced in the chat window.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Use the materials acquired in ① to forge powerful \nG Rank weapons.\n\n※These weapons do not need to be upgraded and \n　have the same attack power as Lv50 G Rank weapons.\n\n※Now [equip] one of your new weapons.\n",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Clear the quest \"G Class decos! [Issen]\" and insert \n[G Attack・Resist] in the empty slots of your armor.\n\nIf you mark this task, the dedicated quest will be \nautomatically displayed at the reception.\n\n※Please insert [5 pieces] of G Attack・Resist \n　decoration to the equipped armor.\n",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Clear the quest \"Second G armor・Furogada GF\" and \nacquire the production materials of [Furogada G series]!\n\nIf you mark this task, the dedicated quest will be \nautomatically displayed at the reception.\nOnce you've got the production materials, make\n one piece of Furogada G!\nSee the next page for details!{j}Make one piece of the Furogada G armor.\n\nYou'll also get production materials for the \nremaining 4 parts with the navigation reward.\n\n※You can complete the task if you [equip] the armor.\n※It is okay to upgrade up to [GX].",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Clear the quest \"Second G armor・Furogada GF\" and \nupgrade one armor piece up to [GF Lv7].\nIf you mark this task, the dedicated quest will be \nautomatically displayed at the reception.\nYou'll also get upgrade materials for the \nremaining 4 parts with the navigation reward.\n※You can complete the task if you [equip] the armor.\n※It is okay to upgrade up to [GX].",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Clear the quest \"Second G armor・Furogada GX\" and \nupgrade one armor piece up to [GX Lv7].\n\nIf you mark this task, the dedicated quest will be \nautomatically displayed at the reception.\nYou'll also get upgrade materials for the \nremaining 4 parts with the navigation reward.\n※Now [equip] your armor.",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Use the navigation rewards ④, ⑤, and ⑥ to make \nthe Furogada GX Lv7 for all parts.\n\nAs you will be fighting powerful G Rank monsters\nin the future, combine \"Guren BM GF\" and other \nG Rank decorations to get ready.\n\n※Now [equip] your armor.",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "[Hyujikiki] is called \"needle dragon\", and shoots \ncountless needles. When its health is low, its attacks \ncan inflict multiple statuses. You can easily fight back\nby activating the skill [Status Immunity Myriad].\n\nYou'll be rewarded upgrade materialas for the Lars G.\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "[Midgaron] is a fanged beast recently discovered in a volcano.\nAs the two Orugaron, when enraged, it \nattacks at an unstoppable speed.\n\nYou'll be rewarded upgrade materials for the Lars G Lv7.\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "[Giaorugu] is a ferocious predator living in the polar fields.\nBy smasing the tip of the tail into the permafrost it obtains\nan \"ice blade\", used to perform attacks with longer reach.\nIt is better to attack the tail and destroy the ice blade.\n\nYou'll be rewarded upgrade materials for the Lars GF armor.\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "G Rank [Rajang] quests are classified as ★ 6.\nBreath attacks have been further enhanced \nto cause widespread explosions.\n\nYou'll be rewarded upgrade materials for the Lars GF armor.\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "G Rank [Gold Rathian] quests are classified as ★ 7 \nand every attack from her is tremendously powerful.\nIf it's too difficult to clear the quest, try changing the \ndifficulty level and make use of items such as [Halk pot].\n\nYou'll be rewarded upgrade materials for the Lars GX armor.\n\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Produce all (5 pieces) of the Lars G armor.\nIf you have achieved ⑧, you should have the \nproduction materials for 5 pieces.\n\nOnce production is complete, upgrade them.\nFor details, go to the next page!\n\n※Equip 5 parts of [Lars GX Lv7] to complete this task.{j}Once the production of all 5 pieces is completed, upgrade\nthem to [GX Lv7]. If you have completed ⑨～⑫, \nyou should have all the upgrade materials.",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "If you managed to complete all the tasks up to ⑬, \nyou should have understood the basics G of Rank quests.\n\nHowever, there are still special monsters in G Rank.\n\nLet's fight even more powerful enemies such as \n[Burst], [Origin] and [Exotic] monsters next!\n",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "There are particular monsters in the G Rank quests.\nThese very powerful monsters are defined as [Burst], \n[Origin], [Exotic], and [Zenith].\n\nEach armor that can be created from the materials of \nthose monsters has a special additional effect.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Traps don't work for [Burst] and [Origin], and the difficulty  \nof the quest cannot be changed. If you equip a weapon that \ncan be upgraded from the material of these monsters, one skill \nwill be activated and won't count in a normal skill slot. Also, \nequipping an armor of that kind will boost some normal skills.\n\nYou'll be rewarded upgrade materials for Torid armor [leg part].\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Let's hunt the [Zerureusu], a [Burst species].\nWhen attacked by a weapon type who he's weak to, the \nZerureusu adapts to it and transform his body. Therefore, \nwhen hunting in co-op, it is good to differentiate the types \nof damage such as [slash], [impact], and [bullet].\n\nYou'll be rewarded upgrade materials for Torid GF [leg part].\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Let's produce the [leg part] of [Torid series] from the making \nof Gou armor and [Upgrade to GF Lv1]. This is a Burst armor.\nYou can get the necessary materials by completing ② and ③.\nEquipping one or more parts of the Burst armor will \nupgrade many skills and strengthen some weapons.\n\n※You can complete the task if you [equip] the armor.\n※It is okay to upgrade up to [GX].\n",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Get a Burst weapon. Here, we recommend the forging of the \n[Voljang Series], which can be upgraded up to Origin.\nPlease note that some weapons cannot become Origin weapons.\n\nFirst of all, let's make a [G-Supremacy weapon] and upgrade it\nto a Burst weapon. Materials that are limited to HC can \nonly be obtained in Hardcore mode quests.\n※Please [equip] the weapon made.",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Let's hunt the [Voljang], an [Origin species].\nA Voljang launches fierce fire-based attacks.\n\nThe Lars GX armor obtained with the [GR 2] navigation \nhas high fire resistance so use it to get an advantage.\nSince Voljang's attacks are powerful, let's use the \n[Halk Pot] as well.\n★ This task gets completed if you defeat the monster.",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Let's upgrade the [leg part] of the Torid GF created in ④ \nto [GX Lv1]. This completes the Origin armor.\n\nAs with the Burst armor, if you equip one or more parts of\nthe Origin armor, your skills will be upgraded and some  \nweapons will be buffed.\n\n※Please [equip] the leg armor.",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Let's upgrade the Burst weapon created \nin ⑤ to an Origin weapon.\n\nLike the Burst weapon, the Origin weapon will activate one \nskill in a different slot from the normal skill slot. \nFor Origin weapons, the activated skill is even more powerful.\n\n※Please [equip] your weapon.",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Let's get to GR100. If you put [GRP Tkt (20k)] in the item \npouch, you can get a lot of GRP when you clear a quest. In \naddition, among the Superior Quests that are taken by \nconsuming the [Superior Ticket] acquired in ⑧, there is a \nquest that allows you to acquire a large amount of GRP.\n\nIf the GR is 100 or more, you can take [Exotic Quest].\nFor details, go to the next page!{j}[Exotic species] is a general term for monsters that \nhave not been spotted in the vicinity of Mezeporta.\n\nThe G-Exotic quest is a high difficulty quest that is \nclassified as ★ 8. During the quest, you cannot use [Halk Pot] \nand you cannot change the difficulty level. If the [F Course]\nis active, the quest reward will be fixed at 10 slots.{j}The equipment that can be produced from the Exotic species \ncan be upgraded using materials from the G-Exotic Quests.\n\nIf you are equipped with an Exotic weapon, the [Speed Eating] \nskill will be activated without consuming a skill slot. \nYou can also attach both decorations and sigils on it.\nEquipping one or more parts of the Exotic armor \nactivates one skill not counting in a normal skill slot.",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Let's finally challenge the [G Rank Zinogre].\n\nThe difficulty level of the G-Exotic quest is ★ 8, and you \ncannot use the [Halk Pot] during the quest, so be prepared.\n\n★ This task gets completed if you defeat the monster.\n",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Get a G Rank Exotic armor.\nLet's make one of the [Zino series] from the Exotic \nArmor section and [upgrade it to Zino G Lv1].\nEquipping one or more parts of the Exotic armor activates\none skill not counting in a normal skill slot.\n\n※You can complete the task if you [equip] the armor.\n※It is okay to upgrade up to [GX].",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Forge an Exotic weapon and upgrade it to GR.\n\nIf you are equipped with an Exotic weapon, the [Speed Eating] \nskill will be activated without consuming a skill slot. \nYou can also attach both decorations and sigils on it.\n\n※Now [Equip] your weapon.",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Being GR200 or higher lets you take on [Zenith Quests].\nThere are 4 levels of difficulty in the Zenith Quests, and the\nhigher the difficulty, the higher the GR required to partake.\n\nA [Zenith] is a monster that has undergone its own evolution \nover years, and has its own characteristic [Zenith part].\nBy destroying this Zenith part, you can weaken some attacks \nand obtain rare materials.{j}You can make [Zenith Weapon] and [Zenith Armor] from Zeniths.\n\nWhen equipped, the Zenith Weapon will automatically activate \nthe Zenith Skill, which is different from a normal skill. it \nalso has the attribute of making easy to destroy Zenith parts.\n\nEach time you equip one part of the Zenith Armor, you will \nactivate the Zenith Skill in addition to the normal skills.\n{j}By the time you reach the GR200, your power as a \nhunter will have improved dramatically.\n\nHowever, the growth of a hunter does not end here.\n\nLet's challenge the best of G Rank!\n",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Raise your GR to 999!\nThe long and steep path stops here for the time being.\nBut the world of hunting doesn't end here.\nTo help in the new path that follows, we've prepared the \nfollowing rewards for hunters who have reached GR 999!\n\n★ For details, go to the next page!{j}Expand item/equipment boxes!\nAs a reward for achieving this task, you can \ncollect the [Storage Guide・Illusion].\nThe expansion work gets completed as soon as you take\nthe Storage Guide, so go check it at [My House].\n\n★ Still going on!{j}The assortment of the usual shops will change a little.\nSR ingredients and past event armor that could not \nbe purchased until now will be lined up in stores \njust for GR999 hunters!\nWhy don't you take this opportunity to buy something?\n\nLet's continue to have a wonderful hunter life!",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "UL Quests are quests that you can take when you reach GR999. \nA special blue mark will be displayed for quests that can be \nswitched to UL mode. Select the quest you want to take and\nswitch the mode to [Unlimited].\n\nSince UL mode is positioned above HC mode, it is necessary to \nequip an SR to take and participate in those quests. Also, \nmonsters with an HC version will appear as such.{j}In UL Quest, you can get more materials and hunting points for \nHiden armor than usual. In addition, the \"secret stamp\", which\nis a sigil production material, may be given as a reward.\n\nThere is a dedicated guild priority request for UL Quest. By \nclearing the UL quest of the priority request monster, you \ncan get more materials for Hiden armor production. It also \nincreases the probability that the secret stamp will be given.\n",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "First, let's take a quest.\nQuests can be taken from the [General Quests] Lady\nin the center of Mezeporta Square.\n\nVarious monsters are waiting for you in the quests.\nHunt monsters and have a fulfilling hunter career.\n{j}If you want to participate in a quest taken\nby another hunter, go check the [Quest Board].\nYou can also hunt more powerful monsters by\nrecruiting friends and joining forces.\n\nLet's cooperate and hunt monsters.\n",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "If you find it difficult to play, [change the action type].\n\nYou can change the key settings in the option menu.\n\nBuild the best play environment for you.\n\n★ This task gets completed if you read it.\n",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "[My House] is the place where hunters live.\n[Item Box]: You can store items and equipment in it.\n[Bed]: Practice weapons' attacks and movements with it.\n[Bookshelf]: Settings such as titles can be changed there.\n[Serving Cat]: Makes dishes that affect physical strength.\n\nUse the facilities of [My House] to prepare for hunting!\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "The [Supply Box] and [Delivery Box] are located \nin the [Base Camp] in the quest.\n\n[Supply Box]: A blue box. It has items useful for hunting, \nsuch as maps and rations that will be provided by the guild.\n[Delivery Box]: A red box. A place to deliver the \nitems needed to complete the quest.\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "The reason to use the [bed] in the [base camp] \nis not only to fully recover your physical strength.\n\nIf you have achieved the sub-quest,\nby selecting [Sub-quest cleared] in [Bed] you'll \ntake its relative reward and end the quest.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "It is possible to [carve] various materials\nfrom the monsters you hunted.\n\nYou can make a powerful [armor set] from those materials.\nBy equipping a powerful [armor set] you can take on \nstronger monsters.\nDon't forget to carve after a hunt.",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Once you have all the materials go make an armor set \nat the [Blacksmith].\n\nA powerful armor is the most reliable asset for a hunter.\n\nProduce stronger armors and take on more difficult quests.",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "Get some items once a day with the [Daily gift].\n[Daily gift] can be received at the [General store].\n\nWith [Daily gift], you can get many benefits such as \n[Daily Quest Right] that lets you engage in Daily quests.\nDon't forget to collect them every day.\n※[Daily gift] gets updated at 12:00 noon.",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Join a Guild, which can offer a variety of benefits.\n\n[Join a Guild] can be done from the [Guild reception].\nJoin a Guild that suits your play style \nand lead a fulfilling hunter life.\n\n★ This task gets completed if you read it.",
+      "target": ""
+    }
+  ]
+}

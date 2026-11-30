@@ -1,0 +1,25 @@
+0 | None
+1 | Iron Sword
+2 | Iron Sword+
+3 | Buster Sword
+4 | Cat's Soul
+5 | Hellish Slasher
+6 | Buster Blade
+7 | Blue Wing
+8 | Ravager Blade
+9 | Lacerator Blade
+10 | Iron Katana
+11 | Iron Katana "Grace"
+12 | Iron Katana "Gospel"
+13 | Bone Katana "Wolf"
+14 | Bone Katana "Shark"
+15 | Bone Katana "Dragon"
+16 | Black Katana Mk.Ⅰ
+17 | Black Katana Mk.Ⅱ
+18 | Defender
+19 | Wyvern Blade "Azure"
+20 | Sentinel
+21 | Halberd
+22 | Wyvern Blade "Leaf"
+23 | Judgment
+24 | Execution

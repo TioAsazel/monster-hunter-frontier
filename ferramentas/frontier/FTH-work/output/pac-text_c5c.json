@@ -1,0 +1,931 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c5c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "<Material List>",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Material 1",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Material 2",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Material 3",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Material 4",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Material 5",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Has Not Been Set",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Not Required",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Set the Material.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "<Selected>",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "<Candidates>",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "【Confirm】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "【Cancel】",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Selecting",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Impossible",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Gacha Cat",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "How many times to draw?",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "※Disabled as you may be unable to take the rewards!",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "※Insufficient Materials!",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Nya, play gacha using this material?",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Yes 　　             No",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{k03}当たり一覧",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "あと１種類設定してニャ。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "あと２種類設定してニャ。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "あと３種類設定してニャ。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "あと４種類設定してニャ。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "あと５種類設定してニャ。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "アイテムボックスまたは、\n装備品ボックスに空きが無いためクジを引くことができません。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "<当たり一覧>",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "個数",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "確率",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "%d回に%d回",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "在庫",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "残り %3d/%3d",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "在庫無し",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "レアリティ",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "％",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "  ★  ",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": " ★★ ",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "★★★",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{k03}Change Details",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "これがクジで当たるニャ。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "※確率は当たりを保証するものではありません\n※小数点第三位切り捨てのため確率合計が100でない場合があります",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "・ゼニーが溢れる可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "・？？？",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "・祭ポイントが溢れる可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "・マイトレポイントが溢れる可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "・イメチェンポイントが溢れる可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "・Ｎポイントが溢れる可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "・アイテムボックスまたは装備品ボックスに空きがありません。",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "・アイテムボックスまたは装備品ボックスに空きがありません。",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "・家具が取得できない可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "注意！！",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "上記の理由によりクジを引くことができません。\n（内容の確認は可能です）",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{k00}Ok",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "【抽選結果】",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "を入手しました。",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "同じ素材でもう１回\n{c02}【戻る】{/c}",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "{k00}　戻る　",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "{c05}【使用素材】{/c}",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{c02}素材が不足しています",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "{c02}アイテムボックスまたは、装備品ボックスに空きが無くなりました。",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "{c02}【同じ素材でもう１回】{/c}\n戻る",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "%d回引く",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Normal Gacha",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Step Up Gacha",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Lucky Box",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Temp Storage",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Frontier Points",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Claim Items",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "About Gacha",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Featured Info",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Premium Step Up",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Event Step Up",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Premium Lucky Box",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Event Lucky Box",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Point Redemption",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Get Points",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Sent to Temp Storage",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "アイテムボックスまたはアイテムポーチに送りました",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "{c05}きんぴか小判Ｇを%d枚{/c}消費して、\n<<きんぴかステップアップくじ>>をします。\n\n{c02}(きんぴか小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{c05}ご注意！\nおためし小判Ｇはきんぴか小判Ｇより、\n優先して使用されます。{/c}\n\n{c05}おためし小判Ｇを%d枚{/c}消費して、\n<<きんぴかステップアップくじ>>をします。\n\n{c02}(おためし小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{c05}%sを%d個{/c}消費して、\n<<イベントステップアップくじ>>をします。\n\n{c02}(%sの所有数：%d){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "次のステップ:",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "景品の抽選回数:",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "確定の特典アイテム:",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "取得できるフロンティアポイント:",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "%sステップ目:",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "%d回",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "%dP",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "%d",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "様々な素材を使用して、くじを\n引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "引けば引くほど、景品の内容が\n豪華になるステップアップくじ\nが引けます。",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "引けば引くほど、欲しい景品に\n手が届きやすくなるボックスくじ\nが引けます。",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "各種くじの景品が受け取れます。",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "フロンティアポイントを消費しての\n景品交換、またアイテムから\nポイントの取得が行えます。",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "各種アイテムの受取を行えます。",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "くじについての説明です。",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "配信されているステップアップくじ\nの目玉情報が確認できます。",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "きんぴか小判Ｇを使用する\nステップアップくじが引けます。",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "配信されているイベントの\nステップアップくじが引けます。",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "きんぴか小判Ｇを使用する\nボックスくじが引けます。",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "配信されているイベントの\nボックスくじが引けます。",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "フロンティアポイントを消費して、\n様々な景品と交換できます。",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "アイテムからフロンティアポイント\nを取得できます。",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "配信されているノーマルくじがありません",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "配信されているきんぴかステップアップくじがありません",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "配信されているイベントステップアップくじがありません",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "配信されているきんぴかボックスくじがありません",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "配信されているイベントボックスくじがありません",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "{c05}ハリセンネコ{/c}\n引けば引くほど景品内容が豪華になる、ステップアップくじですニャ！\n{c02}※景品は全て一時保管庫に送られます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "{c02}%d回目：%s %d%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "{c02}※リセットまで後%2d時間%2d分{/c}",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "必要な素材が足りません",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "{/c}{c02}きんぴか小判Ｇが不足していますので、\nこのサービスのご利用はできません。{/c}\n\nきんぴか小判Ｇを別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}きんぴか小判Ｇをご購入された場合は、\nハリセンネコもしくは広場入口のガイドから\n「各種アイテムの受取」を選び\nきんぴか小判Ｇを受け取ってください。{/c}",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "【景品の受取】",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "{c05}ハリセンネコ{/c}\nフロンティアポイントと景品を\n交換するニャ。　遠慮せず、\n好きなモノを選ぶといいニャ！",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "フロンティアポイントが最大値を超過します。\nくじを引くことができません。",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Ｎポイントが最大値を超過します。\nくじを引くことができません。",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "フロンティアポイント%dP入手しました",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "{c05}【次のステップの景品】{/c}",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "続けてボックスくじをする",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "リセットボタン",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "1回くじ",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "%s連くじ",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "BOX内のアイテム数     %4d 種",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "入手済のアイテム数    %4d 種",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "BOX内の残り在庫数\n                 %4d/%4d",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "{c05}ハリセンネコ{/c}\n引けば引くほど欲しい景品に近づくボックスくじですニャ！\n{c02}※景品は全て一時保管庫に送られます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "{c05}きんぴか小判Ｇを%d枚{/c}消費して、\n<<きんぴかボックスくじ>>を{c04}%d回{/c}引きます。\n\n{c02}(きんぴか小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "{c05}ご注意！\nおためし小判Ｇはきんぴか小判Ｇより、\n優先して使用されます。{/c}\n\n{c05}おためし小判Ｇを%d枚{/c}消費して、\n<<きんぴかボックスくじ>>を{c04}%d回{/c}引きます。\n\n{c02}(おためし小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "{c05}%sを%d個{/c}消費して、\n<<イベントボックスくじ>>を{c04}%d回{/c}引きます。\n\n{c02}(%sの所有数：%d){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "{c05}この操作を行うと指定のボックスくじの\n在庫が初期化されます。{/c}\n\n「はい」を選択するとこれまでの\n在庫数データが消去されます。\n操作を取り消すことはできません。\n\nまた消去された在庫数データは\n復旧することはできません。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "指定のボックスくじは初期状態です。\nリセットすることはできません。",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "指定のボックスくじの在庫数を初期化しました。",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "ボックスくじの在庫数が足りません。\n在庫数を初期化しますか？",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "在庫数が不足しています",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "{c05}%sを%d%s{/c}{c02}(所持数:%d){/c}",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "%s\n%s\n%s\n%s\n%s\nを消費して、<<ノーマルくじ>>を{c04}%2d回{/c}引きます。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "ポイントを入手しました",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "使用する素材を選んでほしいニャ！",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "１日１回限定の運試しくじですニャ！",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "ステップアップくじの内容が更新されました",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "本日は既に実行済です",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "全てのステップが完了しました",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "このステップのくじはまだ引くことはできません",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "ランク帯が合わないため、くじを引けません",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "ここでは、くじに関係する",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "項目の説明を行います",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Normal Gacha",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Step Up Gacha",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Lucky Box",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "くじのリセットについて",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Temp Storage",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Frontier Points",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Claim Items",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "◆ノーマルくじ◆\n　素材やアイテム、ゼニーなどを一定数\n　消費して抽選を行い、特定の確率で\n　別のアイテムや素材、武具等を\n　得ることができます。\n\n【１日１回限定くじ】\n　１日１回限定のノーマルくじです。\n\n　{c05}※毎日、昼の12:00に回数は\n　　リセットされます。{/c}{c01}\n\n\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "◆きんぴかステップアップくじ◆\n　きんぴか小判Ｇを消費する特別なくじ。\n　ステップが進む度に必要なきんぴか小判Ｇ\n　の消費枚数は増えますが、\n　抽選回数の増加、確定でアイテムや\n　フロンティアポイントが取得できます。\n\n　{c05}※おためし小判Ｇを所有している場合、\n　　きんぴか小判Ｇよりも優先して\n　　使用されます。{/c}{c01}\n\n　{c05}※毎日、昼の12:00にステップは\n　　１回目にリセットされます。{/c}{c01}\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "◆イベントステップアップくじ◆\n　素材やアイテム、ゼニーなどを\n　一定数消費するステップアップくじ。\n\n　きんぴかステップアップくじと異なる点は\n　下記の通りです。\n　・きんぴか小判Ｇを消費しない\n　・景品内容\n　・確定の特典内容\n　・取得できるフロンティアポイント\n\n　{c05}※毎日、昼の12:00にステップは\n　　１回目にリセットされます。{/c}{c01}\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "◆きんぴかボックスくじ◆\n　きんぴか小判Ｇを消費する特別なくじ。\n　引けば引くほどボックス内の景品が減り、\n　欲しい景品に近づきます。\n\n　景品の在庫数に関しては、\n　好きなタイミングでリセットボタン\n　により初期化することが可能です。\n\n　{c05}※おためし小判Ｇを所有している場合、\n　　きんぴか小判Ｇよりも優先して\n　　使用されます。{/c}{c01}\n\n",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "◆イベントボックスくじ◆\n　素材やアイテム、ゼニーなどを\n　一定数消費するボックスくじ。\n\n　きんぴかボックスくじと同様に\n　好きなタイミングでリセットボタン\n　により景品の在庫数を初期化できます。\n\n　きんぴかボックスくじと異なる点は\n　下記の通りです。\n　・きんぴか小判Ｇを消費しない\n　・景品内容\n\n",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "◆くじのリセットについて◆\n【１日１回限定くじ】\n　{c05}※毎日、昼の12:00に回数は\n　　リセットされます。{/c}{c17}\n\n【ステップアップくじ】\n　{c05}※毎日、昼の12:00にステップは\n　　１回目にリセットされます。{/c}{c17}\n\n\n\n\n\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "◆一時保管庫◆\n　各種くじの景品が保管される場所です。\n　\n　一度に受け取れる種類は\n　３６種までとなります。\n\n　フロンティアポイントなどのポイントは\n　一時保管庫に保管されず、即時入手と\n　なります。\n\n　{c05}※一時保管庫に景品が保存されている\n　　場合、項目名の横に「！」が\n　　表示されます。{/c}{c01}\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "◆フロンティアポイント◆\n　ステップアップくじやボックスくじで\n　入手できるポイントです。\n　一部アイテムを消費することで\n　取得も可能です。\n\n【フロンティアポイントの交換】\n　フロンティアポイントを消費して、\n　様々な景品と交換することが\n　可能です。\n\n【フロンティアポイントの取得】\n　リストに表示されているアイテムを\n　消費して、ポイントを取得することが\n　できます。\n",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "◆各種アイテムの受取◆\n　下記のアイテムを受け取ることが\n　できます。\n　・イベント報酬\n　・アイテム販売商品\n　・お詫びアイテム\n　・キャンペーンアイテム\n\n\n\n\n\n\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "{k03}",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "{k04}",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "{k07}",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "１日１回限定",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "{c02}※景品は全て一時保管庫に送られます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "x%3d",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "なんらかのエラーでくじを引くことができませんでした。",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "同じ素材でもう１回引く",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "すでに利用済です",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "{c05}※１日１回限定くじは昼の12:00にリセットされます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "{c05}きんぴか小判Ｇを%d枚{/c}消費して、\n<<ノーマルくじ>>を{c04}%d回{/c}引きます。\n\n{c02}(きんぴか小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "{c05}ご注意！\nおためし小判Ｇはきんぴか小判Ｇより、\n優先して使用されます。{/c}\n\n{c05}おためし小判Ｇを%d枚{/c}消費して、\n<<ノーマルくじ>>を{c04}%d回{/c}引きます。\n\n{c02}(おためし小判Ｇの所有数：%d枚){/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "素材が足りません",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Point Redemption",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "ポイントで交換(新循環)アイテム",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "ポイントで交換(新循環)スキル",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Get Points",
+      "target": ""
+    }
+  ]
+}

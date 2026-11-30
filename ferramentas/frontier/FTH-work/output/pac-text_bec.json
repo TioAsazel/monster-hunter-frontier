@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%sさんのキャリア",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunter Score",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%8d",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": " points",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%s {c05}%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c02}%5dp{/c}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%03d/{c02}%03d{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c03}%03d/%03d{/c}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%02d/%02d",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "???/???",
+      "target": ""
+    }
+  ]
+}

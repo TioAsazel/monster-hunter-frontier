@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_18",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Discard{j}Give{j}Trade{j}Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Discard{j}{c10}Give{j}{/c}Swap{j}Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c10}Discard{j}Give{j}Trade{j}Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Discard{j}Give{j}Trade{j}{c10}F Key Bind",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Discard{j}{c10}Give{j}{/c}Swap{j}{c10}F Key Bind",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c10}Discard{j}Give{j}Trade{j}{c10}F Key Bind",
+      "target": ""
+    }
+  ]
+}

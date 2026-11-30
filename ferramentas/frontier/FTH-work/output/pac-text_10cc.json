@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10cc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Interception Departure{j}Bonus Quest{j}Check Guild Int. Status{j}ポイント・獲得エリア確認{j}報酬の確認・受取{j}Guild Int. Ranking{j}About Guild Interception",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Confirm Rewards{j}Receive Rewards{j}歌迎特別アイテム交換品目",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Personal Rewards{j}猟団達成報酬{j}Treasure",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Confirm Personal Rewards{j}猟団達成報酬の確認",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "狩衛士の同行{j}About Strategies",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "迎撃戦略の確認・設定{j}狩衛士の同行{j}About Strategies{j}ポイント・獲得エリア確認{j}報酬の確認・受取{j}Confirm Rewards{j}Confirm Personal Rewards{j}猟団達成報酬の確認{j}猟団ランキングの確認{j}Receive Rewards{j}Personal Rewards{j}猟団達成報酬{j}Guild Rank Rewards{j}宝箱{j}Guild Int. Ranking{j}猟団狩衛戦とは？{j}歌迎特別アイテム交換品目{j}Interception Quests",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ｇ級迎撃戦クエスト{j}Interception Quests{j}分岐ルート用クエスト",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Ｇ級迎撃戦クエスト{j}Interception Quests",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Interception Quests{j}分岐ルート用クエスト",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Interception Quests",
+      "target": ""
+    }
+  ]
+}

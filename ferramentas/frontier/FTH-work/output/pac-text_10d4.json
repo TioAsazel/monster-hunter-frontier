@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10d4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{j}{c05}%s{/c}を習得\n\nギルド貢献ポイントを{c05}%5d{/c}消費して\nスキルを習得しますか？{j}Skill List{j}Choose Skill to learn{j}習得するスキルを選んでください\n{c05}すでに習得済みです{j}習得するスキルを選んでください\n{c05}ポイントが不足しています{j}Point Cost{j}Cost{j}Acquired{j}Choose skill to equip{j}装備するスキルを選んでください\n{c05}すでに装備済みです{j}装備するスキルを選んでください\n{c05}コストが不足しています{j}Equipped{j}{c05}%s{/c}を習得しました！{j}習得スキルがありません{j}！{j}%3d/%3d{j}－－－－－－－－－－{j}{c05}スキル装備{/c}{j}{c02}これ以上装備できません！{/c}{j}習得できるスキルがありません{j}---------------------------------------{j}装備するスキルを選んでください\n{c05}同系統のスキルを装備済みです{j}{c05}決定すると、後から変更することができません。\n以下の設定でよろしいですか？{/c}\n\n≪性別≫　　　：%-14s\n≪性格≫　　　：%-14s\n≪初期武器種≫：%-14s\n\n{c05}※使用できる武器種は\nパートナーを成長させると解放できます。{/c}{j}{/c}新たに {c05}%s{/c} を使用可能にするには\nギルド貢献ポイント {c05}%d{/c} 必要です。\n\nギルド貢献ポイントを消費して、\n新たな武器種を解放しますか？{j}武器種が解放されていないため装備できませんでした{j}{c05}パートナーの見た目を決定します。{/c}\n\n名前\n髪型・髪色\nインナー\n顔・声\nを変更できます。\n\n{c05}※決定すると名前は変更できません。{/c}\nその他は美容室のイメチェンで変更できます。{j}Don't use Item{j}このアイテムを持たせますか？{j}何もアイテムを持たせませんか？{j}パートナーにアイテムを持たせました。{j}パートナーにアイテムを持たせませんでした。{j}%4d(%3d)個",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Talk{j}View Status{j}Equipment Settings{j}Skill Settings{j}Item Settings",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Give Equipment{j}Partner Exclusive Box",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Change Equipment{j}Sort Equipment{j}Sell Equipment",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Name{j}Hair{j}Hair Color{j}Clothing{j}Face{j}Voice{j} OK",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Partner{j}{j}{k187} Test Voice{j}{k00}Ok{j}{k01}Cancel{j}{k11}Reset{j}{k17} Rotate {k18}{j}{j} OK",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Unavailable  Help{j}{c18}パートナーが様々な粉塵を使用して\n{c18}回復補助を行ってくれる。{j}{c18}パートナーが様々な笛を使用して\n{c18}支援してくれる。{j}{c18}パートナーが状態異常の補助攻撃を\n{c18}行ってくれる。{j}{c18}パートナーが罠を使用してくれる。{j}{c18}パートナーが狩煉道の緊急討伐依頼\n{c18}中に、回復補助や救護を行ってくれる。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Player{j}Partner",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Change the Player's Hairstyle\nand Image.{j}Change the Partner's Hairstyle\nand Image.{j}Craft Player Armor, Weapons etc...\n\nCrafting・Upgrading{j}Craft Partner Armor, Weapons etc...\n\nCrafting・Upgrading{j}Upgrade the Player's Armor.{j}Upgrade the Partner's Armor.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Marco{j}Luke{j}Azel{j}Freyr{j}Eric{j}Gin{j}Keira{j}Gibson{j}Kotetsu{j}Dewey{j}Akashi{j}Riui{j}Gladys{j}Neil{j}Will{j}Lloyd{j}Ethan{j}Nicole{j}Sieg{j}Rock",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Emily{j}Ibuki{j}Lily{j}Yuri{j}Naja{j}Leila{j}Tia{j}Bell{j}Flare{j}Yuku{j}Charlotte{j}Melissa{j}Elise{j}Haruka{j}Esther{j}Irene{j}Karen{j}Fear{j}Lara{j}Mimosa",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Weapons{j}Armors",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Unlock Skill{j}Unlock Auto Skills{j}Equip Skill{j}Skill Info",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "PR　　：{j}PRP　：{j}{j}Health　：{j}Stamina ：{j}Attack　：{j}Defense ：",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【Partner Name】{j}Basics{j}Weapon{j}【Active Skill】{j}【Weapon Skill】{j}(Next:%d){j}ＭＡＳＴＥＲ{j}No Skills{j}【Tower Skills】{j}%-24s  LV%d{j}{k04}Switch{k07}{j}【Weapon Skill/Melee】{j}【Weapon Skill/Ranged】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Use Items{j}Item Use",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}【Normal】{/c}{j}{c05}【Urgent Quest】{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Unlock Skill{j}Equip Skill{j}Skill Info",
+      "target": ""
+    }
+  ]
+}

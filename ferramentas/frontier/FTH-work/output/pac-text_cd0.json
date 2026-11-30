@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cd0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "What are Partners?",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Partner Growth",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Unlocked Skills・Settings",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Automatic Skills",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Partner Equipment",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "武器種の解放",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Dismiss Partner",
+      "target": ""
+    }
+  ]
+}

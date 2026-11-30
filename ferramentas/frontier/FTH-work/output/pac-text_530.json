@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_530",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Stand Up",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Cancel Preparation",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Practice Weapons in Dream",
+      "target": ""
+    }
+  ]
+}

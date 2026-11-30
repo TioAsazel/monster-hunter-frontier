@@ -1,0 +1,2931 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_244",
+    "fingerprint": "30266a44d966ceca"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "個",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ｚ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "∞",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "×",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "・",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "･･･",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Ｐ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Name: %s\nID: %s",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "World",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "～",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Inn Fee",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "：",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%2d 【%s】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Unregistered",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "RARE-",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "P",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "SELECT",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "分",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "あり",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Party",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Owned",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Info",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Required materials",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Preparing to Depart...",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": ":Cancel Departure",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Menu",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Move",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Enter Town",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Change Area",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Change Land",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Buscar",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Friend List",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Player Search",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Quest Search",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Info",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Short Mail",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Event Info",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Personal Info",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Comment",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Status Settings",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Mail＆Chat",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Edit Shoutouts",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Chat Log",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Disconnect",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Hunters' Site",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Log Out",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Security",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Chat Message Receipt Restrictions",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Message Receipt Restrictions",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Bounty Info",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Monster Bounty",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Wanted - Rank A!",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Wanted - Rank B!",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Wanted - Rank C!",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "<Public Bar>",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "<Elder Palace>",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "<Wanted>",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Slay: × %d",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Capture: × %d",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Gather: × %d",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "≪%s≫",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "CLEAR!!",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "{k00} Ok",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "{k01}: Cancel",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Select Target",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Land List",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Land Name",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Area List",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Area Name",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Confirm Freebie",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Ingredient Choice",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Bait Selection",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Fish (%s×%2d)",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Back to Food Select",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Pick Selection",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Recruit Hunters",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Public Bar：",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Arena     ：",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Elder Hall：",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Free Quests",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "{c18}Official Quests",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Hunter Dojo Quests",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Martial Arts Society",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "チュートリアル",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Frontier Quests",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "{c18}Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{c18}Time Attack",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "{c18}Winners Quests",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "{c18}Special Event Quests",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "{c18}Elder Dragon Quests",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "{c18}Special Quests",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Luxury Quests",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Hunter Quests",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "First Quests",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "VS. Quests",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "EX Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Premium Quests",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Caravan Quest",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "VS. Tournament",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Pioneer Quests",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "NetCafe Benefits",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Paw Coins/Long Play",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "HR Ranking Rewards",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Hunting Skill Quests",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Guuku Menu",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Special Series Quests",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Training Quests",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Daily Quests",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Frontier Quests",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "G Urgent Quests",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "G Hunter Quests",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Extreme Conquests",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Guild Requests",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "G Urgent Quests",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Daily Quests",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Luxury Quests",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Conquests",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Order Quests",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Gou Qualification",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Training Quests",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Special Quests",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Memo Quests",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Gear Acquisition Quests",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "G Deco Quests",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Skill Cuff Quests",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Long Term Quests",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Supremacy Quests",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Burst・Origin Quests",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "G Caravan Quests",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Shiten Quests",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Hiden Stone Quests",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Tower Quests",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Other Quests",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Diva Story",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Diva Story",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Superior Quests",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "≪HRP／SRP≫",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "≪Zenny／Materials≫",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "≪Weapons≫",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "≪Armor≫",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "≪Decorations≫",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "≪ＨＲ Tests≫",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "≪My Missions≫",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "≪Diva≫",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "≪GRP／GSRP≫",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "≪G Zenny≫",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "≪Weapons≫",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "≪Armor≫",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "≪Decorations≫",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "≪Hunter Navi≫",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "≪Diva≫",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "Exotic Quests",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "G Exotic Quests",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "【Support】Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "≪HRP／SRP≫",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "≪Zenny／Materials≫",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "≪Weapons≫",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "≪Armor≫",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "≪Decorations≫",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "≪Hunter Training Quest≫",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Welcome! MHF-Z",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Hunter Quests★1",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Hunter Quests★2",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Hunter Quests★3",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Hunter Quests★4",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Hunter Quests★5",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Hunter Quests★6",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Urgent Quests",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Returning Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "G Returning Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "G Experience Quests",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Zenith Quests",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Quest",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Hiden Stone Quests",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Special Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "G Special Guild Quests",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Exotic Quests",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "G Exotic Quests",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "Burst･Origin Quests",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Hunting Road Quests",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "SR Guide Quests",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "【Support】Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "【Support】Great Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "New Weapon Type Quests",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "Gear Acquisition Quests",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Billing Quest",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Caravan Quest (Ongoing)",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Caravan Reward Clause",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Caravan Resolutions Clause",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Caravan Gem Clause",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Caravan Repuation Clause",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Caravan Reward Clause (Ongoing)",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Caravan Resolutions Clause (Ongoing)",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "Caravan Gem Clause (Ongoing)",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "Caravan Repuation Clause (Ongoing)",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "Host：",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "Players：%d/%d",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "Wanted - Rank A! Contract Fee:",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "No Quest",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Got %dz!",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "Open",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "Password",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "Currently Away",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "Admission Status",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "Hunter House:",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "Hunter Lounge:",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "Hunter Garden:",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "Leaving Room:",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Slots Req：",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "Select your bait.",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Select your pickaxe.",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "You don't have a pickaxe.",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Ingredients",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "You don't have any ingredients.",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "You haven't undertaken any Award Quests.",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "{k15}{k16}{k17}{k18}Mover\n    {k21}{k22}Zoom",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "{k01}Voltar",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Blacklist",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "The Host is selecting ingredients.",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "{/c}Time Left：{c05}%d",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Hunter Dojo",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Don't Limit",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "制限する",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "Members{k158}",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Layout",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "{k15}{k16}{k17}{k18}:Rotate\n    {k21}{k22}:Zoom",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "d",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "Shooting",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "Free",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "Time Limit %d/Shots %d",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Difficulty %d　High Score %d",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "Shooting Gallery Prizes",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "Points Earned: %4dP",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Points Earned:",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "You can now make Poogie costume materials.",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Time Left：%d",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Points: %04d",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "{i124}{/c}: Gun Controls",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "{k09}{/c}: Fire Bullet",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "OK to finish?",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Exclusive to Den",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": " Private Chat",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Guild List",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Guild Mail",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "主催者が注文しています。",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Poogie",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "▽",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "▼",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "%sQuest Members %d/%d",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Member",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "My Tore：",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "▲",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "▼",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Ｐ",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "●",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "○",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "There are no ingredients in the Item Pouch.",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "<Mezeporta Square>",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "Bentos: %s",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "HR Trial Board",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "ＨＲ試練内容①",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "ＨＲ試練内容②",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "ＨＲ試練内容③",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "{c17}ＨＲ試練内容①\n\n大長老：\nムォッホン！\nオヌシの前にある、新た\nな扉を開くための試練は\n{c18}%s%s１%s{c17}を\n{c18}１人で討伐{c17}することじゃ。\nクエストの種類は問わん。\nオヌシなら成し遂げると\n信じておるぞ！",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "{c17}ＨＲ試練内容②\n\n先代ギルドマスター：\nギルドではベテランハン\nターを対象とした、新人\nハンター育成のための\n募金活動を行っておる。\n後輩ハンターのために\n{c18}%dz{c17}\nを納めれば、その苦労に\n報い、オヌシに新たな\n扉を開いてやろうぞ！",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "{c17}ＨＲ試練内容③\n\nギルドマスター：\nギルドの目を盗み違法な\n狩猟を行う集団が蔓延っ\nているとの報が入った。\n奴らは%sと呼ばれる通\n貨で取引を行うらしい。\n奴らの足取を掴むため、\n{c18}%sを%d枚{c17}\n用意してはくれぬか？\nその暁には功績を認め、\n試練の突破を認定しよう\nぞ。\n",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "Initiate this task?",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "OK to send money?",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "OK to send?",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "Please check the conditions required\nto increase your HR to %d.\n(* Possible after clearing one Trial.)",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "There are currently no HR Trials you\ncan initiate...",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "Cleared HR Trial.",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "OK to cancel?",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "You don't have enough money.",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "You don't have enough items.",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "Trial success has been revoked.",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "You've done enough Trials to reach\nHR %d.",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "(Until %d/%d)",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "Poogie Points ：",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "Items Needed:",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "Now Accepting Challenges...",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "(vs %3d)",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "Versus Quest Counter",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "What are Versus Quests?",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "Guild Assistance",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "%-24s x %2d",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "{c05}ＶＳクエスト： {/c}%4d{c05}勝  {/c}%4d{c05}敗\n          (無効クエスト数： {/c}%4d{c05}){/c}",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "{c05}VS Quests： {/c}%4d{c05}Win {/c}%4d{c05}Lose{/c}",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": " points",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "Alliance Locked",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "About Gou Quests",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "Wear",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "Appeal Mark{/c}",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "{k11}{/c}View Mode",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "SALE!!",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "Hospitality Lounge",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "%7d CP",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "Caravan P：",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "知名度　　：",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "CP",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "You got a {c05}Hunter Jewel{/c}!",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "Confirm Points",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "Monthly Gift",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "G C Points　：",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "Here!",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "Sit in Escort Pact Seat",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "Sit in Backup Pact Seat",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "%s has taken up the challenge!",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "★0",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "★1",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "★2",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "★3",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "★4",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "★5",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "★6",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "★7",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "★8",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "★9",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "%s has removed %s's eye!",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "Guest House 1st Floor",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "知名度",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "Great Slay P：",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "Server：",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "Slaying reward confirm",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "{/c}Great Slaying has begun!",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "{/c}Participation could not be registered",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "{/c}Great Slaying Failed",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "{/c}Successful slayed!",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "{/c}Great Slaying Point %c{c05}%d{/c}",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "{/c}Cannot register under quest",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "{/c}Cannot claim rewards under quest",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "{/c}Cannot start/retire Great Slaying under quest",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "Weapon Crafted:",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "Previous Weapon:",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "Armor Crafted:",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "Previous Armor:",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "{K094} Next",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "{K093}: Previous",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "{K001}{K011}: Back",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "%s(Extra Course)",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "VS Participation：",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "Nothing Registered",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "Refined Weapon:",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "Refined Armor:",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "{/c}Insufficient HR",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "Frontier Level Contribution Point Bonus",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "Picked up %dz!",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "Picked up %s!",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "%s(Premium Course)",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "ACTIVE FEATURE",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "NEXT FEATURE",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "FEATURE WEAPON UPDATE",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "Hunt Rank：",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "10th Kyu",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "9th Kyu",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "8th Kyu",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "7th Kyu",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "6th Kyu",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "5th Kyu",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "4th Kyu",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "3rd Kyu",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "2nd Kyu",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "1st Kyu",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "1st Dan",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "2nd Dan",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "3rd Dan",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "4th Dan",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "5th Dan",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "6th Dan",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "7th Dan",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "8th Dan",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "9th Dan",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "10th Dan",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "%d(Next:%d)",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "%s 【%s】",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "{c05}Point Bonus：{/c}%d{c05} time(s) left",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "******",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "Message is hidden because the \"Hide Names\" setting is enabled.",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "?",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "??",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "???",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "????",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "?????",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "??????",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "???????",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "????????",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "?????????",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "??????????",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "???????????",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "????????????",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "?????????????",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "??????????????",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "???????????????",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "????????????????",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "My Missions    ：",
+      "target": ""
+    },
+    {
+      "index": 423,
+      "source": "Halk Pots     ：",
+      "target": ""
+    },
+    {
+      "index": 424,
+      "source": "%s times",
+      "target": ""
+    },
+    {
+      "index": 425,
+      "source": "{k10}Update",
+      "target": ""
+    },
+    {
+      "index": 426,
+      "source": "{k04}Display ：All 　{k07}",
+      "target": ""
+    },
+    {
+      "index": 427,
+      "source": "{k04}Display ：HR　　{k07}",
+      "target": ""
+    },
+    {
+      "index": 428,
+      "source": "{k04}Display ：HC　　{k07}",
+      "target": ""
+    },
+    {
+      "index": 429,
+      "source": "{k04}Display ：G 　　{k07}",
+      "target": ""
+    },
+    {
+      "index": 430,
+      "source": "{k04}Display ：UL　　{k07}",
+      "target": ""
+    },
+    {
+      "index": 431,
+      "source": "{k04}Display ：Road　{k07}",
+      "target": ""
+    },
+    {
+      "index": 432,
+      "source": "Info Mercado",
+      "target": ""
+    },
+    {
+      "index": 433,
+      "source": "◆",
+      "target": ""
+    },
+    {
+      "index": 434,
+      "source": "◇",
+      "target": ""
+    },
+    {
+      "index": 435,
+      "source": "GR-",
+      "target": ""
+    },
+    {
+      "index": 436,
+      "source": "Gz",
+      "target": ""
+    },
+    {
+      "index": 437,
+      "source": "{k301}Status Base",
+      "target": ""
+    },
+    {
+      "index": 438,
+      "source": "{k301}Status Equipado",
+      "target": ""
+    },
+    {
+      "index": 439,
+      "source": "Info",
+      "target": ""
+    },
+    {
+      "index": 440,
+      "source": "{k05} {k08}　Trocar Lista",
+      "target": ""
+    },
+    {
+      "index": 441,
+      "source": "Action",
+      "target": ""
+    },
+    {
+      "index": 442,
+      "source": "{k05}↑　　Change List　　 ↓{k08}",
+      "target": ""
+    },
+    {
+      "index": 443,
+      "source": "≪Guild Priority Request Monsters≫",
+      "target": ""
+    },
+    {
+      "index": 444,
+      "source": "%4dY%2dM%2dD%2d:%02d?",
+      "target": ""
+    },
+    {
+      "index": 445,
+      "source": "Priority Request Targets",
+      "target": ""
+    },
+    {
+      "index": 446,
+      "source": "G Grank Priority Request Targets",
+      "target": ""
+    },
+    {
+      "index": 447,
+      "source": "Souls・Low (HR1~2)： %s",
+      "target": ""
+    },
+    {
+      "index": 448,
+      "source": "Souls・Mid (HR3~4)： %s",
+      "target": ""
+    },
+    {
+      "index": 449,
+      "source": "Souls・High (HR5) ： %s",
+      "target": ""
+    },
+    {
+      "index": 450,
+      "source": "Souls・Top  (Gou) ： %s",
+      "target": ""
+    },
+    {
+      "index": 451,
+      "source": "Ribbons・Low (★1~2)： %s",
+      "target": ""
+    },
+    {
+      "index": 452,
+      "source": "Ribbons・Mid (★3~4)： %s",
+      "target": ""
+    },
+    {
+      "index": 453,
+      "source": "Ribbons・High(★5~7)： %s",
+      "target": ""
+    },
+    {
+      "index": 454,
+      "source": "Guild Priority Requests",
+      "target": ""
+    },
+    {
+      "index": 455,
+      "source": "{k04}Swap View：HR{k07}",
+      "target": ""
+    },
+    {
+      "index": 456,
+      "source": "{k04}Swap View：GR{k07}",
+      "target": ""
+    },
+    {
+      "index": 457,
+      "source": "Route CP Price Info",
+      "target": ""
+    },
+    {
+      "index": 458,
+      "source": "Route CP Market Info",
+      "target": ""
+    },
+    {
+      "index": 459,
+      "source": "★%s Route",
+      "target": ""
+    },
+    {
+      "index": 460,
+      "source": "{k5}View By：Area{k8}",
+      "target": ""
+    },
+    {
+      "index": 461,
+      "source": "{k5}View By：Monster{k8}",
+      "target": ""
+    },
+    {
+      "index": 462,
+      "source": "{k93}View By：Area{k94}",
+      "target": ""
+    },
+    {
+      "index": 463,
+      "source": "{k93}View By：Monster{k94}",
+      "target": ""
+    },
+    {
+      "index": 464,
+      "source": "ｘ%d",
+      "target": ""
+    },
+    {
+      "index": 465,
+      "source": "There is nothing to display",
+      "target": ""
+    },
+    {
+      "index": 466,
+      "source": "No active effect",
+      "target": ""
+    },
+    {
+      "index": 467,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 468,
+      "source": "Premium Gacha Coin",
+      "target": ""
+    },
+    {
+      "index": 469,
+      "source": "{c05}<<%s>>を%d個消費{/c}して、\n{c05}フロンティアポイント%dP{/c}を入手します。\n\nよろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 470,
+      "source": "Premium Gacha Coin",
+      "target": ""
+    },
+    {
+      "index": 471,
+      "source": "フロンティアポイントに変換しました",
+      "target": ""
+    },
+    {
+      "index": 472,
+      "source": "{c05}フロンティアポイントの最大値を超過します。\nポイントに変換することができません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 473,
+      "source": "枚",
+      "target": ""
+    },
+    {
+      "index": 474,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 475,
+      "source": "個数",
+      "target": ""
+    },
+    {
+      "index": 476,
+      "source": "ポイント",
+      "target": ""
+    },
+    {
+      "index": 477,
+      "source": "{c05}フロンティアポイントを%dP消費{/c}して、\n{c05}<<%s>>{/c}を%d個入手します。\n\nよろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 478,
+      "source": "フロンティアポイントのデータがありません",
+      "target": ""
+    },
+    {
+      "index": 479,
+      "source": "フロンティアポイント交換リストがありません",
+      "target": ""
+    },
+    {
+      "index": 480,
+      "source": "フロンティアポイント変換リストがありません",
+      "target": ""
+    },
+    {
+      "index": 481,
+      "source": "{/c}GRが不足しています",
+      "target": ""
+    },
+    {
+      "index": 482,
+      "source": "4 Hunters or more are required to start",
+      "target": ""
+    },
+    {
+      "index": 483,
+      "source": "24 Hunters or more are required to start",
+      "target": ""
+    },
+    {
+      "index": 484,
+      "source": "絆ポイントボーナス効果発動！",
+      "target": ""
+    },
+    {
+      "index": 485,
+      "source": "現在、一時的にボーナスを獲得できません。",
+      "target": ""
+    },
+    {
+      "index": 486,
+      "source": "これ以上獲得出来ません。",
+      "target": ""
+    },
+    {
+      "index": 487,
+      "source": "絆ポイントが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 488,
+      "source": "絆ポイントボーナス発動！×%d",
+      "target": ""
+    },
+    {
+      "index": 489,
+      "source": "{k03}Webで詳細",
+      "target": ""
+    },
+    {
+      "index": 490,
+      "source": "Move Menu is Unavailable",
+      "target": ""
+    },
+    {
+      "index": 491,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 492,
+      "source": "******",
+      "target": ""
+    },
+    {
+      "index": 493,
+      "source": "GCP",
+      "target": ""
+    },
+    {
+      "index": 494,
+      "source": "ギルド貢献ポイントを消費して、\n様々なアイテムと交換できます。",
+      "target": ""
+    },
+    {
+      "index": 495,
+      "source": "アイテムからギルド貢献ポイント\nを取得できます。",
+      "target": ""
+    },
+    {
+      "index": 496,
+      "source": "{c05}ギルド貢献ポイントの最大値を超過します。\nポイントに変換することができません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 497,
+      "source": "{c05}<<%s>>を%d個消費{/c}して、\n{c05}ギルド貢献ポイント%dP{/c}を入手します。\n\nよろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 498,
+      "source": "ギルド貢献ポイントのデータがありません",
+      "target": ""
+    },
+    {
+      "index": 499,
+      "source": "ギルド貢献ポイント変換リストがありません",
+      "target": ""
+    },
+    {
+      "index": 500,
+      "source": "お気に入りクエストの通信に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 501,
+      "source": "ギルド貢献ポイントに変換しました",
+      "target": ""
+    },
+    {
+      "index": 502,
+      "source": "Bento {k03}：",
+      "target": ""
+    },
+    {
+      "index": 503,
+      "source": "マイ弁当が選べるようになりました！\n食材屋でマイ弁当を登録しましょう！\n一度選んだ弁当情報は記憶されます！",
+      "target": ""
+    },
+    {
+      "index": 504,
+      "source": "Guild Invite Mail",
+      "target": ""
+    },
+    {
+      "index": 505,
+      "source": "G%d C%d P%d",
+      "target": ""
+    },
+    {
+      "index": 506,
+      "source": "★%d",
+      "target": ""
+    },
+    {
+      "index": 507,
+      "source": "Check",
+      "target": ""
+    },
+    {
+      "index": 508,
+      "source": "Set",
+      "target": ""
+    },
+    {
+      "index": 509,
+      "source": "Open",
+      "target": ""
+    },
+    {
+      "index": 510,
+      "source": "Kukuku",
+      "target": ""
+    },
+    {
+      "index": 511,
+      "source": "Good…",
+      "target": ""
+    },
+    {
+      "index": 512,
+      "source": "・・・・",
+      "target": ""
+    },
+    {
+      "index": 513,
+      "source": "星がありません",
+      "target": ""
+    },
+    {
+      "index": 514,
+      "source": "カードがありません",
+      "target": ""
+    },
+    {
+      "index": 515,
+      "source": "マイミッション受注中はジャンケンできません",
+      "target": ""
+    },
+    {
+      "index": 516,
+      "source": "Move Menu",
+      "target": ""
+    },
+    {
+      "index": 517,
+      "source": "{k345} 移動先",
+      "target": ""
+    },
+    {
+      "index": 518,
+      "source": "{c02}%s{/c}を手に入れた",
+      "target": ""
+    },
+    {
+      "index": 519,
+      "source": "ジャンケンカードと星三つをもらった",
+      "target": ""
+    },
+    {
+      "index": 520,
+      "source": "【このランドのカード情報】",
+      "target": ""
+    },
+    {
+      "index": 521,
+      "source": "【%4d】",
+      "target": ""
+    },
+    {
+      "index": 522,
+      "source": "身ぐるみを剥された・・・",
+      "target": ""
+    },
+    {
+      "index": 523,
+      "source": "ラスタ酒場のカイジに会いに行こう",
+      "target": ""
+    },
+    {
+      "index": 524,
+      "source": "%sをアイテムボックスへ送りました",
+      "target": ""
+    },
+    {
+      "index": 525,
+      "source": "%sを追加アイテムボックスへ送りました",
+      "target": ""
+    },
+    {
+      "index": 526,
+      "source": "{c02}%s{/c}を手に入れた(<act49>で使用可能)",
+      "target": ""
+    },
+    {
+      "index": 527,
+      "source": "{c02}%s{/c}を手に入れた(<act50>で使用可能)",
+      "target": ""
+    },
+    {
+      "index": 528,
+      "source": "復帰猟団員なら、ヘルプ募集ONで\n猟団仲間のチャットにヘルプ募集が\n届き、この場に呼ぶことができます！",
+      "target": ""
+    },
+    {
+      "index": 529,
+      "source": "狩人珠情報",
+      "target": ""
+    },
+    {
+      "index": 530,
+      "source": "{k15}{k16}{k17}{k18}Mover\n    {k21}{k22}Zoom\n      {k10}Previa",
+      "target": ""
+    },
+    {
+      "index": 531,
+      "source": "{k17}{k18}Rotate Player\n      {k10}Preview",
+      "target": ""
+    },
+    {
+      "index": 532,
+      "source": "Alternar Vista      {k10}\nTirar Prova       {k04}\nCriar Prova        {k07}",
+      "target": ""
+    },
+    {
+      "index": 533,
+      "source": "ギルド貢献ポイントを消費して、\n様々なアイテムと交換できます。\n{c05}※総合ショップと同じアイテム陳列{/c}",
+      "target": ""
+    },
+    {
+      "index": 534,
+      "source": "ギルド貢献ポイントを消費して、\n様々なアイテムと交換できます。\n{c05}※歌姫狩衛戦用アイテム陳列{/c}",
+      "target": ""
+    },
+    {
+      "index": 535,
+      "source": "ギルド貢献ポイントを消費して、\n様々なアイテムと交換できます。\n{c05}※回数制限のついた品目を陳列{/c}",
+      "target": ""
+    },
+    {
+      "index": 536,
+      "source": "ギルド貢献ポイントを消費して、\n歌スキルと交換できます。\n{c05}※交換後、クエスト開始時に発動{/c}",
+      "target": ""
+    },
+    {
+      "index": 537,
+      "source": "アイテムからギルド貢献ポイント\nを取得できます。",
+      "target": ""
+    },
+    {
+      "index": 538,
+      "source": "コートの男：丸太は持ったな！　行くぞォ！",
+      "target": ""
+    },
+    {
+      "index": 539,
+      "source": "彼岸島",
+      "target": ""
+    },
+    {
+      "index": 540,
+      "source": "丸太",
+      "target": ""
+    },
+    {
+      "index": 541,
+      "source": "コートの男：ヤツは音に弱いぞ！　分かったな！",
+      "target": ""
+    },
+    {
+      "index": 542,
+      "source": "武器綬・序／武器勲・序(★１～２) ： %s",
+      "target": ""
+    },
+    {
+      "index": 543,
+      "source": "武器綬・中／武器勲・中(★３～４) ： %s",
+      "target": ""
+    },
+    {
+      "index": 544,
+      "source": "武器綬・極／武器勲・極(★５～７) ： %s",
+      "target": ""
+    },
+    {
+      "index": 545,
+      "source": "◆",
+      "target": ""
+    },
+    {
+      "index": 546,
+      "source": "s",
+      "target": ""
+    },
+    {
+      "index": 547,
+      "source": "！",
+      "target": ""
+    },
+    {
+      "index": 548,
+      "source": "Interception Quests",
+      "target": ""
+    },
+    {
+      "index": 549,
+      "source": "×%s% 5dP{c05}残%d",
+      "target": ""
+    },
+    {
+      "index": 550,
+      "source": "×%s% 5dP残%d",
+      "target": ""
+    },
+    {
+      "index": 551,
+      "source": "ページ",
+      "target": ""
+    },
+    {
+      "index": 552,
+      "source": "アイテムボックス拡張",
+      "target": ""
+    },
+    {
+      "index": 553,
+      "source": "装備ボックス拡張",
+      "target": ""
+    },
+    {
+      "index": 554,
+      "source": "このキャラクターではこれ以上ページを拡張できません。",
+      "target": ""
+    },
+    {
+      "index": 555,
+      "source": "ここからポルタカードを受け取って\nショップで売り、Gzを入手しよう！",
+      "target": ""
+    },
+    {
+      "index": 556,
+      "source": "RdP",
+      "target": ""
+    },
+    {
+      "index": 557,
+      "source": "%6dRdP",
+      "target": ""
+    },
+    {
+      "index": 558,
+      "source": "Exchange Terms",
+      "target": ""
+    },
+    {
+      "index": 559,
+      "source": "ＧＲ%d",
+      "target": ""
+    },
+    {
+      "index": 560,
+      "source": "GR Needed ：%s",
+      "target": ""
+    },
+    {
+      "index": 561,
+      "source": "%s Slays：%s",
+      "target": ""
+    },
+    {
+      "index": 562,
+      "source": "No. Floors：%s",
+      "target": ""
+    },
+    {
+      "index": 563,
+      "source": "Available Quant",
+      "target": ""
+    },
+    {
+      "index": 564,
+      "source": "%s times",
+      "target": ""
+    },
+    {
+      "index": 565,
+      "source": "Got stamp card rewards",
+      "target": ""
+    },
+    {
+      "index": 566,
+      "source": "No. Remaining ：%s",
+      "target": ""
+    },
+    {
+      "index": 567,
+      "source": "Normal CP Price Info",
+      "target": ""
+    },
+    {
+      "index": 568,
+      "source": "Normal CP Market Info",
+      "target": ""
+    },
+    {
+      "index": 569,
+      "source": "Limited Route",
+      "target": ""
+    },
+    {
+      "index": 570,
+      "source": "G Caravan Reward Clause",
+      "target": ""
+    },
+    {
+      "index": 571,
+      "source": "G Caravan Resolutions Clause",
+      "target": ""
+    },
+    {
+      "index": 572,
+      "source": "G Caravan Gem Clause",
+      "target": ""
+    },
+    {
+      "index": 573,
+      "source": "G Caravan Repuation Clause",
+      "target": ""
+    },
+    {
+      "index": 574,
+      "source": "{/c}Cannot participate due to restrictions",
+      "target": ""
+    },
+    {
+      "index": 575,
+      "source": "≪Guild Request : Priority UL Monster List≫",
+      "target": ""
+    },
+    {
+      "index": 576,
+      "source": "%4dY%2dM%2dD%2d:%02d?",
+      "target": ""
+    },
+    {
+      "index": 577,
+      "source": "Guild Request : Priority UL Monsters",
+      "target": ""
+    },
+    {
+      "index": 578,
+      "source": "Hiden Mats・Low (★1-2) : %s",
+      "target": ""
+    },
+    {
+      "index": 579,
+      "source": "Hiden Mats・Mid (★3-4) : %s",
+      "target": ""
+    },
+    {
+      "index": 580,
+      "source": "Hiden Mats・High・Top (★5-7) : %s",
+      "target": ""
+    },
+    {
+      "index": 581,
+      "source": "When doing the above monsters the chances of getting\na「Hiden Stamp」as a reward is increased.",
+      "target": ""
+    },
+    {
+      "index": 582,
+      "source": "Guild Priority Request (UL)",
+      "target": ""
+    },
+    {
+      "index": 583,
+      "source": "称号：[{c02}至高の輝き{/c}]を所持していないため参加できません",
+      "target": ""
+    }
+  ]
+}

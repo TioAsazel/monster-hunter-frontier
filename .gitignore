@@ -1,0 +1,33 @@
+# Cliente do jogo e ISOs (grandes + conteúdo Capcom) — ver LEIAME de onde obter
+MHF-Client/
+isos/
+*.iso
+
+# Emuladores e ferramentas de terceiros (links no LEIAME)
+emuladores/
+ferramentas/quest-editor/
+ferramentas/defed/
+ferramentas/frontier/pgsql.zip
+ferramentas/frontier/pgsql/
+ferramentas/frontier/pgdata/
+ferramentas/ptbr-dodogama/traducao-limpa.zip
+*quickbms.exe
+
+# Dados de runtime do servidor local (gerados ao rodar)
+*.log
+pg_wal/
+
+# Zips de terceiros e backups de runtime do servidor local
+ferramentas/frontier/erupe-Windows-amd64.zip
+ferramentas/frontier/mhf-1click-setup.zip
+ferramentas/frontier/erupe-9.4.1/save-backups/
+
+# Clone embutido de ferramenta de terceiros — fora do versionamento
+ferramentas/frontier/FrontierTextHandler/
+
+# Backups de bins originais (Capcom) e setup de terceiros (referência)
+ferramentas/frontier/bin-quests-backup-jp/
+ferramentas/frontier/Monster-Hunter-Frontier-1-click-setup-main/
+
+# Dumps de jogos na raiz (MH3U/MH4U, GBs) — fora do versionamento
+/*.7z

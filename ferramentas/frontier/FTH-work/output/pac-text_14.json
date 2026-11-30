@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_14",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Status{j}受信制限{j}{c10}制限解除",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Status{j}{c10}受信制限{j}制限解除",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Status{j}{c10}受信制限{/c}{j}制限解除",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "制限解除",
+      "target": ""
+    }
+  ]
+}

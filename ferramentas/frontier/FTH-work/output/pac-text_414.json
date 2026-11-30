@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_414",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ガーデン側",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "倉庫近く",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "日の差す側",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "壁",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "天井",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "床",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "とにかく部屋",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "部屋の中央",
+      "target": ""
+    }
+  ]
+}

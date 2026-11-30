@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_718",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Appeal Mark",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Personal Status",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Equipment Status",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Road Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Diva Status",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "SR Status",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Transcend Status",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunter Career",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Scenario Info",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Location Info",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Monster Info",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Ancient Treasure Info",
+      "target": ""
+    }
+  ]
+}

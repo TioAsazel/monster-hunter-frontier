@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8c0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "World",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Local",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Alliance",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Party",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Private",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ravi",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Ravi",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "VS参加者全員",
+      "target": ""
+    }
+  ]
+}

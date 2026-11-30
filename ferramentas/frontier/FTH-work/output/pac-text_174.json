@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_174",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "今回の獲物はまた大きいやっちゃなー。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "鍛錬の成果を活かすにはもってこいの敵だな！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "報酬もよさそうだし…、結構なことじゃない。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ただ、まだ弱ってなさそうね？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "まぁ、オレたちでズバビビィィっとやっちゃうかい！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "コイツには特別な褒賞品があるみたいよ？",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "なんでも貢献した度合によって差がつくそうね。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "真面目にコツコツと参加することが大切なのか。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "たくさん参加すればお宝がもらえる…。　",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "わかりやすくていいじゃない、フフフ。",
+      "target": ""
+    }
+  ]
+}

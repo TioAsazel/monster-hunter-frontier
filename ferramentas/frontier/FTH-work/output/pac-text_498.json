@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_498",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "You've obtained a Lounge\nAppraisal Ticket",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "You've obtained a Decor\nDerby Ticket.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "You've obtained a Decor\nDerby G Ticket.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "The range of items you can get\nwhen using a Lucky Watering Can\nto water plants has increased.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "The range of items you can get\nwhen using a Lucky Watering Can\nto water plants has increased.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "The range of items you can get\nwhen using a Lucky Broom to\nsweep has increased.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The range of items you can get\nwhen using a Lucky Broom to\nsweep has increased.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "The range of items you can get\nwhen tending to bugs with a\nLucky Bugnet has increased.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "The range of items you can get\nwhen tending to bugs with a\nLucky Bugnet has increased.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "The rank of items you can get\nwhen having a BBQ using a Lucky\nBBQ Spit has increased.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "The rank of items you can get\nwhen having a BBQ using a Lucky\nBBQ Spit has increased.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "The range of items you can\nget when mining with a Lucky\nPickaxe has increased.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "The range of items you can\nget when mining with a Lucky\nPickaxe has increased.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "The number of pots at your\ndisposal when using the\nMeowka Pot has increased.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "The number of pots at your\ndisposal when using the\nMeowka Pot has increased.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Level 2 furniture is now on\ndisplay.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Level 3 furniture is now on\ndisplay.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Level 4 furniture is now on\ndisplay.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Level 5 furniture is now on\ndisplay.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Level 6 furniture is now on\ndisplay.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "You have obtained a Garden\nCoupon.",
+      "target": ""
+    }
+  ]
+}

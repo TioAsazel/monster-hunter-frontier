@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b2c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%sを納品せよ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%sを入手せよ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%sを釣りあげろ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%sを討伐せよ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%sを捕獲せよ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%sの部位破壊を成功させよ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%sを気絶状態にせよ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%sを麻痺状態にせよ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%sを睡眠状態にせよ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%sを毒状態にせよ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%sを落とし穴にかけよ",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%sをシビレ罠にかけよ",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%sを調合しろ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "３種調合を成功させろ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%sを焼きあげろ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%sから剥ぎ取れ　その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "%sを狩猟せよ　その数【%d】",
+      "target": ""
+    }
+  ]
+}

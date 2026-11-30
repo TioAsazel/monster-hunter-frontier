@@ -1,0 +1,3 @@
+index | source
+0 | Cutting Weapon
+1 | Impact Weapon

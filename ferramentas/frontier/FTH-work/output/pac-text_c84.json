@@ -1,0 +1,361 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c84",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Data Acquisition Error",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Check/Receive Hunting Rewards",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Select the reward to receive.\n{k00}Receive current reward.\n{k03}Receive all rewards.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Incomplete",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Claim",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Received",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Required Hunts:%d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "There is 【%s】to be claimed!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunts:%d",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Claim× %2d(%4d)",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Check/Receive Hunting Rewards",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Hunting Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Select the Talisman to exchange.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Cost %s(%d)\nExchange ≪%s≫.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{/c}Select the Talisman to exchange.\n{c02}Item Pouch is full.\n（Cannot carry more than 20 Items）",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Select the Talisman to return.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Consumes (%d) GCP and\nreceive (%d) Hunting Medals.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{/c}返還する護符を選択してください。\n{c02}返還できません。\n（空きまたはポイントがありません）",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "返還できる護符を持っていません。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "白くじ",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "ポルタカード交換",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "%-28s×%2d",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{/c}【景品の受取】",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{c05}これらをアイテムボックスへ直送いたします。{/c}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{k00} Close",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%sをこれ以上持てません。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "手持ちのアイテムを%sと交換した！",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "モンスターの討伐数に応じて\n「功猟のメダル」を獲得できます。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "功猟ポイントを使ってくじを引いたり、\n不要な景品をポルタカード桜と交換\nできます。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "功猟報酬や功猟ポイントの\n説明を確認できます。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "功猟ポイントを使って\n白くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "功猟ポイントを使って\n赤くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "功猟ポイントを使って\n白虎くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "功猟ポイントを使って\n朱雀くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "功猟ポイントを使って\n玄武くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "功猟ポイントを使って\n青龍くじを引くことができます。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "不要な景品をポルタカード桜と\n交換できます。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "%d功猟ポイントを消費し、\n白くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "白くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "所持ポイントが足りません。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "ボックスに空きがありません。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{/c}交換する護符を選択してください。\n{c02}アイテム、弾・ビンポーチが一杯です。\n（３０種類以上は持てません）",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "赤くじ",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "%d功猟ポイントを消費し、\n赤くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "赤くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "白虎くじ",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "%d功猟ポイントを消費し、\n白虎くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "白虎くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "朱雀くじ",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "%d功猟ポイントを消費し、\n朱雀くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "朱雀くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "玄武くじ",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "%d功猟ポイントを消費し、\n玄武くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "玄武くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "青龍くじ",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "くじを引く(%dP)",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "景品一覧",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "%d功猟ポイントを消費し、\n青龍くじを1回引けます。",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "青龍くじで獲得できる景品を\n確認できます。",
+      "target": ""
+    }
+  ]
+}

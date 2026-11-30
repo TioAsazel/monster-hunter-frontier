@@ -1,0 +1,6 @@
+index,source,target
+0,<LF=2><BODY><SIZE=3><COLOR=2>通信エラー<BR><LF=3><BODY><SIZE=2><COLOR=7>ack  = %s<BR><BODY><SIZE=2><COLOR=7>file = %s%s<BR><BODY><SIZE=2><COLOR=7>line = %d<BR><END>,
+1,<LF=2><BODY><SIZE=3><COLOR=2>通信エラー<BR><LF=3><BODY><SIZE=2><COLOR=7>エラーコード０ = 0x%x<BR><BODY><SIZE=2><COLOR=7>エラーコード１ = %d<BR><BODY><SIZE=2><COLOR=7>エラーコード２ = F-%02d<END>,
+2,<LF=6><BODY><CENTER>通信不良が発生しました。<BR><SIZE=2><BODY><CENTER>エラーコード %d<BR><END>,
+3,<LF=6><BODY><CENTER>『モンスターハンター フロンティアＺ』<BR><BODY><CENTER>のサーバーとの通信に失敗しました。<BR><BODY><CENTER>時間をおいてもう一度お試しください。<BR><END>,
+4,<LF=6><BODY><CENTER>出発人数が足りません。<BR><END>,

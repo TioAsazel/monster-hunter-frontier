@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1104",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Chief「The target is a Black Raviente!」{j}Chief「It's strong and dangerous because it's Black」{j}Chief「Take it serious and don't regret it!」{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Chief「Good work, everyone! How are you?」{j}Chief「This is just starting」{j}Chief「Don't overdo it!」{j}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Chief「Because of Raviente's battle」{j}Chief「The ground situation is becoming worse!」{j}Chief「Are you sure? Going when it's ready!」{j}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Chief「The ground seems very dangerous」{j}Chief「I was informed about overflowing lava!」{j}Chief「Heal as much as needed, don't be petty!」{j}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Chief「Raviente moves aggressively」{j}Chief「The ground changed a lot from the beginning」{j}Chief「Not just because of Raviente, but also the terrain」{j}Chief「Be careful with the damage!」{j}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Chief「It's time for a Hunters' Party!」{j}Chief「Talk to me for Rewards!」{j}Chief「Hunters... No, you guys are the best!」{j}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Chief「<<Revival Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 4 <<Revival Ore>> into the Cannon」{j}Chief「Get it! It's the green stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Chief「<<Poison Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 4 <<Deadly Ore>> into the Cannon」{j}Chief「Get it! It's the purple stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Chief「<<Sedation Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 4 <<Sedative Ore>> into the Cannon」{j}Chief「Get it! It's the blue stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Chief「<<Destruction Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 4 <<Destruction Ore>> into the Cannon」{j}Chief「Get it! It's the white stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Chief「You've damaged Raviente a lot」{j}Chief「Keep up the good work!」{j}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Chief「Raviente looks to be weakening!」{j}Chief「Don't take it easy!」{j}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Chief「Hunters, listen carefully!」{j}Chief「Raviente looks pretty weak!」{j}Chief「Do your best!」{j}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Chief「Do you see a crystal on its back?」{j}Chief「According to previous reports」{j}Chief「The leaked fluid solidified into a \"crystal\"」{j}Chief「It seems to be because of its nerves」{j}Chief「Either way, aim for that!」{j}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Chief「Did you know you can jump on Raviente's back?」{j}Chief「Use the elevated ground to reach its back」{j}Chief「Is there a crystal on its back?」{j}Chief「Destroy it to have an opportunity to retaliate it!」{j}Chief「It's difficult but totally worth it!」{j}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Chief「Don't forget Max Potion and Lifepowder」{j}Chief「Preparation will save your life one day!」{j}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Chief「The Great Slaying will not fail if you faint 3 times」{j}Chief「Don't be afraid of more challenges!」{j}Chief「But if the Support is not effective, it will fail」{j}Chief「You always want the Resurrection Support enabled!」{j}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Chief「Poison weapons helps Poison Support!」{j}Chief「You can damage Raviente with Poison」{j}Chief「You can always use a Poison weapon!」{j}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Chief「How about a Black Raviente?」{j}Chief「Are you ok? Is there Support enough?」{j}Chief「If it's hard you are able to use the Poison Support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Chief「Raviente is far stronger when enraged!」{j}Chief「It will become extremely strong」{j}Chief「Keep up support to avoid his wrath!」{j}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Chief「Let Oriol goes there」{j}Chief「Prepare Supply Items」{j}Chief「...Sorry. All I can do is help with the Balloon trip」{j}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Chief「Hunters, listen up! This is the latest info!」{j}Chief「Raviente's head is its weak spot!」{j}Chief「The powerful breath can be interrupted」{j}Chief「It's dangerous, but try it!」{j}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Chief「Careful with the lava on the ground!」{j}Chief「This is the climax! Focus! Focus!」{j}Chief「Just a little longer! You guys can do it!」{j}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Chief「<<Revival Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 1 <<Revival Ore>> into the Cannon」{j}Chief「Get it! It's the green stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Chief「<<Poison Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 1 <<Deadly Ore>> into the Cannon」{j}Chief「Get it! It's the purple stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Chief「<<Sedation Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 1 <<Sedative Ore>> into the Cannon」{j}Chief「Get it! It's the blue stone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Chief「<<Destruction Support>> was deployed!」{j}Chief「To Hunters in the Support Quest」{j}Chief「Load 1 <<Destruction Ore>> into the Cannon」{j}Chief「Get it! It's the white stone!」{j}",
+      "target": ""
+    }
+  ]
+}

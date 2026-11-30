@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_824",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Official Hunting Contest",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "巨大魚杯",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "韋駄天杯",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "？？？？？",
+      "target": ""
+    }
+  ]
+}

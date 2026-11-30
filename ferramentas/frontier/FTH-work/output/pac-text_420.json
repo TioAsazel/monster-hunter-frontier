@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_420",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "--",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ハイチェスト",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ローチェスト",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "クローゼット",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "食器セット",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "テーブル",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "仕切り材",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "スタンド",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "壷",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "玩具",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "植物飾り",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ランプ",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Other",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "吊り玉",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "お面",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "羽飾り",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "絵飾り",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "骨飾り",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "花飾り",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "牙飾り",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "敷物",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "模型",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "樽",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Armor Stand",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "からくり",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "床",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "天井",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "壁紙",
+      "target": ""
+    }
+  ]
+}

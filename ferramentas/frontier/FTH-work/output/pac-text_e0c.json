@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e0c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "猟団狩人珠とは？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ブースト効果について",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "猟団ミッションについて",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "報酬の受取りについて",
+      "target": ""
+    }
+  ]
+}

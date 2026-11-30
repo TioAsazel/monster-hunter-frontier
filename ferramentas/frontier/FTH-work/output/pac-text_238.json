@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_238",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "　{/c}　　　　　　　　　　　%d/%d",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Special Event",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "－－－－－－－－－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}内容の確認",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}これらをアイテムボックスへ直送いたします。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}{k00}Close",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "－－－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}プーギーの衣装は本棚で確認できます。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c05}これらを取り出し専用倉庫へ直送しました。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c05}これらを取り出し専用倉庫へ直送いたします。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c05}Special Event House{/c}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "　{c05}怪しいネコのアジト{/c}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "　{/c}　　　　　　　　　　　%d/%d{c09}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Ｎポイント",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c05}グークの服は本棚で確認できます。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c02}※一部、受取出来ないアイテム・ポイントがあります。\n空きを確認して、もう一度報酬の受取を行ってください。{/c}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}【チャレンジ報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "報酬数(%3d)",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c05}【ランキング報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c02}※受取可能な報酬が２５７個以上あります。報酬の受取り後、\nもう一度報酬の受取りを行ってください。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c05}【貢献報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c05}【日替報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c05}Select the Item to receive it.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "受取を確定",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "猟団ポイント",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c05}【ノルマ突破報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{c05}【報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{c02}※受取可能な報酬が%s個以上あります。報酬の受取り後、\nもう一度報酬の受取りを行ってください。{/c}",
+      "target": ""
+    }
+  ]
+}

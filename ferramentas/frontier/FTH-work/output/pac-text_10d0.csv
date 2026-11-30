@@ -1,0 +1,10 @@
+index,source,target
+0,"Deadline{j}Status{j}x%3d Quantity{j}Received{j}%4d/%02d/%02d %02d:%02d{j}このイベント報酬を受け取るには、
+下記の条件を満たしている必要があります。{j}課金{j}%sとして、
+下記のアイテムが、アイテムボックスに送られます。{j}詳細は、公式サイトでご確認ください。{j}Online Details{j}Receipt{j}無期限{j}Select to Confirm{j}Not Accepted{j}Return{j}{k04}{j}{k07}{j}交換期限{j}交換状況{j}交換{j}本日あと%3d回{j}交換済{j}交換不可{j}現在のカプポイント数：%d{j}交換履歴の確認{j}Return{j} Yes{j}  No{j}交換済みアイテム{j}交換した日付{j}毎日 23:59まで{j}このコースを受け取るには、
+下記の条件を満たしている必要があります。{j}Received{j}この交換を行うには、
+下記の条件を満たしている必要があります。{j}交換あと%3d回",
+1,Claim Event Items{j}Claim Bought Items{j}Claim Compensation Items{j}Claim Promo Items,
+2,Event Name{j}Received Contents{j}Received Contents{j}Received Contents{j}Caplink Benefits{j}Exchange Contents{j}Campaign Name{j}Contents,
+3,COG{j}Captomo{j}Collab{j}DMM,
+4,Event Items{j}Promo Items{j}Subscription Items,

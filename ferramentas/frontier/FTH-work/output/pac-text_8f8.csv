@@ -1,0 +1,27 @@
+index,source,target
+0,Monster List,
+1,%4d,
+2,{c05}Name：{/c}%s,
+3,%6.1fcm,
+4,- - -,
+5,  大闘技会用エサ情報,
+6,No books have been purchased.,
+7,Unable to breed,
+8,"Name：
+Type：
+Hunted：",
+9,"Maximum：
+Minimum：",
+10,{k03}：大闘技会用エサ情報,
+11,{k03}：Monster List,
+12,"名称：
+【投与可能なエサ】
+No.1：
+No.2：
+No.3：
+No.4：
+No.5：",
+13,%d/%d,
+14,%5s,
+15,"Name：
+Type：",

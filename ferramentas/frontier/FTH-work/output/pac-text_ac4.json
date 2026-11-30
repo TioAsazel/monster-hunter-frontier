@@ -1,0 +1,1291 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ac4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Dokkan! Battle Cats",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Nyanrendo",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Guuku Scoop",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Uruki Pachinko",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Panic Honey",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Panic Honey",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Tokoko Partnya",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Volpkun Together",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Treasure Hunt Cat",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Dispatched Cat",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "General Quests",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Hunter Dojo",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "General Quests",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Shooting",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Guild Master",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Martial Arts Society",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Diva Defense・Others",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Caravan Quests",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Armor Shop",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "伝説の職人",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Serving Cat",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Winners Quests",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Official Hunting Contest",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Grocery Store",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Combiner",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Furniture Store",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "General Store",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Guild Reception",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Guide",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "General Quests",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "My Series Information",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "First Quests",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Guild Secretary",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Guide",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Straw Cat",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Delivery Cat",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Guild Quest Reception",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Guild Shop",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Caravan Quests",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Lost Cat",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "Armor Workshop",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Hunter Camp Reception",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Novice Guide",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Weapon Practice",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Novice Shop",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Novice Ingredients",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "General Quests",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Hunter Festival・Contest",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Chief",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Balloon Engineer",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Caravan Quest",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Shop",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Gatekeeper",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Gatekeeper",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Gatekeeper",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Balloon Cat",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Lounge Food Store",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Twilight Hunter",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Suspicious Cat",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Song Collector",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Gatekeeper",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Special Item Shop",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Special Workshop",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Camp Cat",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "First Quests",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Armor Shop",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Apprentice Cat",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "Apprentice Cat",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Head of Technology",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "Assistant Cat",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "Scholar Cat",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "Effie",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Eunice",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Annette",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Hilde",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Demetria",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Support Cat",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Tower Cat",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Series Quests",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Game Equip Settings",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Hunting Skill Guidance",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "G Rank Quests",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Suspicious Cat",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "{alias}",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "{alias}",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d44",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "意識を失いました",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "が意識を失いました",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Returning to Floor Entrance",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Returned to Floor Entrance",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ギルドの判断で制限時間が%d秒減りました",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "に救護されました",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "が救護されました",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Rescue Relief",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "復帰待機可能",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k0}Revive Now",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k0}復帰する",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Revive Now",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "  復帰する",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "in",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "sec",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "  {c05}救護指示を出す",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "救護指示を出しました",
+      "target": ""
+    }
+  ]
+}

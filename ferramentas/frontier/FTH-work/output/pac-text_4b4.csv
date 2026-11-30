@@ -1,0 +1,56 @@
+index,source,target
+0,"{/c}Select the furniture to buy.
+
+                      {k03}Info",
+1,"{/c}How many?
+
+Price%9d%s   {k00}Purchase",
+2,"This will be %d%s.
+Confirm?
+              %s",
+3,"Select the furnite to sell.
+
+                      {k03}Info",
+4,"Use %d Stamps.
+Confirm?
+              %s",
+5,,
+6,,
+7,{c02}Stop purchasing,
+8,,
+9,,
+10,{/c}Stop purchasing.,
+11,,
+12,,
+13,"Use the Stamp?
+
+              %s",
+14,Check Stamp.,
+15,"Check Stamp
+
+                      {k00} Use",
+16,"Check Stamp
+
+                      {k00} Confirm",
+17,Select Stamp Bonus.,
+18,"Select the item of furniture you
+wish to dismantle.
+
+{k03}: Info",
+19,"OK to dismantle?
+%s",
+20,"{/c}Select the item to buy.
+
+                      {k03}Info",
+21,"{/c}Check the required items.
+
+                      {k03}Info",
+22,"{/c}何How many?
+{c05}Warehouse is full
+{/c}Price %9d%s",
+23,"
+
+                      {k00} Confirm",
+24,"{/c}How many?
+
+Price %9d%s   {k00}Sell",

@@ -1,0 +1,26 @@
+index,source,target
+0,The Meowka Pot is empty.,
+1,"The Meowka Pot contains
+{c02}%s{c01}.",
+2,"The Meowka Pot contains
+{c02}%s{c01}.
+Hmmm. Has it changed..?",
+3,"The Meowka Pot contains
+{c02}%s{c01}.
+A change is comin'...",
+4,"The Meowka Pot contains
+{c02}%s{c01}.
+Things are a-changin'...",
+5,"The Meowka Pot contains
+{c02}%s{c01}.
+A good time to grab it!",
+6,"The Meowka Pot contains
+{c02}%s{c01}.
+Too much time has passed.",
+7,"The Meowka Pot contains
+{c02}%s{c01}.
+The miraculous moment...",
+8,"The Meowka Pot contains
+{c02}%s{c01}.
+Things are looking up...",
+9,{c18}Cannot Use,

@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_290",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Train in the Hunter Dojo",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Study Hunter Basics",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Please",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Practice Selection",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Point Redemption",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Rules of the Hunter Dojo",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "End Training",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunting Practice",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Combat Practice",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "What are the basics of a hunter?",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Baby Steps",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Weapon Wielding",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "これができたら一人前",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Select the item you wish to exchange\nTraining Points for.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Exchange how many?\n\n　{k00}Exchange",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Exchange this item?\nIt will be $ NP.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Exchange this item?\nIt will be $ CP.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c05}%s（%d）個{/c}と\n<<%s>>を交換します。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c05}%s（%d）個{/c}と\n<<%s>>を\n交換します。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c05}%sを（%d）個{/c}\n消費します。本当に良いですか？",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Exchange this skill?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Exchange this item?\nIt will be $ RP.",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Exchange this item?\nIt will be $ P.",
+      "target": ""
+    }
+  ]
+}

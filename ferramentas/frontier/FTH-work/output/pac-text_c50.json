@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c50",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ギルド許可証",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【Ｇ級】ハンターになることを認め",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "下記の資格を与えます。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "・Ｇｚが所持できるようになります。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "・マイハウスの「本棚」に「Ｇ級ハンター心得」が追加されます。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "・アイテムボックスの収納枠が追加されます。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "・Ｇ級クエストの受注が可能になります。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "・新たなフィールド探索が可能になります。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ギルド許可証",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Ｇ級ランク【%d】になることを認め",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "下記の資格を与えます。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "・Ｇｚの所持できる上限が増えます。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "・新たなＧ級クエストの受注が可能になります。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Hunter's Guild",
+      "target": ""
+    }
+  ]
+}

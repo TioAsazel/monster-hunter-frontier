@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_964",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Attack：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Reload：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Recoil：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Attack LV：",
+      "target": ""
+    }
+  ]
+}

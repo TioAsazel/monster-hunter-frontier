@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_110c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HR{j}GR{j}獲得エリア{j}報酬内容{j}%dポイント以降は、%dごとに\n次のアイテムが１種ずつ順に提供されます。\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝{j}%7d{j}%-18s%2d個{j}%-18s%2dpt{j}%-18s 最大%d{j}獲得エリア: %d{j}迎撃ポイント{j}報酬内容{j}個人迎撃ポイント: %d{j}Ranking{j}%d：{j}%d～%d位：{j}現在の順位: %d{j}アイテム名{j}必要コスト{j}獲得した歌迎の調べの最大数：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c18}【個人迎撃ポイント】{c01}{j}%d{j}{c18}【獲得エリア】{c01}{j}%d{j}{c17}猟団に所属していない\nもしくは復帰猟団のため\n確認できません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c17}Guild Ranking{c01}{j}{c17}【Ranking】{c01}{j}%3d:{j}%-18s{j}%9d{j}{c17}【現在の順位】{c01}{j}猟団に所属していません{j}復帰猟団は対象外です{j}現在、データが取得できません{j}ランキング集計中",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_61c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "White",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Yellow",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Black",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Brown",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Youth",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Aged",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Beard",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Paint",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Round",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Sharp",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Accent",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "White Eyes",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Short",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Long",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Drop",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Give",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Accent",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Accessories",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Regent",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Short",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Semi-Long",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Long",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Fluttery",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Boy",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Middle",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Senior",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Lady",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Girl",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Soft",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Hard",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Cool",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Powerful",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Cute",
+      "target": ""
+    }
+  ]
+}

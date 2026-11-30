@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_324",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Rotate Player",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Move Camera",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Close Menu",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Show Menu",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Store Items",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Item Presets",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Search",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Change Details",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Multiple Selection",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Basic Performance",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Gear Performance",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "<<Item Search>>",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "String search",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Searching．．．",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "No Results.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Matched maximum results.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Rotation",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c04}Material Info",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Change List Mode",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c03} Try On{/c}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c03} Remove {/c}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Display Weapon",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Hide Weapon",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Show Purchase Menu",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Material Info Screen",
+      "target": ""
+    }
+  ]
+}

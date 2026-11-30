@@ -1,0 +1,86 @@
+index,source,target
+0,{c05}Material,{c05}Material
+1,{c05}Held,{c05}Com voce
+2,{c05}Amount,{c05}Qtd.
+3,{c05}Result,{c05}Result.
+4,Extract,Extrair
+5,X%d,
+6,Auto extract,Extracao auto
+7,{c05}Extract g Results {/c}%10dg,{c05}Resultado g {/c}%10dg
+8,{c05}%4dg,
+9,Select Quantity.,Escolha a quant.
+10,Do you want to Extract?,Extrair?
+11,【Upgrade Evolution Weaps】,[Melhorar Armas Evol.]
+12,Select the number of items.,Escolha o num. de itens.
+13,Extract the selected items.,Extrai os itens escolhidos.
+14,Auto select items for Extract.,Auto-escolhe itens p/ extrair.
+15,Item missing,Sem item
+16,"{/c}【Level Up】：
+Weapon levels will increase and
+slightly increase overall power.","{/c}[Nivel +]:
+Nivel da arma sobe e
+aumenta o poder geral."
+17,"{/c}Requires a fee of $g.
+Confirm？","{/c}Custa $g.
+Confirma?"
+18,Can only upgrade Evolution Weaps,So evolui Armas Evol.
+19,Evolution Weaps cant be upgraded,Arma Evol. nao evolui
+20,Not enough g,Sem g
+21,HR Not Sufficient,HR insuficiente
+22,Only G Rank Weaps can be leveled,So arma Rank G evolui
+23,Cant upgrade this G Rank weapon,Esta arma Rank G nao evolui
+24,Not enough Gzenny,Sem Gzenny
+25,Not enough Materials,Sem materiais
+26,[Upgrade Weapon],[Melhorar Arma]
+27,{c04}Ready to Craft!{c01},{c04}Pronto p/ criar!{c01}
+28,{c04}こんなの朝飯前だぜい！{/c},
+29,{c04}ばっちり仕上げてやるぜい！{/c},
+30,{c04}ばっちり仕上げてやるぜい！{/c},
+31,{c04}まあ、何とかなるだろ！{/c},
+32,{c04}まあ、何とかなるだろ！{/c},
+33,{c04}やれるだけのことはするぜい！{/c},
+34,{c04}やれるだけのことはするぜい！{/c},
+35,{c04}失敗しても恨んでくれるなよ！{/c},
+36,{c04}のるかそるか、一か八かだな！{/c},
+37,{c04}本当にやる気なんでぃ？{/c},
+38,Cannot be further Upgraded.,Nao evolui mais.
+39,"これ以上の強化は武具工房の
+親方の腕では出来ません。",
+40,"もう少し鍛えあげたＧ級武器
+でなければ伝説の職人に強化を
+依頼することは出来ません。",
+41,"{/c}Requires a fee of $Gz.
+Confirm？","{/c}Custa $Gz.
+Confirma?"
+42,{c04}目をつむっていてもできるわい。{/c},
+43,{c04}これしき楽勝だわい。{/c},
+44,{c04}安心して見ておれ。{/c},
+45,{c04}安心して見ておれ。{/c},
+46,{c04}ううむ…何とかなるじゃろう。{/c},
+47,{c04}ううむ…何とかなるじゃろう。{/c},
+48,{c04}善処はするが、保証はできんの。{/c},
+49,{c04}善処はするが、保証はできんの。{/c},
+50,{c04}こりゃあ、なかなか難儀だわい。{/c},
+51,{c04}…さあて、運試しといくかね？{/c},
+52,{c04}…どうなっても知らんぞ？{/c},
+53,Ｇ級武器強化では強化出来ません,
+54,天廊武器以外は強化出来ません,
+55,天廊武器以外は変更出来ません,
+56,この天廊武器は変更出来ません,
+57,これ以上強化できません,
+58,天廊武器は強化できません,
+59,Ｇ級武器強化では強化出来ません,
+60,{c05}Extract Gg Results {/c}%10dg,{c05}Resultado Gg {/c}%10dg
+61,{c05}%4dGg,
+62,Not enough Gg,Sem Gg
+63,"{/c}Requires a fee of $Gg.
+Confirm？","{/c}Custa $Gg.
+Confirma?"
+64,"Cannot Extract because of
+resulting excessive possession limit.","Nao pode extrair:
+limite de posse."
+65,{k01}Back,{k01}Voltar
+66,{c05}Extract g Total   {/c}%10dg,{c05}Total g   {/c}%10dg
+67,{c05}Extract Gg Total{/c}%10dGg,{c05}Total Gg{/c}%10dGg
+68,{c05}Extract g Total   {c02}%10dg{/c},{c05}Total g   {c02}%10dg{/c}
+69,{c05}Extract Gg Total {c02}%10dGg{/c},{c05}Total Gg {c02}%10dGg{/c}

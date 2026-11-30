@@ -1,0 +1,421 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_be0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Halk will focus on Large\nMonsters instead of\nother Targets.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Halk will focus on Small\nMonsters instead of\nother Targets.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Halk will focus Monsters\nnear the Hunter.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Halk will always be in\naggressive Attack state.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Halk will try to attack\nanything trying to\ninterrupt you using\nitems.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "If you die 2 Times\nHalk´s Attack Damage\nIncreases.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Halk will try to attack\nanything trying to\ninterrupt you carving.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "If Halk gets targeted\nhe will relentlessly\nattack ignoring anything\nelse around him.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Halk will be able to\nheal himself.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "If you are hurt Halk will\ndrop Healing Powder\nonto you.\n※ Affects all in range.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "If you are Poisoned Halk\nwill drop Antidote onto\nyou.\n※ Affects all in range.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "If you are Stenched Halk\nwill drop Deodorant onto\nyou.\n※ Affects all in range.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Higher Chance to find\nrare Guukus during a\nGuuku quest.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Halk will recover faster\nafter being knocked out\nof the fight.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Halk will be Equipped\nwith Lg Barrel Bombs.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Halk has a lower\nchance to be flinched\nletting him fall out of\nthe sky.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Halk activates randomly\nthe Psychoserum effect",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Map will be Permament\navailable even when\nyou dont have one in\nyour inventory.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Halk will be able to\nfire an Elemental Ball\nattack.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Halk will focus to\nattack more with his\nclaws.\n( Status Attacks )",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Poogie´s will appear\nmore often in Quest´s.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Fanged Beast",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Piscine",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Bird Wyvern",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Halk will be able to fire\nan Elemental Laser.",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Halk will drop an Demon\nDrug onto you when\nneeded.",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Halk will drop an Armor\nSkin onto you when\nneeded.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Halk is able to perform\nCritical Hits.",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Halks Status Build UP\nis Increased.",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Halk will get a chance\nto Dodge Attacks.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Halks Attack Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Halk stop´s Attacking\nwhen you use Signal.",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Halks Fire Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Halks Ice Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Halks Water Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Halks Thunder Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Halks Dragon Damage\nwill increase.",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Halk will be Equipped\nwith Sm Barrel Bombs.",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Halk will attempt to\nbreak you out of Status\neffects.\n※ Crystal, Snow etc...",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Halk gains an strong\nElemental Bite Attack.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Brute Wyvern",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Increases Elemental \nBall attack usage.\n※ Does not Activate the\nElemental Ball Skill !",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Halk Attack increases\nbut Defense decreases.",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Halk Defense increases\nbut Attack decreases.",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Jungle",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Desert",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Swamp",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Snowy Mountains",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Volcano",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Tower",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Forest and Hills",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Great Forest",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Arena",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Gorge",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Highlands",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Tidal Island",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Halk get´s Immunity\nagainst Wind Pressure.",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Halk get´s Immunity\nagainst Monster Roars.",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "If there is only 1 Quest\nMember Present in the\narea Halk´s Attack\nincreases.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "If there are 4 Quest\nMember Present in the\narea Halk´s Attack\nincreases.",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Halk Stops Attacking\nbut Drops Items instead",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Chance to Spawn at\nQuest begin in the Area\nof the Monster Target.",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Chance to Spawn at\nQuest begin in the\nSecret Area of the Map.",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Leviathan",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Halk will be able to\nShoot Multiple Element\nBalls.",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Halk will be able to\nFocus his Mind\nincreasing his own\nAttack and Defense.",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Halk will do rarely a High\nSpeed Damage Attack.",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Halk will be able to do\na Spinning Rush Attack.",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Polar Sea",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "While Halk is in Hot\nAreas his Attack and \nDefense will increase.",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "While Halk is in Cold\nAreas his Attack and \nDefense will increase.",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Its more Difficult for\nMonsters to Escape\nthe current Area.",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Halk gains a massive\nAttack Boost at the\nStart of the Quest but\ndecreases over Time.",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Halk gains Attack Power\nover time.",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Halk´s Attack increases\nif the targeted Monster\nIs the following Type\n※ Fanged Wyvern",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Flower Field",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ White Lake",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Halk´s Attack increases\nwhile being in this Area\n※ Painted Falls",
+      "target": ""
+    }
+  ]
+}

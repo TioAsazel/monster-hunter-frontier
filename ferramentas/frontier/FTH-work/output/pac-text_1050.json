@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1050",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "順位{j}狩人名{j}  Rank{j}HRP{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "順位{j}狩人名{j}  Rank{j}換金額{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "順位{j}狩人名{j}  Rank{j}採集Ｐ{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "順位{j}狩人名{j}  Rank{j}討伐数{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "順位{j}狩人名{j}  Rank{j}評価{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "順位{j}狩人名{j}  Rank{j}評価{j}所属猟団{j}ID",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "順位{j}猟団名{j}HRP{j}猟団長",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "順位{j}猟団名{j}換金額{j}猟団長",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "順位{j}猟団名{j}採集Ｐ{j}猟団長",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "順位{j}猟団名{j}討伐数{j}猟団長",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "順位{j}狩人名{j}HR{j}評価{j}パートニャー名{j}ID",
+      "target": ""
+    }
+  ]
+}

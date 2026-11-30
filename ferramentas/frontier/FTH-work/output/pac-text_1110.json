@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1110",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "発動する迎撃戦略{j}チャージ{j}発動準備{j}いくつチャージしますか？{j}ポイント{j}次回発動OK{j}★{j}{k00}Ok{j}{k00}チャージする",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "GCP{j}武器種を選択{j}チャージ{j}強さLv選択{j}チャージ{j}同行する狩衛士{j}チャージ{j}{k000}Confirm{j}{k003}再設定{j}pt",
+      "target": ""
+    }
+  ]
+}

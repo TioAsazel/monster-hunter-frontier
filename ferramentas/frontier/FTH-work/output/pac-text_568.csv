@@ -1,0 +1,28 @@
+index,source,target
+0,Next,
+1,Stage,
+2,HR,
+3,Status,
+4,Effect,
+5,COMBO%d,
+6,"{c17}<Monster Puzzler F>
+Aim for a high score!
+{c18}Main Target:{c17}
+A high score!
+{c18}Sub-target A:{c17}
+Nothing
+{c18}Sub-target B:{c17}
+Nothing
+{c18}Conditions:{c17}
+None",
+7,Den Games,
+8,"{c17}<Results>
+{c18}Score:{c17}
+%d
+{c18}Level:{c17}
+%d
+{c18}Pieces Erased:{c17}
+%d
+",
+9,Can't place more,
+10,You've fainted,

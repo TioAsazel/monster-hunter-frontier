@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d2c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Def：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Fire：　  　　　　 Wat：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Tnd：　  　　　　　Dra：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Ice：",
+      "target": ""
+    }
+  ]
+}

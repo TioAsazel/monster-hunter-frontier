@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8c8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Select the items to claim",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "No space in\n　pouch",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Cannot hold any　\nmore of the item",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%s ∞",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%s ×%d",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c02}%d{/c}個の{c02}回復薬{/c}を取り出しました",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c02}%d{/c}個の{c02}%s{/c}を取り出しました",
+      "target": ""
+    }
+  ]
+}

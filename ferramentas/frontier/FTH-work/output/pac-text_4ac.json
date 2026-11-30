@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4ac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Loading.\nChecking furniture information.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "RARE-%2d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Recipe",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Delivered to the Gallery Warehouse.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sold the selected furniture\nto the General Store.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Sold the selected furniture\nfrom the Gallery Warehouse.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Sent to My Garden.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You already have the maximum\nnumber of stamps.",
+      "target": ""
+    }
+  ]
+}

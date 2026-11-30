@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_758",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "進行中のカプトーク一覧",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "  ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "参",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "退",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Ｘ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "終",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "＜取得中＞",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "＜登録がありません＞",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "個人／グループ",
+      "target": ""
+    }
+  ]
+}

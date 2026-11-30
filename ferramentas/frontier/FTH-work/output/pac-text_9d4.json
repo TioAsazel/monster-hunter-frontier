@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9d4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Cannot Pick Up Item.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Nothing Left.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Reward Becomes 0Z.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "You've fainted",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Reward Becomes 0Z.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "No More Revives.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Reward Reduced.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%d Remaining Revives",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%s can no longer resurrect.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Task reward reduced to 0Z。",
+      "target": ""
+    }
+  ]
+}

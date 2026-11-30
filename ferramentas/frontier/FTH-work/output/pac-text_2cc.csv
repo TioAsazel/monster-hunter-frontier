@@ -1,0 +1,28 @@
+index,source,target
+0,"{/c}Select a weapon to buy.
+
+                      {k03}Info",
+1,"{/c}Select an armor to buy.
+
+                      {k03}Info",
+2,"{/c}This will be $z.
+Are you sure?",
+3,{/c}Equip it now ？,
+4,{/c}Sent to the Item Box.,
+5,"{/c}{c05}Armor might be removed
+due to the weapon type. {/c}Confirm?",
+6,"{c05}Equipping this changes your current
+Hunter Type Confirm ?",
+7,{/c}Select the equipment to sell.,
+8,"{/c}Select and amor to buy.
+
+                 {k03}Skill Info",
+9,"{/c}Select item of gear to sell.
+{c05}This item is part of your
+personal gear.",
+10,{/c}Which do you want to equip?,
+11,"{/c}Select where to equip.
+{c05}This may cause armor to
+be removed.",
+12,"{/c}This will be $Gz.
+Are you sure?",

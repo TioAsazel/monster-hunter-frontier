@@ -1,0 +1,556 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/skills/caravan/name",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "No Skills",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Courage",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Lander",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Vine Superhero",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Mining Expert",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Insect Expert",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Vine Master",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hot Master",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Cold Master",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Bonus Art",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Combo Tech (Sm)",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Combo Tech (Med)",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Combo Tech (Lg)",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Riser (Sm)",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Riser (Med)",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Riser (Lg)",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "My Tore Celeb? (Sm)",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "My Tore Celeb? (Med)",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "My Tore Celeb? (Lg)",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Natural Recovery (Sm)",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Natural Recovery (Med)",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Natural Recovery (Lg)",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Master Carver (Sm)",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Master Carver (Med)",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Master Carver (Lg)",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Healing Technique (Sm)",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Healing Technique (Med)",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Healing Technique (Lg)",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Negotiation (Sm)",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Negotiation (Med)",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Negotiation (Lg)",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Gallery Celebrity (Sm)",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Gallery Celebrity (Med)",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Gallery Celebrity (Lg)",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Garden Celebrity (Sm)",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Garden Celebrity (Med)",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Garden Celebrity (Lg)",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Last Minute Ace (Sm)",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Last Minute Ace (Med)",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Last Minute Ace (Lg)",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Goddess of Luck (Sm)",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Goddess of Luck (Med)",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Goddess of Luck (Lg)",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Recovery Items Up",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Blunt Striker",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "KO Technique",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Shooting Rampage",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Art of Dancing",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Unstable Defender (Sm)",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Unstable Defender (Med)",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Unstable Defender (Lg)",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Rousing Attacker (Sm)",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Rousing Attacker (Med)",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Rousing Attacker (Lg)",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Perfect Defense (Sm)",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Perfect Defense (Med)",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Perfect Defense (Lg)",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Revenge! (Sm)",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Revenge! (Med)",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Revenge! (Lg)",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Combination Celebrity",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Cafeteria Regular",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Wild Awakening",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Decisive Hunter",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Instant Guard Stance",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Self-Defense",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Prepared Stance",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Shield Angel",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Spear Angel",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Elite Flame",
+      "target": ""
+    }
+  ]
+}

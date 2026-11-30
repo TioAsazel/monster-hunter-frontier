@@ -1,0 +1,916 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/unlock_notice/title",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "毒怪鳥と対峙せよ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "陸の女王と対峙せよ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "大鎌将軍と対峙せよ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "激闘！２角・２頭の暴君！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hunter Rank 2",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Hunter Rank 2-2",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunter Rank 2-3",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunter Rank 3",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hunter Rank 3-2",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Hunter Rank 4",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Hunter Rank 4-2",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Hunter Rank 5",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Hunter Rank 5-2",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Hunter Rank 5-3",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Hunter Rank 6",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Hunter Rank 6-2",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Hunter Rank 6-3",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Hunter Rank 7",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Hunter Rank 7-2",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "G Rank",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "G Rank 2",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "G Rank 50",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "G Rank 100",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "G Rank 150",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "G Rank 200",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "G Rank 350",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "G Rank 500",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "G Rank 600",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "G Rank 700",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "G Rank 800",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "G Rank 999",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "G Rank 999-2",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "パートナーランク10",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "パートナーランク50",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "パートナーランク150",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "パートニャーランク100",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "TSP",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "HL",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "パートナー片手剣武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "パートナー双剣武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "パートナー大剣武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "パートナー太刀武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "パートナー鎚武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "パートナー狩猟笛武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "パートナー槍武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "パートナー銃槍武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "パートナー穿龍棍武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "パートナー軽銃武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "パートナー重銃武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "パートナー弓武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "パートナー剣斧武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "パートナー磁斬槌武器熟練度999",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "パートナー片手剣武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "パートナー片手剣武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "パートナー片手剣武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "パートナー片手剣武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "パートナー片手剣武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "パートナー片手剣武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "パートナー片手剣武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "パートナー片手剣武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "パートナー片手剣武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "パートナー双剣武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "パートナー双剣武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "パートナー双剣武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "パートナー双剣武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "パートナー双剣武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "パートナー双剣武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "パートナー双剣武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "パートナー双剣武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "パートナー双剣武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "パートナー大剣武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "パートナー大剣武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "パートナー大剣武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "パートナー大剣武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "パートナー大剣武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "パートナー大剣武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "パートナー大剣武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "パートナー大剣武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "パートナー大剣武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "パートナー太刀武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "パートナー太刀武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "パートナー太刀武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "パートナー太刀武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "パートナー太刀武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "パートナー太刀武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "パートナー太刀武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "パートナー太刀武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "パートナー太刀武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "パートナー鎚武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "パートナー鎚武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "パートナー鎚武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "パートナー鎚武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "パートナー鎚武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "パートナー鎚武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "パートナー鎚武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "パートナー鎚武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "パートナー鎚武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "パートナー狩猟笛武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "パートナー狩猟笛武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "パートナー狩猟笛武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "パートナー狩猟笛武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "パートナー狩猟笛武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "パートナー狩猟笛武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "パートナー狩猟笛武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "パートナー狩猟笛武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "パートナー狩猟笛武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "パートナー槍武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "パートナー槍武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "パートナー槍武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "パートナー槍武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "パートナー槍武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "パートナー槍武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "パートナー槍武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "パートナー槍武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "パートナー槍武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "パートナー銃槍武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "パートナー銃槍武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "パートナー銃槍武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "パートナー銃槍武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "パートナー銃槍武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "パートナー銃槍武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "パートナー銃槍武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "パートナー銃槍武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "パートナー銃槍武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "パートナー剣斧武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "パートナー剣斧武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "パートナー剣斧武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "パートナー剣斧武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "パートナー剣斧武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "パートナー剣斧武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "パートナー剣斧武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "パートナー剣斧武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "パートナー剣斧武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "パートナー穿龍棍武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "パートナー穿龍棍武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "パートナー穿龍棍武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "パートナー穿龍棍武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "パートナー穿龍棍武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "パートナー穿龍棍武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "パートナー穿龍棍武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "パートナー穿龍棍武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "パートナー穿龍棍武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "パートナー磁斬槌武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "パートナー磁斬槌武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "パートナー磁斬槌武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "パートナー磁斬槌武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "パートナー磁斬槌武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "パートナー磁斬槌武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "パートナー磁斬槌武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "パートナー磁斬槌武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "パートナー磁斬槌武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "パートナー軽銃武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "パートナー軽銃武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "パートナー軽銃武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "パートナー軽銃武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "パートナー軽銃武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "パートナー軽銃武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "パートナー軽銃武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "パートナー軽銃武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "パートナー軽銃武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "パートナー重銃武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "パートナー重銃武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "パートナー重銃武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "パートナー重銃武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "パートナー重銃武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "パートナー重銃武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "パートナー重銃武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "パートナー重銃武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "パートナー重銃武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "パートナー弓武器皆伝度100",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "パートナー弓武器皆伝度200",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "パートナー弓武器皆伝度300",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "パートナー弓武器皆伝度400",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "パートナー弓武器皆伝度500",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "パートナー弓武器皆伝度600",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "パートナー弓武器皆伝度700",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "パートナー弓武器皆伝度800",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "パートナー弓武器皆伝度999",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Extreme",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "狩SP",
+      "target": ""
+    }
+  ]
+}

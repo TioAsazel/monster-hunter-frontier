@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3a4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Equipment",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Daily Gift",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hey, %s! It’s a Den message!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "A fellow student, %s, aced the test!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "A fellow student, %s, reached HR %d!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You can now take a shot at a Hunting Test!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hey, %s! It’s a Den message!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%s aced the Hunting Test!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%s reached HR %d!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "親方ネコ　＞　%sさんが、奇跡の傑作",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "親方ネコ　＞　≪%s≫を手に入れたニャ！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "親方ネコ　＞　自信作なので、みんなに見てもらいたいニャ！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "猟団目標を達成しました！",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "猟団目標が設定されました。目標を確認後、挑戦しましょう！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "%s さんが、お宝を発見しました！",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "猟団狩人ブースト発動しました。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "%s さんが、%s に出発しました！",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "%s さんが、%s から帰還しました！",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%s さんが、%s・%sを生産しました！おめでとう！",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "%s さんが、HR %dになりました！おめでとう！",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "%s さんが、GR %dになりました！おめでとう！",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "[自動送信] %s @here　ヘルプ募集あり！",
+      "target": ""
+    }
+  ]
+}

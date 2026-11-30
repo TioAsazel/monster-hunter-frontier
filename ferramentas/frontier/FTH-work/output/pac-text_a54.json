@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a54",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "野生のままだ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "警戒している",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "慣れてきている",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "よく慣れている",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "心を許している",
+      "target": ""
+    }
+  ]
+}

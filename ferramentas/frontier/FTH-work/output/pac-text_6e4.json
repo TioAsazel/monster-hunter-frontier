@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Image Change",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Image Change P",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k187} Test Voice",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k00}Ok",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k01}Cancel",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k11}Reset",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k17} Rotate {k18}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Trying on… Leave the room to confirm and save…{c05} Talk to the cat if you wish to cancel.{/c}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Change Name",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Change Gender",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Unequippables",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "性別変更により{c05}装備が出来なくなる{/c}防具です。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "（※追加倉庫にある装備は表示されません！）",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{k01}Back",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "装備不可の防具はありません。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c04}― 頭防具 ―{/c}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c04}― 胴防具 ―{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c04}― 腕防具 ―{/c}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c04}― 腰防具 ―{/c}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c04}― 脚防具 ―{/c}",
+      "target": ""
+    }
+  ]
+}

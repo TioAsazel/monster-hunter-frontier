@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/tips/guide/section",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c17}◇周囲の状況を把握　　　",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c17}◇支給品ボックスの活用　",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c17}◇地図の見かた　　　　　",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c17}◇納品とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c17}◇ベッドの使い方　　　　",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c17}◇ハンターの体力　　　　",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c17}◇剥ぎ取りとは　　　　　",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c17}◇斬れ味とアイテム　　　",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c17}◇報酬について　　　　　",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c17}◇クエストの目的　　　　",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c17}◇支給品のルール　　　　",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c17}◇ダッシュとは　　　　　",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c17}◇肉焼きについて　　　　",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c17}◇肉焼きセットについて　",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c17}◇リタイアについて　　　",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c17}◇採取とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c17}◇採取道具について　　　",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c17}◇虫取りとは　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c17}◇採掘とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c17}◇ガサゴソ探す　　　　　",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c17}◇調合とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c17}◇調合の基本　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c17}◇調合まとめ　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{c17}◇釣りポイント　　　　　",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{c17}◇釣り　　　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c17}◇運搬とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{c17}◇卵について　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{c17}◇運搬中の注意　　　　　",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{c17}◇狩猟とは　　　　　　　",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{c17}◇ペイントボールについて",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{c17}◇閃光玉について　　　　",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{c17}◇シビレ罠について　　　",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{c17}◇小タル爆弾について　　",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{c17}◇大タル爆弾について　　",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{c17}◇けむり玉について　　　",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{c17}◇片手剣　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{c17}◇双剣　　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{c17}◇大剣　　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{c17}◇太刀　　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{c17}◇ハンマー　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{c17}◇狩猟笛　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{c17}◇ランス　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{c17}◇ガンランス　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{c17}◇ライトボウガン　(その１)",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{c17}◇ヘビィボウガン　(その１)",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{c17}◇弓　　　　　　　(その１)",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "{c17}　　　　　　　　　(その２)",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "{c17}　　　　　　　　　(その３)",
+      "target": ""
+    }
+  ]
+}

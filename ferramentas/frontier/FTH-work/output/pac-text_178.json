@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_178",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "蝶のように舞い…、蜂のように突く！シュッ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "やる気満々だな。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "…オレなんて震えが止まらないぜ。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "何言ってんの！男でしょ！！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "でも怖いもんは怖いってばよ…。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "前はワタシが踏ん張るから、後ろはよろしくね！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "…クセノフォンも覚悟を決めてがんばろうぜ！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "わかったよ！やってやんよ、コンチクショー！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "そうそう、しっかり頼むわよー！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "それにしてもおっきなヤツねー。　",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "どんな攻撃するんだろ？ワクワクするわ！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "女どもは肝がすわってやがるぜ。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "その勇気を少しオレにも分けてくれ…。",
+      "target": ""
+    }
+  ]
+}

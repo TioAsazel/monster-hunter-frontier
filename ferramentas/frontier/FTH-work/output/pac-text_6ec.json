@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6ec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Look forward to working with you!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Let's do our best",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Good job!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "You did a good job",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Thank you",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "You're welcome",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Sorry",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Don’t worry!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "討伐しませんか？",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "捕獲しませんか？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "のんびりやりませんか？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "了解しました",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ピンチです",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "援護お願いします",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "退避して下さい",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "You've fainted",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "眠らせます",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "麻痺させます",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "閃光玉を投げます",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "落とし穴を設置します",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "爆弾を置きます",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "爆破します",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "拡散弾を撃ちます",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "徹甲榴弾を撃ちます",
+      "target": ""
+    }
+  ]
+}

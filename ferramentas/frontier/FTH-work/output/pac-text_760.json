@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_760",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "仲良しカプトモリスト",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ゲーム(ＭＨＦ-Ｚ)",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ゲーム(その他)",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "カプトモ申請中",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "カプトモ申請受信",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "＜取得中＞",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "＜登録がありません＞",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c09}オフライン",
+      "target": ""
+    }
+  ]
+}

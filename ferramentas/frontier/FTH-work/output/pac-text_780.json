@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_780",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "カプリンクへようこそ！ (表示設定はメニューからできます)",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "カプリンクのカプトモパス入力を受け付けました",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "下記の特典を入手しました。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "アイテムボックスで受け取る事ができます。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "＞入力する",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "＞後で入力する",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ゲーム運用からのメッセージを%d件受け取りました",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "新しいカプトークメッセージが%d件あります",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "新たにカプトモが%d件成立しました",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "カプリンクのカプトモ申請を%d件受信しています",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "招待のメッセージを%d件受け取りました",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "＞何かキーを押すと閉じます",
+      "target": ""
+    }
+  ]
+}

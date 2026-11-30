@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_168",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "オレたち場違いな場所に来ちまったんじゃない？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "なんかミンナの装備がスゴイんですけどー？？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "そんなことないさ！オレたちだって立派なもんさ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "どこからくるの、その自信は…。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ね、ねぇー。やっぱ怖いから帰らない？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "オイオイ、ここまできてそりゃないぜ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "アラ、思ったよりやる気じゃない？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ちょっと見てみるだけだけどな！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "まぁ、それがオレたちの限界さー。",
+      "target": ""
+    }
+  ]
+}

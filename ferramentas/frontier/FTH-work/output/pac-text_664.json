@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_664",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "画面の明るさを調整します",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "方向キー左・右で調整してください",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

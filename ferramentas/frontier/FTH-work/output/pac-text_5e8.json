@@ -1,0 +1,416 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5e8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Weapon",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "エリア名称",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "参加人数",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "街名称",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Party",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "街中",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Quest",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "接続状態",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Ｎｏ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "開封",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "差出人",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "受注／参加",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "受注者",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "参加者",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Ｎｏ：",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Name：",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ＩＤ：",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "本文：",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "登録名：",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "武器：",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ＨＲ：",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "現在地：",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Comment：",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "状態：",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "エリア＆街：",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "現在の参加人数：",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "　最大参加人数：",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "街の作成中",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "本文表示",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ショートメール作成",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "送信開始",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "指定者：残り",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Quest Title",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Lv",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "参加人数",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "街名称：",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "タイトル：",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Quest LV：",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Max Players：",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Conditions：",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "募集メッセージ：",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "検索条件：名前",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "検索条件：武器",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "検索条件：ハンターランク",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "検索条件：待機状態",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "検索条件：ＩＤ",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "検索条件：   討伐クエスト",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "検索条件：   採集クエスト",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "検索条件：   捕獲クエスト",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "検索条件：緊急クエスト",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "検索条件：イベントクエスト",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Quest LV：",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Everyone",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Lv★-★★★",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Lv★★★★",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Lv★★★★★",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Lv★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Lv★★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Lv★★★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Start Search",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "…検索結果が１００件を超えました",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "現在は配信されておりません",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "街の名称設定",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "現在の名称：",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "街名未設定",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Combo Results",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "エリア内全検索",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "エリア内条件検索",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "全ランド検索",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "クエスト全検索",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "クエスト条件検索",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "狩人たちの自由区",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "群れる新米の社交場",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "猛者たちの集う拠点",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "達人の聖域",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "狩人たちの待合所",
+      "target": ""
+    }
+  ]
+}

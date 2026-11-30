@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_98",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "About Daily Events",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Check Status",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "次回入手可能な通り名称号",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Elder Info",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Elder Related",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Facility Intro (Square)",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Facility Intro (Public Bar)",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Bulletin Board",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Special Events",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Hunting Basics",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Human Connections",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Community Function",
+      "target": ""
+    }
+  ]
+}

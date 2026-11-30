@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ad4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "OK!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hope you didn’t have dinner plans,",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "‘cos we’re heading to {c02}<Hunter Camp>{/c}!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "心から願っています。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": " Yes",
+      "target": ""
+    }
+  ]
+}

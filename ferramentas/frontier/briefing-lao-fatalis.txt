@@ -1,0 +1,42 @@
+==================== 06002d0.bin
+---title (42 chars)---
+[Defesa da Fortaleza] Abata o LaoShan Lung
+---main (20 chars)---
+Abata o LaoShan Lung
+---subA (8 chars)---
+龍薬石１個の納品
+---subB (6 chars)---
+Nenhum
+---success (34 chars)---
+Objetivo principal ou secundario A
+---fail (36 chars)---
+Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+---contractor (13 chars)---
+伝説 de Artesao
+---desc (120 chars)---
+伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Local: Fortaleza do Cerco (dia).
+Recompensa: 6400z.
+Boa cacada!
+==================== 15020d0.bin
+---title (36 chars)---
+[Pedido do Ministro] Abata o Fatalis
+---main (15 chars)---
+Abata o Fatalis
+---subA (6 chars)---
+Nenhum
+---subB (6 chars)---
+Nenhum
+---success (17 chars)---
+Cumpra os pedidos
+---fail (32 chars)---
+Recompensa zero / Tempo esgotado
+---contractor (17 chars)---
+Guilda do Palacio
+---desc (106 chars)---
+Guilda do Palacio.
+Alvo: Fatalis. Abata o Fatalis.
+Local: Castelo Schrade.
+Recompensa: 24000z.
+Boa cacada!

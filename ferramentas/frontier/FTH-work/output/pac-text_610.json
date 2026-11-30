@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_610",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i14}Select　　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{i14}Select　　{k135}Reset　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{i14}Select　　{k135}Reset　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{i14}Select　　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{i14}Select　{k187}Test Voice　{k135}Reset　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k129}Confirm　　{k129}Confirm",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k129}Confirm　　{k85}Cancel",
+      "target": ""
+    }
+  ]
+}

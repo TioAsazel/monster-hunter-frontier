@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4bc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "How many pieces of raw meat do\nyou wish to use?\n{k00}: Confirm",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Select a Meowka Pot.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "OK to proceed with harvest?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "OK to go ahead and start\nplanting?",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Complete Task %3d",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Found {c02}%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Let the owner know you've found a lost item.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Got {c02}%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Sent to the item box",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Item box was full",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Secret Metal Box",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Secret Handbag",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Secret Backpack",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Secret Bag",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Secret Little Bag",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Secret Cloth",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Give{c02} %s {/c}",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cf0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunter Navi: Achieved [% s]!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunter Navi: Let's check Hunter Navi from the dedicated shortcut or in the start menu!!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hunters who want to be strong!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Let's utilize Hunter Navi!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "I don't know where to start...",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "GR doesn't increase...",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunter Navi will help you in an easy-to-understand way.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Receive achievement rewards to enhance your hunting life!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Check Hunter Navi now!",
+      "target": ""
+    }
+  ]
+}

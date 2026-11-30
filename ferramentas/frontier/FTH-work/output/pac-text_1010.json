@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1010",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "This Ranking displays the\nmaximum Stage progressed\nduring a single Quest.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "This Ranking displays the\nmaximum obtained Road Points\nduring a single Quest.",
+      "target": ""
+    }
+  ]
+}

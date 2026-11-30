@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a48",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "モンスターを飼育する",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "モンスターを野に返す",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "モンスターを野に返しました",
+      "target": ""
+    }
+  ]
+}

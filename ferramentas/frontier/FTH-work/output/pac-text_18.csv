@@ -1,0 +1,7 @@
+index,source,target
+0,Discard{j}Give{j}Trade{j}Bind F Key,
+1,Discard{j}{c10}Give{j}{/c}Swap{j}Bind F Key,
+2,{c10}Discard{j}Give{j}Trade{j}Bind F Key,
+3,Discard{j}Give{j}Trade{j}{c10}F Key Bind,
+4,Discard{j}{c10}Give{j}{/c}Swap{j}{c10}F Key Bind,
+5,{c10}Discard{j}Give{j}Trade{j}{c10}F Key Bind,

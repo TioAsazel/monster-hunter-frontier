@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a04",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": " {k00}{/c}:演習開始  {k10}{/c}:確認",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": " {k00}{/c}:準備完了  {k10}{/c}:確認",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "枚",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "／8枚",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "演習終了",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "その１",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "その２",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "その３",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "その４",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "その５",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "その６",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "その７",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "その８",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "アイテム整理",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "この装備で開始しますか？",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c02}【Yes】{/c}　　No",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "　はい　　{c02}【いいえ】{/c}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "演習を開始しますか？",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "この装備でよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{c05} 装備の選び直しはできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c05}ポイント倍率：{/c}\nこの武器で演習をクリアすると\nポイントが{c02}%s{/c}になります",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "装備タイプ：",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{c02}装備状況{/c}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%dＰ",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "準備OK",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "他のプレイヤーの準備が",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "完了するまでお待ち下さい。",
+      "target": ""
+    }
+  ]
+}

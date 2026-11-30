@@ -1,0 +1,102 @@
+index,source,target
+0,Name,
+1,ID,
+2,"Open your Item Pouch to see
+the items you are carrying.",
+3,Combine items.,
+4,"View the details of the
+currently accepted quest.",
+5,"View and set various
+personal information.",
+6,"Options related to other players.
+(Friend List, Mail, etc.)",
+7,Options related to guilds.,
+8,"Assign items and crafting
+to function keys.",
+9,"Displays the Hunter Navi to
+assist game progression.",
+10,Change various game settings.,
+11,"ゲーム外とコミュニケーションできる
+アプリ『カプリンク』と連携する
+機能が利用できます。",
+12,"Check and activate the
+Log In Boost effects.",
+13,"Find a hunter with a similar
+goal and quickly form a party.
+※Some quests not applicable",
+14,Exit the game.,
+15,Stop the Quest and return to town.,
+16,"Cancel the
+pending quest.",
+17,"Signal the Guild to be rescued.
+Stop the Quest and return to town.",
+18,,
+19,,
+20,Select a player.,
+21,Select a member.,
+22,Not signed on a quest.,
+23,"Cancel current settings and
+return to default settings.",
+24,"クエストメンバーを募集したい、
+または参加したい場合に設定します。",
+25,"Select this when you want to
+exchange items with
+other players.",
+26,"Select this when you cannot
+respond to messages as swiftly
+as you would like to.",
+27,１人で遊びたい場合に設定します。,
+28,"Select this when you aren't
+going to be controlling your
+character for a while.",
+29,"Select this when you wish to
+conceal whether or not you
+are logged in.",
+30,,
+31,ゲームを一時停止します。,
+32,"Open your Friend List. You can
+register up to 50 friends in your
+Friend List.",
+33,"Search for players in the area.
+Can list up to 99 players that
+are detected in the area.",
+34,"Search by name, listing results
+from all lands.",
+35,"Search by ID, listing results
+from all lands.",
+36,Open your Inbox.,
+37,Write a new message.,
+38,"The contents of the last message
+you sent have been saved.",
+39,"Messages from players on this
+list will be rejected. You can
+register up to 8 players here.",
+40,"End the game and return to the
+game menu.",
+41,"End the game and return
+to Town (Mode) Selection
+screen.",
+42,"A list of players whose Area
+Chat messages are blocked.",
+43,"Remove restriction on this
+player's Area Chat.",
+44,Do you want to change outfits?,
+45,Take out furniture.,
+46,Discard furniture.,
+47,Save the current layout info.,
+48,Switch to a saved layout.,
+49,"Delete layouts you have
+saved previously.",
+50,"Place all the displayed items
+together into the Item Box.",
+51,Return to the town individually after the result screen.,
+52,Respond to invitations from hunting parties.,
+53,Send a reply to this message.,
+54,フレンド登録します。,
+55,迷惑登録します。,
+56,"Lock this mail to ensure
+that it can't be deleted.",
+57,Accept item.,
+58,Delete this message.,
+59,Select an item to send.,
+60,Select number.,

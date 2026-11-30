@@ -1,0 +1,6 @@
+index,source,target
+0,Items{j}Combine{j}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Pause{j}Advice,
+1,Items{j}{c10}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Pause{j}Advice,
+2,Items{j}Combine{j}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}{c10}Pause{j}Advice,
+3,Items{j}{c10}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}{c10}Pause{j}Advice,
+4,{c10}Items{j}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Unpause{j}Advice,

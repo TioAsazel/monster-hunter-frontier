@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c1c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "full of a secret flavor exuding vitality!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "full of a secret flavor reminiscent of nature.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "full of a secret flavor you can't identify.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "exquisitely flavored.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "absolutely perfect!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "unconventional... but appealing!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "full-bodied and hearty!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "packed with a fearless energy!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "beyond the limits of flavor!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "rough and chewy. You've got guts to eat it!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "extremely flavorful! It was a little overwhelming...",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "a delight without peer!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "protein-packed. Your muscles feel rock hard!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "a myriad of flavors blending in your mouth!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "so vibrant you can still taste it!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "a firm meal that makes you feel determined.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "full of many flavors existing in harmony.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "bold... yet somehow delicate.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "refreshing and full of nourishment!",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "well-balanced in its flavors.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "extremely healthy!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "loaded with weapons-grade flavor!",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "shrouded in mystery.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "oozing the gentle warmth of home cooking!",
+      "target": ""
+    }
+  ]
+}

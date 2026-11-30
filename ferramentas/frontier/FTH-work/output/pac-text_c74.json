@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c74",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "複属性とは、火属性・水属性・\n雷属性・龍属性・氷属性のうち、\n複数の属性を併せ持つ属性です。\n\n【光属性】\n火属性○　雷属性○\n\n【炎属性】\n火属性○　龍属性○\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "【天翔属性】\n水属性◎　雷属性○　火属性△\n\n【雷極属性】\n雷属性○　龍属性○\n\n【熾凍属性】\n氷属性○　火属性○　龍属性△\n\n【黒焔属性】\n龍属性☆　火属性△\n",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【奏属性】\n水属性◎　氷属性◎\n\n【闇属性】\n氷属性○　龍属性○\n\n【紅魔属性】\n火属性☆　龍属性△\n\n【風属性】\n氷属性○　雷属性○\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【響属性】\n水属性◎　龍属性◎\n\n【灼零属性】\n火属性◎　氷属性◎\n\n【皇鳴属性】\n雷属性☆　龍属性△\n\n",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

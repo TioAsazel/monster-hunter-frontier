@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d10",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "行先",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ネコリスト",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "トレジャー隊",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "－－－",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Lv%d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%d/%d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%s隊報告",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "(%2d名)",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "猟団員のみなさまへ",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "トレジャー隊出発しました",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "トレジャー隊が戻るまで、%s分！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "トレジャー隊が戻ってきました！！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ダレもいないニャ！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%s アイテムを使用してスキップ",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "通信中ニャ！！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "お宝発見報告が届きました！！",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "トレジャー隊が発見した報酬があります！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "報酬を受け取りました",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c18}%s{c17}クエストへ\nお宝探しに行くニャ！\n\nメゼポルタから離れちゃうと\nお宝が出なくなっちゃうから\n気を付けるのニャ！",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c02}所持猟団ポイントが足りません{/c}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{k10}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{k11}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{k03}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{k00}",
+      "target": ""
+    }
+  ]
+}

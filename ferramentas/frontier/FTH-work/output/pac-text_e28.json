@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e28",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k000}Close",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Nothing to receive!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "GCP",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}個人達成報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}Guild Achievement Reward{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}猟団ランキング報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c05}Take Treasure{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}アイテムはポーチかアイテムボックスへ送られます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Special Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Diva Defense",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Rewards（ %d）",
+      "target": ""
+    }
+  ]
+}

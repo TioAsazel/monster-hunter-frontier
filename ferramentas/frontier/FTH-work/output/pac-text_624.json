@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_624",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Voice: Tanaka Rie",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Voice: Tanaka Rie",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Voice: Tanaka Rie",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Original",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Voice: Ueda Kana",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Voice: Orikasa Fumiko",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Voice: Jinguuji Yayoi",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Voice: Miyuki Sawashiro",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Voice: Yuuki Aoi",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Voice: Kugimiya Rie",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Voice: Tamura Yukari",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Voice: Tamura Yukari",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Voice: Hanazawa Kana",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Voice: Hanazawa Kana",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Voice: Toyosaki Aki",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Voice: Toyosaki Aki",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Voice: Asumi Kana",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Voice: Asumi Kana",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Voice: Mizuki Nana",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Voice: Mizuki Nana",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Voice: Tomatsu Haruka",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Voice: Tomatsu Haruka",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Voice: Saitou Chiwa",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Voice: Saitou Chiwa",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Voice: Horie Yui",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Voice: Horie Yui",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Voice: Horie Yui",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Voice: Kawasumi Ayako",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Voice: Kawasumi Ayako",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Voice: Inoue Kikuko",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Voice: Inoue Kikuko",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Voice: Tanaka Atsuko",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Voice: Tanaka Atsuko",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Voice: Koiwai Kotori",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Voice: Koiwai Kotori",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Voice: Outani Ikue",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Voice: Outani Ikue",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Voice: Mitsuishi Kotono",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Voice: Mitsuishi Kotono",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Voice: Mitsuishi Kotono",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Voice: Hidaka Noriko",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Voice: Hidaka Noriko",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Voice: Tange Sakura",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Voice: Tange Sakura",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Voice: Katou Emiri",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Voice: Katou Emiri",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Voice: Sakura Ayane",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Voice: Sakura Ayane",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Voice: Hayami Saori",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Voice: Hayami Saori",
+      "target": ""
+    }
+  ]
+}

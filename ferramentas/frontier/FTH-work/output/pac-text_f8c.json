@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f8c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Choose a Prayer",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Check Number of Songs",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Confirm Targets",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Bonus Target",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Listen to Prayer",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "View, Claim Rewards",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ranking",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "About Diva Defense",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Notice",
+      "target": ""
+    }
+  ]
+}

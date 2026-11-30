@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_434",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Speaker List",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Speaker List{/c}    %d/%d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Name    ID",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Chat Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "No speakers.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Chat Restriction List",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Chat Restriction List{/c} %d/%d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "No restricted speakers.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": ":Chat Restriction List",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Players on List:",
+      "target": ""
+    }
+  ]
+}

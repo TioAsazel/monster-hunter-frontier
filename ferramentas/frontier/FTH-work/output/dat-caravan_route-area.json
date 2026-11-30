@@ -1,0 +1,1406 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/caravan_route/area",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Flower Field{j}Great Forest{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Jungle{j}Tidal Island{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Swamp{j}Tidal Island{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Tower{j}Jungle{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Gorge{j}Swamp{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Great Forest{j}Highlands{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Jungle{j}White Lake{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Tower{j}Tidal Island{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Desert{j}Polar Sea{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Great Forest{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Polar Sea{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Volcano{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Swamp{j}Tower{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Tower{j}Tidal Island{j}Top of Great Forest{j}大型探査船{j}Battlefield{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "？？？{j}？？？{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "？？？{j}？？？{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Desert{j}Highlands{j}Polar Sea{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "？？？{j}？？？{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Desert{j}Swamp{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Jungle{j}Jungle{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Snowy Mountains{j}Highlands{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Tidal Island{j}Desert{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Tower{j}Volcano{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Snowy Mountains{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Tidal Island{j}Flower Field{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Tower{j}Snowy Mountains{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Snowy Mountains{j}Swamp{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Desert{j}Snowy Mountains{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "大型探査船{j}Great Forest{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Gorge{j}Gorge{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Jungle{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Swamp{j}Snowy Mountains{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Gorge{j}Flower Field{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Top of Great Forest{j}Tidal Island{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Desert{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Swamp{j}Great Forest{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Tidal Island{j}Swamp{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Tower{j}Highlands{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Volcano{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Snowy Mountains{j}Volcano{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "White Lake{j}Desert{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Gorge{j}Snowy Mountains{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Jungle{j}Snowy Mountains{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Great Forest{j}Volcano{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Highlands{j}Tower{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "大型探査船{j}Tidal Island{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Jungle{j}Snowy Mountains{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Tower{j}Swamp{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Tidal Island{j}Gorge{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Swamp{j}Flower Field{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Great Forest{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Volcano{j}Volcano{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Tower{j}White Lake{j}Flower Field{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Tower{j}Tower{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Jungle{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Tidal Island{j}Desert{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Snowy Mountains{j}Jungle{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Tower{j}Tower{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Swamp{j}Desert{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Volcano{j}Tower{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Jungle{j}Tower{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Highlands{j}Tidal Island{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Great Forest{j}Swamp{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Swamp{j}Great Forest{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Great Forest{j}Volcano{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Gorge{j}Tower{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Great Forest{j}Desert{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Tidal Island{j}Tower{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Swamp{j}Swamp{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Gorge{j}Fortress{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Snowy Mountains{j}Jungle{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Highlands{j}Tower{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Jungle{j}Jungle{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Top of Great Forest{j}Snowy Mountains{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Tower{j}Snowy Mountains{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Tower{j}Gorge{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Jungle{j}Snowy Mountains{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Snowy Mountains{j}Snowy Mountains{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Desert{j}Volcano{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Tidal Island{j}Tower{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Volcano{j}Volcano{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Top of Great Forest{j}Highlands{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Snowy Mountains{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Snowy Mountains{j}Top of Great Forest{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Volcano{j}Volcano{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Tower{j}Tower{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Volcano{j}Flower Field{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Desert{j}Jungle{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Tidal Island{j}Volcano{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Jungle{j}Jungle{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Desert{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Volcano{j}Forest and Hills{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Desert{j}Tidal Island{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Jungle{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Jungle{j}Tidal Island{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Flower Field{j}Jungle{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Desert{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Volcano{j}Volcano{j}Forest and Hills{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Jungle{j}Polar Sea{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Jungle{j}Desert{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Highlands{j}Swamp{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Volcano{j}Polar Sea{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Desert{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Jungle{j}Forest and Hills{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Desert{j}Great Forest{j}Flower Field{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Great Forest{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Swamp{j}Volcano{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Polar Sea{j}Jungle{j}Flower Field{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Desert{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "Highlands{j}Swamp{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Great Forest{j}Desert{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Great Forest{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Volcano{j}Volcano{j}Forest and Hills{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Flower Field{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Jungle{j}Desert{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Tidal Island{j}Volcano{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Tidal Island{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Desert{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "Highlands{j}Jungle{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Jungle{j}Tidal Island{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Jungle{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Swamp{j}Forest and Hills{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Great Forest{j}Great Forest{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Jungle{j}Jungle{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Volcano{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Swamp{j}Forest and Hills{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Highlands{j}Swamp{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Swamp{j}Highlands{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Desert{j}Snowy Mountains{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Swamp{j}Gorge{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Snowy Mountains{j}Great Forest{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Forest and Hills{j}Swamp{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Desert{j}Highlands{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Swamp{j}Highlands{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Snowy Mountains{j}Swamp{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Polar Sea{j}Swamp{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Great Forest{j}Swamp{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Desert{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Highlands{j}Tower{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Volcano{j}Swamp{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Swamp{j}Desert{j}Forest and Hills{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Swamp{j}Gorge{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Swamp{j}Highlands{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Swamp{j}Jungle{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Desert{j}Polar Sea{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Swamp{j}Swamp{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Desert{j}Volcano{j}White Lake{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Gorge{j}Swamp{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Highlands{j}Volcano{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Forest and Hills{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Swamp{j}Highlands{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Snowy Mountains{j}Swamp{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Swamp{j}White Lake{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Gorge{j}Polar Sea{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Swamp{j}Great Forest{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Volcano{j}Desert{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Swamp{j}Swamp{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Polar Sea{j}Snowy Mountains{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Snowy Mountains{j}Volcano{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Desert{j}Desert{j}White Lake{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Swamp{j}Tower{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Great Forest{j}Volcano{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "Swamp{j}Jungle{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Highlands{j}Gorge{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "Swamp{j}Snowy Mountains{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Highlands{j}Bamboo Forest{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "Tidal Island{j}Tower{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "Desert{j}Highlands{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "Top of Great Forest{j}Tidal Island{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "Gorge{j}Flower Field{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "Battlefield{j}Top of Great Forest{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Desert{j}Tower{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Gorge{j}Highlands{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Tower{j}大型探査船{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Desert{j}Gorge{j}Flower Field{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Top of Great Forest{j}Tower{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Bamboo Forest{j}Battlefield{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Tower{j}Tidal Island{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "Highlands{j}Fortress{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Tidal Island{j}Battlefield{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Desert{j}White Lake{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Battlefield{j}Tower{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Desert{j}Highlands{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "大型探査船{j}Top of Great Forest{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Battlefield{j}Flower Field{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "大型探査船{j}Tidal Island{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Tower{j}Fortress{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Battlefield{j}Tower{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Gorge{j}Desert{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Fortress{j}Flower Field{j}Bamboo Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Battlefield{j}Highlands{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "White Lake{j}Swamp{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Tower{j}Flower Field{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Top of Great Forest{j}Highlands{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Top of Great Forest{j}Desert{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Desert{j}Highlands{j}Gorge{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Tidal Island{j}Bamboo Forest{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Jungle{j}Jungle{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "Swamp{j}Swamp{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Gorge{j}Highlands{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Desert{j}Desert{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Desert{j}Swamp{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "Volcano{j}Flower Field{j}Bamboo Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Desert{j}Swamp{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "Swamp{j}Jungle{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "Desert{j}Highlands{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "Jungle{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Desert{j}Jungle{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Desert{j}Tidal Island{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Gorge{j}Swamp{j}Fortress{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Jungle{j}Desert{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Swamp{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Swamp{j}Top of Great Forest{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Jungle{j}Desert{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Jungle{j}Swamp{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "Tower{j}Volcano{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "Desert{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "Swamp{j}Swamp{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "Gorge{j}Volcano{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "Desert{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "Jungle{j}Volcano{j}White Lake{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Swamp{j}Gorge{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "Jungle{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "Swamp{j}Jungle{j}Snowy Mountains{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "Fortress{j}Volcano{j}White Lake{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "Jungle{j}Desert{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "Desert{j}Swamp{j}White Lake{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "Volcano{j}Top of Great Forest{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "Great Forest{j}Desert{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "Swamp{j}Tidal Island{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "Jungle{j}Tower{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Top of Great Forest{j}Volcano{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "Desert{j}Snowy Mountains{j}Tower{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Great Forest{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "Highlands{j}Gorge{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Great Forest{j}Swamp{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "Volcano{j}Desert{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Volcano{j}Swamp{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "Tower{j}Snowy Mountains{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Great Forest{j}Volcano{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Jungle{j}Jungle{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "Swamp{j}闘技場{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Highlands{j}Highlands{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Desert{j}Great Forest{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Snowy Mountains{j}Great Forest{j}Swamp{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Snowy Mountains{j}Snowy Mountains{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "Volcano{j}Swamp{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Volcano{j}Desert{j}Tidal Island{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "？？？{j}？？？{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "Swamp{j}Great Forest{j}Jungle{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "Swamp{j}闘技場{j}大闘技場{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "Flower Field{j}Swamp{j}Swamp{j}Swamp{j}Tower{j}Flower Field{j}Top of Great Forest{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "Tower{j}Tidal Island{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Tower{j}Tidal Island{j}Top of Great Forest{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "Polar Sea{j}Great Forest{j}Highlands{j}Volcano{j}Polar Sea{j}Polar Sea{j}Fortress{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "Fortress{j}Bamboo Forest{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Desert{j}Highlands{j}Gorge{j}Fortress{j}Swamp{j}Flower Field{j}Bamboo Forest{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "Great Forest{j}Swamp{j}Swamp{j}Top of Great Forest{j}Bamboo Forest{j}大型探査船{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Polar Sea{j}Highlands{j}Polar Sea{j}Gorge{j}Swamp{j}Flower Field{j}Bamboo Forest{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Gorge{j}Swamp{j}Tower{j}闘技場{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Desert{j}Forest and Hills{j}Highlands{j}Highlands{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Tower{j}Tidal Island{j}Top of Great Forest{j}Battlefield{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "？？？{j}？？？{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Polar Sea{j}Great Forest{j}Highlands{j}Volcano{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Polar Sea{j}Polar Sea{j}Fortress{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Jungle{j}Tidal Island{j}Highlands{j}大型探査船{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Great Forest{j}Jungle{j}Battlefield{j}Fortress{j}Desert{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Great Forest{j}Jungle{j}Volcano{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "Volcano{j}Swamp{j}Swamp{j}Desert{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Battlefield{j}Top of Great Forest{j}Tidal Island{j}大型探査船{j}Tower{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "Top of Great Forest{j}Bamboo Forest{j}Swamp{j}Tower{j}Tower{j}Highlands{j}Battlefield{j}Fortress{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "Jungle{j}Desert{j}Swamp{j}Jungle{j}Tower{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "White Lake{j}White Lake{j}Great Forest{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Gorge{j}Desert{j}Top of Great Forest{j}Bamboo Forest{j}Fortress{j}White Lake{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Highlands{j}Desert{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Tidal Island{j}Highlands{j}Tower{j}Gorge{j}Polar Sea{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "Jungle{j}Tidal Island{j}Snowy Mountains{j}Snowy Mountains{j}Gorge{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Top of Great Forest{j}Tower{j}Tower{j}Top of Great Forest{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "Bamboo Forest{j}大型探査船{j}Fortress{j}Tower{j}Jungle{j}Desert{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    }
+  ]
+}

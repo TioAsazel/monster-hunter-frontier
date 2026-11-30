@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_798",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Trial (Free) Course",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunter Life Course",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "EX Course",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "EX Course",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Mobile",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Premium Course",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "EX Course",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Assist Course",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "N Course",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Hiden Course",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Hunter Support Course",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "N Boost Course",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Gold Membership",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "COG ID Linked",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "reserve",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Certified NetCafe",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Recurring HL Course",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Recurring EX Course",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Free Course",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Certified NetCafe",
+      "target": ""
+    }
+  ]
+}

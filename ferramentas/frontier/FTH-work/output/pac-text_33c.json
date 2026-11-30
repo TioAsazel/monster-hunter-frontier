@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_33c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Martial Arts Society",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "No Quest",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Unknown Quest",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Preparing",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Full",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Departed on Quest",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Disbanding",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Billing Quest",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Promo Quest",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Players：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Passworded    ：",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "募集メッセージ：",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Join Conditions",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "１／３",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Members ：",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Participants",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "２／３",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Reward　：",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Contract:",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Time:",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Location：",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Conditions：",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "クエスト情報",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "３／３",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Recruitment Details",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Quest LV：",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Success:",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Failure:",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Quest LV★",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Needs HR：1-4",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Quest LV★★",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Needs HR：5-8",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Quest LV★★★",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Needs HR：9-12",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Quest LV★★★★",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Needs HR：13-16",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Quest LV★★★★★",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Needs HR：17-20",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Quest LV★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Needs HR：21-23",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Quest LV★★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Needs HR：24-26",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Quest LV★★★★★★★★",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Needs HR：27-30",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "？？？？",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Urgent Quests",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Event Quests",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Team A",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Team B",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Accepting",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Select Team to Join",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Team A Assist",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Team B Leader (Monster Entry)",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Team B Assist",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Cannot join without Caravan Gem",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "You must be in a full Guild",
+      "target": ""
+    }
+  ]
+}

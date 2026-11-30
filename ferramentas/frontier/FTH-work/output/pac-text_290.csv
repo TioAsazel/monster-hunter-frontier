@@ -1,0 +1,59 @@
+index,source,target
+0,Train in the Hunter Dojo,
+1,Study Hunter Basics,
+2,Please,
+3,Practice Selection,
+4,Point Redemption,
+5,Rules of the Hunter Dojo,
+6,End Training,
+7,Hunting Practice,
+8,Combat Practice,
+9,What are the basics of a hunter?,
+10,Baby Steps,
+11,Weapon Wielding,
+12,これができたら一人前,
+13,"Select the item you wish to exchange
+Training Points for.",
+14,"Exchange how many?
+
+　{k00}Exchange",
+15,"Exchange this item?
+It will be $ P.",
+16,"Exchange this item?
+It will be $ P.",
+17,"Exchange this item?
+It will be $ NP.",
+18,"Exchange this item?
+It will be $ CP.",
+19,"Exchange this item?
+It will be $ P.",
+20,"{c05}%s（%d）個{/c}と
+<<%s>>を交換します。",
+21,"{c05}%s（%d）個{/c}と
+<<%s>>を
+交換します。",
+22,"{c05}%sを（%d）個{/c}
+消費します。本当に良いですか？",
+23,Dummy,
+24,Dummy,
+25,"Exchange this skill?
+It will be $ P.",
+26,"Exchange this item?
+It will be $ P.",
+27,"Exchange this item?
+It will be $ RP.",
+28,Dummy,
+29,"Exchange this item?
+It will be $ P.",
+30,"Exchange this item?
+It will be $ P.",
+31,"Exchange this item?
+It will be $ P.",
+32,"Exchange this item?
+It will be $ P.",
+33,"Exchange this item?
+It will be $ P.",
+34,"Exchange this item?
+It will be $ P.",
+35,"Exchange this item?
+It will be $ P.",

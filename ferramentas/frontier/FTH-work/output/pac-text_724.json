@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_724",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Status Display",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "メール送信",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "個人チャット",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Jump",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Add Friend",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Blacklist",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Unregister",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Captomo Application",
+      "target": ""
+    }
+  ]
+}

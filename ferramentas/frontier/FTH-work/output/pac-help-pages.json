@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/help/pages",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "012345678901234567890123456789012\nこのページはダミーです。実機では表示\nされません。\nテキストは14pxで表示され、縦23, 横32\nまで入力できます。\n\nダミーはいつでもＤＩＰから呼び出すこと\nができるためこのページでテストできます\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c18}Choose one of the two routes{c17}\nand slay different monsters\naccording to the route.\nEarn more Road Points\n(Rd P) depending of the\nmonster's type and stage\nprogress and exchange\nitems when cleared.\nCheck the {c18}Point Exchange{c17}.\nIt's full of {c18}usefull items{c17}.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "The main element of the Hunting\nRoad is the \"Hunting Road Quest\".\n\n{c20}◆Quest Participation◆{c17}\nThe conditions to host or join\nin the Hunting Road Quest are:\n・{c18}GR1+{c17}\n・{c18}No Items Allowed{c17}\n\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c65}\"About the Solo Hunting Road Quest\"{c17}\nThe {c65}monster type and difficulty{c17}\nwere adjusted for Solo Quest.\nAlso, the points earned are\n{c65}calculated with its own corrections{c17}.\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}{j}{c20}◆Special Rules◆{c17}\nInside a Hunting Road Quest, the\nfollowing conditions takes effect.\n\n▽Number of revival are individual\nInside a Hunting Road Quest, {c18}the\n\"revival count\" is individual{c17}.\n\nWhen revival reaches zero, only\nthat Hunter will not be able to\ncontinue, then he/she can return\nto Mezeporta.\n\nAfter returning they cannot\n{c18}join in a middle of a quest{c17},\na new quest must be hosted.{j}▽No Carving\nAfter breaking a part or slaying a\nmonster, it {c18}cannot be carved{c17}.\n\nAfter slaying the monster, Hunters\nwill automatically move to the\nnext stage after a while.\n\n▽If Conditions are not met\nFail conditions are \"no revives\nleft\" and \"time remaining zero\".\nYou {c18}can play as long as you want{c17}\nif those conditions are not met.{j}▽Quest Time and Abnormal Status\nSlaying a monster will move you to\nthe next stage, then the {c18}quest time\nand Hunter status will be recovered\n{c17} (there are some exception).\n\nFor example, if you slayed a\nmonster near the end time and move\nto the next stage, the time\nremaining will be reseted. Also if\nyou are poisoned after slaying a\nmonster and move to the next\nstage, the abnormal status will be\nrecovered.\n\nHP and Stamina gauges will remain\nthe same as you advance stages.{j}▽Revive where you fainted\nIf you receive damage during\nthe quest and your HP bar\nreaches zero you will revive\nin the {c18}same area where\nyou fainted{c17}.\n\n\"Since I fainted I will replenish\nthe items (return to base camp)\nand this time...\"\n\nYou cannot do such actions.\nPlease be careful.\n\n▽No Checkpoint\nIf you return to Mezeporta\nand depart again, {c18}it will start\nfrom Stage 1{c17} instead of\ncontinuing where you left.{j}▽No Items in the Reward Screen\nIn the Hunting Road you'll earn\nRoad Points (Rd P) and Road\nRank Points (Road RP) based\non factors like type, difficulty\nlevel and stage progression.\nRd P are used to exchange\nfor monster materials and\nother things at Mezeporta.\n\nTherefore on the Reward\nScreen you will receive\n{c18}points instead of items{c17}.\n\nRoad RP is used to raise your\nHunting Road's Rank and earn\nRoad Skill Points (RSP) to\nunlock Road Skills.\n\n※Even if the same monster\n　is slayed in Solo Road, earned\n　points will be {c18}calculated\n　with a correction value{c17}.{j}{c20}◆Bonus Stage◆{c17}\nWhen selecting a route\nsometimes you'll see a route\nwith different text color.\n\n①Those are called \"{c18}Bonus Stage{c17}\",\n　since the monster is easier\n　to slay it becomes easy to\n　proceed without worrying\n　about fainting or consuming\n　items. \n②If you clear it you'll\n　earn a {c18}Guild Medal{c17}.\nIt's rare so if you see it\nmake sure to go for it.{j}{c20}◆About Ｇｍ◆{c17}\nIn addition of starting with\nsome Gm you can earn more\nwhen clearing stages.\n\nThe obtained Gm can be\nexchanged for items like\nHealing, Ammo and Phials.\nThere is no limit for echanges\nso {c18}spend it while you have{c17}.\n\nSpare Gm will be converted\ninto Road Points (Rd P) on the\nReward Screen, but it's not much.{j}{c20}◆Road Cat◆{c17}\nWhen you depart for a Hunting\nRoad Quest there will be a\nRoad Cat waiting you there.\n\nTalk to the Road Cat to choose\na {c18}route{c17} and to {c18}exchange items{c17}\nusing obtained Gm.\n\n※{c18}Only one person{c17} needs to\n　choose the route, after\n　choosing it all Hunters will\n　be automatically moved.\n　(After choosing it the\n　target monster will be\n　shown to all Hunters){j}{c20}◆Road R／Road RP◆{c17}\nThere is a Hunting Road Rank\n(Road R) in the Hunting Road.\nThis will increase by getting\nRoad Rank Points (Road RP)\nearned during Hunting Road\nQuests.\n\nBy increasing the Road Rank\nyou will obtain Road Skill Points\n(Road SP) used to {c18}unlock Road\nSkills{c17} to help you during the\nHunting Road Quests.{j}{c20}◆NPC Company◆{c17}\n{c18}NPCs and Poogie cannot join{c17}\nthe Hunting Road Quests\nregardless of the settings.\n\n※Poogie will not appears, but\n　Skill Cuffs aren't affected.\n\n{c20}◆Diva's Weapon Special Effects◆{c17}\nSpecial Effects by the activation\nof the Prayer Song whith Diva's\nWeapons are {c18}disabled{c17}\nduring Hunting Road Qests.\n\n※Prayer Effect and Song Effects\n　are also {c18}disabled{c17}.{j}{c20}◆Halk Pot Effects◆{c17}\nItems cannot be brought to\nthe Hunting Road Quest,\nso \"Halk Pot Effects\" will\nbe {c18}disabled during a\nHunting Road Quest{c17}.\n\n※Activated for special quests.\n\n{c20}◆Soul Revival Effect◆{c17}\nThe effect of \"Soul Revival\"\nand the Course benefit for\nthe \"Soul Revival Effect\" are\n{c18}disabled during a Hunting\nRoad Quest{c17}.\n\n※Activated for special quests.{j}{c20}◆View Mode◆{c17}\nIf multiple Hunters depart on\na Hunting Road Quest and a\nHunter has no revives left\n{c18}he/she can watch the quest\nwithout returning to Mezeporta{c17}.\n\nYou can chat and navigate the\nmenu (forced retire) while\nwatching.\n\n{c18}Hunt until revives reaches zero{c17},\nafter that you'll enter View Mode,\nwatching the other players.\n\n※HUD can be turned\n　On/Off while in this mode.\n※You cannot access it unless\n　you don't have any revives\n　left.\n※If there is no Hunter to watch,\n　this mode will end.\n　(this mode is impossible in\n　the Hunting Road Solo Quest)",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "You can spend Road\nSkill Points (Road SP)\nearned by increasing your\nRoad Rank to unlock\nuseful {c18}Road Skills{c17} to help\nin many ways to your\nadvantage.\n\nSome Road Skills can only\n{c18}be unlocked after reaching\na certain Road Rank{c17}.\n\nUnlocked Road Skills can\nbe freely chosen and set\nwithin the Cost limit.\n\n{c18}※Make sure to equip it\n　to get the Road Skill\n　effects.{c17}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "The following can be selected\nfrom the Hunting Road Counter\nin Mezeporta Square, Exchange\nBar, Public Bar and with the\nFeather and Pen Cat inside\nGuild Hall level 17 or higher.\n\n{c20}◆Road Quest Departure◆{c17}\nYou can depart on main\nHunting Road Quests.\n\n※A mighty Event Duremudira\n　might appears for a limited\n　time.\n\n{c20}◆What is Hunting Road◆{c17}\nYou can read the explanation\nabout the Hunting Road.{j}{c20}◆Point Exchange◆{c17}\nYou can exchange obtained\nRoad Points (Rd P) during\nRoad Quests for different\nitems.\n\nSome items {c18}requires a\nspecific amout of slayed\nmonsters or a stage number\n(during a single Quest)\nto be exchanged{c17} or even\nhave an exchange amount\nlimit.\n\n※{c18}Solo Road progress does not\n　count{c17} towards it.\n　(Amount for Super Special too)\n\n{c20}◆Exchange Guild Medals◆{c17}\nBy clearing bonus stages,\nGuild Medals can be earned\nthat can't obtained elsewhere\nand those can be exchanged\nfor special items.{j}{c20}◆Unclaimed Rewards◆{c17}\n{c18}Guild Medals earned by\nclearing bonus stages can\nbe claimed here{c17}.\nEven if go on multiple Quests\nyou can claim those later\nsince the total will be\ncumulative stored.\n\nEven if something happens\nand you {c18}don't normally returns\nto Mezeporta, like disconnection{c17}\nwhile you were in a Road\nQuest, points will be stored\nand can be claimed here later.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The following are the\nHunting Road Rankings.\n\n{c20}◆Maximum Progress Ranking◆{c17}\nA Ranking for \"how far Hunters\nreached\" during a single\nHunting Road Quest.\n\n{c20}◆Hunting P Ranking◆{c17}\nA Ranking for \"how much\nRoad Ps Hunters got\"\nduring a single Hunting\nRoad Quest.\nBoth progress and monster\nhave a significant effect\non the Rankings.\n\n※Ranking info will be\n　reseted weekly.\n※It's a top 100 Ranking,\n　so it will only show 100\n　Hunters even if there\n　are many tied results.{j}Each Ranking information\ndisplayed {c18}can be changed{c17}\n\"Hunting Road・Total\"\n\"Solo Hunting Road・Total\"\n\"Hunting Road・Guild\"\n\"Solo Hunting Road・Guild\"\n\n※Ranking are {c18}updated 3 times\n　a day{c17}. (12:00, 20:00, 04:00)\n※There might be a delay up to\n　30 minutes to update.\n※{c18}This does not apply for the\n　Guild Ranking information{c17}.\n※The Guild Ranking information\n　cannot be accessed in the\n　Returnee World.\n※\"Overall is a Server Ranking.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "When the Road progress reaches\na certain cumulative number,\nan \"{c18}Urgent Quest{c17}\" will appear\nin the Road Quest Counter.\n\n※{c18}Solo Road Quests does\n　not count towards it{c17}.\n\n{c20}◆Special Rules◆{c17}\nThe rules for this quest are\nslightly different for the\nnormal Hunting Road Quests.\n\n▽The Quest Disappears\nTwo types of quests will appear,\nbut if take one of them and\ndepart, {c18}it will not appear until\nconditions are met again{c17},\nregardles of success or\nfailure results.{j}▽Not Appears Multiple Times\nWhen the Road progress reaches\na certain cumulative number,\nbut even if met multiple times\n{c18}it will appears only once{c17}.\n\n▽NPCs Can Join\nVarious NPCs {c18}can join{c17} and\npartake in the Urgent Quest.\n\n※Hunting Road Skills are not\n　applied to the NPCs.\n　(Only normal skills does)\n※Items are bought inside\n　the \"Urgent Quest\".{j}▽Carving Possible\nWhen the monster in the\nUrgent Quest is slayed,\nit {c18}can be carved off{c17}.\nAlso there will be rewards\nin the Reward Screen.\n\n▽Unlimited Revivals\nUnlike the other Quests,\n{c18}there is no faint limit number{c17}.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "The following items that were\nfrom the Sky Corridor can be\ncombined into different\nitems in the {c18}\"Combiner\"\n\"Special Combination\"{c17} at\nMezeporta Square.\n\nItems that can be combined\n　Ancient Technology\n　Ancient Book\n　Tower Cost Book",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "全体で祈歌効果を決め、その効果と\n報酬を得るほか、猟団迎撃戦にも\n挑む大人数参加型のイベントです。\n\n{c18}ＨＲ２以上の狩人が参加対象{c17}です。\n\n※戦歌の章で行う猟団迎撃戦は、猟団\n　に所属している狩人達が参加対象と\n　なります。\n\n歌姫狩衛戦は「祈祷の章」と「戦歌の\n章」、「歌迎の章」の３つの章で構成\nされています。\n{j}{c20}◆祈祷の章◆\n　　　　　　－きとうのしょう－{c17}\n\n戦歌の章で発動させる祈歌効果を、\n全体で決める期間。\n\n（昼の１２時を境とした）１日単位で、\n各自祈珠を選択。モンスターを狩猟す\nることで歌玉を手に入れ、選択した祈\n珠に集めます。\n\n１日の集計時に全体で一番多くの\n歌玉を集めた祈珠が、その日の祈歌効\n果として決まります。期間中、同じ\n祈珠が確定するとレベルが上がり、\nより高い効果となります。\n{j}{c20}◆戦歌の章 1/2◆\n　　　　－いくさうたのしょう－{c17}\n\n祈祷の章で決まった祈歌効果を発動さ\nせ、これまでと異なる感覚でクエスト\nを行うことができる期間。\n\n祈歌効果には発動回数と１回の発動時\n間という制限があります。\n発動回数は、祈祷の章に全体で集めた\n歌玉の総数に応じて増えます。\n発動時間は{c18}１回６０分{c17}です。\n\n祈歌効果発動時に{c18}祈歌武器{c17}を装備して\nいると、祈歌武器が持つ真の力を発揮\nさせることができます。\n{j}{c20}◆戦歌の章 2/2◆\n　　　　－いくさうたのしょう－{c17}\n\nこの期間は、祈祷の章期間のランキン\nグ結果による報酬受け取りや、集めた\n歌玉をギルド貢献ポイントに交換でき\nる期間でもあります。\n\nそして、戦歌の章では「{c18}猟団迎撃戦{c17}」\nを行うことができます。\n\n猟団迎撃戦は、この期間内に猟団単位\nで専用の迎撃戦クエストを行い、獲得\nエリアを増やしていくイベントとなり\nます。\n\n猟団迎撃戦関連については、隣にいる\n「御付きのネコ」から話を聞いてくだ\nさい。\n{j}{c20}◆歌迎の章◆　\n　　　　－うたむかえのしょう－{c17}\n\n猟団迎撃戦での活躍によって変化する\n報酬を受け取ることができる期間。\n\n条件を満たせば{c18}特別猟団部屋{c17}が、この\n期間だけ貸与されます。猟団ランクに\n関係なくほぼ全ての要素を持ち、歌姫\nの歌が聴けたり特別なクエストや、通\n常の猟団部屋では扱っていないアイテ\nムの販売などがあります。\n\n猟団迎撃戦関連については、隣にいる\n「御付きのネコ」から話を聞いてくだ\nさい。\n",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "歌姫狩衛戦は\n\n　　「祈祷の章」\n　　「戦歌の章」\n　　「歌迎の章」\n\nという３つの章（イベント）で\n構成されています。\n{j}{c20}◆祈祷の章 1/2◆\n　　　　　　－きとうのしょう－{c17}\n\nどの祈歌効果が欲しいか個人で祈珠を\n選び、対象となる大型モンスターを狩\n猟して歌玉を手に入れます。\n\n※２日目以降で変更の意思がなければ、\n　選択情報は記憶されているので、改\n　めて選択する必要はありません。\n※歌玉は自動で選択した祈珠に集まり\n　ます。\n　（毎回「狩衛戦・その他」受付に話\n　しかけて手続きする必要はありませ\n　ん。）\n{j}{c20}◆祈祷の章 2/2◆\n　　　　　　－きとうのしょう－{c17}\n\n①（{c18}昼の１２時を境にした{c17}）１日の集\n　計を終え、一番多くの歌玉を集めた\n　祈珠が、その日の祈歌効果として選\n　ばれます。\n\n②選ばれなかった祈珠の歌玉を含め、\n　その日に集計された{c18}全ての歌玉は、\n　「総歌玉数」に加算{c17}されます。\n\n③祈祷の章の集計が終わると、祈歌効\n　果が確定し「戦歌の章」で発動させ\n　ることができます。\n\n※{c18}集計は全体{c17}で行います。\n　個人単位ではありません。\n※祈珠にはレベルがあります。\n　レベル数と効果は比例します。\n{j}{c20}◆戦歌の章 1/4◆　\n　　　　－いくさうたのしょう－{c17}\n\n祈祷の章で確定した祈歌効果を、総歌\n玉数で決まった回数分、任意に発動さ\nせて使用できます。\n\n「狩衛戦・その他」担当受付に話しか\nけ、「祈歌を聴く」を選択決定するこ\nとで発動します。\n\n※祈歌効果の発動は、{c18}１回６０分{c17}。\n　効果によって、その時間内に回数制\n　限が設けられているものがあります。\n※祈歌効果を発動後は、中断すること\n　はできません。また重複使用もでき\n　ません。\n{j}{c20}◆戦歌の章 2/4◆　\n　　　　－いくさうたのしょう－{c17}\n\n祈祷の章でのランキング結果に基づい\nた報酬を受け取ったり、手に入れた歌\n玉をギルド貢献ポイントに換算して受\nけ取るほか、この期間のみ行える「歌\nスキルと交換」を利用することができ\nます。\n\n「{c18}祈歌武器{c17}」を装備していれば、この\n期間で祈歌を発動させている間のみ、\n真の力を発揮します。\n{j}{c20}◆戦歌の章 3/4◆　\n　　　　－いくさうたのしょう－{c17}\n\n祈歌武器の効果：\n・武器倍率／属性値がアップ\n　（ライトボウガン・ヘビィボウガン\n　では、属性値アップの効果は発動し\n　ません）\n・フィーチャーウェポン効果発動\n・スキル「武器捌き」「移動速度＋２」\n　が発動\n・斬れ味ゲージ１ランクアップ\n・「剣斧技【大斬将】」など　\n{j}{c20}◆戦歌の章 4/4◆　\n　　　　－いくさうたのしょう－{c17}\n\n戦歌の章では「猟団迎撃戦」を行うこ\nとができます。{c18}猟団に所属した人のみ{c17}\nが受注・参加できる迎撃戦クエストで\n迎撃ポイントを獲得し、獲得エリアを\n増やします。結果、エリア数に応じた\n報酬が獲得できます。\n{j}{c20}◆歌迎の章 1/2◆　\n　　　　－うたむかえのしょう－{c17}\n\n猟団迎撃戦での個人達成や猟団達成の\n結果を報酬として受け取ることができ\nます。\n\n報酬のひとつに「{c18}特別猟団部屋{c17}」があ\nり、条件を満たすことで、この期間だ\nけ貸与されます。\n\n特別猟団部屋は、猟団部屋に備わるほ\nぼ全ての機能を、猟団ランクに関係な\nく利用することができます。\nまた、歌姫の歌を団員と共にアイテム\nを消費せず聴くことができます。\n他にも専用の要素が用意されており、\n{j}{c20}◆歌迎の章 2/2◆　\n　　　　－うたむかえのしょう－{c17}\n\n従来の猟団部屋では扱っていないアイ\nテムの販売や、特別猟団部屋でしか受\n注・参加できないクエストに出発する\nことができます。\n\n※既に猟団部屋を所持している猟団の\n　場合、この期間は猟団部屋が特別猟\n　団部屋に切り替わります。所持して\n　いない猟団の場合は、貸与となりま\n　す。\n※特別猟団部屋も既存の猟団部屋同様、\n　最初に部屋に入った人のランドに\n　作られます。そのため、猟団全員が\n　移動して入れるだけのゆとりのある\n　場所（ランド）で入ることを\n　お勧めします。\n",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c20}◆歌姫◆\n　　　　　　　　　－うたひめ－{c17}\n\nメゼポルタ広場「祈樹の泉」にいる\n女性。彼女の歌を聞くことで、狩人達\nは一時的に特別な力を得ることができ\nるようです。\n\nこれまでは歌うことで狩人達を間接的\nに支えてきましたが、歌姫狩衛戦では\n狩人達から力を借りることで、より強\n力な歌の力を得てサポートしていきま\nす。\n\n歌姫については、メゼポルタ広場から\n祈樹の泉に行き、そこでストーリーを\n進めていくことで、より深く知ること\nができます。\n{j}{c20}◆祈珠◆\n　　　　　　　　　　－きじゅ－{c17}\n\n歌姫の真の力が込められた宝珠。\nさまざまな名と色の存在が確認されて\nおり、まだ全てが見つかっていないそ\nうです。\n\n歌玉を手に入れ、祈珠に祈りの力を込\nめることで真の力が覚醒し、歌姫が祈\n歌効果を発揮できると言われています。\n{j}{c20}◆祈歌効果◆\n　　　　　－いのりうたこうか－{c17}\n\n戦歌の章で発動させることができる、\n歌姫が歌う歌の効果のこと。\n\n祈歌効果は祈珠によって決まるため、\n組み合わせや数によって内容が変わり\nます。\n\n※祈祷の章に歌玉を１個でも入手し、\n　祈珠に祈りの力を込めていないと、\n　発動できません。\n※「公式狩猟大会」や「至天征伐戦」、\n　「大討伐クエスト」など一部のクエ\n　ストでは発動しません。\n{j}{c20}◆ボーナスターゲット◆\n　　　　－ぼーなすたーげっと－{c17}\n\n祈祷の章の間、祈珠ごとに異なった条\n件の設定が用意されており、その条件\nを達成した状態でクエストをクリアす\nると、{c18}通常よりも多くの歌玉を手に入\nれる{c17}ことができるもの。\n\n※この条件は昼の１２時を境とした\n　１日ごとに内容が変わります。\n{j}{c20}◆歌玉 1/2◆　\n　　　　　　　　　－うただま－{c17}\n\n祈祷の章で祈珠の設定を終えてから\n大型モンスターを狩猟し、クエストを\nクリアすることで手に入るもの。\n\n狩猟した大型モンスターの種類によっ\nて、得られる歌玉の値は異なります。\n{c18}辿異種{c17}を討伐すると多めに獲得できま\nす。\n\nどのモンスターから何個手に入るかは、\n「対象の確認」から確認することがで\nきます。\n\nボーナスターゲットに設定された条件\nを達成していると、同じ内容のクエス\nトでも多くの歌玉を手に入れることが\nできます。\n{j}{c20}◆歌玉 2/2◆　\n　　　　　　　　　－うただま－{c17}\n\n部位破壊を行うと追加の歌玉を獲得で\nきます。\n辿異種の{c18}発達部位{c17}を破壊した場合、\nさらに多くの歌玉を獲得できます。\n\n※歌玉は撃退で手に入れることはでき\n　ません。\n※ハンターランクに見合わない、低い\n　難易度のクエストで歌玉を手に入れ\n　た場合、補正が入り「対象の確認」\n　で確認できる値よりも{c18}歌玉が少なく{c17}\n　なります。\n※Ｇ級狩人とＨＲ５以上の狩人が自分\n　のランクに見合った難易度のクエス\n　トで歌玉を手に入れた場合、補正が\n　入り「対象の確認」で確認できる値\n　より、{c18}歌玉が多く{c17}なります。\n{j}{c20}◆総歌玉数◆\n　　　　　－そううただますう－{c17}\n\n全体で祈祷の章期間内に手に入れた、\n参加した{c18}狩人全員の歌玉総数{c17}を\n示したもの。\n\n戦歌の章では、{c18}この値に対応した祈歌\n効果の回数{c17}を得ることができます。\n\nさらに戦歌の章期間中はこの値に応じ\nて「{c18}鏗鏗の祈珠{c17}」の効果を得ることが\nでき、ギルド貢献ポイントと交換でき\nるアイテムやスキルの品揃えが豊富に\nなります。\n",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "祈祷の章で手に入れた歌玉を、さまざ\nまな方法で集計します。\n\n最終的な結果は戦歌の章にならないと\n分かりませんが、祈祷の章の間では、\n途中経過を確認することができます。\n（１日３回（開催初日のみ１日４回）\n更新を行っています）\n\n戦歌の章で行う猟団迎撃戦のランキン\nグについては、御付きのネコから確認\nすることができます。\n\n※集計の反映に、最大で３０分程度の\n　遅延が発生する可能性があります。\n{j}{c20}◆累計個人ランキング◆{c17}\n祈祷の章で手に入れた、個人の累計歌\n玉数の値でランキング集計します。\n\n{c20}◆累計猟団ランキング◆{c17}\n祈祷の章で手に入れた、猟団の累計歌\n玉の値でランキング集計します。\n\n※復帰猟団はランキングの対象外です。\n※期間中に退団や解散を行った場合、\n　集計時以降であれば、自分の順位表\n　示には表示がされています。\n",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c20}◆個人達成報酬◆{c17}\n祈祷の章中に手に入れた、個人の累計\n歌玉数に応じて得られる報酬です。\n規定数に達していれば、祈祷の章でも\n受け取ることができます。\n\n※ここで扱う値は通常の歌玉数ではな\n　く、プレミアムボーナスによって増\n　加した歌玉数の合計個人達成スコア\n　を対象とします。\n{j}{c20}◆毎日報酬◆{c17}\n祈祷の章の間、参加した日数に応じて\n報酬が増えるものです。\n\n参加について：\nログインして歌玉を１個でも入手し、\n祈珠に祈りの力を込めていれば参加し\nた扱いになります。\n\n参加した日までの報酬であれば、祈祷\nの章でも受け取ることができます。\n{j}{c20}◆個人ランキング報酬◆{c17}\n祈祷の章の間に手に入れた個人の累計\n歌玉数でランキング集計した結果に\n応じて、得られる報酬です。\n\nランキングが確定した戦歌の章以降、\n次回開催までの間に受け取ることがで\nきます。\n{j}{c20}◆猟団ランキング報酬◆{c17}\n祈祷の章の間に手に入れた猟団の累計\n歌玉数でランキング集計した結果に\n応じて、得られる報酬です。\n\nランキングが確定した戦歌の章以降、\n次回開催までの間に受け取ることがで\nきます。\n\n※復帰猟団はランキングの対象外と\n　なっています。\n※期間中に退団・解散した場合でも、\n　集計時に加入・存続していた場合は、\n　報酬を受け取ることができます。\n{j}{c20}◆ギルド貢献ポイント報酬◆{c17}\n祈祷の章で手に入れた歌玉を、ギルド\n貢献ポイントに換算して受け取ること\nができます。\n\n歌玉を手に入れる時期が完了してから\nの受け取りとなるため、戦歌の章以降\n次回開催までの間に受け取りができま\nす。\n\n※ここで扱う値は通常の歌玉数ではな\n　く、プレミアムボーナスによって増\n　加した歌玉数の合計「個人達成スコ\n　ア」を対象とします。\n{j}{c20}◆ギルド貢献ポイント交換 1/3◆{c17}\n戦歌の章の間のみ「狩衛戦・その他受\n付」からギルド貢献ポイントを使用し\nて、各種アイテムや、歌スキルを交換\nすることができます。\n\n歌スキルの交換は、複数種をまとめて\n交換することはできません。\n\n歌スキルの発動時期は、交換後クエス\nト開始時に発動状態となります。\n\n交換した歌スキルは、「祈歌を聴く」\nの画面で確認することができます。\n{j}{c20}◆ギルド貢献ポイント交換 2/3◆{c17}\n歌スキルの交換は同じものをまとめて\n交換することができますが、戦歌の章\nでしか使えません。使い切れなかった\n場合は、次回以降の戦歌の章まで保存\nされます。\n\n※交換数はよく考えて行ってください。\n\n戦歌の章で行う猟団迎撃戦での報酬は、\n御付きのネコから受け取ることができ\nます。\n内容等については御付きのネコに話し\n掛けて確認してください。\n{j}{c20}◆ギルド貢献ポイント交換 3/3◆{c17}\n「アイテムと交換（限定）」では、\n特別なアイテムと交換できる代わりに、\n交換できる回数に制限が設けられて\nいます。\n交換回数は、次回開催時にリセット\nされます。\n\n※この項目は、戦歌の章の間でも\n　{c18}陳列アイテムが設定されていない\n　場合は表示されません{c17}。\n\n",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c18}戦歌の章{c17}期間内に{c18}猟団単位{c17}で行う\nイベントのことです。\n\n猟団に所属した狩人のみが受注・参加\nできる「迎撃戦クエスト」をクリアし、\n「迎撃ポイント」を手に入れ{c18}「獲得エ\nリア」を増やし、報酬を得ることが目\n的{c17}です。\n\n※復帰猟団では参加できません。\n※迎撃ポイントは自動で集計されます。\n※エリアを獲得するために必要な迎撃\n　ポイントは、猟団の累計を対象とし\n　ます。\n※エリアは一定時間ごとに加算ポイン\n　トが発生し、獲得に必要な迎撃ポイ\n　ント数が増えていきます。\n",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "猟団迎撃戦で重要な{c18}「迎撃ポイント」\nを獲得できるクエスト{c17}です。\n\n目的地は「迎撃拠点」で、そこに数体\nのモンスターが連続して出現します。\n\nベースキャンプには歌姫がいるので、\nポーチが一杯で持ちきれないアイテム\nを渡しておけば、クエストクリア時に\n持ち帰り{c18}アイテムボックスへ届けてく\nれます{c17}。\n\n※持ち帰りアイテムは{c18}１０種{c17}まで。\n※既にアイテムボックスに存在するア\n　イテムの場合、{c18}そのアイコンに合算{c17}\n　されます。\n{j}クエストはＨＲ用とＧＲ用があります。\n自分のランクに見合わない、低いラン\nクの迎撃戦クエストをクリアした場合\nは、補正が入り{c18}獲得できる迎撃ポイン\nトが少なく{c17}なります。\n\n逆にＨＲ５以上とＧ級の狩人が自分の\nランクに見合った以上の迎撃戦クエス\nトをクリアした場合は、プラスの補正\nが入り{c18}獲得できる迎撃ポイントが多く{c17}\nなります。\n\n猟団に所属さえしていれば、他猟団の\n猟団員が受注した迎撃戦クエストに参\n加することもできます。\n\n※復帰猟団では参加できません。\n{j}{c18}辿異種{c17}を討伐すると通常よりも多くの\n迎撃ポイントを獲得できます。\n\nまた、部位破壊を行うとボーナスとし\nて迎撃ポイントを獲得できます。\n辿異種の{c18}発達部位{c17}を破壊した場合、\nさらに多くの迎撃ポイントを獲得でき\nます。\n\n戦歌の章期間中、{c18}ボーナスクエスト{c17}が\n設定されていることがあります。\nこのクエストをクリアすると、通常よ\nりも多くの迎撃ポイントを獲得できま\nす。\n",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "猟団迎撃戦で条件達成後、以下の報酬\n項目を受け取ることができます。\n・個人達成報酬\n・猟団達成報酬\n・お宝\n\n※個人達成報酬と猟団達成報酬どちら\n　も、規定数に達成以降、次回迎撃戦\n　開始までの間に受け取ることができ\n　ます。\n※{c18}戦歌の章{c17}期間中にＨＲからＧＲに昇\n　級した場合、ランド移動もしくは\n　ログアウトをしない限り、猟団達成\n　報酬はＨＲのものが配布されます。\n　ご注意ください。\n{j}猟団達成報酬の１つとして歌迎の章の\n間、{c18}特別猟団部屋{c17}を利用することがで\nきます。\n\n特別猟団部屋は、猟団ランクに関係な\nくほぼ全ての猟団部屋機能を利用する\nことができます。\n部屋にいる歌姫からはアイテムを使わ\nずに歌を聴くことができます。\n\nそれ以外にも通常の{c18}猟団部屋では販売\nしていないアイテム{c17}を猟団チケットで\n購入できます。\n\nまた、猟団迎撃戦で獲得した{c18}歌迎の調\nべ{c17}を使い、特別猟団部屋にいる御付き\nのネコから特別なアイテムを入手でき\nます。\n{j}同一アカウント内の複数のキャラク\nターで歌迎の調べを獲得した場合、最\nも多く獲得したキャラクターの獲得数\nが歌迎の章での所持数となります。\n\n歌迎の章で反映された歌迎の調べの所\n持数および消費数は{c18}同一アカウント内\nの全てのキャラクターで共有{c17}されます。\n\n※歌迎の調べの所持数は、{c18}次の祈祷の\n　章開始時にリセットされます{c17}。\n※特別猟団部屋も既存の猟団部屋同様、\n　最初に部屋に入った人のランドに\n　作られます。そのため、猟団全員が\n　移動して入れるだけのゆとりのある\n　場所（ランド）で入ることをお勧め\n　します。\n",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "マップには「分岐」と「お宝」が存在\nする場合があります。\n\n{c20}◆分岐◆{c17}\n分岐点に到達すると{c18}専用のクエスト{c17}が\n出現し、それをクリアしてポイントを\n稼ぐことで、分岐ルートが進行してい\nきます。\n\n{c20}◆お宝◆{c17}\n分岐ルート上にあるお宝は、お宝のあ\nるエリアを獲得することで入手できま\nす。\n\n入手したお宝は「{c18}報酬の確認・受取{c17}」\nから受け取ることができます。\n",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "より多く、より有利にエリアを獲得し、\nモンスターの侵攻を防ぐための戦略を\n{c18}迎撃戦略{c17}といいます。\n\nギルド貢献ポイントをチャージ（消費）\nすることで戦略を発動することができ\nます。\n",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "歌姫を守るためにギルドが創設した\n「狩衛部隊」の一員で、猟団迎撃戦\nクエストのみ同行します。\n{c18}ハンター１人につき１人まで同行でき\nるので、４人パーティでは最大４人\nまで同行させられます{c17}。\n同行させるには、ギルド貢献ポイント\nのチャージが必要です。また、狩衛士\nの強さや武器種を選択することもでき\nます。\n\n※ＨＲ帯の迎撃戦クエストでは、\n　狩衛士の同行はできません。\n",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "歌姫狩衛戦（迎撃戦）の結果、好成績\nを収めた猟団に貸与を許された猟団部\n屋です。\n\n特別猟団部屋は、現在の猟団ランクに\n関係なく部屋を利用することができま\nす。\n\n利用できる期間は、戦歌の章後の\nメンテナンスを終えた≪{c18}歌迎の章{c17}≫\n期間中のみになります。\n\n※特別猟団部屋も既存の猟団部屋同様、\n　最初に部屋に入った人のランドに作\n　られます。そのため、猟団の全員が\n　移動して入れるだけのゆとりのある\n　場所（ランド）で入ることをお勧め\n　します。\n",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "特別猟団部屋は、\n≪{c18}猟団部屋レベル３相当{c17}≫機能が、\nほぼ備わっています。\n\n【特別猟団部屋で利用できる\n　　　　　　　　　　機能一覧】\n　・猟団アイテムボックス\n　・追加アイテムボックス\n　・狩人弁当\n　・レジェンドラスタ関連\n　・猟団トレジャー\n　・猟団ストア\n　・羽根ペンネコ関連\n　・テーブル食事\n　・猟団プーギー関連\n　・Ｇ級クエスト関連\n　・猟団料理\n　・冒険ネコ\n　・ハリセンネコ関連\n　・歌姫\n\n次のページから、機能の一部に\nついて補足説明を行います。\n{j}{c20}◆猟団アイテムボックス 1/2◆{c17}\n▽共用アイテムボックス\n既存の猟団部屋に設置されている共用\nアイテムボックスと同じものを参照し\nています。\n\nそのため、利用する猟団の猟団ランク\nによって、利用できるページ数が異な\nることや、猟団部屋を所持していない\n猟団の場合は利用することができなく\nなっています。\n\nまた、≪{c18}歌迎の章{c17}≫が終わった後も、\nアイテムを継続して収納したり取り出\nすことができます。\n{j}{c20}◆猟団アイテムボックス 2/2◆{c17}\n▽おすそわけボックス\n既存の猟団部屋に設置されている\nおすそわけボックスよりも、より多く\nのアイテムを受け取ることができます。\n\n≪{c18}歌迎の章{c17}≫が終わった後も、アイテ\nムを受け取ることができます。\n{j}{c20}◆狩人弁当◆{c17}\nこちらの機能は、猟団ランク４以上の\n猟団であれば、利用することができま\nす。\n{j}{c20}◆猟団トレジャー◆{c17}\n本来と同じ条件で利用が可能となりま\nす。\n▽利用条件\n・猟団ランク２以上である。\n・猟団にパートニャーが２匹以上派遣\n　されている状態にある。\n　（パートニャーはマイサポートで\n　派遣設定することができます）\n\n※猟団トレジャーを出発させた時間に\n　よっては、戻ってくる前に特別猟団\n　部屋の利用期間が終わる場合もあり\n　ます。\n　その場合は、既存の猟団部屋にいる\n　猟団トレジャーから受け取ることが\n　できます。\n　（まだ解放していない場合でも、\n　登場後に受け取ることができます）\n{j}{c20}◆猟団プーギー関連◆{c17}\n特別猟団部屋に登場する猟団プーギー\nは専用のプーギーとなっており、既存\nの猟団部屋にいるプーギーとは別です。\n\n特別猟団部屋の特典として「{c18}最大数\n（３匹）いる{c17}」ほか「{c18}服が全種類解放\n済み{c17}」となっています。\n\n{c18}特別猟団部屋のプーギーは、名前が固\n定{c17}となっています。\n\n限られた期間ではありますが、存分に\n可愛がってください。\n{j}{c20}◆冒険ネコ◆{c17}\n特別猟団部屋では、船を冒険に出発\nさせた後、自動的に冒険支援がすべて\n完了した状態になります。\nまた、現在の猟団ランクに関係なく、\n冒険ネコを利用することができます。\n\n※冒険ネコを出発させた時間によって\n　は、戻ってくる前に特別猟団部屋の\n　利用時間が終わる場合もあります。\n　その場合は、既存の猟団部屋にいる\n　冒険ネコから受け取ることができま\n　す。\n　（まだ解放していない場合でも、\n　登場後に受け取ることができます）\n{j}{c20}◆猟団料理◆{c17}\n特別猟団部屋で猟団料理を作る場合、\n通常の猟団部屋で作る場合に比べて\n料理が大成功しやすくなります。\n\n\n\n\n\n\n\n\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "特別猟団部屋にいる歌姫に直接話しか\nけることは出来ませんが、御付きの\nネコ（トッツイ）に話しかけることで\n歌姫の≪{c18}歌を聴く{c17}≫ことができます。\n\n特別猟団部屋の特別機能として、歌を\n聴く際、その場にいる猟団員にも歌の\n効果が付与されます。\n\n※歌の途中で入って来た猟団員や歌う\n　タイミングで部屋から出た場合は、\n　対象外となります。\n\n※特別猟団部屋で何回も歌を聴いた場\n　合、歌の効果が足されるのではなく、\n　歌の効果の有効期限が最新の時間に\n　上書き更新されるのみです。\n{j}本来は「天籟の祈珠」というアイテム\nを消費して歌を歌ってもらいますが、\n特別猟団部屋では{c18}アイテムを消費する\nことなく歌を歌ってもらう{c17}ことができ\nます。\n\n歌の効果は、祈樹の泉で発動するもの\nと同じです。\n\n※特別猟団部屋で歌を聴いて、効果の\n　残り時間がある状態では、祈樹の泉\n　で歌を聴くことはできません。\n　（その逆は可能です）\n",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "自分のパートニャーを使い、あみだ状\nのコースの上に置かれたくだものを取\nり、ゴール地点に設置された倍率計算\nの結果で勝負が決まる{c18}４人用のゲーム{c17}\nです。\n\n◆パートニャーの選択優先◆\n複数のパートニャーがいる場合、\nゲームに登場する１匹の優先度は\n①同行設定のパートニャー\n②最古参のパートニャー\nの順となっています。\n\n※パートニャーがいない場合は、\n　アイルーを貸し出しての参加と\n　なります。\n",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "「とことこパートニャー」では、\n以下の操作を行って遊びます。\n\n\n　{k93}、{k94}：コース選択\n　　　　　ゲーム中のカメラ切り替え\n　　　{k00}：決定\n",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "◆コース選択～レース開始◆\nまずは、自分のパートニャーが歩く\nコースを選んでもらいます。\n{c18}選ぶ順番はゲーム側でランダム{c17}に\n決められます。\n\nコース選択には制限時間が設けられて\nいるので、はやめに選択しましょう。\n（時間切れの場合、カーソルの止まっ\nている場所となります）\n\n◆レース中◆\n全員の場所が決まると、いよいよ\nゲーム開始です。レース中は基本、\n{c18}自分のパートニャーを見守るのみ{c17}です。\n画面上のパートニャーがくだものを\n取ったり、小石につまづいたりする\n動きを、カメラ操作して見方を変えて\nみながらゴールまで応援しましょう。\n{j}◆くだもの◆\nコース上にはくだものが設置されて\nいます。くだものの種類によって、\nポイントが異なっています。\n\n　　メロン　　　　　５０pt\n　　パイナップル　　３０pt\n　　りんご　　　　　２０pt\n　　みかん　　　　　１０pt\n※くだものを持っていない時は\n　手ぶらですが、くだものを持ち始め\n　るとカゴ持ち状態になります。\n\n◆小石◆\nパートニャーは小石につまづきます。\nそこで持ちこたえることもありますが、\n転んでしまうこともあります。\nくだものを持っている状態で転んだ\n場合、{c18}持っていたくだもの全てを周囲\nに飛ばして{c17}しまいます。\n※他のパートニャーが転んだ場合、\n　コースによっては落としたくだもの\n　を取ることができます。\n{j}◆ゴールの像◆\nゴール地点には像が設置されています。\n像の色によって、ポイントの倍率計算\n値が決まっています。\n\n　　　金　　　５倍\n　　　銀　　　４倍\n　　　銅　　　３倍\n　　　なし　　２倍\n\n※像が設置されていない場所は、\n　一番低い倍率設定になっています。\n\n◆カメラ操作◆\nレース中はカメラ操作することで、\n複数の視点で応援することができます。\n\n※スタート直後とゴール地点はカメラ\n　操作することができません。画面上\n　のアイコンを確認することで、\n　カメラ操作できる・できないの確認\n　をすることができます。\n",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "最終的に取ったくだものの数と、\nゴール地点の倍率の結果によって、\nランクが決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\nゲーム内のポイントをメゼフェス用の\n補正値計算をして出た値の合計が\nプレイによって獲得した、今回の\nフェスポイントになります。\n\n精算画面の２ページ目では、\n４匹全員分のゲーム結果を確認する\nことができます。\n",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "このゲームは４人用です。\n受付から「ゲームに参加する」を選択\nすると、マッチング画面に移行して\n４人揃うまで待機状態となります。\n\n４人揃うと、自動的にゲーム画面\n（コース選択画面）に移行します。\n\n※マッチングには制限時間があります。\n　時間までに４人揃わなかった場合、\n　ロビーに戻ります。\n※マッチング待機中は退出が可能です。\n※マッチング画面上では、他者の名前\n　は表示されません。\n",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ウルキーを操作して的を撃ち、\n制限時間内にどれだけ多くのスコアを\n稼げるか？というのが\n「ウルキーパチンコ」のゲーム目的\nです。\n\n出現する的には、種類があるので、\nできるだけ高得点の的を狙って、\nスコアを稼ぎましょう！\n",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "「ウルキーパチンコ」では、\n以下のように操作します。\n\n　　{k17}、{k93}：ウルキーを左に移動\n　　{k18}、{k94}：ウルキーを右に移動\n　　　　{k19}：照準を上に向ける\n　　　　{k20}：照準を下に向ける\n　　　　{k21}：照準を左に向ける\n　　　　{k22}：照準を右に向ける\n　　　　{k7}：弾を撃つ\n",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "「ウルキーパチンコ」は、以下の\nゲームルールに基づいてプレイします。\n\n・制限時間：{c18}１００秒{c17}\n\n・画面中央の照準が溜まりきって、\n　赤色になると、弾が撃てる\n　状態です。\n\n・的は、左右から流れてくるものと、\n　下から出現するものの、２種類が\n　あります。\n\n・制限時間が{c18}残り３０秒{c17}になると、\n　出現する的が変化し、より\n　たくさんの的が出現するように\n　なります。\n{j}・的の種類は以下の６種類です。\n　小さい的ほど、得点が高いです。\n\n　▼得点的\n　〇肉\n　　スコアが３００点増えます。\n　〇魚\n　　スコアが５００点増えます。\n　〇キノコ\n　　スコアが７００点増えます。\n　〇木の実\n　　スコアが１４００点増えます。\n\n　▼ボーナス的\n　〇爆弾\n　　スコアが７００点増えて、さらに\n　　周囲の的を巻き込んで爆発します。\n　〇虹色木の実\n　　スコアが１４００点増えて、\n　　さらにウルキーが１５秒間、\n　　連射が可能な連射モードに\n　　なります。残り３０秒から\n　　出現するようになります。\n{j}・的を外さずに連続で撃つことで、\n　チェインが増えていき、５チェイン\n　ごとにボーナススコアが加算\n　されます。\n\n・的を外すとチェインはリセット\n　されてしまいます。\n\n・ボーナススコアは、チェイン数に\n　応じて、以下のように増えて\n　いきます。\n\n▼チェイン数によるボーナススコア\n　５～　：６００点\n　１５～：８００点\n　３０～：１０００点\n　５０～：１２００点\n",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "最終的に{c18}獲得したスコア{c17}によって、\nランクが決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\n獲得したスコアをメゼフェス用の\n補正値計算をして出た値、ランダム\nボーナス値（※）の合計がプレイに\nよって獲得した、今回のフェスポイン\nトになります。\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c69}≪ランダムボーナス≫{c17}\n・{c69}ポイント交換所{c17}から選択できる、\n　「ランダム開始する」で遊ぶことで\n　発生するボーナスです。\n\n※「ランダム開始する」は{c69}ミニゲーム\n　の種類を選べない{c17}代わりに、\n　ボーナスポイントが発生します。\n　（１人用ゲームのみ対象）\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "４人で協力し、ヴォルガノスに玉を\n入れてポイントを獲得するゲームです。\n玉の色を指定するヴォルガノスなども\n出てくるので、みんなで協力し合う\nことが重要です。\n",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "\n\n\n\n　{k017}、{k018}：プレイヤー左右移動\n　　　{k000}：（押している間）構え移動\n　　　{k007}：軌跡操作\n　　　{k001}：構えキャンセル（※）\n\n\n画面右上のマップを参考にしながら\n目的位置まで左右で移動し、構え移動\nで微調整しつつ、軌跡の終点を口に\n合わせて玉を投げてみましょう。\n\n※構え用の入力をしているときに\n　押すことで、キャンセルできます。\n　また、キャンセル後、構え用の\n　入力が入っていた場合でも、再度\n　入力し直すまでは構えになりません。\n",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "制限時間：{c18}１２０秒{c17}\n\n口を開けたヴォルガノスに玉を投げ\n入れます。軌跡を操作して、位置を\n調整しましょう。\n\nヴォルガノスは水面から浮上後、一定\n時間口を開けますが、その後また潜り\nます。{c18}口を開けている時だけ、玉を\n投げ入れることができます{c17}。\n時間内に玉を入れないと、ヴォルガノ\nスは怒って火球を吐いてきます。\n\n途中から口に入れる玉の色を指定する\nヴォルガノスが登場してきます。この\n場合は、{c18}指定された色以外の玉が入る\nと失敗{c17}となります。\n\nヴォルガノスは２種類あります。\n金色の方が、成功するとポイントが\n高いです。\n{j}ゲーム途中に、大きなヴォルガノスが\n登場することがあります。\n\n通常色の大きなヴォルガノスの場合は、\n{c18}全員が一定数の玉を口に入れないと\n達成して潜ってくれません{c17}。\n玉を入れると色条件の札が下がって\n来るので、確認しながら投げましょう。\n\n金色の大きなヴォルガノスの場合は、\n{c18}一定時間軌跡操作が不要となり\nハンターの投げる速度が上昇します。\nその間はとにかく玉を投げ入れま\nしょう{c17}。こちらは時間で自動的に潜り\nます。\n※金色の大きなヴォルガノスを出現\n　させるには、ある条件が必要です。\n\n最終的なランクやポイント精算は、\n個人ではなく全員で獲得したポイント\nを元に計算します。\n",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "最終的に満足させたヴォルガノスの\n数と、それらの条件によって計算した\n結果で、ランクが決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\nゲーム内のポイントをメゼフェス用の\n補正値計算をして出た値の合計が\nプレイによって獲得した、今回の\nフェスポイントになります。\n",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "このゲームは{c18}４人用{c17}です。\n受付から「ゲームに参加する」を選択\nすると、マッチング画面に移行して\n{c18}４人揃うまで待機状態{c17}となります。\n４人揃うと、自動的にゲーム画面に\n移行します。\n※マッチングには制限時間があります。\n　時間までに{c18}４人揃わなかった場合、\n　ロビーに戻ります{c17}。\n※マッチング待機中は退出が可能です。\n※マッチング画面上では、他者の名前\n　は表示されません。\n",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "ポイを操作してプールを泳ぐグークを\nすくい上げ、制限時間内にどれだけ\n多くのスコアを稼げるか！\n\nというのが「グークすくい」の\nゲーム目的です。\n\nグークは４種類いて、それぞれスコア\nが異なります。\nポイがやぶれてしまわないように、\nグークをたくさんすくいあげて、\n高得点を目指しましょう！\n",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "「グークすくい」では、ポイを\n以下のように操作して遊びます。\n\n　　{k15}、{k91}：ポイを上に移動\n　　{k16}、{k92}：ポイを下に移動\n　　{k17}、{k93}：ポイを左に移動\n　　{k18}、{k94}：ポイを右に移動\n　{k0}長押し：ポイを水にしずめる\n　{k0}離す　：ポイを持ちあげる\n",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "「グークすくい」は、以下のゲーム\nルールに基づいてプレイします。\n\n・制限時間：{c18}９０秒{c17}\n\n・ポイは上下左右に移動できます。\n　ポイを沈めて、持ちあげることで、\n　グークをすくいあげることができま\n　す。\n\n\u000b・ポイを沈めている間、画面下にある\n　ゲージが上昇します。\n　グークの種類によっては、一定以上\n　ゲージを溜めた状態ですくいあげな\n　いと、{c18}ポイがやぶれてしまう{c17}ので\n　注意しましょう。\n\n・ゲージがＭＡＸの状態で一定時間\n　水にしずめていた場合も\n　{c18}ポイがやぶれて{c17}しまいます。\n\n・制限時間が終了するか、\n　ポイがすべてやぶれてしまうと\n　ゲーム終了となります。\n{j}・グークの種類は以下の４種類です。\n　{c18}種類によって、スコアやすくいあげ\n　られるゲージの色が異なります。{c17}\n\n　〇グーク(白)\n　　スコアが１００点増えます。\n　　ゲージが緑色でも、すくいあげる\n　　ことができます。\n\n　〇グーク(黄)\n　　スコアが５００点増えます。\n　　ゲージが黄色以上で、すくい\n　　あげることができます。\n\n　〇グーク(赤)\n　　スコアが１０００点増えます。\n　　ゲージが赤色以上で、すくい\n　　あげることができます。\n\n　〇グーク(金)\n　　スコアが３０００点増えます。\n　　ゲージが緑色でも、すくいあげる\n　　ことができますが、稀にしか登場\n　　せず、とても速いグークです。\n{j}・一度のすくいあげで、複数のグーク\n　をすくいあげると、コンボが発生し\n　ます。\n\n・コンボ数に応じて、本来得られる\n　スコアにボーナス倍率が掛かった、\n　スコアが加算されます。\n\n・{c18}スコアの高いグークでコンボを発生{c17}\n　させるとスコアをたくさん獲得でき\n　ます。\n\n▼コンボ数によるボーナス倍率\n　２羽　　：１．２倍\n　３羽　　：１．５倍\n　４羽　　：２倍\n　５羽～　：３倍\n",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "最終的に獲得したスコアによって、\nランクが決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\n獲得スコアを元に補正計算した値、\nランダムボーナス値（※）の合計が\nプレイによって獲得した、今回の\nフェスポイントになります。\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c69}≪ランダムボーナス≫{c17}\n・{c69}ポイント交換所{c17}から選択できる、\n　「ランダム開始する」で遊ぶことで\n　発生するボーナスです。\n\n※「ランダム開始する」は{c69}ミニゲーム\n　の種類を選べない{c17}代わりに、\n　ボーナスポイントが発生します。\n　（１人用ゲームのみ対象）\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Press exactly the command thats displayed,\ngo ahead, nya.\nAim for the Goal in the time limit !\n\nyou may also find unexpected enemies and\nBonus monsters…！？",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "In「Nyarendo」,\nEnter the command that appears\nto Play.\n\nCommands that appear in「Nyarendo」\nAre the following.\n\n・Right side of the Gamepad\n　The 4 Buttons\n\n・left side of the Gamepad\n　D-Pad\n\n・Top of the Gamepad\n　LR Shoulder Buttons{j}To Change the command display,\ntalk to the Receptionist for Nyarendo.\nChoose「Change Command Display」\n\n\nYou can choose between 2 display types.\n・Gamepad Display\n・Keyboard Display",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "The following Game is「Nyarendo」\nGame Rules.\n\n・Time limit：{c18}１２０seconds{c17}\n\n・While the Felyne is on her way,\n　You see a command\n　At this time, input is not possible yet.\n\n・A Monster will appear and \n　When it shines for a moment,\n　commands are possible\n　Press them fast an accurate.{j}・If you get the displayed command right,\n　The Felyne will attack the monster.\n　After the attack you earn a score.\n\n・If you type get the command wrong\n　You will be attacked by the monster\n　Time limit will also be reduced by 2 sec\n　and you need to input again\n　from the beginning.\n\n・Bonus for monsters\n　When a Shakalaka appears\n　and you hit the displayed Button correctly\n　You take down the Shakalaka.\n\n・The Rank will change,\n　by the Score in the end.\n\n・if you reach the goal within the time limit,\n　The remaining time Bonus,\n　will be added to your Score.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "The Rank will change,\nby the score in the end\n\nThe Ranks are「Ｓ」「Ａ」「Ｂ」「Ｃ」\nThere are 4 factors,\n\nPoints determined by rank,\nScore earned for Mezeporta,\nThe rounded value of the earned Points,\nTotal of Bonus Points in play（※）\nIf this is the first time you ever played this game.\nThis are the default settings.\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c69}≪Random Bonus≫{c17}\n・{c69}Can be selected from{c17}point exchange,\n　「Random Start」by choosing this\n　Bonus points will be earned.\n\n※「Random Start」are{c69}Mini-Games\n　Type can not be changed{c17}instead\n　You will receive Bonus Points.\n　（１person only game）\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "教官を操作して、制限時間内にどれだ\nけ多くのハチミツをタルに入れること\nができるか！\n\nというのが「パニックハニー」の\nゲーム目的です。\n\n制限時間内には、ハチミツ好きな（？）\nアオアシラがハチミツを食べに来るの\nで、取られないようにハリセンを\n使って撃退しましょう。\n",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "「パニックハニー」では、\n教官を左右に操作して遊びます。\n\n\n\n　　{k93}、{k3}：教官を左に移動\n　　{k94}、{k0}：教官を右に移動\n",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "「パニックハニー」は、以下のゲーム\nルールに基づいてプレイします。\n\n・制限時間：{c18}１００秒{c17}\n\n・壺を持っている時はタルの前まで\n　移動でき、ハリセンを持っている時\n　はアオアシラ撃退マス（アオアシラ\n　用の黄色いマスの前）まで移動でき\n　ます。アオアシラが撃退マスに来て\n　しばらくすると、タルに入っている\n　ハチミツを食べ始めてしまうので、\n　{c18}ハリセンで叩いて撃退{c17}しましょう。\n\n※ハリセンの設置されたマスに止まる\n　ことで、ハリセンの持ち替えが行え\n　ます。\n\n・{c18}ハチミツは壺に３個まで{c17}入れて\n　移動することができます。\n\n・タルの前に移動すると、壺に入って\n　いる{c18}ハチミツ全てを一気に入れます{c17}。\n{j}・ハチミツを採っているとレベルが\n　上がり、ハチミツの落下速度が増し\n　ます。逆にハチミツを落としている\n　とレベルが下がってしまいます。\n※落下速度が増すと難しくなりますが、\n　{c18}多くのハチミツを採るチャンス{c17}にも\n　なります。\n\n・まれにアオアシラがハチミツを求め\n　て出現します。アオアシラは黄色い\n　マスに止まり、しばらくすると\n　ハチミツを食べ始めてしまうので、\n　{c18}黄色いマスにいる時{c17}にハリセンで\n　叩いて撃退しましょう。\n\n・ハリセンは画面左端に設置されてい\n　ます。{c18}マスに止まるとハリセンに\n　持ちかえることができます{c17}。（再度\n　止まるとハリセンを置いて壺持ちに\n　戻ります）\n\n・{c18}ハリセンを持っている間だけ{c17}、撃退\n　マスに移動することができます。\n{j}・撃退に成功すると{c18}ハリセンが手元か\n　ら消え、壺持ち状態に戻ります{c17}。\n　（即座にハチミツ採りを再開するこ\n　とができます）\n\n※手元から消えたハリセンは、画面左\n　端に再度設置されます。\n\n・{c18}ハリセンを持っている間はハチミツ\n　を採ることができません{c17}。撃退を成\n　功させるか、ハリセンを画面左端に\n　置いて壺持ち状態にしましょう。\n\n・{c18}ハチミツを落としてもタルに入って\n　いるハチミツには影響しません{c17}。\n　（レベルに影響するだけで、\n　ハチミツが減ることはありません）\n\n・最終的にタルに入っているハチミツ\n　の数によって、ランクが決まります\n",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "最終的に{c18}タルに入れたハチミツの数{c17}に\nよって、ランクが決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\n獲得したハチミツの数をメゼフェス用\nの補正値計算をして出た値、ランダム\nボーナス値（※）の合計がプレイに\nよって獲得した、今回のフェスポイン\nトになります。\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c69}≪ランダムボーナス≫{c17}\n・{c69}ポイント交換所{c17}から選択できる、\n　「ランダム開始する」で遊ぶことで\n　発生するボーナスです。\n\n※「ランダム開始する」は{c69}ミニゲーム\n　の種類を選べない{c17}代わりに、\n　ボーナスポイントが発生します。\n　（１人用ゲームのみ対象）\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "パートニャーを操作してタルを投げ、\nどれだけ多くのスコアを\n稼ぐことができるか！\nというのが「どっかん！タルにゃげ」\nのゲーム目的です。\n\nモンスターにタルを投げて、部位破壊\nやモンスター討伐等をすることで\nスコアが加算されます。\nうまく狙いを定めつつパワーを込めて\nタルを投げれば、少ないタルの数で\n部位破壊やモンスター討伐ができて\n高得点につながるぞ！\n",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "「どっかん！タルにゃげ」では、\nパートニャーのタルを投げる照準と、\nパワーを操作して遊びます。\n\n\n\n　　{k00}：移動する照準を止める、\n　　　　パワーゲージを止める\n",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "「どっかん！タルにゃげ」は、以下の\nゲームルールに基づいてプレイします。\n\n・タルを投げる照準位置とパワーを決\n　めることで、パートニャーが自動で\n　タルを投げて攻撃してくれます。\n\n・タルを投げる照準は白のサークルで\n　表示されます。\n　照準は常に動いているので、部位\n　破壊ができる緑のサークルや、弱点\n　となる赤のサークルと照準が{c18}重なる\n　タイミングを見計らって照準を止め\n　ましょう{c17}。\n　どれだけ照準が重なったかで、照準\n　位置の評価が変化します。\n\n※１２０秒経過すると、自動で照準が\n　止まります。\n{j}・照準位置が決まると、パワーゲージ\n　にパワーが充填されます。\n　{c18}ゲージ満杯までパワーが充填される\n　タイミングを見計らってパワーゲー\n　ジを止めましょう{c17}。\n　パワーの充填量によって、パワーの\n　評価が変化します。\n\n※１２０秒経過すると、自動でパワー\n　ゲージが止まります。\n\n・部位破壊を成功させるには、緑の\n　サークルに対する照準位置とパワー\n　の評価によって決まります。\n　条件は下記の通りです。\n　　①照準位置とパワーのどちらかで\n　　　最高評価のPERFECTを出す。\n　　②①以外のもう一方の評価で\n　　　NICE以上を出す。\n\n・全ての部位破壊に成功すると弱点で\n　ある赤のサークルが出現します。\n　弱点は通常よりも多くのダメージを\n　与える事ができます。\n{j}・部位破壊と弱点に、各々タル１個だ\n　け使ってモンスターを討伐すると、\n　壁倒壊のイベントが発生します。\n\n・タルが無くなるか、すべてのモンス\n　ターを討伐すると終了です。\n　部位破壊数、モンスター討伐数、壁\n　倒壊数、のこりタル数に応じて\n　スコアが加算されます。\n\n　○部位破壊\n　　スコアが２５００点増えます。\n\n　○モンスター討伐\n　　スコアが１４０００点増えます。\n\n　○壁倒壊\n　　スコアが１５０００点～\n　　３５０００点増えます。\n\n　○のこりタル\n　　スコアが７５０点増えます。\n",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "最終的に{c18}スコア{c17}によって、ランクが\n決まります。\n\nランクは「Ｓ」「Ａ」「Ｂ」「Ｃ」の\n４段階あります。\n\nランク別に決められたポイントと、\n獲得スコアの数をどっかん！タルにゃ\nげ用の補正値計算をして出た値、ラン\nダムボーナス値（※）の合計がプレイ\nによって獲得した、今回のフェスポイ\nントになります。\n\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n{c69}≪ランダムボーナス≫{c17}\n・{c69}ポイント交換所{c17}から選択できる、\n　「ランダム開始する」で遊ぶことで\n　発生するボーナスです。\n\n※「ランダム開始する」は{c69}ミニゲーム\n　の種類を選べない{c17}代わりに、\n　ボーナスポイントが発生します。\n　（１人用ゲームのみ対象）\n{c69}▼△▼△▼△▼△▼△▼△▼△▼△▼{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{c18}特定期間で開催{c17}される、\nチケットを消費して{c18}ミニゲーム{c17}を\n遊び、獲得したポイントを使って\nさまざまなものと交換して楽しむ\nイベントです。\n\n◆フェスチケットについて◆\nポイント獲得を目的としたミニゲーム\nを遊ぶのに必要なチケットは、\n開催毎に発行されます。このチケット\nは{c18}開催期間終了と共に消失する{c17}ので、\n期間内に使い切るようにしましょう。\n（チケットの残り枚数は、個人ステー\nタス画面から確認することができます）\n\nチケットは１人用ミニゲームに使う\n「{c18}メゼフェス１人用券{c17}」と、４人用\nミニゲームに使う「{c18}メゼフェス４人用\n券{c17}」の２種類があります。\n{j}◆４人用ゲームの設置について◆\nミニゲームには１人用と４人用があり\nます。{c18}４人用ゲームは２種が開催毎に\n切り替わって登場{c17}します。\n（同時に登場することはありません）\n\n◆受付周辺のハンターについて◆\n各ミニゲーム受付の周辺で、賑やかな\n動作をしているハンター達がいますが、\n彼らはミニゲームをプレイ中の狩人達\nです。この状態では頭上の情報が\n非表示となっています。\n",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "フェスチケットを消費してゲームを\n遊ぶと、ゲーム終了後の精算画面で\nフェスポイントを獲得することが\nできます。\n\n獲得したフェスポイントを使い、\nポイント交換所では、さまざまな\nアイテムを交換することができます。\n\n{c18}メゼフェス限定の外装防具を解放でき{c17}\n{c18}るチケット{c17}や、{c18}物まね指南{c17}のほか、\n各種消費系アイテムと交換することが\nできます。\n※フェスポイントはフェスチケットと\n　異なり、{c18}開催期間が終了しても\n　消失しません{c17}。\n",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{c18}１人用ゲーム限定{c17}となりますが、\nランダムでどれか１つのゲームを\n遊ぶことができます。\n\n自分で選ばない代わりに、精算画面\nでは{c18}ランダムボーナス{c17}が発生し、通常\n時のプレイよりは多くフェスポイント\nを獲得することができます。\n（ポイント交換所の受付からは、\nミニゲームのゲーム内容や操作の確認\nを行うことはできません。各ゲームの\n受付に話しかけて、ゲームの説明を\n確認してください）\n",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "４人用ゲームは４人揃わないとゲーム\nが開始されません。そのため、場合に\nよっては人数が揃わず遊べずに開催期\n間が終わってしまった。（チケットが\n使えなかった）という状況が発生する\n場合が考えられます。\n\nチケット変換では４人用のチケット\n{c18}（メゼフェス４人用券）に限り、\nフェスポイントに変換{c17}することが\nできます。\n※メゼフェス１人用券は対象外です。\n　ぜひ遊んで全て使い切りましょう。\n",
+      "target": ""
+    }
+  ]
+}

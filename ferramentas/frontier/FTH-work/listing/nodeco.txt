@@ -1,0 +1,2 @@
+pac-menu-smith.csv | 16 | No Cuffs can be created
+pac-text_2e4.csv | 64 | No decorations can be made

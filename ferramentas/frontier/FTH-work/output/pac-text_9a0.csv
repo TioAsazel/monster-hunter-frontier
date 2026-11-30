@@ -1,0 +1,13 @@
+index,source,target
+0,%d / %d,
+1,Info,
+2,{k11}Sort,
+3,,
+4,,
+5,%d/%d,
+6,切替 %d/3,
+7,Advice,
+8,Edit Comment,
+9,取消,
+10,%2d/%2d,
+11,{k139}ターゲット切り替え,

@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_da4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Arcane Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Transcend Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c17}Requirement  : {c11}%s",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c17}Item Reqs    : {c11}%s",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "TR %d",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%s%d個",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}どの「%s」を使用しますか？\n使用するアイテムと個数を決めてください。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c17}超越秘儀の使用設定{c18}【%s】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "有効",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "無効",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}Upgrade Menu Display",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c17}≪%s≫",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c18}Learning Complete!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "X%2d:",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{/c}Upgrade",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{/c}Back",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}Lock",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{/c}Not enough items.\n「%s」is required.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{/c}Already at max depth.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{/c}%s\nの習得深度を高めますか？\n\n消費アイテム：\n%s\n合計  +%-5d",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c17}Active Effect",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "[None]",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "[XS]",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "[Sm]",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "[Med]",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "[Lg]",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "[XL]",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "[Target Item]",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%4d(%3d)",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "%s\n\n決定  合計  +%-5d",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "%s%s  %d個\n",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "習得深度が最大になるため、一部の\nアイテムは効果を発揮できませんが\nよろしいですか？",
+      "target": ""
+    }
+  ]
+}

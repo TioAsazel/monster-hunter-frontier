@@ -1,0 +1,786 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/menu/smith",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Create Weapon",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Upgrade Weapon",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Create Armor",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Upgrade Armor",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Create Deco",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Insert Deco",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Remove Deco",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Destroy Deco",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Head Armor",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Chest Armor",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Arm Armor",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Waist Armor",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Leg Armor",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Create Cuff",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Equip Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Remove Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "No Cuffs can be created",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{K011}Info",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Info",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Sigil Production",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Brand Sigil",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Remove Sigil",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Create Cuff",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "G Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Equip Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Remove Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Create Cuff",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "G Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Zenith Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Equip Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Remove Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Sigil Production",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{c05}Premium Sigils{/c}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Zenith Sigils",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Brand Sigil",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Remove Sigil",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Create Weapon",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{c05}Premium Weapons{/c}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Create Armor",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{c05}Premium Armor{/c}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Insert Cat Deco",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Remove Cat Deco",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Insert Deco",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Remove Deco",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Craft Deco",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Meld Decos",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Create Sigil",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Insert Sigil",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Spread",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Wide",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Very Slow",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Slow",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Fast",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Very Fast",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Very large",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Large",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Medium",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Small",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Smaller",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Very Small",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Smallest",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Rapid LV%d",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Spread LV%",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Pierce LV%",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Slow",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Slow",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Fast",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Fast",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Wide",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Narrow",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Bomb",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Slicing",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Craft T. Sigil",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Insert T. Sigil",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Remove T. Sigil",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Tower Weapons",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Tower Armor",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Exotic Armor",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Create Armor",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Upgrade Armor",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Gou Armor",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "G Rank Armor",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Refine G Armor",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Exotic Armor",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Special Armor",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "{c05}Premium Armor{/c}",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Transmog",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Zenith Armor",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Apply Transmog",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Unlock Transmog",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Remove Transmog",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Standard",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Event",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "{c05}Billing{/c}",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Unlocked",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Create Weapon",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Upgrade Weapon",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Gou Weapons",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "G Suprem Weapons",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "G Rank Weapons",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Level GR Weapons",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Exotic Weapons",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Evolution Weapons",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "{c05}Premium Weapons{/c}",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Zenith Weapons",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Meld Results",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "{c02}【Send to Box】{/c}",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "素材となる天廊石を選択して下さい。\n{c05}１００％{/c}になるまで{c05}素材を投入{/c}し、\n{c05}素材を確定{/c}で天廊石を再生します。",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "天廊石を再生します。",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "素材を選択して下さい。",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "個数を選択して下さい。\n\n　{k00}決定する",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "天廊石を再生します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "{k03}Cancel Materials",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "アイテムボックスに空きがありません",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "――――――",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Select Gem to be created.",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "How many?\n\n　{k00}Confirm",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "No gems can be made",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Create Deco",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "G Decos",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "SP Decos",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "G Grade Decos",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Refine GX Decos",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Insert Deco",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Remove Deco",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Power Phial",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Ele Phial",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Status Phial",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Stun Phial",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Try to Remove All",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Using",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Try to Craft All",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "{K011}Source Details",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Source Details",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "[Source Weapon]",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "{k00}Create",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Confirm source weapon.\n\n                     {k03}Switch Details",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Swap Mat",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Show All",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Monster",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Hunter Festival",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Content",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Events",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Other",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Create Cuff",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "G Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Zenith Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Hiden Cuffs",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Equip Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Remove Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "You may only attach 2 cuffs total.",
+      "target": ""
+    }
+  ]
+}

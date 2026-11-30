@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8d4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "\n      {c05}≪Retire Quest≫{/c}\n\n Stop the Quest and return\n to town?【1P】\n\n You will revert to your\n pre-Quest status, and any\n progress made during this\n Quest will be lost.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "\n      {c05}≪Retire Quest≫{/c}\n\n Stop the Quest and return\n to town?\n\n You will revert to your\n pre-Quest status, and any\n progress made during this\n Quest will be lost.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "\n    {c05}≪起きるかミャ～？≫{/c}\n\n 操作練習を中断して無理やり\n 起きるかミャ～？\n 剥ぎ取ったり採集した素材は\n 持ち帰りはできないミャ～\n ご主人様の状態は、寝る前\n の状態に戻るミャ～\n\n     いいかミャ～？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "\n　    {c05}≪クエスト終了≫　{/c}\n\n クエストを中断して【１人】\n で街へ戻り、勝利報酬のみを\n 受け取ります。            \n 現在のクエストに復帰するこ\n とはできません。また、アイ\n テムポーチやゼニーは【現在\n の状態】で街に戻ります。\n \n     よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "\n　    {c05}≪クエスト終了≫　{/c}\n\n クエストを終了して【１人】\n で街に戻ります。          \n \n 現在のクエストに復帰するこ\n とはできません。また、アイ\n テムポーチやゼニーは【現在\n の状態】で街に戻ります。\n \n     よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "\n　   {c05}≪Rescue Signal≫{/c}\n\n Signal the Guild to escape\n from the Floor.\n {c05}※It is counted as a Quest{/c}\n {c05}Clear and you will return{/c}\n {c05}to town.【1P】{/c}\n\n After being rescued, you\n will be unable to return\n to this Floor.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "\n　　    {c05}≪強制離脱≫{/c}\n この操作を行うとステージ\n から離脱し、精算画面へと\n 移行します。\n {c05}※クエストクリアとなり、{/c}\n {c05}【１人】で街に戻ります。{/c}\n \n 強制離脱後は、この\n ステージに戻ってくること\n はできません。\n \n     よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "\n　　    {c05}≪強制離脱≫{/c}\n この操作を行うとステージ\n から離脱し、精算画面へと\n 移行します。\n {c05}※クエスト失敗となり、{/c}\n {c05}【１人】で街に戻ります。{/c}\n \n 強制離脱後は、この\n ステージに戻ってくること\n はできません。\n \n     よろしいですか？",
+      "target": ""
+    }
+  ]
+}

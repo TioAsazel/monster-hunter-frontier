@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fa8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "本日の「毎日参加報酬」を手に入れました",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c18}対象{c17}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c18}歌玉（個）{c17}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}※撃退では歌玉が手に入りません{c17}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "モンスターから{c02}歌玉{/c}を入手しました",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}前日の祈珠が確定しました\n{c05}ボーナスターゲットが更新されています",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}現在選択している祈珠がレベル上限に達し\n{/c}これ以上歌玉に祈りの力が込められません。\n{/c}他の祈珠を選択してください。\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}まだ祈珠の選択が完了していません。\n{/c}祈珠を選択してください。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "GCP",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%d回目の部位破壊ボーナス！歌玉を%d個獲得！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%d回目の部位破壊ボーナス！迎撃Ｐを%d獲得！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%d回目の部位破壊ボーナス！\n発達部位の破壊で歌玉を%d個獲得！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%d回目の部位破壊ボーナス！\n発達部位の破壊で迎撃Ｐを%d獲得！",
+      "target": ""
+    }
+  ]
+}

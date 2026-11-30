@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e2c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Active Skills",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Active Skills",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Zenith Skills",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Automatic Skills",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Tower Decos",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Guild Food",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Special Effects (Weapon)",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Special Effects (Armor)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Special Effects (Armor)",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Tower Sigil",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Diva Defense : Song Skills",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Sigils",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Guild Poogie",
+      "target": ""
+    }
+  ]
+}

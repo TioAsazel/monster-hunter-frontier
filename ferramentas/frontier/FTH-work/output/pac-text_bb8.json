@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bb8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "My Series Search functions",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "will be explained below.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【What is My Series?】\nMy Series is the general term for these\nfacilities.\n\n ■My House\n   Manage your items, equipment or\n   practice weapons.\n\n ■My Garden\n   Receive items from Straw Cats\n   and look after Guukus\n\n■ My Gallery\n   Place furniture to show off your\n   sense of style",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "■ My Tore\n   From HR4 use poogie points to expand\n   the poogie farm.\n\n■ My Support\n   Manage and Train Halk and Partnya.\n   ※Solo Area Only.\n\n■ My Missions\n   From HR5 take missions and check\n   achievements.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "In my series up to 30 hunters, including\nyourself, can gather in the same place.\n\nChat with the 'send to current location'\nsetting to chat with people gathered in\nthe current area.\n(With password lock applied it can also\nbe used as a place to chat with friends only)\n\n※If you are idle for too long, you may\nbe automatically logged out.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【移動先について】\nマイシリーズを検索した結果先に移動するの\nですが、ここで注意を。\n　「移動先は今現在自分のいるランド内の\n　　選択したマイシリーズに移動する」\nこのような移動となります。\n\n例：\n　Ａさんがランド６にいて、自分がランド\n　１にいる状態で、検索からＡさんのマイ\n　ハウスに移動しても、ランド１内にある\n　Ａさんのマイハウスに移動するため、Ａ\n　さんに会えるわけではない。\n",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "移動先で待ち合わせする場合は、必ず同じ\nランドで行うようにしてください。\n\nまた、移動先の項目には「マイガーデン」\nがありませんが、マイシリーズ間は繋がっ\nているため、別の移動先を経由することで\n移動することができます。\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "【招待設定について】\nマイハウスの本棚を調べると「マイハウス\n招待設定」を行うことができます。\n\n　ＣＬＯＳＥ…\n　　　自分以外は誰も出入りすることが\n　　　できなくなります。\n　ＯＰＥＮ…\n　　　表示される項目から条件を設定し、\n　　　それに該当する人だけが出入り\n　　　できます。\n　ＰＡＳＳＷＯＲＤ…\n　　　設定したパスワードを正しく入力\n　　　できた人だけが、出入りできます。\n",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "＜注意＞\nここで行った設定は、全てのマイシリーズに\n対応しています。\n\n設定終了後、再度マイハウス招待設定を開く\nと表示上は設定が解除されたように見えます\nが、前回の設定は反映されたままになってい\nます。ご安心ください。\n",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "【名前検索】\n「検索をする」を選択後に表示される検索方\n法のひとつです。\n\n訪問したい先の名前が分かれば、名前を入力\nして検索することができます。\n\n名前の全てを入力しなくても、そこまでの\n名前（文字）で検索を行います。そのため、\n途中まで似た名前の人も検索結果に出ること\nになります。\n\n入力する名前は、先頭から入力してください。\n名前の途中や途中の一部を入力した場合は、\n「そういった名前の人」として検索されます。\n",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "【ＩＤ検索】\n「検索をする」を選択後に表示される検索方\n法のひとつです。\n\n名前検索の場合、同じ名前の人が複数いた場\n合は、誰が自分の行きたい先か分かりづらい\nのですが、こちらの【ＩＤ検索】では、複数\n人が同じＩＤを持つことはないため、ＩＤを\n知っていた場合は間違いなく訪問したい相手\nのマイシリーズへ移動することができるよう\nになります。\n",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "＜注意＞\nＩＤの確認方法は、相手の個人ステータスを\n開いて確認したり、オプションで表示を切り\n替えることで、キャラクターの頭上に表示さ\nれる文字情報をＩＤに切り替えることができ\nます。\n",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "【フレンドリスト】\n「検索をする」を選択後に表示される検索方\n法のひとつです。\n\nフレンドリストに登録されている名前が一覧\nとなって表示されるので、そこから選択する\nことができます。\n",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "【猟団リスト】\n「検索をする」を選択後に表示される検索方\n法のひとつです。\n\n自分が所属している猟団の団員名が一覧と\nなって表示されるので、そこから選択する\nことができます。\n",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【足あとリスト】\n「検索をする」を選択後に表示される検索方\n法のひとつです。\n\n自分のマイシリーズに訪れた人の名前が一覧\nとなって表示されます。同じ人が複数回訪れ\nてもリスト上には１人としてカウントされる\nので、「同じ名前で別の人かも」という状況\nにはなりません。\n",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "＜注意＞\n足あとリストに反映されるまでの時間は、多\n少かかります。リストに反映されない場合は、\nしばらく時間をおいてから、確認するように\nしてください。また、足あとリストに限らず、\n一覧画面を開いたままでリストの内容が変化\nすることはないので、ご注意ください。\n",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "【○○○へ移動する】\nリストから移動したい相手を選択した後に表\n示される項目です。\n\n各マイシリーズ別の項目が表示されるので、\n移動したい場所を選択してください。\n実際に移動すると画面右上に、移動先の場所\n名と持ち主の名前が表示されます。\n",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "＜注意＞\n①マイガーデンは項目として表示されてい\n　ませんが、移動先からマイガーデンに行\n　くことができます。\n②移動先のハンターがＨＲ３以下の場合は、\n　まだマイトレを利用できないため、\n　移動先の項目として表示されません。\n③マイサポートは個人用施設のため、\n　移動先の項目として表示されません。\n④移動先のハンターがＨＲ５未満の場合は、\n　まだマイミッションを利用できないため、\n　移動先の項目として表示されません。\n",
+      "target": ""
+    }
+  ]
+}

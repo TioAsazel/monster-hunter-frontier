@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d6c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "天廊遠征録開催中！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "天廊%sカジュアルモード解放！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "天廊%sカジュアルモード解放！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%sが第一区・天廊の番人を撃破!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%sが天廊の番人を%d体打ち破りました!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "天廊の番人を打ち破った功績がメゼポルタに広まりました!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "天廊%sの秘密が１つ明らかになりました!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "天廊%sの秘密が１つ解き明かされました!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%sが第二区・天廊の番人を撃破!",
+      "target": ""
+    }
+  ]
+}

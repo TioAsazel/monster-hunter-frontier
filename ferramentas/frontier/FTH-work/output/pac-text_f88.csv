@@ -1,0 +1,35 @@
+index,source,target
+0,Expiration,
+1,{c05}Boost Effects,
+2,{c05}Effect Duration,
+3,{K000}Activate Effect,
+4,{K003}What is Log In Boost?,
+5,"Obtained in
+%d week(s)",
+6,%02d-%02d %02d:%02d,
+7,{/c}Activate the effect?,
+8,Effect has been activated!,
+9,Cannot Activate Effect,
+10,"The effect is already
+activated!",
+11,"Cannot be activated while you
+are a member of a quest",
+12,"Unable to get info
+Please try later",
+13,Cannot activate effect<INLINE>Please try later,
+14,"{/c}連続ログインブースト効果を発動中です。
+
+毎日プレゼントを受け取ると
+毎日ブーストタイムが発動し、
+連続ログインブーストはキャンセルされます。
+
+毎日プレゼントを受け取りますか？
+",
+15,Log In Boost Available,
+16,"{/c}連続ログインブースト効果を発動中です。
+
+ブーストタイムを受け取ると
+連続ログインブーストはキャンセルされます。
+
+ブーストタイムを受け取りますか？
+",

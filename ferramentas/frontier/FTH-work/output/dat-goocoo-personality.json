@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/personality",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "のんびり",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "さみしがり",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ゆうとうせい",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "むてっぽう",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Cool",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガキ大将",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "オタク",
+      "target": ""
+    }
+  ]
+}

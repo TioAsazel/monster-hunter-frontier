@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_764",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "カプリンクプロフィール",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "お待ちください...",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "プロフィール公開設定",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "検索可能設定",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "  検索されません  ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "検索対象になります",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "MHF-Zプレイ情報の公開",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "非公開",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": " 公開 ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "MHF-Zオンライン状態の公開",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "プロフィール画像を変更",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "カプネーム編集",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Edit Comment",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "カプリンク表示設定",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "カプトークを始める",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "仲良しに追加",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "仲良しから削除",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "このゲームに招待",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "カプトモ申請を承認する",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "カプトモ申請を無視する",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "カプトモ申請を撤回する",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "カプトモ申請する",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Capname     ：",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Captomopas  ：",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Character   ：",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Comment     ：",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "メール通知設定",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "カプトーク受信範囲設定",
+      "target": ""
+    }
+  ]
+}

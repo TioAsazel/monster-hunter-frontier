@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5b8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Penny Pinching\nActivate this to reduce the\nchance of Horns, Pickaxes,\nand Bugnets breaking.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Piggie Discount\nActivate this to get 10% off\nmaterial and Zenny prices\nin the Furniture Shop.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Porky Body\nActivate this to halve\nstamina lost when blocking\nor evading.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Status Attack\nActivate this to increase\nthe attribute value of\nstatus attacks.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Rich Piggings\nActivate this to slightly\nincrease the chance of\ngetting a Quest reward.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Piggie Protector\nActivate this to sometimes\nreduce damage taken from\nattacks.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Pigs Might Flee\nActivate this to halve the\namount of stamina lost\nwhen fleeing.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Transporker\nActivate this to halve the\nstamina lost when running\nwhile carrying.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Master Trapper\nActivate this to improve\ntrap-combining skills.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Curly-Tail Ninja\nActivate this, and skin will\noccasionally harden and\ndeflect attacks.",
+      "target": ""
+    }
+  ]
+}

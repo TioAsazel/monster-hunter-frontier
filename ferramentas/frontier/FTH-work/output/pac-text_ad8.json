@@ -1,0 +1,501 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ad8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Upgrade Caravan Gem",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Change Gem Color",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}Upgrade with Gacha Coins{/c}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "About Special Smith",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Daily",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Carefully",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Smith's Maintenance",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Artisan's Matineance",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Upgrade Level %d",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Random",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Random Color",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Changed to Rainbow!",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Change to Rainbow",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Change to Pink",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Change to Brown",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Change to Yellow",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Change to Green",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Change to White",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Change to Blue",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Change to Cyan",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "\n　１度おていれをすると、おていれ\n　有効期限が１週間になります。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "\n　１度おていれをすると、おていれ\n　有効期限が２週間になります。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "\n　１度おていれをすると、おていれ\n　有効期限が３週間になります。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "\n　１度おていれをすると、おていれ\n　有効期限が３０日になります。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "[Upgrade Conditions]\nIncrease fame to Up-and-coming\nHunter and collect 259 Rainbow\nPoints.",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "[Upgrade Conditions]\nImprove Caravan Gem to\nLevel Two and collect 962\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "[Upgrade Conditions]\nImprove Caravan Gem to\nLevel Three and collect 1739\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "[Upgrade Conditions]\nImprove Caravan Gem to\nLevel Four and collect 2516\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "[Upgrade Conditions]\nImprove Caravan Gem to\nLevel Five and collect 3330\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "[Upgrade Conditions]\nImprove Caravan Gem to\nLevel Six and collect 4181\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "[Upgrade Conditions]Only after GR700.\nImprove Caravan Gem to\nLevel Seven and collect 5296\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "[Upgrade Conditions]Only after GR800.\nImprove Caravan Gem to\nLevel Seven and collect 7047\nRainbow Points.",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "If you’re desperate\nfor a change of hue,\nleave it to me--\nI know what to do!",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "If you’re desperate\nfor a change of hue,\nleave it to me--\nI know what to do!",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "\n{c05}  If Premium Course is Active\n  Changing Gem Color is Free!{/c}",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "おていれの方法を選んで下さい。\n{c05}強化段階によってＣＰ値が変化します。{/c}",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Select the level to upgrade.",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "狩人珠の色を変更する方法を\n選んで下さい。",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "I’ll need $ of your CP.\nDoes that sound reasonable?",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "現在の有効期限より短い場合でも\n上書きされるけどイイかい？",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "●桃を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "●茶を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "●黄を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "●緑を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "●白を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "●紫を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "●水を強化 +%d",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "【強化内容】\nきんぴか小判Ｇ1個につき\n%sの値を+%dする\n現在の値:%d/%d",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Choose the color to change\nusing Gacha Coins.",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "{/c}きんぴか小判Ｇ(%d)個で%s≪●%s≫{/c}を強化します。\nよろしいですか？\n\n%s●%s{/c}：%d→%d/%d\n{c05}(上限を超える値にはなりません){/c}",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "{/c}きんぴか小判Ｇを(%d)個消費します。\n本当によろしいですか？\n\nきんぴか小判Ｇ：%d→%d",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "狩人珠の色を強化しました",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "強化量を決めてください\n\n　{k00}強化する",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "桃",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "茶",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "黄",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "緑",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "白",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "紫",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Water",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "{c75}",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "{c76}",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "{c77}",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "{c78}",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "{c79}",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{c80}",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "{c81}",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Change it now for free!\nSounds good?",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Choose the color you want to\nchange to.",
+      "target": ""
+    }
+  ]
+}

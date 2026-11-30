@@ -1,0 +1,54 @@
+pac-help-pages.csv | 3 | The main element of the Hunting
+Road is the "Hunting Road Quest".
+
+{c20}◆Quest Participation◆{c17}
+The conditions to hos
+pac-hunter_navi-step-summary.csv | 8 | Let's get a Poogie!
+Learn how the Poogie's Skill Cuffs work!
+pac-text_1030.csv | 33 | {k10} Start Search
+pac-text_1064.csv | 2 | Select the Item to Store.{j}Item(s) stored.{j}{c05}Item Box is full.{j}Select the Item to Take Out.{j}Select Where to Pl
+pac-text_108c.csv | 1 | {j}This quest required
+%dz
+contract fee。
+Are you sure?{j}This quest does not require
+a contract fee。
+Are you sure?{j}Que
+pac-text_108c.csv | 2 | ↑↓選択　{k0}決定　{k1}キャンセル　{k3}ウェブ解説({i100}マークありの時）{j}↑↓選択 ←→詳細改ページ {k0}決定　{k1}キャンセル　{k3}検索　{k11}ソート{j}↑↓選択　{k00}決定　{k01}キャンセ
+pac-text_108c.csv | 7 | 毎週さまざまなクエストが配信され、
+旬なクエストが受注できます。{j}基本的なクエストを受注することができ
+ます。{k5}{k8}で表示切替が可能。
+{c05}※エクストラクエストは黄文字で表示{/c}{j}Accept Special Q
+pac-text_2e4.csv | 83 | {/c}Choose Skill Cuffs to Equip
+pac-text_2e4.csv | 84 | {/c}Choose Skill Cuffs to Remove
+pac-text_2e4.csv | 85 | {/c}Cannot equip anymore Skill Cuffs
+to this Poogie's costume.
+pac-text_2e4.csv | 90 | {c04}You dont have any Skill Cuffs
+pac-text_2e4.csv | 274 | Craft ＳＡ Skill Cuffs
+pac-text_2e4.csv | 275 | Craft ＳＢ Skill Cuffs
+pac-text_2e4.csv | 276 | Craft ＳＣ Skill Cuffs
+pac-text_2e4.csv | 277 | Craft ＰＡ Skill Cuffs
+Needs {c05}ＰＡ Cuff Tickets{/c}
+pac-text_2e4.csv | 278 | Craft ＰＢ Skill Cuffs
+Needs {c05}ＰＢ Cuff Tickets{/c}
+pac-text_2e4.csv | 279 | Craft ＰＣ Skill Cuffs
+Needs {c05}ＰＣ Cuff Tickets{/c}
+pac-text_2e4.csv | 298 | Craft ＳＺ Skill Cuffs
+pac-text_2e4.csv | 299 | Craft ＰＺ Skill Cuffs
+Needs {c05}ＰＺ Cuff Tickets{/c}
+pac-text_2e4.csv | 342 | Craft Hiden Skill Cuffs.
+pac-text_2e4.csv | 343 | Upgrade Hiden Skill Cuffs.
+{c05}Basic Skill Cuffs{/c} are required
+for this.
+pac-text_2e4.csv | 344 | Upgrade to True Skill Cuffs.
+Corresponding {c05}Hiden Jewel{/c} is
+required for this.
+pac-text_40.csv | 156 | {/c}
+Public Bar in this Land
+
+Search for a Public Bar
+
+
+ {/c}{k00} Confirm    {k01} Back
+
+pac-text_524.csv | 91 | Skill Cuffs are not active in this quest
+pac-text_b98.csv | 6 | {k10} Start Search

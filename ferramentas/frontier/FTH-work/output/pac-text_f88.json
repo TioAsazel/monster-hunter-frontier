@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f88",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Expiration",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c05}Boost Effects",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}Effect Duration",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{K000}Activate Effect",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{K003}What is Log In Boost?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Obtained in\n%d week(s)",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%02d-%02d %02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}Activate the effect?",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Effect has been activated!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Cannot Activate Effect",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "The effect is already\nactivated!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Cannot be activated while you\nare a member of a quest",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Unable to get info\nPlease try later",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Cannot activate effect<INLINE>Please try later",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{/c}連続ログインブースト効果を発動中です。\n\n毎日プレゼントを受け取ると\n毎日ブーストタイムが発動し、\n連続ログインブーストはキャンセルされます。\n\n毎日プレゼントを受け取りますか？\n",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Log In Boost Available",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}連続ログインブースト効果を発動中です。\n\nブーストタイムを受け取ると\n連続ログインブーストはキャンセルされます。\n\nブーストタイムを受け取りますか？\n",
+      "target": ""
+    }
+  ]
+}

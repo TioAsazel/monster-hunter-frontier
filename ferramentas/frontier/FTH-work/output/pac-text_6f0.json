@@ -1,0 +1,1431 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6f0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Returning to Town in 20 seconds",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Returning to Village in 20 seconds",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Returning to Town in 1 minute",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Returning to Village in 1 minute",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Quest Clear!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Reward decreased by %dz.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%d minutes left",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "You did a good job",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Quest Failed",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Time Limit is %d Minutes",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Time Over",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Supplies Received",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Delivered Requested Item",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Target Monster Captured",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Target Monster Slain",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Sub-A Supplies Received",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Sub-B Supplies Received",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Achieved Main Objective",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Achieved Sub-A Objective",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Achieved Sub-B Objective",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Completed all compulsory objectives",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Completed 1 compulsory objective",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Returning to Town in 10 seconds",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Returning to Village in 10 seconds",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "演習・部位破壊成功したので{c04}加算",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "演習・体力回復したので{c02}減算",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "演習・演習失敗により{c02}減算",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "演習・お守りを貰ったので{c02}減算",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "演習・に 加算",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "演習・釣りをしたので{c04}加算",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "演習・採掘をしたので{c04}加算",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "演習・虫捕りをしたので{c04}加算",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "古龍は傷付き逃げ去ったようだ",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "・・・Almost waking up・・・",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Just a dream・・・",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "各耐性に強くなった！",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "気候の変化に強くなった！",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "気絶しなくなった！",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "早食いになった！",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "状態異常に強くなった！",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "モンスターに狙われやすくなった…",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "各耐性に弱くなった…",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "守るべき絆を感じる…",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Attack increased!",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Defense increased!",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{c02}失敗条件が成立しました…{/c}",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "%s has withdrawn.",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "%s  fainted.",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "{c04}対戦相手がリタイアした。",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "対戦に勝利した。",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "対戦に敗北した。",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "決着がついた！",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "決着がつかなかった…",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{c04}メインターゲットが達成された…",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "{c04}サブターゲットＡが達成された…",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "{c04}サブターゲットＢが達成された…",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "{c04}マストオーダーが１つ達成された…",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "{c04}マストオーダーが全て達成された…",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "%sの仕掛けた %s にハマった…",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "%sが %s に掛った！",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "%sの仕掛けた %s を解除した！",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "%sに %s を解除された…",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "罠の解除に失敗した…",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "%sを手に入れた！",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "%sを使用した！",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "通り名称号スキルが発動した！",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "通り名称号スキル消滅…",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "あと２０秒で次のクエストに移動します",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "あと１分で次のクエストに移動します",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "あと１０秒で次のクエストに移動します",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "%sを使用した！",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "%sはリタイアしました。",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Attack increased!",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Health gradually recovers!",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "報酬が増えた！！！",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "・・・効果がなかった・・・",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "報酬がなかった・・・",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "%sを使用しなかった",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "%d秒以内に、【個人】が虫取りで",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "%d秒以内に、【個人】が釣りで",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "%d秒以内に、【個人】が採集で",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "%d秒以内に、【個人】が採掘で",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "%d秒以内に、【個人】が%sを使用せよ！",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "%d秒以内に、【個人】が%sを捨てよ！",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "%d秒以内に、【個人】が複数種のモンスターを討伐せよ！",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "%d秒以内に、【個人】が２種調合アイテムを完成させよ！",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "%d秒以内に、【個人】が３種調合アイテムを完成させよ！",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "%d秒以内に、【個人】が毒状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "%d秒以内に、【個人】が雪だるま状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "%d秒以内に、【個人】が目撃状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "%d秒以内に、【個人】が睡眠状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "%d秒以内に、【個人】がにおい状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "%d秒以内に、【個人】が気絶状態になれ！",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "%d秒以内に、【個人】がベースキャンプに行け！",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "%d秒以内に、【個人】のマイトレプーギーを出現させよ！",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "%d秒以内に、【個人】が一時的なスタミナ切れを起こせ！",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "%d秒以内に、【個人】が山菜ジジィと会話せよ！",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "%d秒以内に、【個人】のアイテムポーチを空にせよ！",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "%d秒以内に、【個人】が１回の釣りで",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "%d秒以内に、【個人】が１回の採集で",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "%d秒以内に、【個人】が１回の採掘で",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "%d秒以内に、【個人】が別のハンターを蹴れ！",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "%d秒以内に、【個人】がチャットアクションを実行せよ！",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "%d秒以内に、【個人】が%dＣＰ以上のアイテム交換をせよ！",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "%d秒以内に、【個人】が一定量のダメージを受けよ！",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "%d秒以内に、【個人】が別のハンターからアイテムを受け取れ！",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "%d秒以内に、【個人】がダメージを受けずに、【ＰＴ】で%sを討伐せよ！",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "%d秒以内に、【個人】が段差登りをしろ！",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "%d秒以内に、【個人】が足元が水の場所に移動せよ！",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "%d秒以内に、【個人】がツタ上り動作で上りきれ！",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "%d秒以内に、【個人】が高い場所からジャンプして下りろ！",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "%d秒以内に、【個人】が溶岩の熱でダメージを受けろ！",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "%d秒以内に、【個人】が武器を出し続けろ！！",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "%d秒以内に、【個人】が走り続けろ！",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "%d秒以内に、【個人】がしゃがみ続けろ！",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "%d秒以内に、【個人】が決して走るな！",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "%d秒以内に、【個人】がエリア移動するな！",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "%d秒以内に、【ＰＴ】が%sを討伐せよ！",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "%d秒以内に、【ＰＴ】が%sをマヒ状態にせよ！",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "%d秒以内に、【ＰＴ】が%sを毒状態にせよ！",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "%d秒以内に、【ＰＴ】が%sを捕獲せよ！",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "%d秒以内に、【ＰＴ】が%sを睡眠状態にせよ！",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "%d秒以内に、【ＰＴ】が%sを罠にはめよ！",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "%d秒以内に、【ＰＴ】が%sの部位破壊をせよ！",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "%d秒以内に、【ＰＴ】が%sの尻尾切断をせよ！",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "%d秒以内に、【ＰＴ】からアイテムを受け取れ！",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "%d秒以内に、【ＰＴ】にアイテムを渡せ！",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "%d秒以内に、【ＰＴ】がチャットアクションを実行せよ！",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "%d秒以内に、【ＰＴ】全員が近くに集まれ！",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "%d秒以内に、【個人】がカメラを回せ！",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "%d秒以内に、【個人】の体力を最大まで回復しろ！",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "%d秒以内に、【個人】の体力を瀕死状態にしろ！",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "%d秒以内に、【個人】のスタミナの上限を最大値にしろ！",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "%d秒以内に、【個人】がエリア移動しろ！",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "%d秒以内に、【個人】が%sに攻撃をあてろ！",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "%d秒以内に、【個人】が%sに貼り付け！（１０Ｍ以内）",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "%d秒以内に、【個人】が逃げからの緊急回避をきめろ！",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "%d秒以内に、【個人】が尻もちをつけ！",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "%d秒以内に、【個人】が武器を収めろ！",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "%d秒以内に、【ＰＴ】全員がサインを発信しろ！",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "そのアクション【%s】",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "その秒数【%d】",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "その数【%d】",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "%dCP以上手に入れろ！",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "「",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "」",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "%sが緊急ミッション達成！ %dCP獲得！！",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "%s、緊急ミッション失敗！",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "%sに緊急ミッションが発生！！",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "%sは、もう復活出来ません。",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "しかし！！",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "あなたの行動が奇跡を起こすかも！！！",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "%sの熱い友情がアイルーの心を揺さぶった…",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "ていねいに素材を選んだ！",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "{c05}%dCP{/c}を手に入れた",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "CPを取ることができなかった",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "これ以上のCPは取れない",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "会心率が上がった！",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "ぶれ幅が小さくなった！",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "移動速度が上がった！",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "フトコロのへそくりアイテムを使った！",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "追い込まれてふっきれた！",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "%s has temporarily retreated from battle!",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "%s has returned to the battle!",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "お試しラスタ",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "剥ぎ取りの極意の効果！",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "%s completed an urgent task! Won %s!",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Instructor",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Item pouch is full… Discarded item.",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "？？？",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "%s「%s」",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "------",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Sedation support requested!",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Poison support requested!",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Resurrection support requested!",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Destruction support requested!",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Sedation is now possible!",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Poison is now possible!",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Resurrection is now possible!",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Destruction is now possible!",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Sedation support was carried out!",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Poison support was carried out!",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Resurrection support was carried out!",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Destruction support was carried out!",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "%s injured",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Temporarily returning.",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "%s started moving",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Defeated %s",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "We received recovery support!",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Poogie is cheering!",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "The Pioneer Base Camp Cat has something to say.",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Assist Course's「Great Luck」 activated!",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Items have appeared!",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Support goods arrived",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "Out of stock",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "オリオールの熱い気合が注入された…",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "オリオールのほとばしる熱気を感じた…",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "オリオールの不器用な真心が伝わった…",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "%s has learnt「%s」",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Already learnt…",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Can't be used right now…",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Achieve another target!",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Secret Instructor S",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Secret Instructor R",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Secret conditions achieved!",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Physical strength recovered!",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Attack increased!",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "Defense increased!",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "Skill [%s] was activated!",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "Odibatorasu seems to be retreating",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "The monster was driven away",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "%d remaining until failure",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "力強い意志の絆を感じる…",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Increased attack power",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "仲間からの強い絆を感じる…",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "防御力が上がった",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "【Soul Revival】activated!",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "Hunting Medal Effect!",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "Poogie used %s!",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "Returning to Town in %s sec",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "Returning to Town in %s min",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "Moving to Next Quest in %s sec",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "Moving to Next Quest in %s min",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Entering Sky Corridor in %s sec",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "Moving to Next Floor in %s sec",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Had %s",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "Removed %s",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Achieve the conditions to gain a treasure!",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "Achieved! A treasure is available somewhere!",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Rewards added due to active course!",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "%s completed an Urgent Mission! Earn %dCP.  %d double bonus occurs!",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Obtained {c05}%dCP{/c} for part destruction.",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Door Opened",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "Attack increased!",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Defense increased!",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Metabolism increased!",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Received %7d Gm",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Assist Course effect activated!",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "Crossing success!",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Cactus thorns pierce you!",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "Thorns pierce deeper!",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "%s successfully crossed！",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "【Returning Bonus】Goddess' Embrace activated!",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "Obtained {c05}%dCP{/c} by collecting %s",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "New・Returning Hunter Bonus Activated!",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Course's【Soul Revival】Activated！",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "Cannot fit any more in the box",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "%s loaded",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Loaded an incorrect round, launch activation failed・・・",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "No effect",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Ready to launch!",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Requesting sedation support!",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Requesting poison support!",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Requesting revival support!",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Requesting destruction support!",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Sedation is now possible!",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Poison is now possible!",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Resurrection is now possible!",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Destruction is now possible!",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "回復支援を受けました！",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "納品アイテムを持っていない",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "歌姫の祈歌効果を得た！",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "パーティーに歌姫の祈歌効果がもたらされた！",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "祈歌効果【歌姫の加護】が発動した！",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "Ｌラスタ同行券が使用されました。",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "支援として%dGm手に入れた",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "ステージクリア！%dGm獲得",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "約１０秒後全員で次のステージに進みます",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "約１０秒後全員で先に進みます",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "部位破壊ボーナス発生。%d狩P獲得！",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "約２０秒後全員で次のステージに進みます",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "楽しい夢だった！",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "約１０秒後先に進みます",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "約１０秒後次のステージに進みます",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "約２０秒後次のステージに進みます",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "残りクリア可能回数  %d回",
+      "target": ""
+    }
+  ]
+}

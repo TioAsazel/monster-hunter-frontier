@@ -1,0 +1,13 @@
+index,source,target
+0,Date: %02d/%02d/%02d %02d:%02d:%02d,
+1,"Name: %s
+",
+2,"ID: %s
+",
+3,"Subject: %s
+",
+4,"Main Body: %s
+",
+5,Your Item Bag is full.,
+6,Obtained %d x %s,
+7,Failed to obtain item(s).,

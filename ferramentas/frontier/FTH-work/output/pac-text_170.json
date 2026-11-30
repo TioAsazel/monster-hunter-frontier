@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_170",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "…なんかとんでもニャいとこに来てしまったニャ。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "お祭り気分の勢いに任せたのが失敗だったニャ？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ニャー、来てしまったからには何かしニャくては…。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "そうニャ！応援ニャ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "みんな　がんばってニャー！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "フレーッ！フレーッ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "なんだかムナシクなってきたニャ…。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "…実はボクたちでも狩れるんじゃないかニャ？",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "本気ニャ？！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "確かにここまで来たのもニャにかの縁…。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "本当に行くのニャ？ニャ？　",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "……。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "け、けど、やっぱりこわいニャー！！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "け、けど、やっぱりこわいニャー！！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "け、けど、やっぱりこわいニャー！！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "け、けど、やっぱりこわいニャー！！",
+      "target": ""
+    }
+  ]
+}

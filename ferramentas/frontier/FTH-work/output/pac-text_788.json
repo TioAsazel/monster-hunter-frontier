@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_788",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ロビー:OFF/クエスト:OFF",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ロビー:ON/クエスト:OFF ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ロビー:OFF/クエスト:ON ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ロビー:ON/クエスト:ON  ",
+      "target": ""
+    }
+  ]
+}

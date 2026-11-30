@@ -1,0 +1,12 @@
+index,source,target
+0,"Change various operational settings.
+These settings can be adjusted in game.",
+1,キー入力の設定を行います。,
+2,Set Mouse input On/Off.,
+3,Lock the Mouse Cursor inside the game window.,
+4,Set the Audio Output method.,
+5,Set the Music volume.,
+6,Set the Special Effects volume.,
+7,Adjust the Screen Brightness.,
+8,Reset Settings to Default.,
+9,Return to Game Menu.,

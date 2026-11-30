@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/hunter_navi/chapter/name",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Old SR",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "GR",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sigils",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Conquest",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Diva",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Longplay",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "HR4",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Ravi",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Various",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "GR 2",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "GR 3",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Novices",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6a4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "基本アクション",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sword & Shield",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Dual Swords",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Tonfa",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Long Sword",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunting Horn",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Gunlance",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Bowgun",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Bow",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Switch Axe F",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Magnet Spike 1",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Magnet Spike 2",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "System",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Chat",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Gallery",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Guild Message",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Nyanrendo",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Convenience Functions",
+      "target": ""
+    }
+  ]
+}

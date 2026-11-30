@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d30",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "トレジャー隊お土産",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Treasure",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "souvenir",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Treasure",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Treasure",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%sの手紙",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k00}報酬を受け取る",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "、",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Outcome：",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Comment：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Discovered：",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Great Success!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Success!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Failure!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "猟団員のみんなが、\nあちこちトレジャー隊へ行かせてくれたニャ！\n全部で%d回行ってきたニャ！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "行ってきた場所は…",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "の%d箇所ニャ！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "色々持って帰ってきたニャ☆",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "良いモノ見つけたニャ～",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "成果を見るのニャ！！",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ニャニャニャ！いかがかニャ！？",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "色々持って帰ってきたニャ☆",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "良いモノ見つけたニャ～",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "成果を見るのニャ！！",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ニャニャニャ！いかがかニャ！？",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "色々持って帰ってきたニャ☆",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "良いモノ見つけたニャ～",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "成果を見るのニャ！！",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ニャニャニャ！いかがかニャ！？",
+      "target": ""
+    }
+  ]
+}

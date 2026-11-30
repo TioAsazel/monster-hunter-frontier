@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9dc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Arriving at the destination.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Heading to the destination.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Arriving in a dream.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Heading to a dream.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Heading to the next destination.",
+      "target": ""
+    }
+  ]
+}

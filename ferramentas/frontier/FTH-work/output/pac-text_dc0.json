@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dc0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Guild Armor",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Event Armor",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "SP Armor",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hiden Armor",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dbc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Package Armor",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Kit Armor",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Gacha Armor",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "NetCafe Armor",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Long Play Armor",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "GCP Armor",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Promotional Armor",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Exotic Armor",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exotic Armor",
+      "target": ""
+    }
+  ]
+}

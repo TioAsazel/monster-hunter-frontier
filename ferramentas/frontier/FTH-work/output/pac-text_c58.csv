@@ -1,0 +1,76 @@
+index,source,target
+0,Search for a Guild to join.,
+1,"Search for a Guild to join.
+※Returnees can join a
+  Return Guild",
+2,"Search for recruting and
+a Guild that suits you.",
+3,Apply for a recruting Guild.,
+4,"Cancel the Guild application
+requested.",
+5,"Create a Guild.
+※Hunter's Life Course Only",
+6,"Create a Guild.
+※Guildless Hunters Only",
+7,Open the Guild Menu.,
+8,"Enter the Guild Hall
+※Only for Guild Rank Lv.2 and
+  above.",
+9,Donate Guild Points to the Guild.,
+10,"Donate points to upgrade
+and expand the Guild Rank
+and functions.",
+11,"Donate points to exchange
+them for Guild Event items.",
+12,"Manage Guild Points
+Exchange Event items
+Receive Monthly Gift's",
+13,Check the accumulated Guild Points.,
+14,"Guild Points can be exchanged
+for items.
+※Guild Leader only",
+15,"一ヶ月に一度【イベント補助券】を
+受け取ることができます。
+※猟団長専用",
+16,Check applicant members.,
+17,"Form an Alliance with other
+Guilds or search for them.",
+18,Find Alliances or request one.,
+19,"Form an Alliance with another
+Guild
+※Guild Leader Only",
+20,"【Guild Rules】
+ will be opened on the Official
+ Website.",
+21,"【Guild, Alliance, Rasta Board】
+ will be opened on the Official
+ Website.",
+22,Search for Guilds.,
+23,Check and Report Goals.,
+24,Check and set Goals.,
+25,"{c05}猟団チケット{/c}を消費して、
+設定中の目標の達成数を
+増やすことができます。",
+26,"{c05}猟団チケット{/c}を消費して、
+目標を取り消すことができます。",
+27,"モンスターの狩猟報告、
+収集した素材などの納品を行い、
+目標の達成報告ができます。",
+28,"猟団目標に関する説明を
+見ることができます。",
+29,猟団成果の確認ができます。,
+30,"猟団征伐戦の結果や実績などの確認、
+報酬の受取ができます。",
+31,"猟団や個人が獲得した実績や
+結果の確認ができます。",
+32,"HR帯ごとに受け取れる報酬の
+確認ができます。",
+33,報酬を受け取ることができます。,
+34,"猟団征伐戦が開催される時間帯を
+確認できます。",
+35,"猟団征伐戦で獲得できる
+各実績ptの確認ができます。",
+36,"猟団征伐戦についての説明を
+表示します。",
+37,"猟団部屋に移動します。
+{c05}※特別猟団部屋が利用可能です{/c}",

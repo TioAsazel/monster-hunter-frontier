@@ -1,0 +1,10 @@
+index | source
+0 | Deposit Item
+1 | Take Item
+2 | Change Equipment
+3 | Skill Cuff
+4 | Organize Items
+5 | Sell Items
+6 | Item Presets
+7 | Send to 2nd Box
+8 | Combine

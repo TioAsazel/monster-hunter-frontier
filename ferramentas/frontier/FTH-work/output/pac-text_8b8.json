@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8b8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【空いている】",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "【空いている】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【混雑】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【大混雑】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "【ほぼ満員】",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【酒場】",
+      "target": ""
+    }
+  ]
+}

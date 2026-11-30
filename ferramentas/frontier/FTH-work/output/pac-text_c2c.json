@@ -1,0 +1,4921 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c2c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Nice to meet you!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "0_H0",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Nice to meet you!~",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "0_H1",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "I'm inexperienced, but I look\nforward to working with you!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "0_H2",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Nice to meet... everyone!?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "0_H3",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Look forward to working with you!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "0_H4",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Let's combine our strength\nin the battle to come!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "0_H5",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "We finished the quest!~\nI wonder what we'll get!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "1_H0",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "We finished the quest!\nNice nice!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "1_H1",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "We finished the quest together!\nThank you for your cooperation!",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "1_H2",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "We finished the quest!?\nPulled it off somehow...",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "1_H3",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "We finished the quest together!\nThank you for your hard work!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "1_H4",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "We finished the quest\nand made some friends along the way.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "1_H5",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "A part broke! Nice!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "2_H0",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "A part broke! It's the best feeling!",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "2_H1",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Looks like a part broke!",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "2_H2",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "A part broke!\nKa-ching!",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "2_H3",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "A part broke!\nWe did a good job!",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "2_H4",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "A part broke!\nA wonderful sight!",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "2_H5",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "そろそろ折り返し地点かな？",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "3_H0",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "結構いい感じなんじゃないのー？",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "3_H1",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "モンスターが弱ってきた気がします\nなんとなくそう感じます",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "3_H2",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "もしかして、結構イケテルパーティー？",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "3_H3",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "順調に戦えてると思います",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "3_H4",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "もうひと踏ん張りだ！",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "3_H5",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "嵐ノ型はもう試した？",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "地ノ型とは一味違うらしいよ。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Ｇ級になるためにはＨＲ７になって",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Ｇ級昇格試験をクリアしないと\nいけないんだって",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "4_R300_998",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "秘伝書は持っていても\n装備しないと効果がないよ",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "4_R100_999",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "ミッションは\n腕試しにぴったりだよね",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "4_R299_999",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ミッションは挑戦してる？",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "マイミッションに行ってみるといいよ",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "4_R299_999",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "秘伝防具はもう作ってみた？",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "武器の種類ごとに特化した\n性能の防具があるんだって",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "4_R299_998",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "秘伝書育成ってやってる？",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "4_R300_999",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "新しい型はもう試してみた？",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "今までとは違った戦い方が\nできるようになるよ！",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "ハードコアクエストっていう\n難しいクエストがあるんだって",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "ハードコアクエストでしか\n手に入らない素材があるんだって",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ＨＲが５になったら、\n秘伝書がもらえるんだよね",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "どんな動きが会得できるか、楽しみだね！",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "ハードコアクエストで\nモンスターの部位破壊を達成すると",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "特別な食材が報酬で\n手に入ることがあるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "赤と白の秘伝防具を両方そろえると",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "秘伝二重装備が\nできるようになるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "4_R299_998",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "ＨＲが２になると\n自由区に入れるみたい",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "色んなハンターと出会えるといいな",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "4_R0_1",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "ＨＲ３になると、上位っていう",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "ちょっと難しいクエストに\n参加できるんだって",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "上位のクエストって難しいよね",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "まずは、慣れたモンスターで\n装備を整えようかな",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "クエスト難しいって思ったら\n受注ＨＲ３以上だったよ",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "上位用の装備を\n早く作りたいな",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "イャンガルルガの狩猟って\nＨＲ４で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "もうすぐティガレックス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "もうすぐマイガーデンで、\n何かが飼えるようになるって",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "すっごく気になるなー",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ＨＲ２になると、\nパローネ＝キャラバンへの",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "入場が許可されるって",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "何が出来るんだろう？",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "4_R0_1",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "マイトレって知ってる？",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "ＨＲ４になると\n管理できるみたい",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "ゴゴモアって\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "ＨＲ２になるとゲリョスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "イャンクック亜種の狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "ゴゴモアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "麻痺属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "タイクンザムザの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "イャンクックの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "ゲリョスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "毒属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "ババコンガの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "無属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "ダイミョウザザミの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "イャンクック亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "イャンクックの武器が\n強化できるとか…",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "ドスガレオスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "砂に潜るモンスターってきいたけど\n本当かな？",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "ＨＲ２になるとリオレイア狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "ＨＲ２になるとフルフルの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "ドドブランゴの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "ＨＲ２でリオレイア亜種狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "バサルモスの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "ＨＲ２になれば",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "フルフル亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "リオレイアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "毒属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "フルフルの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "ドドブランゴの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "氷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "リオレイア亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "リオレイアの防具を\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "バサルモスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "ヒプノックの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "睡眠属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "4_R1_30",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "フルフル亜種の狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "フルフルの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "ＨＲ２になるとグラビモスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "ヴォルガノスの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "でも、すっごく強いから\nしっかり準備したほうがいいって",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "ＨＲ２でディアブロス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "ショウグンギザミの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "ディアブロス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "ガノトトス亜種の狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "グラビモス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "次はＨＲ２だよね？",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "ガノトトスの狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "ラオシャンロン撃退のために",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "ＨＲ２以上の\nハンターが集まっているって",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "実力を見せるチャンスだね",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "ディアブロスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "モンスターの咆哮に強くなれる\n防具が作れるって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "ガノトトスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "ヴォルガノスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "ガードが強化できる\n防具が作れるって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "ショウグンギザミの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "無属性の武器の\n強化に使うらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "グラビモスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "グラビモス亜種の狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "グラビモスの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "アビオルグの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "これまで見かけなかった\n種類のモンスターらしいよ",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "ＨＲ２以上のハンターには、",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "いくつかの古龍討伐に参加する\n権利が与えられるって",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "実力を見せるチャンスだね",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "ＨＲ２になるとモノブロスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "デュラガウアの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "ＨＲ２でリオレウス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "グレンゼブルの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "モノブロス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "ＨＲ２になれば",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "リオレウス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "4_R1_1",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "リオレウスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "モンスターの居場所が察知できる\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "モノブロスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "一人でしか狩りに\n行けないって",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "デュラガウアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "氷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "グレンゼブルの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "リオレウス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "リオレウスの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "モノブロス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "モノブロスの防具が\n強化出来るとか",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "オオナズチ討伐のための\nハンターを募集してるみたい",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "姿が見えないってホントかな？",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "クシャルダオラ討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "すごい風を身にまとってるって",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "テオ・テスカトル討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "炎がすごいって聞いたよ",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "ナナ・テスカトリ討伐には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "炎がすごいって聞いたよ",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "キリン討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "雷に気をつけたほうが\nいいらしいよ",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "ＨＲ３になるとラージャンの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "パリアプリアの狩猟って\nＨＲ３で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "ヒプノック繁殖期の狩猟？\nＨＲ３から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "ＨＲ３になれば",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "ヴォルガノス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "4_R2_30",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "ラオシャンロン亜種撃退のために",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "ＨＲ３以上の\nハンターを集めてるって",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "砦を守りに行こうよ",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "ラージャンの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "パリアプリアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "ヒプノック繁殖期の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "ヒプノックの武器を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "ヴォルガノス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "ヴォルガノスの武器が\n強化できるとか…",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "上位の古龍討伐に参加する\nハンターの募集見た？",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "ＨＲ３から参加できるみたい",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "ＨＲ４になると\nアクラ・ヴァシムの",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "ＨＲ４になれば",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "エスピナス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "リオレウス希少種の狩猟？\nＨＲ４から許可されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "リオレイア希少種って\nＨＲ４から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "リオレウス希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "時折、ダメージを無効に出来る\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "イャンガルルガの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "火属性と雷属性に効果がある\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "リオレイア希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "時折、ダメージを無効に出来る\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "エスピナス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "エスピナスの武器を\n強化出来るとか…",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "ティガレックスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "攻撃力が上がる\n防具が作れるとか…",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "アクラ・ヴァシムの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "麻痺属性の武器が\n作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "ＨＲ４になれば",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "カム・オルガロンの\n狩猟に行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "エスピナス希少種の狩猟？\nＨＲ４から許可されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "クアルセプスの狩猟って\nＨＲ４で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "ＨＲ４になると\nアクラ・ジェビアの",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "ヒプノック希少種って\nＨＲ４から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "ＨＲ４になると\nベルキュロスの",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "ＨＲ４になると\nドラギュロスの",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "4_R31_50",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "カム・オルガロンの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "氷属性の武器が作れるように\nなるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "エスピナス希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "エスピナスの武器を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "クアルセプスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "雷属性に特化した\n武器が作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "アクラ・ジェビアの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "無属性の武器が\n作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "ヒプノック希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "ヒプノックの防具を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "ベルキュロスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "ずっと飛んでいる\nモンスターって噂だけど",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "ドラギュロスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "ベルキュロスの武器を\n強化できるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "武器の属性や戦うモンスターによって",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "秘伝書のスタイルを\n使い分けるといいみたい",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "4_R100_999",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "もう覇種モンスターとは戦った？",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "4_R300_998",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "覇種モンスターから\n手に入る素材を使うと",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "強力な武具が作れるんだって！",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "4_R300_998",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "ミッションに行ったら、\n教官がついて来てくれたよ",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "アドバイスもしてくれるし、\n心強いよね",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "4_R299_999",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "秘伝書の型、何がいいかな？",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "4_R300_999",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "そういえば\n最近睡眠学習も型を選べるみたい",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "そもそも型って何だろう？",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "4_R2_99",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "ＨＲが５になると",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "秘伝書を習得できるんだって",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "猟団には所属した？",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "気の合う仲間が見つかるかもよ",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "4_R2_999",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "ＨＲ５になると超絶のピアスが\n貰えるんだって",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "楽しみだよね",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "4_R51_99",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "お腹すいたー",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "こげ肉持ってない？",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "いい素材が手に入るといいな",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "開催中のイベントクエストって\nなんだっけ？",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "どのガイド娘が好み？",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "この前、ベースキャンプに",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "マイトレ管理人が来てたよ",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "秘薬を差しいれてくれるなんて",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "気が利くよね",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "4_R51_999",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "今日はたくさんクエストに行きたいな",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "次はどんな武器をつくろうかな",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "早く新しい武器が\n作りたいなー",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "早く新しい防具が\n作りたいなー",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "あの素材って\nどこで手に入るんだっけ？",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "部位破壊\n狙ってみようよ",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "討伐したら\n剥ぎ取りを忘れないでね",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "Tail! Tail!",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "あ！忘れ物した気がする",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "調合って難しいよね",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "4_R0_100",
+      "target": ""
+    },
+    {
+      "index": 423,
+      "source": "ＳＰ装飾品を作ってみようかな\n君はもう持ってる？",
+      "target": ""
+    },
+    {
+      "index": 424,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 425,
+      "source": "センショク草を集めてるんだけど\n虹色が出た時は最高に幸せだよ！",
+      "target": ""
+    },
+    {
+      "index": 426,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 427,
+      "source": "奇種モンスターを狩猟すると\n特別な報酬が貰えるらしいね",
+      "target": ""
+    },
+    {
+      "index": 428,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 429,
+      "source": "ＳＰ武器はＨＲ５以上のクエストで\nとても高い効果があるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 430,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 431,
+      "source": "汎用素材も揃ったから\n新しいＳＰ武器を作ろうかな",
+      "target": ""
+    },
+    {
+      "index": 432,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 433,
+      "source": "ＳＰ防具を作ろうと思うんだけど\n何色の防具を作ったらいいかな",
+      "target": ""
+    },
+    {
+      "index": 434,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 435,
+      "source": "亜種や変種に奇種、\n色々な種がいるんだな",
+      "target": ""
+    },
+    {
+      "index": 436,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 437,
+      "source": "剛猫は「ごうにゃ」って\n読むんだって",
+      "target": ""
+    },
+    {
+      "index": 438,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 439,
+      "source": "剛猫武器の生産は\n毎回ドキドキするよね",
+      "target": ""
+    },
+    {
+      "index": 440,
+      "source": "4_R100_998",
+      "target": ""
+    },
+    {
+      "index": 441,
+      "source": "片手剣の秘伝書は\nなかなかアツイらしいよ",
+      "target": ""
+    },
+    {
+      "index": 442,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 443,
+      "source": "双剣の秘伝書は\nスゴイって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 444,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 445,
+      "source": "大剣の秘伝書は\n豪快な内容らしい",
+      "target": ""
+    },
+    {
+      "index": 446,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 447,
+      "source": "太刀の秘伝書は\nとても参考になるみたい",
+      "target": ""
+    },
+    {
+      "index": 448,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 449,
+      "source": "ハンマーの秘伝書は\nガツンとくる内容なんだって",
+      "target": ""
+    },
+    {
+      "index": 450,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 451,
+      "source": "狩猟笛の秘伝書は\n凄まじいとの噂だよ",
+      "target": ""
+    },
+    {
+      "index": 452,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 453,
+      "source": "ランスの秘伝書は\n一度は読むべきとの噂だね",
+      "target": ""
+    },
+    {
+      "index": 454,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 455,
+      "source": "ガンランスの秘伝書は\nなかなか派手な内容らしい",
+      "target": ""
+    },
+    {
+      "index": 456,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 457,
+      "source": "ライトボウガンの秘伝書は\n素晴らしい内容なんだって",
+      "target": ""
+    },
+    {
+      "index": 458,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 459,
+      "source": "ヘビィボウガンの秘伝書は\n重みのある内容のようだよ",
+      "target": ""
+    },
+    {
+      "index": 460,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 461,
+      "source": "弓の秘伝書は\n非常に面白いらしいって",
+      "target": ""
+    },
+    {
+      "index": 462,
+      "source": "4_R100_299",
+      "target": ""
+    },
+    {
+      "index": 463,
+      "source": "マイトレ管理人の三姉妹って\nみんな、美人だよね",
+      "target": ""
+    },
+    {
+      "index": 464,
+      "source": "4_R51_999",
+      "target": ""
+    },
+    {
+      "index": 465,
+      "source": "ＨＲが５になると\n秘伝書を貰えるんだって",
+      "target": ""
+    },
+    {
+      "index": 466,
+      "source": "4_R51_299",
+      "target": ""
+    },
+    {
+      "index": 467,
+      "source": "疲れたからベースキャンプで\n寝てリフレッシュしようかな",
+      "target": ""
+    },
+    {
+      "index": 468,
+      "source": "4_R0_999",
+      "target": ""
+    },
+    {
+      "index": 469,
+      "source": "大型探査船で、\n遠くまで行ってみたいな…",
+      "target": ""
+    },
+    {
+      "index": 470,
+      "source": "4_R300_998",
+      "target": ""
+    },
+    {
+      "index": 471,
+      "source": "極海でしか手に入らない\n素材があるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 472,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 473,
+      "source": "艶色香実は森丘でしか\n採取できないみたい",
+      "target": ""
+    },
+    {
+      "index": 474,
+      "source": "珍しい素材だから、探すのは大変かも",
+      "target": ""
+    },
+    {
+      "index": 475,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 476,
+      "source": "ワイヤーワームが必要なら、\n砂漠に行ってみるといいよ",
+      "target": ""
+    },
+    {
+      "index": 477,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 478,
+      "source": "沼地に行った時、\nオムニス晶石を見つけたんだ",
+      "target": ""
+    },
+    {
+      "index": 479,
+      "source": "珍しい素材だから、\nなかなか手に入らないんだよね",
+      "target": ""
+    },
+    {
+      "index": 480,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 481,
+      "source": "火山ではクラーレアム鉱石が\n採れることがあるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 482,
+      "source": "珍しい鉱石だから、根気よく\n探さないと見つからないかも",
+      "target": ""
+    },
+    {
+      "index": 483,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 484,
+      "source": "カゲロウトンボって知ってる？",
+      "target": ""
+    },
+    {
+      "index": 485,
+      "source": "密林で採れる虫らしいけど、\nまだ見た事ないんだよね",
+      "target": ""
+    },
+    {
+      "index": 486,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 487,
+      "source": "雪山で採掘をしたら、\n玲水晶が見つかったよ",
+      "target": ""
+    },
+    {
+      "index": 488,
+      "source": "すごくきれいな素材だから、\n使うのがもったいないよね",
+      "target": ""
+    },
+    {
+      "index": 489,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 490,
+      "source": "樹海では、\n時々タロウ虫が採れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 491,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 492,
+      "source": "峡谷で採取をしていたら、\n岩の間に微咲花を見つけたよ",
+      "target": ""
+    },
+    {
+      "index": 493,
+      "source": "とても小さな花だから、\n見つけるのが大変なんだよね",
+      "target": ""
+    },
+    {
+      "index": 494,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 495,
+      "source": "高地で虫取りをすると、\nクキモドキが採れることがあるんだ",
+      "target": ""
+    },
+    {
+      "index": 496,
+      "source": "枝に似ているから、\nなかなか見つからないんだよね",
+      "target": ""
+    },
+    {
+      "index": 497,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 498,
+      "source": "Ｇ級武器は、レシピによって\n強化に失敗することがあるみたい",
+      "target": ""
+    },
+    {
+      "index": 499,
+      "source": "強化する時に、\nちゃんと確認しないとね",
+      "target": ""
+    },
+    {
+      "index": 500,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 501,
+      "source": "Ｇ級防具は装飾品に\n変えられるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 502,
+      "source": "どんな効果があるんだろう",
+      "target": ""
+    },
+    {
+      "index": 503,
+      "source": "5_G1_50",
+      "target": ""
+    },
+    {
+      "index": 504,
+      "source": "シジルは試してみた？",
+      "target": ""
+    },
+    {
+      "index": 505,
+      "source": "Ｇ級武器を強化できるんだって",
+      "target": ""
+    },
+    {
+      "index": 506,
+      "source": "5_G1_50",
+      "target": ""
+    },
+    {
+      "index": 507,
+      "source": "シジルの効果の中には\n変わったものもあるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 508,
+      "source": "5_G1_50",
+      "target": ""
+    },
+    {
+      "index": 509,
+      "source": "Ｇ級武器は、強化することで\nレベルが上がるんだよ",
+      "target": ""
+    },
+    {
+      "index": 510,
+      "source": "どこまで強化するか、\n悩んじゃうよね",
+      "target": ""
+    },
+    {
+      "index": 511,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 512,
+      "source": "極征クエストに行くと、\nＧＸ防具の素材が手に入るんだって",
+      "target": ""
+    },
+    {
+      "index": 513,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 514,
+      "source": "Ｇ級秘伝防具は、４種類あるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 515,
+      "source": "どれに強化するか、迷っちゃうね",
+      "target": ""
+    },
+    {
+      "index": 516,
+      "source": "5_G1_100",
+      "target": ""
+    },
+    {
+      "index": 517,
+      "source": "G級ハードコアクエストに\n行ってみない？",
+      "target": ""
+    },
+    {
+      "index": 518,
+      "source": "5_G1_100",
+      "target": ""
+    },
+    {
+      "index": 519,
+      "source": "うちのグークが、ほりだしものを\n持ってきてくれるようになったんだ",
+      "target": ""
+    },
+    {
+      "index": 520,
+      "source": "5_G0_20",
+      "target": ""
+    },
+    {
+      "index": 521,
+      "source": "ＧＲが５０になると、Ｇスキルカフが\n使えるようになるんだって",
+      "target": ""
+    },
+    {
+      "index": 522,
+      "source": "どんな効果のスキルカフが\nあるんだろう",
+      "target": ""
+    },
+    {
+      "index": 523,
+      "source": "5_G46_49",
+      "target": ""
+    },
+    {
+      "index": 524,
+      "source": "ＧＲ１００になると、マイトレ\n冒険屋の行き先が増えるんだって",
+      "target": ""
+    },
+    {
+      "index": 525,
+      "source": "5_G96_99",
+      "target": ""
+    },
+    {
+      "index": 526,
+      "source": "ＧＲ１５０になると、ホルクの\n学びの書が増えるんだって",
+      "target": ""
+    },
+    {
+      "index": 527,
+      "source": "5_G146_149",
+      "target": ""
+    },
+    {
+      "index": 528,
+      "source": "Ｇ級モンスターって手ごわいよね",
+      "target": ""
+    },
+    {
+      "index": 529,
+      "source": "油断すると、やられちゃうかも…",
+      "target": ""
+    },
+    {
+      "index": 530,
+      "source": "5_G1_10",
+      "target": ""
+    },
+    {
+      "index": 531,
+      "source": "シャンティエン、強かったね",
+      "target": ""
+    },
+    {
+      "index": 532,
+      "source": "5_G1_5",
+      "target": ""
+    },
+    {
+      "index": 533,
+      "source": "大型探査船に乗るのは楽しいよねー",
+      "target": ""
+    },
+    {
+      "index": 534,
+      "source": "モンスターが出なければ、\nもっといいんだけど…",
+      "target": ""
+    },
+    {
+      "index": 535,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 536,
+      "source": "マイトレ管理人の三姉妹って\nみんな、美人だよね",
+      "target": ""
+    },
+    {
+      "index": 537,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 538,
+      "source": "疲れたからベースキャンプで\n寝てリフレッシュしようかな",
+      "target": ""
+    },
+    {
+      "index": 539,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 540,
+      "source": "お腹すいたー",
+      "target": ""
+    },
+    {
+      "index": 541,
+      "source": "こげ肉持ってない？",
+      "target": ""
+    },
+    {
+      "index": 542,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 543,
+      "source": "いい素材が手に入るといいな",
+      "target": ""
+    },
+    {
+      "index": 544,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 545,
+      "source": "開催中のイベントクエストって\nなんだっけ？",
+      "target": ""
+    },
+    {
+      "index": 546,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 547,
+      "source": "今日はたくさんクエストに行きたいな",
+      "target": ""
+    },
+    {
+      "index": 548,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 549,
+      "source": "次はどんな武器をつくろうかな",
+      "target": ""
+    },
+    {
+      "index": 550,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 551,
+      "source": "次はどんな防具をつくろうかな",
+      "target": ""
+    },
+    {
+      "index": 552,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 553,
+      "source": "秘伝書育成ってやってる？",
+      "target": ""
+    },
+    {
+      "index": 554,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 555,
+      "source": "汎用素材が足りなくなっちゃった…",
+      "target": ""
+    },
+    {
+      "index": 556,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 557,
+      "source": "Ｇ級以外の素材も、\nたくさん集めないとね",
+      "target": ""
+    },
+    {
+      "index": 558,
+      "source": "5_G0_999",
+      "target": ""
+    },
+    {
+      "index": 559,
+      "source": "嵐ノ型はもう試した？",
+      "target": ""
+    },
+    {
+      "index": 560,
+      "source": "地ノ型とは一味違うらしいよ。",
+      "target": ""
+    },
+    {
+      "index": 561,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 562,
+      "source": "Ｇ級になるためにはＨＲ７になって",
+      "target": ""
+    },
+    {
+      "index": 563,
+      "source": "Ｇ級昇格試験をクリアしないと\nいけないんだって",
+      "target": ""
+    },
+    {
+      "index": 564,
+      "source": "6_G300_998",
+      "target": ""
+    },
+    {
+      "index": 565,
+      "source": "秘伝書は持っていても\n装備しないと効果がないよ",
+      "target": ""
+    },
+    {
+      "index": 566,
+      "source": "6_G100_999",
+      "target": ""
+    },
+    {
+      "index": 567,
+      "source": "ミッションは\n腕試しにぴったりだよね",
+      "target": ""
+    },
+    {
+      "index": 568,
+      "source": "6_G299_999",
+      "target": ""
+    },
+    {
+      "index": 569,
+      "source": "ミッションは挑戦してる？",
+      "target": ""
+    },
+    {
+      "index": 570,
+      "source": "マイミッションに行ってみるといいよ",
+      "target": ""
+    },
+    {
+      "index": 571,
+      "source": "6_G299_999",
+      "target": ""
+    },
+    {
+      "index": 572,
+      "source": "秘伝防具はもう作ってみた？",
+      "target": ""
+    },
+    {
+      "index": 573,
+      "source": "武器の種類ごとに特化した\n性能の防具があるんだって",
+      "target": ""
+    },
+    {
+      "index": 574,
+      "source": "6_G299_998",
+      "target": ""
+    },
+    {
+      "index": 575,
+      "source": "秘伝書育成ってやってる？",
+      "target": ""
+    },
+    {
+      "index": 576,
+      "source": "6_G300_999",
+      "target": ""
+    },
+    {
+      "index": 577,
+      "source": "新しい型はもう試してみた？",
+      "target": ""
+    },
+    {
+      "index": 578,
+      "source": "今までとは違った戦い方が\nできるようになるよ！",
+      "target": ""
+    },
+    {
+      "index": 579,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 580,
+      "source": "ハードコアクエストっていう\n難しいクエストがあるんだって",
+      "target": ""
+    },
+    {
+      "index": 581,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 582,
+      "source": "ハードコアクエストでしか\n手に入らない素材があるんだって",
+      "target": ""
+    },
+    {
+      "index": 583,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 584,
+      "source": "ＨＲが５になったら、\n秘伝書がもらえるんだよね",
+      "target": ""
+    },
+    {
+      "index": 585,
+      "source": "どんな動きが会得できるか、楽しみだね！",
+      "target": ""
+    },
+    {
+      "index": 586,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 587,
+      "source": "ハードコアクエストで\nモンスターの部位破壊を達成すると",
+      "target": ""
+    },
+    {
+      "index": 588,
+      "source": "特別な食材が報酬で\n手に入ることがあるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 589,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 590,
+      "source": "赤と白の秘伝防具を両方そろえると",
+      "target": ""
+    },
+    {
+      "index": 591,
+      "source": "秘伝二重装備が\nできるようになるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 592,
+      "source": "6_G299_998",
+      "target": ""
+    },
+    {
+      "index": 593,
+      "source": "ＨＲが２になると\n自由区に入れるみたい",
+      "target": ""
+    },
+    {
+      "index": 594,
+      "source": "色んなハンターと出会えるといいな",
+      "target": ""
+    },
+    {
+      "index": 595,
+      "source": "6_G0_1",
+      "target": ""
+    },
+    {
+      "index": 596,
+      "source": "ＨＲ３になると、上位っていう",
+      "target": ""
+    },
+    {
+      "index": 597,
+      "source": "ちょっと難しいクエストに\n参加できるんだって",
+      "target": ""
+    },
+    {
+      "index": 598,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 599,
+      "source": "上位のクエストって難しいよね",
+      "target": ""
+    },
+    {
+      "index": 600,
+      "source": "まずは、慣れたモンスターで\n装備を整えようかな",
+      "target": ""
+    },
+    {
+      "index": 601,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 602,
+      "source": "クエスト難しいって思ったら\n受注ＨＲ３以上だったよ",
+      "target": ""
+    },
+    {
+      "index": 603,
+      "source": "上位用の装備を\n早く作りたいな",
+      "target": ""
+    },
+    {
+      "index": 604,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 605,
+      "source": "イャンガルルガの狩猟って\nＨＲ４で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 606,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 607,
+      "source": "もうすぐティガレックス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 608,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 609,
+      "source": "もうすぐマイガーデンで、\n何かが飼えるようになるって",
+      "target": ""
+    },
+    {
+      "index": 610,
+      "source": "すっごく気になるなー",
+      "target": ""
+    },
+    {
+      "index": 611,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 612,
+      "source": "ＨＲ２になると、\nパローネ＝キャラバンへの",
+      "target": ""
+    },
+    {
+      "index": 613,
+      "source": "入場が許可されるって",
+      "target": ""
+    },
+    {
+      "index": 614,
+      "source": "何が出来るんだろう？",
+      "target": ""
+    },
+    {
+      "index": 615,
+      "source": "6_G0_1",
+      "target": ""
+    },
+    {
+      "index": 616,
+      "source": "マイトレって知ってる？",
+      "target": ""
+    },
+    {
+      "index": 617,
+      "source": "ＨＲ４になると\n管理できるみたい",
+      "target": ""
+    },
+    {
+      "index": 618,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 619,
+      "source": "ゴゴモアって\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 620,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 621,
+      "source": "ＨＲ２になるとゲリョスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 622,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 623,
+      "source": "イャンクック亜種の狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 624,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 625,
+      "source": "ゴゴモアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 626,
+      "source": "麻痺属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 627,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 628,
+      "source": "タイクンザムザの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 629,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 630,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 631,
+      "source": "イャンクックの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 632,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 633,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 634,
+      "source": "ゲリョスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 635,
+      "source": "毒属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 636,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 637,
+      "source": "ババコンガの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 638,
+      "source": "無属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 639,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 640,
+      "source": "ダイミョウザザミの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 641,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 642,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 643,
+      "source": "イャンクック亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 644,
+      "source": "イャンクックの武器が\n強化できるとか…",
+      "target": ""
+    },
+    {
+      "index": 645,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 646,
+      "source": "ドスガレオスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 647,
+      "source": "砂に潜るモンスターってきいたけど\n本当かな？",
+      "target": ""
+    },
+    {
+      "index": 648,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 649,
+      "source": "ＨＲ２になるとリオレイア狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 650,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 651,
+      "source": "ＨＲ２になるとフルフルの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 652,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 653,
+      "source": "ドドブランゴの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 654,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 655,
+      "source": "ＨＲ２でリオレイア亜種狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 656,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 657,
+      "source": "バサルモスの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 658,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 659,
+      "source": "ＨＲ２になれば",
+      "target": ""
+    },
+    {
+      "index": 660,
+      "source": "フルフル亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 661,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 662,
+      "source": "リオレイアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 663,
+      "source": "毒属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 664,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 665,
+      "source": "フルフルの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 666,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 667,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 668,
+      "source": "ドドブランゴの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 669,
+      "source": "氷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 670,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 671,
+      "source": "リオレイア亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 672,
+      "source": "リオレイアの防具を\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 673,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 674,
+      "source": "バサルモスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 675,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 676,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 677,
+      "source": "ヒプノックの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 678,
+      "source": "睡眠属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 679,
+      "source": "6_G1_30",
+      "target": ""
+    },
+    {
+      "index": 680,
+      "source": "フルフル亜種の狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 681,
+      "source": "フルフルの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 682,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 683,
+      "source": "ＨＲ２になるとグラビモスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 684,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 685,
+      "source": "ヴォルガノスの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 686,
+      "source": "でも、すっごく強いから\nしっかり準備したほうがいいって",
+      "target": ""
+    },
+    {
+      "index": 687,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 688,
+      "source": "ＨＲ２でディアブロス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 689,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 690,
+      "source": "ショウグンギザミの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 691,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 692,
+      "source": "ディアブロス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 693,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 694,
+      "source": "ガノトトス亜種の狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 695,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 696,
+      "source": "グラビモス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 697,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 698,
+      "source": "次はＨＲ２だよね？",
+      "target": ""
+    },
+    {
+      "index": 699,
+      "source": "ガノトトスの狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 700,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 701,
+      "source": "ラオシャンロン撃退のために",
+      "target": ""
+    },
+    {
+      "index": 702,
+      "source": "ＨＲ２以上の\nハンターが集まっているって",
+      "target": ""
+    },
+    {
+      "index": 703,
+      "source": "実力を見せるチャンスだね",
+      "target": ""
+    },
+    {
+      "index": 704,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 705,
+      "source": "ディアブロスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 706,
+      "source": "モンスターの咆哮に強くなれる\n防具が作れるって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 707,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 708,
+      "source": "ガノトトスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 709,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 710,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 711,
+      "source": "ヴォルガノスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 712,
+      "source": "ガードが強化できる\n防具が作れるって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 713,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 714,
+      "source": "ショウグンギザミの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 715,
+      "source": "無属性の武器の\n強化に使うらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 716,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 717,
+      "source": "グラビモスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 718,
+      "source": "火属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 719,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 720,
+      "source": "グラビモス亜種の狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 721,
+      "source": "グラビモスの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 722,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 723,
+      "source": "アビオルグの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 724,
+      "source": "これまで見かけなかった\n種類のモンスターらしいよ",
+      "target": ""
+    },
+    {
+      "index": 725,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 726,
+      "source": "ＨＲ２以上のハンターには、",
+      "target": ""
+    },
+    {
+      "index": 727,
+      "source": "いくつかの古龍討伐に参加する\n権利が与えられるって",
+      "target": ""
+    },
+    {
+      "index": 728,
+      "source": "実力を見せるチャンスだね",
+      "target": ""
+    },
+    {
+      "index": 729,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 730,
+      "source": "ＨＲ２になるとモノブロスの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 731,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 732,
+      "source": "デュラガウアの狩猟って\nＨＲ２で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 733,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 734,
+      "source": "ＨＲ２でリオレウス狩猟の\n許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 735,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 736,
+      "source": "グレンゼブルの狩猟？\nＨＲ２から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 737,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 738,
+      "source": "モノブロス亜種って\nＨＲ２から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 739,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 740,
+      "source": "ＨＲ２になれば",
+      "target": ""
+    },
+    {
+      "index": 741,
+      "source": "リオレウス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 742,
+      "source": "6_G1_1",
+      "target": ""
+    },
+    {
+      "index": 743,
+      "source": "リオレウスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 744,
+      "source": "モンスターの居場所が察知できる\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 745,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 746,
+      "source": "モノブロスの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 747,
+      "source": "一人でしか狩りに\n行けないって",
+      "target": ""
+    },
+    {
+      "index": 748,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 749,
+      "source": "デュラガウアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 750,
+      "source": "氷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 751,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 752,
+      "source": "グレンゼブルの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 753,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 754,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 755,
+      "source": "リオレウス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 756,
+      "source": "リオレウスの防具が\n強化出来るみたい",
+      "target": ""
+    },
+    {
+      "index": 757,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 758,
+      "source": "モノブロス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 759,
+      "source": "モノブロスの防具が\n強化出来るとか",
+      "target": ""
+    },
+    {
+      "index": 760,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 761,
+      "source": "オオナズチ討伐のための\nハンターを募集してるみたい",
+      "target": ""
+    },
+    {
+      "index": 762,
+      "source": "姿が見えないってホントかな？",
+      "target": ""
+    },
+    {
+      "index": 763,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 764,
+      "source": "クシャルダオラ討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 765,
+      "source": "すごい風を身にまとってるって",
+      "target": ""
+    },
+    {
+      "index": 766,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 767,
+      "source": "テオ・テスカトル討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 768,
+      "source": "炎がすごいって聞いたよ",
+      "target": ""
+    },
+    {
+      "index": 769,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 770,
+      "source": "ナナ・テスカトリ討伐には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 771,
+      "source": "炎がすごいって聞いたよ",
+      "target": ""
+    },
+    {
+      "index": 772,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 773,
+      "source": "キリン討伐のための\nハンターを募集するみたい",
+      "target": ""
+    },
+    {
+      "index": 774,
+      "source": "雷に気をつけたほうが\nいいらしいよ",
+      "target": ""
+    },
+    {
+      "index": 775,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 776,
+      "source": "ＨＲ３になるとラージャンの\n狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 777,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 778,
+      "source": "パリアプリアの狩猟って\nＨＲ３で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 779,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 780,
+      "source": "ヒプノック繁殖期の狩猟？\nＨＲ３から許可されるみたい",
+      "target": ""
+    },
+    {
+      "index": 781,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 782,
+      "source": "ＨＲ３になれば",
+      "target": ""
+    },
+    {
+      "index": 783,
+      "source": "ヴォルガノス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 784,
+      "source": "6_G2_30",
+      "target": ""
+    },
+    {
+      "index": 785,
+      "source": "ラオシャンロン亜種撃退のために",
+      "target": ""
+    },
+    {
+      "index": 786,
+      "source": "ＨＲ３以上の\nハンターを集めてるって",
+      "target": ""
+    },
+    {
+      "index": 787,
+      "source": "砦を守りに行こうよ",
+      "target": ""
+    },
+    {
+      "index": 788,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 789,
+      "source": "ラージャンの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 790,
+      "source": "雷属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 791,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 792,
+      "source": "パリアプリアの狩猟には\n行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 793,
+      "source": "水属性の武器が\n作れるらしいよ？",
+      "target": ""
+    },
+    {
+      "index": 794,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 795,
+      "source": "ヒプノック繁殖期の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 796,
+      "source": "ヒプノックの武器を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 797,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 798,
+      "source": "ヴォルガノス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 799,
+      "source": "ヴォルガノスの武器が\n強化できるとか…",
+      "target": ""
+    },
+    {
+      "index": 800,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 801,
+      "source": "上位の古龍討伐に参加する\nハンターの募集見た？",
+      "target": ""
+    },
+    {
+      "index": 802,
+      "source": "ＨＲ３から参加できるみたい",
+      "target": ""
+    },
+    {
+      "index": 803,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 804,
+      "source": "ＨＲ４になると\nアクラ・ヴァシムの",
+      "target": ""
+    },
+    {
+      "index": 805,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 806,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 807,
+      "source": "ＨＲ４になれば",
+      "target": ""
+    },
+    {
+      "index": 808,
+      "source": "エスピナス亜種の狩猟に\n行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 809,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 810,
+      "source": "リオレウス希少種の狩猟？\nＨＲ４から許可されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 811,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 812,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 813,
+      "source": "リオレイア希少種って\nＨＲ４から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 814,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 815,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 816,
+      "source": "リオレウス希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 817,
+      "source": "時折、ダメージを無効に出来る\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 818,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 819,
+      "source": "イャンガルルガの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 820,
+      "source": "火属性と雷属性に効果がある\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 821,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 822,
+      "source": "リオレイア希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 823,
+      "source": "時折、ダメージを無効に出来る\n防具が作れるみたい",
+      "target": ""
+    },
+    {
+      "index": 824,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 825,
+      "source": "エスピナス亜種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 826,
+      "source": "エスピナスの武器を\n強化出来るとか…",
+      "target": ""
+    },
+    {
+      "index": 827,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 828,
+      "source": "ティガレックスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 829,
+      "source": "攻撃力が上がる\n防具が作れるとか…",
+      "target": ""
+    },
+    {
+      "index": 830,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 831,
+      "source": "アクラ・ヴァシムの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 832,
+      "source": "麻痺属性の武器が\n作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 833,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 834,
+      "source": "ＨＲ４になれば",
+      "target": ""
+    },
+    {
+      "index": 835,
+      "source": "カム・オルガロンの\n狩猟に行けるようになるね",
+      "target": ""
+    },
+    {
+      "index": 836,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 837,
+      "source": "エスピナス希少種の狩猟？\nＨＲ４から許可されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 838,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 839,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 840,
+      "source": "クアルセプスの狩猟って\nＨＲ４で解禁されるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 841,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 842,
+      "source": "ＨＲ４になると\nアクラ・ジェビアの",
+      "target": ""
+    },
+    {
+      "index": 843,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 844,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 845,
+      "source": "ヒプノック希少種って\nＨＲ４から狩猟可能らしいよ",
+      "target": ""
+    },
+    {
+      "index": 846,
+      "source": "ただ、いつでも出会えるって\nわけじゃないみたい",
+      "target": ""
+    },
+    {
+      "index": 847,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 848,
+      "source": "ＨＲ４になると\nベルキュロスの",
+      "target": ""
+    },
+    {
+      "index": 849,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 850,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 851,
+      "source": "ＨＲ４になると\nドラギュロスの",
+      "target": ""
+    },
+    {
+      "index": 852,
+      "source": "狩猟の許可がもらえるみたい",
+      "target": ""
+    },
+    {
+      "index": 853,
+      "source": "6_G31_50",
+      "target": ""
+    },
+    {
+      "index": 854,
+      "source": "カム・オルガロンの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 855,
+      "source": "氷属性の武器が作れるように\nなるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 856,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 857,
+      "source": "エスピナス希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 858,
+      "source": "エスピナスの武器を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 859,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 860,
+      "source": "クアルセプスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 861,
+      "source": "雷属性に特化した\n武器が作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 862,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 863,
+      "source": "アクラ・ジェビアの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 864,
+      "source": "無属性の武器が\n作れるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 865,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 866,
+      "source": "ヒプノック希少種の\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 867,
+      "source": "ヒプノックの防具を\n強化出来るらしいよ",
+      "target": ""
+    },
+    {
+      "index": 868,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 869,
+      "source": "ベルキュロスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 870,
+      "source": "ずっと飛んでいる\nモンスターって噂だけど",
+      "target": ""
+    },
+    {
+      "index": 871,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 872,
+      "source": "ドラギュロスの\n狩猟には行ってみた？",
+      "target": ""
+    },
+    {
+      "index": 873,
+      "source": "ベルキュロスの武器を\n強化できるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 874,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 875,
+      "source": "武器の属性や戦うモンスターによって",
+      "target": ""
+    },
+    {
+      "index": 876,
+      "source": "秘伝書のスタイルを\n使い分けるといいみたい",
+      "target": ""
+    },
+    {
+      "index": 877,
+      "source": "6_G100_999",
+      "target": ""
+    },
+    {
+      "index": 878,
+      "source": "もう覇種モンスターとは戦った？",
+      "target": ""
+    },
+    {
+      "index": 879,
+      "source": "6_G300_998",
+      "target": ""
+    },
+    {
+      "index": 880,
+      "source": "覇種モンスターから\n手に入る素材を使うと",
+      "target": ""
+    },
+    {
+      "index": 881,
+      "source": "強力な武具が作れるんだって！",
+      "target": ""
+    },
+    {
+      "index": 882,
+      "source": "6_G300_998",
+      "target": ""
+    },
+    {
+      "index": 883,
+      "source": "ミッションに行ったら、\n教官がついて来てくれたよ",
+      "target": ""
+    },
+    {
+      "index": 884,
+      "source": "アドバイスもしてくれるし、\n心強いよね",
+      "target": ""
+    },
+    {
+      "index": 885,
+      "source": "6_G299_999",
+      "target": ""
+    },
+    {
+      "index": 886,
+      "source": "秘伝書の型、何がいいかな？",
+      "target": ""
+    },
+    {
+      "index": 887,
+      "source": "6_G300_999",
+      "target": ""
+    },
+    {
+      "index": 888,
+      "source": "そういえば\n最近睡眠学習も型を選べるみたい",
+      "target": ""
+    },
+    {
+      "index": 889,
+      "source": "そもそも型って何だろう？",
+      "target": ""
+    },
+    {
+      "index": 890,
+      "source": "6_G2_99",
+      "target": ""
+    },
+    {
+      "index": 891,
+      "source": "G級になると",
+      "target": ""
+    },
+    {
+      "index": 892,
+      "source": "新しい型が使えるようになるんだって",
+      "target": ""
+    },
+    {
+      "index": 893,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 894,
+      "source": "猟団には所属した？",
+      "target": ""
+    },
+    {
+      "index": 895,
+      "source": "気の合う仲間が見つかるかもよ",
+      "target": ""
+    },
+    {
+      "index": 896,
+      "source": "6_G2_999",
+      "target": ""
+    },
+    {
+      "index": 897,
+      "source": "ＨＲ５になると超絶のピアスが\n貰えるんだって",
+      "target": ""
+    },
+    {
+      "index": 898,
+      "source": "楽しみだよね",
+      "target": ""
+    },
+    {
+      "index": 899,
+      "source": "6_G51_99",
+      "target": ""
+    },
+    {
+      "index": 900,
+      "source": "お腹すいたー",
+      "target": ""
+    },
+    {
+      "index": 901,
+      "source": "こげ肉持ってない？",
+      "target": ""
+    },
+    {
+      "index": 902,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 903,
+      "source": "いい素材が手に入るといいな",
+      "target": ""
+    },
+    {
+      "index": 904,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 905,
+      "source": "開催中のイベントクエストって\nなんだっけ？",
+      "target": ""
+    },
+    {
+      "index": 906,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 907,
+      "source": "どのガイド娘が好み？",
+      "target": ""
+    },
+    {
+      "index": 908,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 909,
+      "source": "この前、ベースキャンプに",
+      "target": ""
+    },
+    {
+      "index": 910,
+      "source": "マイトレ管理人が来てたよ",
+      "target": ""
+    },
+    {
+      "index": 911,
+      "source": "秘薬を差しいれてくれるなんて",
+      "target": ""
+    },
+    {
+      "index": 912,
+      "source": "気が利くよね",
+      "target": ""
+    },
+    {
+      "index": 913,
+      "source": "6_G51_999",
+      "target": ""
+    },
+    {
+      "index": 914,
+      "source": "今日はたくさんクエストに行きたいな",
+      "target": ""
+    },
+    {
+      "index": 915,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 916,
+      "source": "次はどんな武器をつくろうかな",
+      "target": ""
+    },
+    {
+      "index": 917,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 918,
+      "source": "早く新しい武器が\n作りたいなー",
+      "target": ""
+    },
+    {
+      "index": 919,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 920,
+      "source": "早く新しい防具が\n作りたいなー",
+      "target": ""
+    },
+    {
+      "index": 921,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 922,
+      "source": "あの素材って\nどこで手に入るんだっけ？",
+      "target": ""
+    },
+    {
+      "index": 923,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 924,
+      "source": "部位破壊\n狙ってみようよ",
+      "target": ""
+    },
+    {
+      "index": 925,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 926,
+      "source": "討伐したら\n剥ぎ取りを忘れないでね",
+      "target": ""
+    },
+    {
+      "index": 927,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 928,
+      "source": "Tail! Tail!",
+      "target": ""
+    },
+    {
+      "index": 929,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 930,
+      "source": "あ！忘れ物した気がする",
+      "target": ""
+    },
+    {
+      "index": 931,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 932,
+      "source": "調合って難しいよね",
+      "target": ""
+    },
+    {
+      "index": 933,
+      "source": "6_G0_100",
+      "target": ""
+    },
+    {
+      "index": 934,
+      "source": "ＳＰ装飾品を作ってみようかな\n君はもう持ってる？",
+      "target": ""
+    },
+    {
+      "index": 935,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 936,
+      "source": "センショク草を集めてるんだけど\n虹色が出た時は最高に幸せだよ！",
+      "target": ""
+    },
+    {
+      "index": 937,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 938,
+      "source": "奇種モンスターを狩猟すると\n特別な報酬が貰えるらしいね",
+      "target": ""
+    },
+    {
+      "index": 939,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 940,
+      "source": "ＳＰ武器はＨＲ５以上のクエストで\nとても高い効果があるらしいよ",
+      "target": ""
+    },
+    {
+      "index": 941,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 942,
+      "source": "汎用素材も揃ったから\n新しいＳＰ武器を作ろうかな",
+      "target": ""
+    },
+    {
+      "index": 943,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 944,
+      "source": "ＳＰ防具を作ろうと思うんだけど\n何色の防具を作ったらいいかな",
+      "target": ""
+    },
+    {
+      "index": 945,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 946,
+      "source": "亜種や変種に奇種、\n色々な種がいるんだな",
+      "target": ""
+    },
+    {
+      "index": 947,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 948,
+      "source": "剛猫は「ごうにゃ」って\n読むんだって",
+      "target": ""
+    },
+    {
+      "index": 949,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 950,
+      "source": "剛猫武器の生産は\n毎回ドキドキするよね",
+      "target": ""
+    },
+    {
+      "index": 951,
+      "source": "6_G100_998",
+      "target": ""
+    },
+    {
+      "index": 952,
+      "source": "片手剣の秘伝書は\nなかなかアツイらしいよ",
+      "target": ""
+    },
+    {
+      "index": 953,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 954,
+      "source": "双剣の秘伝書は\nスゴイって噂だよ",
+      "target": ""
+    },
+    {
+      "index": 955,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 956,
+      "source": "大剣の秘伝書は\n豪快な内容らしい",
+      "target": ""
+    },
+    {
+      "index": 957,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 958,
+      "source": "太刀の秘伝書は\nとても参考になるみたい",
+      "target": ""
+    },
+    {
+      "index": 959,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 960,
+      "source": "ハンマーの秘伝書は\nガツンとくる内容なんだって",
+      "target": ""
+    },
+    {
+      "index": 961,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 962,
+      "source": "狩猟笛の秘伝書は\n凄まじいとの噂だよ",
+      "target": ""
+    },
+    {
+      "index": 963,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 964,
+      "source": "ランスの秘伝書は\n一度は読むべきとの噂だね",
+      "target": ""
+    },
+    {
+      "index": 965,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 966,
+      "source": "ガンランスの秘伝書は\nなかなか派手な内容らしい",
+      "target": ""
+    },
+    {
+      "index": 967,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 968,
+      "source": "ライトボウガンの秘伝書は\n素晴らしい内容なんだって",
+      "target": ""
+    },
+    {
+      "index": 969,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 970,
+      "source": "ヘビィボウガンの秘伝書は\n重みのある内容のようだよ",
+      "target": ""
+    },
+    {
+      "index": 971,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 972,
+      "source": "弓の秘伝書は\n非常に面白いらしいって",
+      "target": ""
+    },
+    {
+      "index": 973,
+      "source": "6_G100_299",
+      "target": ""
+    },
+    {
+      "index": 974,
+      "source": "マイトレ管理人の三姉妹って\nみんな、美人だよね",
+      "target": ""
+    },
+    {
+      "index": 975,
+      "source": "6_G51_999",
+      "target": ""
+    },
+    {
+      "index": 976,
+      "source": "ＨＲが５になると\n秘伝書を貰えるんだって",
+      "target": ""
+    },
+    {
+      "index": 977,
+      "source": "6_G51_299",
+      "target": ""
+    },
+    {
+      "index": 978,
+      "source": "疲れたからベースキャンプで\n寝てリフレッシュしようかな",
+      "target": ""
+    },
+    {
+      "index": 979,
+      "source": "6_G0_999",
+      "target": ""
+    },
+    {
+      "index": 980,
+      "source": "大型探査船で、\n遠くまで行ってみたいな…",
+      "target": ""
+    },
+    {
+      "index": 981,
+      "source": "6_G300_998",
+      "target": ""
+    }
+  ]
+}

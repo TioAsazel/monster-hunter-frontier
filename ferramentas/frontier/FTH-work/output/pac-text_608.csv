@@ -1,0 +1,10 @@
+index,source,target
+0,Choose a name for your character.,
+1,Set your character's clothing.,
+2,Set the shape of your character's face.,
+3,Set your character's hairstyle.,
+4,Set your character's hair color.,
+5,Set your character's voice.,
+6,"Select the weapon type for the tutorial.
+{c05}※Weapon can be changed later.{/c}",
+7,Set your character's gender.,

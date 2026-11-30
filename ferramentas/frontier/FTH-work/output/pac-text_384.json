@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_384",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "End game and return to game menu?",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Head to Mezeporta Square?",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Save your current game data to your\nMemory Card (PS2)?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Please be aware that if you end your\ngame without saving, you will lose\nitem and money data.",
+      "target": ""
+    }
+  ]
+}

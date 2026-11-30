@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "取得中…{j}報酬をアイテムボックスに送りました",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "・%s{j}・%s x%d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【チャレンジ報酬】{j}報酬内容{j}現在の到達報酬スコア          %d",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "到達報酬{j}制覇報酬{j}突破報酬",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "累積スコア{j}達成条件{j}クリア航路数",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%-7d  %-19s %d{j}%-7d  Nポイント           %dpt{j}%-7d  ギルド貢献ポイント  %dpt",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%-19s %d{j}Nポイント           %dpt{j}ギルド貢献ポイント  %dpt",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "         %-19s %d{j}         Nポイント           %dpt{j}         ギルド貢献ポイント  %dpt",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "※　以降、%dごとに\n         %-19s %d{j}Nポイント{j}GCP",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "大航祭★%d航路を全て達成{j}全ての航路を達成",
+      "target": ""
+    }
+  ]
+}

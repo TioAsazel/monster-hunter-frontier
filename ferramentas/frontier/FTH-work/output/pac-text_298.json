@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_298",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Mail",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Add Friend",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Jump",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "個人チャット",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8b0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Send　\nTab",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Controls:",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{K257}Split Log",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{K282}{K283}Scroll",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{K246} Pause Log",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Show Log",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Show Lines",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Keyword",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "History",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Destination",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Shoutout",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Action",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ログからチャットとジャンプを実行します",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{K282}{K283} Select",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{K0} Confirm",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{K61} Back",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c04}Log Paused",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Member Search",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Add Destination",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Blacklist",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "個人チャットの送信先を追加しました",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "個人チャットの送信先に上書きしました",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{/c}白文字で表示されている定型文はチャット入力中{i48}～{i59}で入力できます",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{/c}白文字で表示されているアクションは{k44}でリストを表示した状態で、\n{i48}～{i59}から行うこともできます。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{K6}グループ選択",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{K282}{K283}{K284}{K285}選択",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Name：",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ＩＤ：",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "  No",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "上記のプレイヤーを送信先から削除しますか？",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "@",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "〆",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "現在そのチャンネルには発言できません。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ログからステータスを表示します。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "ログの発言者を送信先に追加します。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "ログの発言者を迷惑リストに追加します。",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "特定の操作中は実行できません。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "クエスト受注中は実行できません。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Keyword",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "メッセージを送信します",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{K0}送信",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "家具を置いてからジャンプして下さい。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "表示、受信がオフのチャンネルには発言できません。",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "表示と受信をオンにしてから発言してください。",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "入力履歴を削除しました。",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "利用規約の禁止事項に該当する行為が確認されました。",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "【%s】までの期間、\nチャット機能をご利用いただけません。",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "詳しくは後ほどメールにてお送りさせていただきます。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "チャット機能をご利用いただけません。",
+      "target": ""
+    }
+  ]
+}

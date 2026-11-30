@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "\n {c05}Sky Corridor Preparation{/c}\n\n   No items will be permitted inside Sky Corridor.\n   Gems will be issued by the Guild upon arrival at\n   the base camp. Collect the necessary tools from\n   the Balloon or the store within Sky Corridor.\n   \n   Remaining Gems will be converted to TRP during\n   Quest Clear.\n\n          {k00}Close  {k03}Don't Show Again\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "\n {c05}≪特殊フロアへの入場≫{/c}\n\n   このフロアは、クエストの{c05}リタイア{/c}をすることができません。\n   代わりに、ギルドへ「救出要請」を行うことができます。\n   {c05}救出要請{/c}を行うと、街へ帰還することができます。\n   {c05}救出要請{/c}は、メニューから選択することが可能です。\n   \n   また、このフロアは、部屋に入らず通過することが可能です。\n   崩れた壁から、街へ帰還することができます。\n   \n   {c05}このフロアでは、クエストの成功・失敗に関わらず\n   次回出発時、次のフロアから開始されます。{/c}\n\n          {k00}閉じる  {k03}今後この表示をしない\n",
+      "target": ""
+    }
+  ]
+}

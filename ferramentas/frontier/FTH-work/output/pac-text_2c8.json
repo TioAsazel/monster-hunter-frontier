@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2c8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c02}【Equip Now】{/c}　Send to Box",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}　Equip Now　{c02}【Send to Box】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c02} 【Quest Gear】 {/c}　  Town Gear",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}　 Quest Gear 　{c02}  【Town Gear】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Current Class: Gunner",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Current Class: Blademaster",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a94",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Finish",
+      "target": ""
+    }
+  ]
+}

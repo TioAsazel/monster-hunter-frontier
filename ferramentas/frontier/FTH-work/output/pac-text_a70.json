@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a70",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunt",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Slay",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Capture",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Deliver",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ボーナス試練",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ボーナス試練",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ボーナス試練",
+      "target": ""
+    }
+  ]
+}

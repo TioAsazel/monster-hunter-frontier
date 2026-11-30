@@ -1,0 +1,6 @@
+index,source,target
+0,{c05}Saved Item Set %d,
+1,{c04}Loaded Item Set %d,
+2,{c02}Partially Loaded Item Set %d,
+3,Save,
+4,Load,

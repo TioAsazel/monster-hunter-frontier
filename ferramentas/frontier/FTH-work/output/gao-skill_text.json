@@ -1,0 +1,1201 @@
+{
+  "metadata": {
+    "source_file": "mhfgao.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "gao/skill_text",
+    "fingerprint": "a012ba94fbc9d090"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "なし",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "各風圧を無効にする。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "モンスターの一部咆哮を\n無効にする。無効不可の\n場合怯み時間を短縮する。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "攻撃力が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "防御力が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "会心率が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "火耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "水耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "氷耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "雷耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "龍耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "特定の震動を無効にする。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "毒状態にならない、または\n毒状態のダメージ進行速度\nを遅らせる。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "睡眠状態にならない、また\nは睡眠状態になった場合の\n持続時間を短くする。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "麻痺状態にならない、また\nは麻痺状態になった場合の\n持続時間を短くする。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "気絶状態にならない、また\nは気絶状態への耐性を\n強化する。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "鬼人笛を吹くようになる。\nまた、鬼人笛を吹いた時の\n効果が向上する。",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "回復笛を吹くようになる。\nまた、回復笛を吹いた時の\n効果が向上する。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "硬化笛を吹くようになる。\nまた、硬化笛を吹いた時の\n効果が向上する。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "シビレ罠を設置するように\nなる。また、シビレ罠の\n設置回数が増加する。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ブーメラン攻撃が多段\nヒットするようになるが、\n１回あたりの威力が下がる。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "ブーメランが大きくなり、\nブーメラン攻撃の威力が\n上昇する。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "近接攻撃、ブーメラン攻撃、\n爆弾攻撃に麻痺属性が\n付与される。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "近接攻撃、ブーメラン攻撃、\n爆弾攻撃に毒属性が\n付与される。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "近接攻撃、ブーメラン攻撃、\n爆弾攻撃に睡眠属性が\n付与される。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "爆弾攻撃の威力が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "パニックをおこさなくなる。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "各耐性値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "近接攻撃が１度で２回\nヒットするようになる。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "弾かれモーションを\n無効にする。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "モンスターから攻撃を\nガードした時、周囲に\n攻撃判定を出現させる。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "火属性攻撃値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "水属性攻撃値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "氷属性攻撃値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "雷属性攻撃値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "龍属性攻撃値が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "度胸が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "体力の最大値が増加する。",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "反射神経が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "戦闘に復帰するまでの\n時間が短くなる。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "プレイヤーの攻撃を受けて\nステータスが一時上昇する。\n怒り状態になることもある。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "運が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "主人プレイヤーと\nパートニャーの攻撃力と\n防御力が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "吹く笛の効果が向上し、\n主人プレイヤーの回避性能\nと気絶耐性が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "移動速度が上昇する。",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "状態異常攻撃の属性値を\n強化する。",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "パートニャーが採取した\n素材の分のＣＰを\n主人プレイヤーが獲得する。",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "パートニャーの採取速度が\n速くなる。また、持ち帰る\n採取素材の量が増加する。",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "地図常備と自動マーキング\nの効果を主人プレイヤーに\n付与する。",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "一定範囲内にいる主人に\n回復速度+2、状態異常無効\n絶倫の効果等を付与する。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "パートニャーが一定時間\n状態異常を無効にする\n笛を吹くようになる。",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "パートニャーが一定時間\nスタミナの減少を無効に\nする笛を吹くようになる。",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "パートニャーが一定時間\n属性攻撃を強化する\n笛を吹くようになる。",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "パートニャーが一定時間\n会心率を上昇させる\n笛を吹くようになる。",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "パートニャーが一定時間\nまれに受けるダメージ量を\n減らす笛を吹くようになる。",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "パートニャーが吹く\n「○○の調べ」系の笛の\n効果時間が延長される。",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "なし",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "風圧",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "防音",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "攻撃",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "防御",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "会心",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "火耐性",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "水耐性",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "氷耐性",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "雷耐性",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "龍耐性",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "耐震",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "毒",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "睡眠",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "麻痺",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "気絶",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "鬼人笛術",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "回復笛術",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "硬化笛術",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "痺罠術",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "貫通投擲",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "特大投擲",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "麻痺攻撃",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "毒攻撃",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "睡眠攻撃",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "爆弾強化",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "胆力",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "全耐性",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "剣術",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "心眼術",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "反射術",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "火属性強化",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "水属性強化",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "氷属性強化",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "雷属性強化",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "龍属性強化",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "度胸",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "体力",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "反射神経",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "復帰力",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "発奮術",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "運",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "絆術",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "激励術",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "移動速度",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "特殊攻撃",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "採取貢献術",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "採取術",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "探検術",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "支援術",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "衛生の調べ",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "元気の調べ",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "属性の調べ",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "会心の調べ",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "女神の調べ",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "笛吹き名人",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "スキル無し",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "風圧【小】無効術",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "風圧【大】無効術",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "龍風圧無効術",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "暴風圧無効術",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "防音術【小】",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "防音術【中】",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "防音術【大】",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "攻撃術【小】",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "攻撃術【中】",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "攻撃術【大】",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "攻撃術【特大】",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "攻撃術【絶大】",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "防御術【小】",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "防御術【中】",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "防御術【大】",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "防御術【特大】",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "防御術【絶大】",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "会心術【小】",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "会心術【中】",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "会心術【大】",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "会心術【特大】",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "会心術【絶大】",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "火耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "火耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "火耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "水耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "水耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "水耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "氷耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "氷耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "氷耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "雷耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "雷耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "雷耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "龍耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "龍耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "龍耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "耐震術【小】",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "耐震術【大】",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "毒耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "毒耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "睡眠耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "睡眠耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "麻痺耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "麻痺耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "気絶耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "気絶耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "鬼人笛の術+1",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "鬼人笛の術+2",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "回復笛の術+1",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "回復笛の術+2",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "硬化笛の術+1",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "硬化笛の術+2",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "シビレ罠の術+1",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "シビレ罠の術+2",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "貫通ブーメランの術",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "特大ブーメランの術",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "麻痺攻撃の術【小】",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "麻痺攻撃の術【中】",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "麻痺攻撃の術【大】",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "毒攻撃の術【小】",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "毒攻撃の術【中】",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "毒攻撃の術【大】",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "睡眠攻撃の術【小】",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "睡眠攻撃の術【中】",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "睡眠攻撃の術【大】",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "爆弾強化の術【小】",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "爆弾強化の術【中】",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "爆弾強化の術【大】",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "胆力術",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "全耐性【小】",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "全耐性【中】",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "全耐性【大】",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "剣術+1",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "剣術+2",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "心眼術",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "反射術+1",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "反射術+2",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "火属性強化術【小】",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "火属性強化術【大】",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "水属性強化術【小】",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "水属性強化術【大】",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "氷属性強化術【小】",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "氷属性強化術【大】",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "雷属性強化術【小】",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "雷属性強化術【大】",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "龍属性強化術【小】",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "龍属性強化術【大】",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "度胸UP【小】",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "度胸UP【大】",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "体力増加【小】",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "体力増加【中】",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "体力増加【大】",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "体力増加【特大】",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "体力増加【絶大】",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "反射神経UP【小】",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "反射神経UP【大】",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "復帰術【小】",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "復帰術【大】",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "叩かれて伸びる【小】",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "叩かれて伸びる【大】",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "運UP【小】",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "運UP【大】",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "絆術",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "激励術+1",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "激励術+2",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "移動速度UP【小】",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "移動速度UP【大】",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "状態異常攻撃強化",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "採取貢献術【小】",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "採取貢献術【大】",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "採取上手",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "採取名人",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "探検術",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "支援術",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "衛生の調べ",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "衛生の調べ【多種】",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "元気の調べ【小】",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "元気の調べ【大】",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "属性の調べ",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "会心の調べ【小】",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "会心の調べ【大】",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "女神の調べ【小】",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "女神の調べ【大】",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "笛吹き名人",
+      "target": ""
+    }
+  ]
+}

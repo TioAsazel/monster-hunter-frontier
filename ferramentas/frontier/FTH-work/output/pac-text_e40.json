@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e40",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Skill Slots+1",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Skill Slots+2",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Weapon Special Effects",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Exclusive Skills",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Twin Hiden",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "FX Attack 1.2x",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Skill Level Up\n　※ If over HP threshold",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Rarity Limit Down",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Skill level Up",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Refinable Armor",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Activates Skill",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Defense Up",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Attack Up",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Health Recovery",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Damage Reduction",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Critical Distance UP",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Power Coating UP\n　※ Weapon Armor Combo",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Element・Status UP",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Sharp Step UP",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Sharp Level UP",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Skill Rank UP",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Attack Up",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Element・Status UP",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Critical Distance UP",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Coatings UP",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Defense Up",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Damage Reduction",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Health Recovery",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "G Armor Effect",
+      "target": ""
+    }
+  ]
+}

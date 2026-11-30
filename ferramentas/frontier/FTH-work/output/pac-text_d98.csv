@@ -1,0 +1,8 @@
+index,source,target
+0,Guild Medal Exchange,
+1,"Select a reward to exchange.
+{c05}Guild Medal{/c} is required to exchange.
+Up to {c02}99{/c} can be exchanged at once.",
+2,"{/c}交換する報酬を選択してください。
+{c02}アイテムポーチがいっぱいです。
+（２０種類以上は持てません）",

@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Ele・Melee",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%d%",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Ele・Ranged",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%d%",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ele Res",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "＋%d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Defense",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "＋%d",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Initial State",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%d%",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Duration",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%d s",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Recovery",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Courage",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Movement Speed Up",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

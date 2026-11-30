@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/accessory_1/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "はずす",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "はじめてのカラ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ギザギザ帽子・黄",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ギザギザ帽子・桃",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ギザギザ帽子・水",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ギザギザ帽子・白",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "青水玉のベレー帽",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "橙水玉のベレー帽",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "赤水玉のベレー帽",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "緑水玉のベレー帽",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ブラウン・テンガロン",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ホワイト・テンガロン",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "レッド・テンガロン",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ブラック・テンガロン",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "もえる兵隊帽",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "せいけつ兵隊帽",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "さわやか兵隊帽",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "キリッと兵隊帽",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "オレンジとんがり",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "イエローとんがり",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ブルーとんがり",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "レッドとんがり",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "うみの水泳帽",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "そらの水泳帽",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "つきの水泳帽",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "たいようの水泳帽",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "グーハンヘッドＳ",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "グーハンヘッドＲ",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "グーハンヘッドＢ",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "グーハンヘッドＰ",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "紳士の帽子・黒",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "紳士の帽子・白",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "紳士の帽子・赤",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "紳士の帽子・青",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "白色のモフモフ帽",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "黄色のモフモフ帽",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "桃色のモフモフ帽",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "黒色のモフモフ帽",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "キホンなコック帽",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "ホットなコック帽",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "クールなコック帽",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "カレイなコック帽",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "高貴な貴族帽・青",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "高貴な貴族帽・紫",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "高貴な貴族帽・白",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "高貴な貴族帽・赤",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ひよっこ帽子・黄",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ひよっこ帽子・桃",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ひよっこ帽子・青",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "ひよっこ帽子・灰",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ライダーメット・黒",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "ライダーメット・橙",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ライダーメット・青",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "ライダーメット・緑",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "わんぱく帽子・赤",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "わんぱく帽子・水",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "わんぱく帽子・桃",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "わんぱく帽子・橙",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "メモリアルフード・藍",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "メモリアルフード・赤",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "メモリアルフード・黒",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "メモリアルフード・白",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ねじりはちまき",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "陽気な花飾り",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "まぼろしお面・緑",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "まぼろしお面・桃",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "小鬼乃角・黒",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "小鬼乃角・青",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "小鬼乃角・赤",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "小鬼乃角・白",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "イャンクックな耳",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "イャンクック亜種な耳",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "イャンガルルガな耳",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ゲリョスなトサカ",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "ゲリョス亜種なトサカ",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "ドスランポスなトサカ",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "ドスゲネポスなトサカ",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "ドスイーオスなトサカ",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ギアノスなトサカ",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "ちりちりアフロ",
+      "target": ""
+    }
+  ]
+}

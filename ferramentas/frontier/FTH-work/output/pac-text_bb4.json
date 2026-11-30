@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bb4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Read Descriptions",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Search",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "About My Series",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "About Destination",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Invitation Options",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Friend List",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Guild List",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Visitor List",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Move to...",
+      "target": ""
+    }
+  ]
+}

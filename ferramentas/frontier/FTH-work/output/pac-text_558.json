@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_558",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Easy-to-follow instruction.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Focus on Quest strategy.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Aim to rise up the ranks.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "For those with MH experience.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "For the gear collector.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Shoot the breeze while you play.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "For the early birds out there.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "The focus is on daylight hunting.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "The focus is on nighttime hunting.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Looking for new members.",
+      "target": ""
+    }
+  ]
+}

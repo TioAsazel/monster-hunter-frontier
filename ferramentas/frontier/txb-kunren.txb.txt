@@ -1,0 +1,2 @@
+FILE: E:\Hydrajogos\monster-hunter-xx\MHF-Client\dat\kunren.txb (180330 bytes, 2 PNGs)
+runs=0 jp=0

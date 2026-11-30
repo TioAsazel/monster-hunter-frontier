@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_99c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Rpd 1",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Rpd 2",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Rpd 3",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Rpd 4",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Rpd 5",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Rpd 6",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Spr 1",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Spr 2",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Spr 3",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Spr 4",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Spr 5",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Spr 6",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Prc 1",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Prc 2",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Prc 3",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Prc 4",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Prc 5",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Prc 6",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8dc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "\n {c05}≪Entering Sky Corridor≫{/c}\n\n Selecting「Yes」will move\n you in 10 seconds.\n \n          {c02}Warning!{/c}\n All Hunters will be moved.\n After proceeding, you will\n be unable to return.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "\n {c05}≪次のフロアへ移動します≫{/c}\n\n 「はい」を選択すると\n １０秒後に移動します。\n \n          {c02}注意！{/c}\n 移動は、\n ハンター全員で行われます。\n\n       よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "\n {c05}≪メゼポルタへ戻ります≫{/c}\n\n 「はい」を選択すると\n クエストクリアになります。\n クエストクリアは、\n ハンターごとに行われます。\n\n       よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "\n {c05}≪凍った部屋へ入ります≫{/c}\n\n 「はい」を選択すると\n ハンターごとに凍った部屋に\n 入ります。\n \n          {c02}注意！{/c}\n 凍った部屋に入ると、\n この部屋に戻ってくることは\n できません。\n\n       よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "\n {c05}≪メゼポルタへ戻ります≫{/c}\n\n 「はい」を選択すると\n １０秒後にクエストクリア\n となります。\n \n          {c02}注意！{/c}\n クエストクリアは、\n ハンター全員で行われます。\n\n       よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "\n {c05}≪怪しい部屋へ入ります≫{/c}\n\n 「はい」を選択すると\n ハンターごとに怪しい部屋に\n 入ります。\n \n          {c02}注意！{/c}\n 怪しい部屋に入ると、\n この部屋に戻ってくることは\n できません。\n\n       よろしいですか？",
+      "target": ""
+    }
+  ]
+}

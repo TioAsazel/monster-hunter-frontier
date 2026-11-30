@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f80",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "GRP/GSRP/Z/GZ x 5\nHalk Pot Effect",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "GRP/GSRP/Z/GZ x 5\nHalk Pot Effect",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "GRP/GSRP/Z/GZ x 5\nHalk Pot Effect\nCarves+1",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "GRP/GSRP/Z/GZ x 5\nHalk Pot Effect\nCarves+1",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "GRP/GSRP/Z/GZ x 5\nHalk Pot Effect\nCarves+1\nGreat Luck",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "PRP/PNRP/GRP/GSRP/Z/GZ x 5\nHalk Pot Effect\nCarves+1\nGreat Luck",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_820",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "About Hunting Contest",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "About Hunting Festival",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Ranking Board",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "About Hunting Competition",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "About Huge Fish Cup",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "About Clogs Heaven",
+      "target": ""
+    }
+  ]
+}

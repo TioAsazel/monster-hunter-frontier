@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1ac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "むぅ、大分弱ってきたんじゃないかの？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "そうね…、手応えありね！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "もう一押しだ！みんな、気合入れろよ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "おうよ！ここまできてオネンネしてたまるかい！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "再び見るとあれだな…、やはり大きいな。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ヘイヘイ、ビビッてないで手も動かしてくれよ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "臆してなどいない、オレはただ…。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "はいはい、ソコ！今は狩りに集中してよね！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ふぅー、やっぱりハンマーは腰にくるわい。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "まぁ、これがおわったら一杯やろうぜ！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "爺さんにゃぁ、世話になってるからオゴるぜ！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ホッ！その一杯のためにもうひと踏ん張りかの！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "手応えはあるんだけど…、しぶといわね。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "まぁ、相手も必死じゃわい。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "集中！集中！きっともう一押しだぜ！",
+      "target": ""
+    }
+  ]
+}

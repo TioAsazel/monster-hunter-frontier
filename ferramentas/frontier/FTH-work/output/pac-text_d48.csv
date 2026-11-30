@@ -1,0 +1,17 @@
+index,source,target
+0,"Buy how many?
+
+	~B00Purchase",
+1,Purchase for %dGm?,
+2,{/c}Select the item to purchase.,
+3,"{/c}購入するアイテムを選択して下さい。
+
+{c06}装填可能！",
+4,"{/c}購入するアイテムを選択して下さい。
+{c02}アイテムポーチがいっぱいです。
+(２０種類以上は持てません)",
+5,%7d Gm,
+6,%7dGm,
+7,Road Skill Discount,
+8,エクストラコース割引,
+9,タワースキル&エクストラコース割引,

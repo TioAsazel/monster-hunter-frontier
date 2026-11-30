@@ -1,0 +1,131 @@
+dat-items-description.csv | 196 | A standard whetstone.
+Grind weapons with it to
+restore their Sharpness.
+dat-items-description.csv | 685 | A small whetstone for
+restoring Sharpness.
+{c05}(Supply Item)
+dat-items-description.csv | 850 | A decoration that boosts
+Sharpness Skills.
+dat-items-description.csv | 909 | A decoration that boosts
+Sharpness Skills.
+dat-items-name.csv | 826 | Sharpness 1 Deco
+dat-items-name.csv | 885 | Sharpness 2 Deco
+dat-items-name.csv | 1107 | Sharpness SP
+dat-items-name.csv | 2229 | Sharpness PB1
+dat-items-name.csv | 2230 | Sharpness PB2
+dat-items-name.csv | 2285 | Sharpness PC1
+dat-items-name.csv | 2286 | Sharpness PC2
+dat-items-name.csv | 2287 | Sharpness PC3
+dat-items-name.csv | 2288 | Sharpness PC4
+dat-items-name.csv | 2732 | Sharpness PA1
+dat-items-name.csv | 3390 | Sharpness PC5
+dat-items-name.csv | 3391 | Sharpness PC6
+dat-items-name.csv | 3392 | Sharpness PC7
+dat-items-name.csv | 4181 | Sharpness II PC1
+dat-items-name.csv | 4182 | Sharpness II PC2
+dat-items-name.csv | 4183 | Sharpness II PC3
+dat-items-name.csv | 4216 | Sharpness II SA1
+dat-items-name.csv | 4217 | Sharpness II SA2
+dat-items-name.csv | 4512 | Sharpness II PB1
+dat-items-name.csv | 4513 | Sharpness II PB2
+dat-items-name.csv | 5863 | Sharpness II PA1
+dat-items-name.csv | 5864 | Sharpness II PA2
+dat-items-name.csv | 5955 | Sharpness II SA3
+dat-items-name.csv | 6351 | Sharpness II SA4
+dat-items-name.csv | 11079 | Sharpness Gem Ⅰ
+dat-items-name.csv | 11080 | Sharpness Gem Ⅱ
+pac-hunter_navi-step-pages.csv | 47 | The Length UP Sigil increases the length of the 
+corresponding weapon type.
+
+It has the effect to [I
+pac-hunter_navi-step-summary.csv | 47 | What is Length Up?
+Check out how it works
+pac-hunter_navi-step-title.csv | 47 | ② What is the [Length Up] sigil?
+pac-skills-effect.csv | 33 | Sharpness+1
+pac-skills-name.csv | 15 | Sharpness
+pac-text_1094.csv | 2 | Item Settings{j}Confirm{j}Change weapons?{j}愛称：{j}Name：{j}On{j}Off{j}【Personal Items】{j}【Active Skil
+pac-text_10c0.csv | 0 | {j}Basics{j}Billing{j}Equips{j}Skill{j}Caravan{j}Event{j}Points{j}Other{j}Basics{j}Quest Gear{j}Town
+pac-text_10c0.csv | 3 | None{j}Invincibility time after
+getting up from an attack
+is ×3 times longer.{j}Increased or decreas
+pac-text_10c0.csv | 4 | {j}ID　：{j}Held  ：{j}　　　：{j}Color ：{j}Comment：{j}Sign：{j}Add Restriction ：{j}HR　：{j}HRP：{j}SR　：{j}SRP
+pac-text_10d4.csv | 12 | Unlock Skill{j}Unlock Auto Skills{j}Equip Skill{j}Skill Info
+pac-text_10d4.csv | 14 | 【Partner Name】{j}Basics{j}Weapon{j}【Active Skill】{j}【Weapon Skill】{j}(Next:%d){j}ＭＡＳＴＥＲ{j}No Skills{
+pac-text_10d4.csv | 17 | Unlock Skill{j}Equip Skill{j}Skill Info
+pac-text_10d8.csv | 26 | Active Skill
+　%s
+　Time Left: %2d mins{j}Active Skill
+　None
+　Time Left: ---
+pac-text_244.csv | 532 | Toggle Preview      {k10}
+Remove Try On       {k04}
+Craft Try On        {k07}
+pac-text_2cc.csv | 8 | {/c}Select and amor to buy.
+
+                 {k03}Skill Info
+pac-text_2e4.csv | 15 | 【Required Mats】
+pac-text_2e4.csv | 135 | Craft Basic armors and Try On
+some needs Hunting and Gathering
+Materials to craft these.
+pac-text_2e4.csv | 285 | {/c}Remove Try On Armor ?
+pac-text_2e4.csv | 286 | {/c}Craft Try On Armor ？
+pac-text_2e4.csv | 289 | Crafting Try On
+pac-text_2e4.csv | 290 | Try On Armor
+pac-text_2e4.csv | 293 | {/c}Craft all listed Try On´s
+{c02}Not enough Materials{/c}
+       {k03}Info
+pac-text_2e4.csv | 294 | {/c}Craft all listed Try On´s
+{c02}Not enough Materials{/c}
+pac-text_2e4.csv | 295 | {c05}To Close the Menu       
+Try On Armor needs to be removed
+{/c}Take it off ?
+pac-text_2e4.csv | 297 | {/c}Equip it now ?
+{c05}※Try On armor will be removed
+pac-text_2e4.csv | 311 | Transmog cant be used with Try On
+Remove Try On？ 
+
+pac-text_30.csv | 0 | Hide HUD{j}Map Display{j}Scope Controls{j}Lens Type{j}Camera Controls{j}Vibration{j}Text Size{j}Name
+pac-text_30.csv | 1 | Hide HUD{j}{c10}Map Display{/c}{j}Scope Controls{j}Lens Type{j}Camera Controls{j}Vibration{j}Text Si
+pac-text_324.csv | 19 | {c03} Try On{/c}
+pac-text_334.csv | 2 | {/c}{k03}Skill Info
+pac-text_334.csv | 13 | 【Active Skill】
+pac-text_334.csv | 15 | {c10}【Active Skill】
+pac-text_524.csv | 146 | Removed Try On
+pac-text_59c.csv | 3 | Active Skills
+pac-text_618.csv | 28 | Length
+pac-text_8fc.csv | 2 | Max Length：
+pac-text_944.csv | 2 | 【Active Skill】
+pac-text_944.csv | 3 | 【Active Skill】
+pac-text_944.csv | 4 | 【Active Skill】
+pac-text_944.csv | 5 | 【Active Skill】
+pac-text_944.csv | 6 | 【Active Skill】
+pac-text_944.csv | 7 | 【Active Skill】
+pac-text_948.csv | 10 | Skill Info          {/c}%d/%d{c05}
+pac-text_948.csv | 11 | Skill Info
+pac-text_948.csv | 12 | {c10}Skill Info
+pac-text_948.csv | 13 | Skill Info                {/c}%d/%d{c05}
+pac-text_948.csv | 15 | 【Active Skill】
+pac-text_960.csv | 1 | Sharpness
+pac-text_9d8.csv | 2 | Maximum Sharpness!
+pac-text_9d8.csv | 11 | Maximum Sharpness!
+pac-text_9d8.csv | 12 | Sharpness Restored!
+pac-text_9d8.csv | 13 | Sharpness...!
+pac-text_a60.csv | 71 | Sharpness Recovery【Small】
+pac-text_a60.csv | 72 | Sharpness Recovery【Large】
+pac-text_bfc.csv | 2 | Sharpness is important!
+pac-text_c44.csv | 74 | Length Up
+pac-text_c44.csv | 183 | (SnS) Length
+pac-text_c44.csv | 184 | (Lance) Length
+pac-text_c44.csv | 226 | (GS) Length
+pac-text_c44.csv | 227 | (LS) Length
+pac-text_c44.csv | 228 | (DS) Length
+pac-text_c44.csv | 229 | (Hammer) Length
+pac-text_ccc.csv | 1 | Listen to Skill Info
+pac-text_d88.csv | 1 | Sharpness Level
+pac-text_e2c.csv | 0 | Active Skills
+pac-text_e2c.csv | 1 | Active Skills
+pac-text_e30.csv | 10 | Special Sharpness
+pac-text_eb8.csv | 6 | {k366}{k367}　Change Length
+pac-text_ef0.csv | 7 | {k366}{k367}　 Change Length
+pac-text_f28.csv | 7 | {k366}{k367}　 Change Length
+pac-text_f60.csv | 9 | {k366}{k367}　 Change Length※Aerial

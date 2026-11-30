@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_24",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Quest Name：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}Time Left:{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Quest Name：{j}{j}{j}{j}Target：{j}{j}Grade：{j}{j}Sub-A：{j}{j}{j}Sub-B：{j}{j}{j}Conditions：{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Contract:{j}Reward:{j}Sub-A Reward:{j}Sub-B Reward:{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Quest Name：{j}{j}{j}{j}Client:{j}Area:{j}{j}Details:{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Quest Name：{j}{j}{j}{j}Time　　：{j}Speed：{j}Main P:{j}Sub-A P:{j}Sub-B P:{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Quest Name：{j}{j}{j}Client:{j}Area:{j}Score:{j}Time：{j}Details:{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Quest Name：{j}{j}{j}Members ：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Contract:{j}{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Quest Name：{j}{j}{j}{j}Req Goal：{j}{j}{j}{j}{j}Grade：{j}{j}Conditions：{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Contract:{j}Reward　：{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Tickets ：{j}Reward:{j}Sub-A Reward:{j}Sub-B Reward:{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Tickets ：{j}Reward　：{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Success:{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Pioneer ：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}Time Left:{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Pioneer ：{j}{j}Target：{j}{j}{j}{j}{j}{j}{j}Area:{j}{j}Season and Time:{j}{j}{j}Conditions：{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Pioneer ：{j}{j}{j}{j}Time:{j}Contract:{j}Reward:{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Pioneer ：{j}{j}Req Goal：{j}{j}{j}{j}{j}{j}{j}Area:{j}{j}Season and Time:{j}{j}{j}Conditions：{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Pioneer ：{j}{j}{j}{j}Time:{j}Contract:{j}Reward　：{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Quest Name：{j}{j}{j}Goal：{j}{j}{j}{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}Time Left:{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Contract:{j}{j}{j}Time:{j}{j}{j}Conditions：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Contract:{j}{j}{j}Time:{j}{j}{j}Conditions：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Quest Name：{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Quest Name：{j}{j}{j}{j}Time:{j}Contract:{j}Reward:{j}Sub-A Reward:{j}Sub-B Reward:{j}Success P　：{j}Success:{j}{j}{j}{j}Failure:{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Quest Name：{j}{j}Contract　　：{j}{j}Conditions　：{j}{j}{j}{j}Return Method     ：{j}{j}{j}{j}Fail Cond.　：{j}{j}{j}{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Quest Name：{j}{j}Contract　　：{j}{j}Conditions　：{j}{j}{j}{j}Return Method     ：{j}{j}{j}{j}Fail Cond.　：{j}{j}{j}{j}Time Left　　：{j}{j}",
+      "target": ""
+    }
+  ]
+}

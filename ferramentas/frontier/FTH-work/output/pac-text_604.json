@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_604",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "更新情報",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ＧＡＬＬＥＲＹに",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "追加されました",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "モーションデモに",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "狩人道場に",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%sの%sが",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "モンスター討伐記録　更新！！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "全長：%4.1f",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exit",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "全長：－－－",
+      "target": ""
+    }
+  ]
+}

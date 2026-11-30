@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5b4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Delicious aromas waft from\nthis outfit. The red scarf\nis a stylish masterstroke.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Regal rags that'll make you\nfeel like a million Zenny.\nSilky smooth on the skin.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Clothes that make you look\nlike someone else entirely.\nGaze at them and yawn...",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "This best-selling outfit is\nso cute and stylish you'll\njust want to gobble it up.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Stern, somber garb modeled\nby the Den Piggie, a pig of\nfew oinks, but superb style.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "A thrilling outfit designed\nto get your heart racing.\nThe scarf is to die for.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The cool blue stripes give\ndefinition to the bodyline.\nSimple and cute.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "You'll want to embrace this\noutfit like an old friend.\nReally shows off the rump.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "An outfit as sweet as autumn\nsun, it brings to mind the\nnoble Mosswine.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "The kind of outfit you can\nrely on in an emergency.\nTotally dependable.",
+      "target": ""
+    }
+  ]
+}

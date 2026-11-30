@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_198",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "こういう窮地にこそ猟団の結束が試される…。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "えー、なんだか、メンドーなんですけどー。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "団長～、お先に一人でやってて～。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "あ、忘れ物、忘れ物…。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "こういう窮地にこそ猟団長の忍耐が試される…。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ん～、ちょっと眠いかも～。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "団長ー、砥石忘れてきましたー。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "…忍耐。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "この武器重い～、捨てちゃっていい、団長？",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "こっちは手がビリビリー、これも捨てていい？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "団長とは耐えることと見つけたり！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "くそっ、オレ一人でもやってやるさ！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ウォォォォォォッ！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "団長、がんばってるところちょっといいカモ～。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "がんばってー、団長ー。",
+      "target": ""
+    }
+  ]
+}

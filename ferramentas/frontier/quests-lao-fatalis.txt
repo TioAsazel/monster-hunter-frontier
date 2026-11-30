@@ -1,0 +1,3 @@
+06002 :: [Defesa da Fortaleza] Abata o LaoShan Lung
+15020 :: [Pedido do Ministro] Abata o Fatalis
+55619 :: [G６ Evento] Abata o Fatalis

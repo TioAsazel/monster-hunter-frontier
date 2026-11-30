@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10fc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Fire Pulse{j}Water Pulse{j}Ice Pulse{j}Thunder Pulse{j}Dragon Pulse{j}Raw Pulse{j}Cloak{j}Focus{j}Mind{j}Wall{j}Speed{j}Vigor",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "超越化中、武器の火属性値が\n上昇します。{j}超越化中、武器の水属性値が\n上昇します。{j}超越化中、武器の氷属性値が\n上昇します。{j}超越化中、武器の雷属性値が\n上昇します。{j}超越化中、武器の龍属性値が\n上昇します。{j}超越化中、武器の無属性値が\n上昇します。{j}超越化中、属性耐性値と防御力が\n上昇します。{j}クエスト出発時、秘儀ゲージが\n溜まった状態で始まります。{j}超越化の効果時間を延ばします。{j}超越化中、怯まなくなります。{j}超越化中、移動速度が上昇しま\nす。{j}超越秘儀使用時に、自分と周りの\nハンターの体力を回復します。",
+      "target": ""
+    }
+  ]
+}

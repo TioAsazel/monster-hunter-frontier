@@ -1,0 +1,421 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bdc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Large Monster Priority",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Small Monster Priority",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Near Hunter Priority",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Always Aggressive",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Item Defender",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Rising Intent",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Carving Defender",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Unescapable",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Health Conscious",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Helper [Health]",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Helper [Antidote]",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Helper [Deoderant]",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Guuku Luck",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Fast Riser",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Bomber",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Unflinching",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Monster Spotter",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Mapper",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Breath Ball Attack",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Claw Attack Focus",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "More Poogie Appearances",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Flying Wyvern Offense",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Fanged Beast Offense",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Piscine Offense",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Carapaceon Offense",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Bird Wyvern Offense",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Elder Dragon Offense",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Elemental Beam Attack",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Demon Drug Dust",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Armor Drug Dust",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Affinity Added",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Improve Status Attack",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Improve Evasion",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Improve Attack",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Signal to Halt Attacks",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Improve Fire Element",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Improve Ice Element",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Improve Water Element",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Improve Thunder Element",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Improve Dragon Element",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Small Bomber",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Supporter",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Elemental Bite",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Brute Wyvern Offense",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Breath Ball Support",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Attack Focus",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Defense Focus",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Jungle Attack",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Desert Attack",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Swamp Attack",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Snowy Mountains Attack",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Volcano Attack",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Tower Attack",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Forest and Hills Attack",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Great Forest Attack",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Arena Attack",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Gorge Attack",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Highlands Attack",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Tidal Island Attack",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Wind Pressure",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Earplugs",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Lone Attack",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Party Attack",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Gathering Affection",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Danger Affection",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Secret Area Affection",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Leviathan Offense",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Rapid Breath Attack",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Empower Attack and Def",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Charging Attack",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Smash Attack",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Polar Sea Attack",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Summer Assault",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Winter Assault",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Contain Monster",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Swift Battle",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Long Battle",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Fanged Wyvern Offense",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Flower Field Attack",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "White Lake Attack",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Painted Falls Attack",
+      "target": ""
+    }
+  ]
+}

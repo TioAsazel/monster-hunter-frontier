@@ -1,0 +1,17 @@
+index | source
+0 | Sword & Shield
+1 | Dual Swords
+2 | Great Sword
+3 | Long Sword
+4 | Hammer
+5 | Hunting Horn
+6 | Lance
+7 | Gunlance
+8 | Light Bowgun
+9 | Heavy Bowgun
+10 | Bow
+11 | Helmet
+12 | Chest
+13 | Arms
+14 | Waist
+15 | Legs

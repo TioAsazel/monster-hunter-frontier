@@ -1,0 +1,941 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "毎日イベントを達成しました",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "<<%s>>",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "本棚で確認しましょう",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "報酬通り名称号",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "取得条件",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【ログイン内のクエスト中】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "【１つのクエスト中】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "討伐「%s」　目標討伐数 「%d」",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "取得「%s」　目標取得数 「%d」",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ログイン内にマイトレ管理人（長女）の感情を最高状態にする",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ログイン内にマイトレ管理人（次女）の感情を最高状態にする",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ログイン内にマイトレ管理人（三女）の感情を最高状態にする",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ログイン内でマイトレプーギーが１匹以上、なついている",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ログイン内に落し物ネコに５回出会う",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ログイン内にギャラリー大会で５万点以上とる",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ログイン内にギャラリー大会Ｇで５万点以上とる",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "ログイン内にギャラリー大会Ｇで１０万点以上とる",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "期間内にＶＳクエストで１０勝すること",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "公式狩猟大会の韋駄天杯",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "狩人祭で上位１００位になった猟団メンバー",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\n対象モンスターの討伐数を「%d」にすること",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\n対象となるアイテムを「%d」取得すること",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nマイトレの長女の感情を最高状態にすること",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nマイトレの次女の感情を最高状態にすること",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nマイトレの三女の感情を最高状態にすること",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nマイトレのプーギーの感情を最高状態にすること",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\n落し物ネコに５回、出会って話しかけること",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nギャラリー大会で「５万点」以上をとること",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nギャラリー大会Ｇで「５万点」以上をとること",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "毎日イベントをキャンセルするか、ゲームを終了するまでに\nギャラリー大会Ｇで「１０万点」以上をとること",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "期間内にＶＳクエストで１０勝すること",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "公式狩猟大会の韋駄天杯で１位になること。\n※条件が成立すると自動取得できる、特別な通り名称号",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "狩人祭で上位１００位になった猟団メンバーであること。\n※条件が成立すると自動取得できる、特別な通り名称号",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "自分自身が、これから出発するクエスト中に、対象となる\nモンスターの討伐数を「%d」にすること",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "自分自身が、これから出発するクエスト中に、対象となる\nアイテムを「%d」取得すること",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "制限事項",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "特になし",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "「%s」限定",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "「%s」以外限定",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "攻撃力%d以上の武器装備禁止",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "防御力%d以上の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "「%s」使用禁止",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "%d分以内に目標達成",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "脚以外の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "腰以外の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "腕以外の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "体以外の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "頭以外の防具装備禁止",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "%sタイプ武器限定",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "%sでの取得条件達成禁止",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "受注クエストＨＲ%d以上限定",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "%s装備限定",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "参加したハンター全員が制限事項対象",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "猟団ランク１以上の猟団長",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "猟団ランク１２以上の猟団長",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "受注クエストＧＲ%d以上限定",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "スキル「%s」禁止",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "スキル「豪放」禁止",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "スキル「%s」発動必須",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "制限事項は特にありません",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "クエストを出発する際「%s」以外\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "クエストを出発する際「%s」\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "「%d以上」の攻撃力を持つ武器を装備してクエストに\n出発すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "「%d以上」の防御力を持つ防具を装備してクエストに\n出発すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "クエストを出発する際「%s」を装備していないと\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "クエストを出発する際「%s」を装備していないと\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "クエストを出発する際「%s」を装備していないと\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "クエストを出発する際「%s」を装備していないと\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "クエストを出発する際「%s」を装備していないと\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "クエスト中に「%s」を使用すると、取得条件失敗\nとなります。使用せずに所持だけなら可能です",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "クエストが開始して「%d分以内」に取得条件の対象と\nなる行動を完了しなければ、取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "クエストに出発する際、脚以外に防具\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "クエストに出発する際、腰以外に防具\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "クエストに出発する際、腕以外に防具\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "クエストに出発する際、体以外に防具\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "クエストに出発する際、頭以外に防具\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "クエストに出発する際、%sタイプ以外の武器\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "出発したクエストの場所が「%s」だった場合、\n到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "出発したクエストの参加条件が\nＨＲ%d未満の場合、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "クエストを出発する際「%s」以外\nを装備すると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "クエストに参加したハンター全員が\n制限事項の対象となります",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "クエストに出発する際、猟団ランク１以上の猟団の\n猟団長でないと、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "クエストに出発する際、猟団ランク１２以上の猟団の\n猟団長でないと、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "出発したクエストの参加条件が\nＧＲ%d未満の場合、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "クエストを出発する際、スキル「%s」が\n発動していると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "クエストを出発する際、スキル「豪放」が\n発動していると、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "クエストを出発する際、スキル「%s」が\n発動していないと、到着と同時に取得条件失敗となります",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Henshu",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Beginner Dailies",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Intermediate Dailies",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Advanced Dailies",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "GR Dailies",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "△▽",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Info",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "毎日イベント失敗",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "毎日イベント成功",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "取得条件達成まであと「%d」",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "毎日イベントが更新されました",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "毎日イベントの受注を取り消しました",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "受注している毎日イベントはありません",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "現在の達成数　%d",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Nickname",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "取得日",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "更新日",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "維持条件",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "更新した次の午後１２時から６０日以内に、再度達成する",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "%d/%d/%d",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "通り名称号の有効期間が過ぎました",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "<<%s>>が外れました",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "本棚で確認しましょう",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "毎日イベントを受注しています。頑張りましょう",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "今回の取得条件は達成済みです",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "取得条件達成数にカウントされませんでした",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "{c05}Participating in the Great Slaying{/c}",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "You can check how many in the caravan have",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "joined the Great Slaying at the {c02}≪Top Left≫{/c}.",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Great Slaying time is in the Quest Board",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Check the Clock.",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "{k00} Close",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "{c05}Great Slaying Conditions{/c}",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "・Only the individual can apply to participate.",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "・Only the Land where applied can participate.",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "・Target is the monster that appeared in the Land.",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "・4 or more Hunters are required to start.",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "(Berserk: 24 or more are required, 4 to Practice)",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "・Slay the monster within 3 hours after starting.",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "・Check the time left in the Clock.",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "・When Morale Bar reaches 0, Great Slaying fails.",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "・If it is slayed the Hunters' Party will begin.",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "・Participants get rewards in the Hunters' Party.",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "・Higher amount of points means more rewards.",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "・Rewards must be claimed within 24 hours.",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "・No rewards for those that join but don't fight.",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "・You get rewards even if you retire or fail.",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "{k00} Close",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Retired from Great Slaying (Participation and Register).",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Talk to the \"Chief\" to participate again in the Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Great Slaying failed.",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Also, the Great Slaying chat is disabled again.",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Hunters' Party ended.",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Also, the Great Slaying chat is disabled again.",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Participating in the Great Slaying.",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Using \"Channel: Raviente\" to chat during the Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "will reach all Hunters in the Caravan and in the Quest.",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "{c05}Participating in the Great Slaying{/c}",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "You can check how many in the caravan have",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "joined the Great Slaying at the {c02}≪Top Left≫{/c}.",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "{c02}≪Registration≫{/c} is currently underway. This",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "event is held after starting {c02}≪Great Slaying≫{/c}.",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "In order to start {c02}≪Great Slaying≫{/c},",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "a minimum of 4P is required.",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "{c05}≪Great Slaying begins in 10 minutes{/c}",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "{c05} or if started earlier≫{/c}",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "{k00} Close",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "Facility Intro",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Caravan Gem Info",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Caravan Quest Info",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Join Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Leave Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Take Reward",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "About Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Start Great Slaying",
+      "target": ""
+    }
+  ]
+}

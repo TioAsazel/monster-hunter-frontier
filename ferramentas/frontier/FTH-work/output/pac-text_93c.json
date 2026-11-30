@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_93c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Health　　　　　　　　Fire",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Stamina　　 　　　　 Water",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Attack　　　　　　 Thunder",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Defense　　　　　　 Dragon",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "　　　　　　     　　　Ice",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Name　：",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ID　：",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Weapon：",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exercise P：",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Name　：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ID　：",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Weapon：",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "HR　：",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "HRP：",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Held  ：",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Name　：",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "ID　：",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Weapon：",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Held  ：",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a5c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "貧弱",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "貧弱手前",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "とても弱い",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "弱い",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "強くなりかけ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "強い",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "とても強い",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "最高峰手前",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "最高峰",
+      "target": ""
+    }
+  ]
+}

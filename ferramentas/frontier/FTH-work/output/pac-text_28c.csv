@@ -1,0 +1,22 @@
+index,source,target
+0,Item Delivery,
+1,Quest Orders,
+2,Limit：,
+3,Client:,
+4,Deliver,
+5,Cancel,
+6,{/c}Select items to deliver.,
+7,"{/c}Select items to deliver.
+{c02}You don't have enough items.",
+8,{/c}Deliver these items?,
+9,{/c}Items delivered.,
+10,Anytime,
+11,Until Next Season,
+12,{/c}Select Quest to initiate.,
+13,"{/c}Select Quest to initiate.
+{c02}You cannot afford the contract fee.",
+14,"{c02}You have already initiated a Quest.
+Cancel it at the Bar first.",
+15,{/c}Pay contract fee and initiate Quest?,
+16,"{/c}Quest initiated. Depart on Quest by
+pressing {k00} at the village exit.",

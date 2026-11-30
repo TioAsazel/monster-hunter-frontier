@@ -1,0 +1,9 @@
+index | source
+0 | Gunner Only
+1 | Blademaster Only
+2 | Female Only
+3 | Male Only
+4 | Female Gunners
+5 | Male Gunners
+6 | Female Blademasters
+7 | Male Blademasters

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a90",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Reward items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Finish",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Rasta Items",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Finish",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Poogie Items",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Finish",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Partner Items",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Finish",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Partnya Items",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Send to Item Box",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Send all to Item Box",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Sell and Finish",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Finish",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_784",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【カプトモパス】を入力してみよう",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "カプリンクにすでに登録しているフレンドから",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【カプトモパス】を教えてもらったら入力してみよう！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "MHF-Ｚのプレイに役立つ特典が受け取れます。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c02}＊後で入力する場合は「招待一覧」より入力できます。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

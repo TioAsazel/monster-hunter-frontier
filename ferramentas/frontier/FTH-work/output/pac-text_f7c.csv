@@ -1,0 +1,48 @@
+index,source,target
+0,"What is Log In Boost?
+
+It is a boost effect obtained by logging in once a week.
+If you continue to log in, you can get a boost effect
+that increases the effect up to 5 levels such as
+1st week, 2nd week, 3rd week, and so on.
+
+Activate its effect and when it ends, it returns to the
+state before the acquisition. To get the effect again,
+you need to log in during the whole week for each
+effect, like {c05}to unlock the 1st week boost you need
+to log in the whole week to unlock it{/c}.
+If you don't log in, the counter will reset and you will
+need to wait another 7 days.
+
+※The period after the regular maintenance is counted
+　as the start of ""1 week"".",
+1,"Boost Activation Effects
+
+The Boost Effect will not activate upon unlocking it,
+so you can activate it any time you want.
+
+※Multiple Boost Effects cannot be activated at the
+　same time.
+※Cannot be activated while departing on a Quest.
+※Boost Effect does not work in the following quests.
+　Official Hunting Contest
+　VS. Quest
+　VS. Tournament
+　Hunting Skill Quests
+　Hunting Skill Test
+　Hunt Prowess Match",
+2,"Boost Effects
+
+◆ 1st Week Effect: Duration 120 minutes
+ 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】
+◆ 2nd Week Effect: Duration 240 minutes
+ 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】
+◆ 3rd Week Effect: Duration 120 minutes
+ 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】
+　+【Carves+1】
+◆ 4th Week Effect: Duration 180 minutes
+ 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】
+　+【Carves+1】
+◆ 5th Week Effect: Duration 240 minutes
+ 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】
+　+【Carves+1】+【Great Luck Skill】",

@@ -1,0 +1,586 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3c8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "開始間際の",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "いろいろ教えて欲しい",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "赤の",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "クエストに誘って欲しい",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "桜花の",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "橙の",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "駆け出しの",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "音速の",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "翡翠の",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "新米狩人の",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Golden",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "キレた",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "食欲旺盛な",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "健康一番の",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "長女が気になる",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "次女が気になる",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "三女が気になる",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "プーギー大好き",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "放ってはおけない",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ギャラリー大好き",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "闇夜の叫び",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "狩猟生活に少し慣れた",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "呼んでくれたら即参上",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "白い悪魔",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "雪山の牙",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "獅子の叫び",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "半人前狩人の",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "蒼空に響く咆哮",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "桃色の悪魔",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "焦らずマイペースの",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "優しく指導可能の",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Water Fang",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Water Blade",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "１人足りないときは是非",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "孤高の心",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "灼熱の意志",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "鋭剣の狩人",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "白い稲妻",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "道化の下僕",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "気合は一人前の",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Great Gallery",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Gallery Hunter",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "魅惑の水晶",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "先生的存在",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "熱血先生",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "目覚めし王",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "空の王女",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "蒼空の支配者",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "美しき女帝",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "撃流の主",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "水を制する狩人",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "矛となりし狩人",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "狩猟以外も満喫中の",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "伝説の狩人",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "樹海の帝王",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "棘の暴君",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "極炎の女王",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "天空の王",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "狩り！狩り！狩り！の",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "隠岩を統べし狩人",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "ＶＳハンター",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "チャット大好き",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "今日は朝までやるぞ！",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "バリバリの",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "赤き炎の",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "新米猟団長",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "青き炎の",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Wind",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "採掘運絶好調！の",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "頑固な",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "黒い悪魔",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "孤独の探究者",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "噂の凄腕猟団長",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "煉獄の番人",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "鋼の狩人",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "幻の",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "慎重派の",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "一閃の極み",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "不動の心",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "疾風の剣聖",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "絶対零度の戦神",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "抱腹絶倒芸人",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Top Ranker",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "祭りの常連",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "全速前進の",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "踊りだしたい",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "つぶらな瞳の",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Black",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "White",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "お世話になってます",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "野蛮な",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "愛の",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "獰猛な",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "きらっきらな",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "堅実な",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "鼻高々の",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "刺々しい",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "瞬速の",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "冷めた",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "ふっさふさの",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "温厚な",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "恐怖の",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "輝いている",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "変幻自在の",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "闇を抱えた",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "青の",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Light",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "燃え盛る",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "ノリノリの",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "太古の",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "充電中の",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "怒りの",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "紅蓮の",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "鋭利な",
+      "target": ""
+    }
+  ]
+}

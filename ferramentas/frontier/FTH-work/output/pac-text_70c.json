@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_70c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c02}【Yes】{/c}　　No",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}　Yes　　{c02}【No】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c02} 【Quest Gear】 {/c}　  Town Gear",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}　 Quest Gear 　{c02}  【Town Gear】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}　　　　　{/c}　 OK",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}　　　　　{c02} 【OK】",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cf8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "You unlocked the Hunter Navi!! Let's get equipment with the Navi system!!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "The number at the top left is for unclaimed rewards. If there's a number, check it immediately!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hunter Navi is a system that teaches you about the game while also giving you rewards!!",
+      "target": ""
+    }
+  ]
+}

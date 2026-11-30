@@ -1,0 +1,75 @@
+0 | {/c}Select the decoration you
+wish to craft.
+1 | How many do you wish to
+craft?
+{k00}:Craft
+5 | Choose an weapon to Upgrade
+
+                       {k03}Info
+6 | Choose the upgrade to craft
+
+                       {k03}Info
+7 | Choose an armor to Upgrade
+
+                       {k03}Info
+15 | 【Required Mats】
+16 | 【Consumed Mats】
+46 | {/c}Select the weapon to craft.
+
+                       {k03}Info
+47 | {/c}Select the armor to craft.
+
+                       {k03}Info
+48 | {/c}Insert to which Equipment？
+
+                       {k03}Info
+49 | {/c}Insert to which Equipment？
+{c05}Free Slots：$
+                       {/c}{k03}Info
+50 | {/c}Insert to which Equipment？
+{c02}There are no Free Slots in
+this Equipment           {/c}{k03}Info
+57 | {/c}Select Equipment to remove Deco
+
+{k11}Remove all Deco   {k03}Info
+58 | {/c}Select Equipment to remove Deco
+{c02}No Deco to remove                     {/c}
+{k11}Remove all Deco   {k03}Info
+91 | Checking refinement details.
+{c05}Cannot craft while checking.{/c}
+           {k03}:Info
+92 | Cannot craft using materials.
+93 | Checking refinement details.
+{c05}Cannot refine while checking.{/c}
+           {k03}:Info
+101 | Select the Armor to Refine.
+
+                       {k03}Info
+102 | Do you want to Refine it?
+
+                       {k03}Info
+135 | Craft Basic armors and Try On
+some needs Hunting and Gathering
+Materials to craft these.
+169 | {/c}Insert to which Equipment？
+{c05}Free Slots：$
+                       {/c}{k03}Info
+214 | Required materials
+288 | {/c}Which Armor do you want removed
+
+                       {k03}Info
+293 | {/c}Craft all listed Try On´s
+{c02}Not enough Materials{/c}
+       {k03}Info
+300 | Choose an Armor to Change
+
+                       {k03}Info
+303 | Choose which one to remove
+
+                       {k03}Info
+340 | {/c}Select Equipment to remove Deco
+
+                       {k03}Info
+341 | {/c}Select Equipment to remove Deco
+{c02}No Deco attached
+                       {/c}{k03}Info

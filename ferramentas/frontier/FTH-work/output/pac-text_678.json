@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_678",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Action",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Gamepad",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "キーボード①",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "キーボード②",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Load",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Save",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "操作種",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": " 終了 ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Test",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "タイプ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "基本アクション操作",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "システム系操作",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "操作対比表(ウェブ)",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Gamepad",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": " 固定",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "標準化",
+      "target": ""
+    }
+  ]
+}

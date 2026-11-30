@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfmsx.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "msx/item_name",
+    "fingerprint": "8a961458ed5d6713"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "輝く杯",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "宝飾剣",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "古書物",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "小箱",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "燭台",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "----",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "----",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_pond/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "いつもの水場",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "オアシスな水場",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "シックな水場",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ラブリーな水場",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "お城の水場",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンの噴水",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりの水場",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "しゅわしゅわソーダ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ラヴィエンテな水場",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ハチミツ池",
+      "target": ""
+    }
+  ]
+}

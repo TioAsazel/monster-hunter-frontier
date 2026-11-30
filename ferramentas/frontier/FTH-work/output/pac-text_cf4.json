@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cf4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunter Navi {k306}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Achievement",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Progress",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Unachieved",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "  No",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k4}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k7}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Rewards",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k3} Task Info",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k0} Claim Rewards",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "No achievement reward",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "x%3d",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%d",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k93} Prev Page",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{k1} Back",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Next Page {k94}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Zenny",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "%dz",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Gzenny",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%dGz",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Can't receive the rewards during a quest",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Hunter Navi: achieved the objective \"% s\"!",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Hunter Navi: achieved all objective!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Cleared or not redeemable.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Hunter Navi {i157}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "＜",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "＞",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "/",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "The content of this task is related to past versions.\nIt is currently unavailable.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Not valid as it is from an older version.",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "・%s",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{k0} Mark this task",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{k0} Unmark this task",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "This task can be marked.\nIf you mark it, the quests required to complete\nit will be automatically displayed at the reception.",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d64",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "プレゼントです！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "良かったらどうぞ～。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "コンプ目指しましょう！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "あまってたらください！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "どうぞ、お納めください。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "くれてやるぜ！",
+      "target": ""
+    }
+  ]
+}

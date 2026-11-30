@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a50",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "捕獲したモンスターの飼育枠\nを選択してください。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "古いモンスターを野に返し、\n新モンスターを飼育します。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "捕獲したモンスターを飼育し\nます。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "　{k00}{/c}決定　　{k01}{/c}キャンセル",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "　　　　　　　　　{k00}{/c}決定",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "　　　　　　　　　{k00}{/c}終了",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b44",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "VS. Tournament",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "スケジュール一覧",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "説明",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【登録期間】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "【対戦期間】",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【褒賞期間】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "【配信終了時刻】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%4d年%02d月%02d日 %02d:%02d から",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%4d年%02d月%02d日 %02d:%02d まで",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "開催情報はありません",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c05}現在は【告知期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c05}現在は【登録期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c05}現在は【登録期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c05}現在は【対戦期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c05}現在は【対戦期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c05}現在は【褒賞期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}現在は配信終了しています{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c05}現在は【対戦準備期間】です{/c}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c02}指定ネットカフェ制限有り{/c}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{/c}%s\n参加申請を行います。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{/c}参加申請を行いました。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{/c}参加申請に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{/c}参加できませんでした。\n既にトーナメントに参加済みです。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{/c}参加できませんでした。\n参加人数が満員に達したため締め切られました。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{/c}参加できませんでした。\n{c02}指定ネットカフェからのみ参加できます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{/c}参加できませんでした。\n現在は{c05}【対戦準備期間】{/c}です。\n対戦表の作成を行っています。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{/c}%s\n褒賞品を受け取りますか？",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{/c}褒賞品が追加倉庫に発送されました。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{/c}褒賞品の受け取りに失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{/c}褒賞品を受け取れませんでした。\nすでに褒賞品を受け取っています。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{/c}褒賞品を受け取れませんでした。\n指定のトーナメントに参加していません。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{/c}褒賞品を受け取れませんでした。\nあなたの順位には褒賞品がありませんでした。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{/c}対戦相手がクエストを受注しています。\nクエストボードから対戦を申し込んでください。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{/c}（%s）（%s）にて\n対戦相手がクエストを受注しています。\nジャンプしますか？\n{c02}(ワールド、またはランドを移動する必要があります){/c}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{/c}参加者がいませんでした。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{c02}HR制限 %3d～%3dまで{/c}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{c02}HR制限 %3d以上{/c}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{/c}参加できませんでした。\n既に登録期間を過ぎています。",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{/c}参加できませんでした。\nこのトーナメントはHR%d～%dの方のみ参加できます。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{/c}参加できませんでした。\nこのトーナメントはHR%d以上の方のみ参加できます。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{/c}%sトーナメント\n参加申請を取り消します。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{/c}%sトーナメント\n本当に参加申請を取り消してよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{/c}　\n参加申請を取り消しました。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{/c}　\n参加申請の取り消しに失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{c05}登録者数 %2d/%2d{/c}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{/c}%s\n\n結果を見る\n\n褒賞品を受け取る",
+      "target": ""
+    }
+  ]
+}

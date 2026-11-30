@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Yeah! We're finally heading out!\nWe don't know what awaits us from here on.\nYou better go in fully armed!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Come on, hurry up and exchange for items\nwith those Gems! Once you leave you can't\ncome back here, so choose carefully!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Later. Wish ya luck!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "オウ！長旅、お疲れさま。到着したぜ！\n目の前のでかい建物がお目当ての{c05}≪天廊≫{/c}だ。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "演習とはいえ、念のため準備は万全にして行った方がいいぜ！ということで、さぁ、早速ジェムと交換するアイテムを選んでくれ！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ジェムについてはバッチリか？\n調査の詳細については、この先で待っている天廊管理役のところに行って教わってくれ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "おっと、１つ言い残していたぜ。\n一度出発したらここにはもう戻れないぞ。物資は天廊内でも調達できるが、最低限の準備は忘れずにな！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ん？ジェムとは何かって？\n簡単に言えば、調査に必要な物資と交換するために支給されるものってところだな。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "まあ、習うより慣れろ、だ。\n来た時に受け取ったジェムがあるだろ。\n試しに使ってみたらどうだ？",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "それじゃあ、頑張れよ。健闘を祈るぜ！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "オウ！演習とはいえ、念のため\n準備は万全にして行った方がいいぜ！\nということで、さぁ、早速ジェムと\n交換するアイテムを選んでくれ！",
+      "target": ""
+    }
+  ]
+}

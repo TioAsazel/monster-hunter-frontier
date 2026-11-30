@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ba4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "What is the Great Slaying Quest?",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "5 Great Slaying Quest Types",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quests during Great Slaying Phase",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Purchase of Supply Items",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Great Slaying Navigation",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Support for Great Slaying",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Great Slaying Support (for Berserk)",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "About the Hunters' Party",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Consolation Reward",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Retirement Reward",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Part Break Rewards",
+      "target": ""
+    }
+  ]
+}

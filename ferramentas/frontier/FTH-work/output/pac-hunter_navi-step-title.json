@@ -1,0 +1,831 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/hunter_navi/step/title",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "① Welcome to MHF-Z!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "② What is the Halk?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "③ What is a Combination?",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "④ What is a Rasta?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "⑤ What is a Partner?",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "⑥ What is the Caravan Gem?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "⑦ What is My Tore?",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "⑧ What is a Poogie?",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "⑨ Get to HR5!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "⑩ Get SP Armor / SP Weapons!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "⑪ Attach an SP decoration!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "⑫ Get to know HR5 (and HR6) quests!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "⑬ Make Gou equipment!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "⑭ Get to HR200!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "⑮ Get to HR6!",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "⑯ Get to HR7!",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "① Advance the navigation and reach G Rank!",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "② Learn about the Book of Secrets!",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "③ Get the SRP!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "④ Let's take a daily quest!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "⑤ Let's take an HC Quest!",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "⑥ How to get a HC ticket",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "⑦ Let's use the proper HC weapon!",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "⑧ Get to SR100!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "⑨ About the \"Storm Style\"",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "⑩ Get to SR300!",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "⑪ About Hiden Armor",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "⑫ Complete the Priority Request",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "⑬ Get to SR500!",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "⑭ Let's achieve My Missions",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "⑮ Get to SR700!",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "⑯ Get to HR999 and SR999!",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "① Learn the basics of G Rank!",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "② Make a G Rank armor!",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "③ Upgrade your G Rank armor!",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "④ What is a G Rank decoration?",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "⑤ Let's hunt a G Rank Gurenzeburu!",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "⑥ Let's make the Guren G armor!",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "⑦ Upgrade the Guren G armor!",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "⑧ Refine the Guren G armor!",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "⑨ Wear the Gurenzeburu BM GF decoration!",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "⑩ Upgrade a G Rank weapon Ⅰ",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "⑪ Upgrade a G Rank weapon Ⅱ",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "⑫ Produce and brand a sigil",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "⑬ Aim for even more powerful equipment!",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "① What are [T. Boost] and [T. Change]?",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "② What is the [Length Up] sigil?",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "③ What's a [Gunner System] sigil?",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "④ What is the sigil effect [Elemental]?",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "⑤ What's the sigil effect [Status Attack]?",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "⑥ What is the sigil effect [Affinity]?",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "⑦ What is the sigil effect [Stun Value]?",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "① Learn about the Conquest quests!",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "② Let's slay a Shantien!",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "③ Let's slay a Disufiroa!",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "④ Let's slay the Fatalis!",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "⑤ Let's slay the Crimson Fatalis!",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "⑥ Clear a Lv200 Conquest Quest!",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "⑦ Clear a Lv1000 Conquest Quest!",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "⑧ Let's slay a Lv9999 Shantien!",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "⑨ Let's slay a Lv9999 Disufiroa!",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "⑩ Let's slay a Lv9999 Fatalis!",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "⑪ Let's slay a Lv9999 Crimson Fatalis!",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "① What is the Diva Story?",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "② The first chapter of the Diva Story!",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "③ Listen to the song of the Diva!",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "④ Let's make a Diva weapon!",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "⑤ Let's raise the liking of the Diva!",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "⑥ Get to know the Tonfas!",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "⑦ The tenth chapter of the Diva Story!",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "① Strengthen the Halk to the maximum!",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "② Make your partner a MASTER!",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "③ Upgrade the Caravan Gem!",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "④ Bring the Caravan Rank to the maximum!",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "⑤ Get all the medals!",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "⑥ Display your Hiden armors!",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "⑦ Upgrade a Hiden armor to GX Lv7!",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "⑧ Complete My Mission (Weapon Series)!",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "⑨ Bring 1 G Rank weapon to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "⑩ Bring 5 G Rank weapons to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "⑪ Bring 10 G Rank weapons to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "⑫ Acquire the Secret Tech!",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "⑬ Acquire the Soul Revival!",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "⑭ Clear a Conquest quest of Lv9999!",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "⑮ Defeat the Upper Shiten Disufiroa!",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "⑯ Defeat the Upper Shiten Unknown!",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "① Aim for HR5!",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "② Monsters introduced on HR4 - Ⅰ",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "③ Kill an Akura Vashimu!",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "④ Hunt an Orange Espinas!",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "⑤ Monsters introduced on HR4 - ⅠⅠ",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "⑥ Hunt a Kamu Orugaron!",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "⑦ Hunt a White Espinas!",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "⑧ Monsters introduced on HR4 - ⅠⅠⅠ",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "⑨ Hunt a Kuarusepusu!",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "⑩ Kill an Akura Jebia!",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "⑪ Hunt a Silver Hypnocatrice!",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "⑫ Monsters introduced on HR4 - Ⅳ",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "⑬ Hunt a Berukyurosu!",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "⑭ Monsters introduced on HR4 - Ⅴ",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "⑮ Hunt a Doragyurosu!",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "⑯ Check out the regular events!",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "① What is a Great Slaying?",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "② Take part in the Great Slaying!",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "③ Experience the Great Slaying!",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "④ Let's use the Heat-up Gauge!",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "⑤ Let's do the support!",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "⑥ Exchange some items!",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "⑦ Watch out for quest failures!",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "⑧ Enjoy the Hunters' Party!",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "⑨ Forge the Evolution weapons!",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "⑩ Aim for a Lv50 Evolution weapon!",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "⑪ Let's evolve the Evolution weapon!",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "⑫ Let's defeat the Violent Raviente!",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "⑬ Let's defeat the Berserk Raviente!",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "⑭ Get to a G Rank Evolution weapon!",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "① Advance the navigation and reach G Rank!",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "② Learn about the Book of Secrets!",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "③ Let's take Daily quests!",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "④ Let's take an HC quest!",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "⑤ Let's make the proper HC weapon!",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "⑥ About the \"Storm Style\"",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "⑦ About Hiden armor",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "⑧ complete a Guild Priority Request",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "⑨ Let's achieve My Missions",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "① Let's learn about G Rank quests!",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "② Forge powerful G Rank weapons!",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "③ Let's wear G Rank decorations!",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "④ Make the Furogada G armor!",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "⑤ Upgrade the Furogada G armor!",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "⑥ Upgrade the Furogada G to the max!",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "⑦ Equip the Furogada GX armor!",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "⑧ Let's hunt a Hyujikiki!",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "⑨ Let's hunt a Midogaron!",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "⑩ Let's hunt a Giaorugu!",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "⑪ Let's hunt a G Rank Rajang!",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "⑪ Let's hunt a G Rank Gold Rathian!",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "⑬ Equip the Lars GX armor!",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "⑭ Let's aim even higher!",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "① Let's challenge various G Rank quests!",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "② Let's face Burst and Origin Species!",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "③ Let's hunt the Burst Species Zerureusu!",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "④ Get the Burst armor!",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "⑤ Get a Burst weapon!",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "⑥ Let's hunt the Origin Species Vojang!",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "⑦ Get the Origin armor!",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "⑧ Get the G-Origin weapon!",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "⑨ Let's get to GR100!",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "⑩ Let's hunt G Rank Zinogre!",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "⑪ Let's make an Exotic armor (GR)!",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "⑫ Let's make an Exotic weapon!",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "⑬ Reach GR200 and face the best of G Rank!",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "⑭ Reach GR999 and go to the extreme!",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "⑮ Let's clear the UL quests!",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "① Let's take a quest!",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "② Let's decide the action type!",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "③ Let's utilize \"My House\"!",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "④ What is the supply/delivery box!?",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "⑤ How to use the bed!",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "⑥ Obtain the materials from the monster!",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "⑦ Create an armor at the Blacksmith!",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "⑧ Get benefits every day!",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "⑨ Join a Guild!",
+      "target": ""
+    }
+  ]
+}

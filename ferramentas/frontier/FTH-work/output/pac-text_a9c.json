@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a9c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}Sale Price：{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sale Price",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%dz",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%7dz",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%dGz",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%7dGz",
+      "target": ""
+    }
+  ]
+}

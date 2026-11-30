@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_86c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}Quest Info{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "No quest received.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "　{c05}クエスト達成状況{/c}　　%d/%d{c05}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "　{c05}報酬確認{/c}　　　　　　2/4{c05}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "　{c05}依頼書内容{/c}　　　　　%d/%d{c05}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "　{c05}クエスト状況確認{/c}　　1/4{c05}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%s Min.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "現在の達成数：",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "《達成済み》",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%d分以内",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%02d分%02d秒",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%dＰ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "　名前：%s",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "　ＩＤ：%s",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c05}残り耐久値：{/c}%s％",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}マストオーダー達成状況：",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c05}死亡回数：{/c}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "《依頼失敗》",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "目的地到着数：",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c05}討伐士気：{/c}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "　{c05}クエスト基本情報{/c}　　%d/%d{c05}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "約%s分",
+      "target": ""
+    }
+  ]
+}

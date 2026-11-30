@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e00",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Tower Request",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Survey Status",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Item Reward",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k03}Show Rewards",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k03}Survey Status",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}※最新状況が反映されるまで\n 時間を空ける必要があります。{/c}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c01}指定区：%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c13}目標：%-6d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "             現在値：%d{/c}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c05}%s：%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%2dx",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c05}【調査報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "踏破階数の加算",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "古宝品の収集",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "宝箱の開封",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "天廊ネコの救出",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "ＴＲＰの獲得",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "大型モンスターの討伐",
+      "target": ""
+    }
+  ]
+}

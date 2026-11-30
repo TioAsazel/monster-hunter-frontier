@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2ec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Surprise Stew",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Dokkiri Risotto",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Ottama Cake",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Guts Fried Rice",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Ran-ran Salad",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Doku-doku Doria",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Pappara Pasta",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Fried Pokkori",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Coro-Croquettes",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Gura-Gratin",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Hoku-hoku Hot Pot",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Dokkan Soup",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Jumbo Pizza",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Gingi Ramen",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Hi-hi Curry",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Ananzo Suey",
+      "target": ""
+    }
+  ]
+}

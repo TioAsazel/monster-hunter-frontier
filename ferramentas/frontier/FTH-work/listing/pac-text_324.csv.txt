@@ -1,0 +1,26 @@
+index | source
+0 | Rotate Player
+1 | Move Camera
+2 | Close Menu
+3 | Show Menu
+4 | Store Items
+5 | Item Presets
+6 | Search
+7 | Change Details
+8 | Multiple Selection
+9 | Basic Performance
+10 | Gear Performance
+11 | <<Item Search>>
+12 | String search
+13 | Searching．．．
+14 | No Results.
+15 | Matched maximum results.
+16 | Rotation
+17 | {c04}Material Info
+18 | Change List Mode
+19 | {c03} Try On{/c}
+20 | {c03} Remove {/c}
+21 | Display Weapon
+22 | Hide Weapon
+23 | Show Purchase Menu
+24 | Material Info Screen

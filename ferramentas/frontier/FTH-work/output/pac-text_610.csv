@@ -1,0 +1,9 @@
+index,source,target
+0,{k129}Confirm,
+1,{i14}Select　　{k129}Confirm,
+2,{i14}Select　　{k135}Reset　{k129}Confirm,
+3,{i14}Select　　{k135}Reset　{k129}Confirm,
+4,{i14}Select　　{k129}Confirm,
+5,{i14}Select　{k187}Test Voice　{k135}Reset　{k129}Confirm,
+6,{k129}Confirm　　{k129}Confirm,
+7,{k129}Confirm　　{k85}Cancel,

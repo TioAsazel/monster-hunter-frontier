@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_254",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Tower Departure",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Check Tower Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Confirm Contribution Rewards",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "天廊遠征録について",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "4th Dist",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "3rd Dist",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "2nd Dist",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "1st Dist",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "4th Dist【Easy】",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "3rd Dist【Easy】",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "2nd Dist【Easy】",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "1st Dist【Easy】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "クエスト受注条件を満たしていません。\nC05<<受注条件>>\nC05・ＨＲ１以上\nC05・全てのアイテム無所持\n",
+      "target": ""
+    }
+  ]
+}

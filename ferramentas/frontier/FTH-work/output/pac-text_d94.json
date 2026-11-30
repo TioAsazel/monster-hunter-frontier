@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d94",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Sword & Shield",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Dual Swords",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Long Sword",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hunting Horn",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Gunlance",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Light Bowgun",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Heavy Bowgun",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Bow",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bd8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%s Arts\nwere in your mind as you fall asleep.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Do you want to dream about\n%s?",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Do you want to dream about\n%s【%s】?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "You think about reviewing the\n%s Arts\nacquired from the beginning.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "You think about reviewing the\n%s【Heaven Style】Arts\nacquired from HR5.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "You think about reviewing the\n%s【Storm Style】Arts\nacquired from HR5.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "You think about reviewing the\n%s【Extreme Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "You think about reviewing the\n%s Arts\nacquired from the beginning.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You think about reviewing the\n%s【Heaven Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "You think about reviewing the\n%s【Storm Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "You think about reviewing the\n%s【Extreme Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "You think about reviewing the\n%s Arts\nacquired from the beginning.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "You think about reviewing the\n%s【Heaven Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "You think about reviewing the\n%s【Storm Style】Arts\nacquired from GR1.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "You think about reviewing the\n%s【Extreme Style】Arts\nacquired from GR1.",
+      "target": ""
+    }
+  ]
+}

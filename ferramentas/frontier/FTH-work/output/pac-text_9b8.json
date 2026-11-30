@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9b8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Wave",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Bow",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Greet",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Call Over",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Dance",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Joy",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Nod",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Clap",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Taunt",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Regret",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Shake Head",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Lament",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Appeal",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Bow 2",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Salute",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Cross Legs",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Sleep",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Laugh",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Exercise",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Combat Ready",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Taunt 2",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Tantrum",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Squat",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Blow Kiss",
+      "target": ""
+    }
+  ]
+}

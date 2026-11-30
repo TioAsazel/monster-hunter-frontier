@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_600",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "≪グラビモスの生態≫が",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "≪ガノトトスの生態≫が",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "≪フルフルの生態≫が",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "≪ディアブロスの生態≫が",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "≪リオレイアの生態≫が",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "≪英雄の証Ｇ≫が",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "「青の狩人」が",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "「群れを統べる者」が",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "「大空の王者」が",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "「摂理」が",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "「密林の大怪鳥」が",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "「砂の中の脅威」が",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "「湿地の猛毒」が",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "「太古なる魚竜」が",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "「灼熱の覇者」が",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "「闇を這う白影」が",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "「孤高の一角竜」が",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "「老山龍」が",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "「黒龍伝説」が",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "「岩山龍」が",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "「災厄降臨」が",
+      "target": ""
+    }
+  ]
+}

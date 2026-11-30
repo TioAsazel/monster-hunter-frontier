@@ -1,0 +1,956 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Manage",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Members",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Alliance",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Manage Alliance",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Member Menu",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Admin Menu",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Member Management",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Please enter %s name",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%s name",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Founded:",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Rank:",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Leader:",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Members:",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Renewal:",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Alliance Notification",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Applicant Notification",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Applicant Name",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Weapon",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "  Rank",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Leader Refused",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Current Guild Rank",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Guild Total RP",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "RP Held",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "RP",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Comment",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Undecided",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Permission",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Refusal",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Sub application is coming",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Hunter Count",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Decide",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Apply",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Recruitment Refused",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Currently Suspended",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "RP donated to Guild",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "寄付する猟団ポイント（ＲＰ）を指定してください。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "当猟団の総合獲得ＲＰが上限に達しました。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "寄付できる猟団ポイント（ＲＰ）がありません。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Donate",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Main Motto:",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Sub Motto:",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Leader Name",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "%02dH %02dM",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "%dD ago",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "----------",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "2 Months Ago",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "1 Month Ago",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Condition",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Condition②",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Result",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Achievement",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Incomplete",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "A few more",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ＯＫ",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ＮＧ",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "{c05}＜猟団維持条件の確認＞\n{/c}猟団を維持するためには、次の条件がそろっていないと、\n維持することができません。",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{c06}条件{/c}：{c04}過去１ヶ月に１回以上ログイン{/c}している\n　　　キャラクターが、{c04}１人以上{/c}いる。",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "※トライアルコースのキャラクターも\n　条件の判定人数に含まれます。",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "今月の維持条件が未達成の場合でも、猟団は存続可能です。",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "今月の維持条件が未達成の場合に、猟団は解散となります。",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "作成から１ヶ月以内なので、条件に関係なく存続可能です。",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "今ある猟団名、同盟名と同じ名前は使用できません。",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Alliance",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "今ある猟団名と同じ名前は使用できません。",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Total Allies:",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Parent Guild:",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Parent Guild Owner:",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Guild 1:",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Guild 1 Owner:",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Guild 2:",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Guild 2 Owner:",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Guild  Members:",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Applying to join Alliance",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "No Alliance",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Select Alliance to remove",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Reject Alliance",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "G. Name:",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "G. Leader:",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Number of Guilds",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Applicant Guild",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "蒼竜組",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "紅竜組",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "ようこそ復帰猟団へ！\n復帰猟団部屋ではランク１４相当の\n便利な機能が初めから使えます。",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "もう新人猟団には慣れましたか？\n今後も狩人キャンプなどの施設を\nどんどん利用してくださいね。",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "広場には≪はじめてのクエスト≫\n以外にもクエスト受付があります。\nいろいろ覗いてみてはいかが？",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "複数の人とクエストに行く場合は、\n≪マナー≫に気をつけましょう。\n挨拶は最低限の礼儀ですよ。",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "ハンターランクが５になりました！\n目標は公式狩猟試験の突破です。\n目指せハンターランク１０！",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "手強いモンスターには、無理をせず\n積極的にクエスト同行者の募集を\nしましょう！協力は力なりです。",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "アイテムは持っていくだけじゃなく\n≪現場調達≫できるものがないか\n考えてみましょう！",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "広場にはクエスト受付以外の施設も\nあります。≪美容室≫や≪釣堀≫等\nたまには気分を変えてみては？",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ハンターランクが９になりました！\n公式狩猟試験が受けられるまで\nあと１ランクです！がんばれ！",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "ハンターランク１０になりました！\n公式狩猟試験が受けられますよ。\n仲間を募集してぜひ受けましょう！",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "公式狩猟試験も無事突破しました。\n狩人キャンプの新人お手伝いから\n≪卒業証書≫をもらいましょう！",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "RP donated to changing room",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Item Icons",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Monster Icons",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Do you want to delete it?",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Is this OK?",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "{K091}{K092}　　：Move Cursor\n{K000}      ：Select Item\n{K001}　　　：End\n{K003}　　　：Change Order\n{K011}　　　：Edit Color※\n※：{c02}Item Icon Only",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "{K091}{K092}{K093}{K094}：Move Cursor\n{K000}    　：Select Item\n{K001}　　　：Cancel Item\n{K004}・{K007}　：Change Page",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Please choose a color",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "{K091}{K092}{K093}{K094}：Move Position\n{K000}    　：Confirm\n{k001}　　　：Cancel\n{K004}・{K007}　：Enlarge・Reduce\n{k003}　　　：Rotate 90 Degrees",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "{K091}{K092}　　：Move Cursor\n{K093}{K094}　　：Adjust Color\n　　　　　Select Sample\n{k000}    　：Confirm Item\n{k001}　　　：Cancel Item",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Select Item",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Edit Item",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Delete Item",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "{K091}{K092}　　：Move Cursor\n{K000}    　：Confirm Item\n{K001}　　　：Cancel Item",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "{K093}{K094}　　：Move Cursor\n{K000}    　：Confirm Item\n{K001}　　　：Cancel Item",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Material",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "RP available for event support",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Guild Goal",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Current Goal",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Goal Progress",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "%3d／%3d",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Guild Support Effects",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "ギルドからの依頼【%s】",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Hunt",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Deliver",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Slay",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Capture",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Target Number: %d",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Target Number: %d",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "No goal for the time being",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "No effect activated",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Attack Up",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Defense Up",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "会心アップ",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "取引価格アップ",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "報酬アップ",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "調合アップ",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Remaining %2d:%02d",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Effect for achievement",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "【G Rank】",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Time Remaining [%2d:%2d]",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Bonus",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Bonus Status",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Next Bonus Activation",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Last active hunters",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Current active hunters",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "%3d/%3d",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "%3d      /%3d",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Effect%d:%s",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Make with RP",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Confirm Appoint.",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "(+%3d)",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "RP available for event support",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "RP Requirement",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Active Requirement",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "・足りないアクティブカウントはRPで補填できます。",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "・現在のボーナス発動状況に対して効果があります。",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "パートニャー攻撃力アップ",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "パートニャー防御力アップ",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "パートニャー体力アップ",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "パートニャー度胸アップ",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "パートニャー反射神経アップ",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "パートニャー運アップ",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "猟団トレジャー成功率アップ",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "これ以上は補填できません",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Guild Rank 10 Required",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "依頼書入手に寄付するＲＰ",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "現在寄付されているＲＰ",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "依頼書入手に必要なＲＰ",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "%d/%d",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "勧誘中のハンター一覧",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "%s %d/%d",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "  Rank",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "勧誘日",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "GR%d",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "HR%d",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "%04d/%02d/%02d",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "勧誘人数",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "勧誘管理メニュー",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "HR%d",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "GR%d",
+      "target": ""
+    }
+  ]
+}

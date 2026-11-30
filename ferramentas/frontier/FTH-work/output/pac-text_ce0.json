@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ce0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Story Quest Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Main Story",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Side Story",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Not Received",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Ch %s Ep %s",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "新規のストーリーが\n選択されました。\n進行中のストーリーは\n破棄されます。\nよろしいですか？",
+      "target": ""
+    }
+  ]
+}

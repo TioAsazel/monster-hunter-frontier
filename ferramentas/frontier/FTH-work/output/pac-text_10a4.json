@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10a4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Check Status{j}Training{j}Name Change{j}Skill Book Settings{j}Hire Partnya{j}Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ホルクとは？{j}Halk Growth{j}Give Food{j}Skill Books{j}Halk in Quests{j}Other",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ここでは、ホルクに関係する{j}項目の説明を行います。{j}【ホルクとは？】\nハンターになった時、ギルドから≪マイサ\nポート≫と共に渡されたのが≪ホルク≫です。\n\n野生のホルクとは異なり、人に育てられた\nホルクは、その成長過程において世話に\nなった人に対しての忠誠心が高いため、\nギルドでは近年よりハンターに同行させ、\n成長を重ねながらお互いの絆を深め合い、\nクエストの生還率を高めるようになりました。\n\nホルクは主にモンスター素材を食べます。\n食べたものによって自身の属性が変化し、\n容姿にもそれが現れるようになります。\n（攻撃属性の場合のみ）\n{j}受け取ったばかりのホルクはまだ幼く、\n成長の伸びしろを多く持った状態です。\nまた、出会ったばかりなので、まだあなたに\nなついていません。\n\nマイサポートで訓練の指示やエサを与え、\nクエストに同行させて自分の活躍を見せつつ\nホルクを育てていきましょう。\n{j}【ホルクの成長】\nホルクはクエストに同行することで、ハンター\n同様に成長します。ただし、クエストを失敗、\nまたはリタイアした場合は成長しません。\nクエスト達成した過程をホルクに見せ、\nホルク自身も成長させましょう。\n\n以下に成長する項目の簡単な説明を行います。\n\n▼なつき度\nホルクのなつき度は、ハンターと共にクエス\nトを行った時間で上昇します。（オプション\nでホルクの同行をＯＦＦに設定している間は、\nなつき度が上昇しません。）\n{j}▼攻撃属性、状態異常属性\n攻撃属性、状態異常属性の各属性値は、\n与えたエサの効果によって上昇し、\nゲージが右端まで到達したら、\nその属性に変化します。\nその際、プレイヤーの目の前で\n容姿が変化することはありません。また、\n属性が変化するとそれまで蓄積していた、\nその他の属性値は、一旦リセットされます。\n\n▼体力、攻撃力、防御力、思考力\nこれらの値はマイサポートで「訓練の指示」を\n設定することで上昇しますが、\nなつき度同様にクエストに同行させる\n必要があります。\n{j}これらの訓練設定を行いクエストに同行させる\nことで、基礎体力や攻撃力といった基本となる\n能力が成長します。\n\n「なつき度」、「体力」、「攻撃力」、\n「防御力」、「思考力」の５種全ての数値が\nゲージの右端まで到達したとき、ホルクが\nレベルアップします。\n\nレベルアップすると、能力だけではなく\nホルク自身の容姿も変化を見せます。\n{j}＜注意＞\nレベルアップするまでは、そのレベル内で\n設定された上限値（レベル１の場合は２５５）\nまでしか成長させることができません。\n訓練の指示を変更し、全てが上限値になる\nようにしましょう。\n{j}【エサを与える】\n通常、マイサポートではホルクは自由に空を\n飛行しています。\n大きな岩のそばでホルクを呼ぶと、ホルクは\n岩の上に止まり、エサを与えることができます。\n\nホルクのエサとして使えるものは、ほぼ全て\nモンスター素材となっており、現在持っている\n素材（アイテムボックスを含む）から、エサと\nして与えられるものがリストに表示されます。\n{j}エサを選択する際、画面右下に「期待できる\n効果」が表示されるので、成長させたい属性\n効果を持つエサを選択してください。\n\nエサは、ホルクの満腹度の上限までしか\n与えることが出来ません。ホルクの満腹度は、\n夜の１２時を境とした１日を経過することで\nゼロに戻ります。\n{j}【学びの書】\nホルクはクエスト中に攻撃行動を行いますが、\n「学びの書」を設定することで、間接攻撃、\n回復行動などが行えるようになります。\n\n学びの書の設定は、マイサポートにいる\n「ホルク教官」に話しかけ、\n「学びの書の設定」で行います。\n（学びの書は初め２冊まで、Ｇ級ホルクが\n　解放されると３冊まで設定できます。）\n\n初期段階では学びの書は１冊も所持していま\nせん。ホルクと共にクエストを達成すると、\nたまにホルクが学びの書を見つけ出して、\nあなたの近くに落とします。\n{j}＜注意＞\nすでに入手済みの学びの書を落とすことが\nありますが、その場合は持ち帰ることは\nできません。\n\nモンスターを狩猟する目的のクエストで\nないと、落とすことはありません。\n{j}【クエスト中のホルク】\nホルクは自身の判断でクエスト中の行動を\nとっています。その中で、事前に学びの書を\n設定している場合は、その行動を追加でとる\nようになります。\n\nクエスト中は、足首にある装飾品の発光色が\nクエスト中のハンターの色と同じになってい\nるので、仮に同じ名前・同じ容姿のホルクで\nあっても間違うことはありません。\n\nホルクにも体力は存在しており、ダメージを\n一定以上受けると、一時離脱を行います。\nしばらく時間が経過すれば、回復してまた\n戻って来るので安心して下さい。\n{j}クエストを無事達成した際、たまにホルクは\nアイテムを落とすことがあります。（モンス\nターを狩猟する目的のクエストが対象となり\nます。）\n\nホルク羽根\n　ホルクの羽根。属性別に存在しており、\n　複数種の羽根を集めて調合屋の「本日の\n　貢献Ｐ調合」を行うことで、新しい\n　アイテムを入手することができます。\n学びの書\n　ホルクの行動に追加や制限をつけることの\n　できるもの。マイサポートにいるホルク教\n　官から「学びの書の設定」を行うことで、\n　装着、付け替えが可能です。\n{j}＜注意＞\n本日の貢献Ｐ調合では、ギルド貢献ポイント\nを使用するため、別途ラスタ契約が必要と\nなります。\n{j}【その他】\n▼ホルク羽根は交換可能\nホルク羽根を調合するには、複数種の羽根が\n必要です。一人でも自分のホルクの属性を変\n更させることで入手可能ですが、他のハン\nターと羽根を交換して種類を揃えることも\nできます。\n\n▼ホルクの同行設定\nホルクは通常、クエストに同行しますが、\nメニューにあるオプション「ＮＰＣ同行設定」\nより「ホルク」をＯＦＦにすると、ホルクが\nクエストに登場しなくなります。\nこの状態だとホルクは成長対象外となるので\nご注意ください。\n{j}▼ホルクが同行できないクエスト\n以下のクエストでは、ホルクの同行設定に\n関係なく、クエスト中にホルクが登場しま\nせん。ですが、同行設定をＯＮにしている\nのであれば、ホルクの成長対象となります。\n＜ホルクの登場しないクエストジャンル＞\n　・睡眠学習\n　・公式狩猟大会用クエスト\n　・大闘技会\n　・狩人道場の各種演習\n　・アイテム持ち込み制限付きクエスト\n　・ＶＳ．クエスト\n　・大討伐クエスト\n　・狩猟技クエスト\n　・グーククエスト\n　・一部の新人用クエスト\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Halk{j}Give Training Instructions{j}Active{j}Currently running\nCannot be selected{j}現在の訓練内容を中断して、\n訓練指示しますか？{j}「%s」で\nよろしいですか？{j}-------------------------------{j}学びの書を持っていません{j}Which Book do you Equip？{j}Which Book do you Equip？\n{c05}This Book is already Equipped{/c}{j}%s\nRemove selected Book？{j}Choose the Slot to Equip it{j}回収する学びの書を選んでください{j}%sを\n回収します。よろしいですか？{j}装着してません。{j}満腹度が１００％です{j}期待できる効果：\n無:+%d 火:+%d 水:+%d 雷:+%d 氷:+%d 龍:+%d\n毒:+%d 麻痺:+%d 睡眠:+%d    満腹度:+%d{j}Raw:{j}Fir:{j}Wat:{j}Tnd:{j}Ice:{j}Dra:{j}Poi:{j}Par:{j}Slp:{j}Full:{j}{j}{j}{j}Effects:{j}Select Quantity.{j}Is this OK?{j}Give Food{j}ランク帯リスト{j}種族リスト{j}Food List{j}満腹度を超えてしまうので与えられません。{j}アイテムがいっぱいで拾えません。{j}{c02}%s{/c}を拾いました。{j}エサに使用するアイテムの\n排出ランク帯を選択して下さい。{j}エサに使用するアイテムの\nモンスター種族を選択して下さい。{j}Enter a Name\n\n【3 Letters atleast】{j}%d／%d",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Train Health{j}Train Attack{j}Train Defense{j}Train Intellect{j}Not Training",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Training to Increase Halk´s\nHealth Points\nEach Quest will rise the\nStat a little more{j}Training to Increase Halk´s\nAttack Damage\nEach Quest will rise the\nStat a little more{j}Training to Increase Halk´s\nDefense Points\nEach Quest will rise the\nStat a little more{j}Training to Increase Halk´s\nIntellect Points\nEach Quest will rise the\nStat a little more{j}No Special Training instead\nthe Intimacy will level faster\nEach Quest will rise the\nStat a little more",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%sStatus{j}ＬＶ{j}Ele Type{j}Status Type{j}Fullness{j}Intimacy{j}Health{j}Attack{j}Defense{j}Intellect{j}Skill Books{j}：{j}－－{j}Fire{j}Water{j}Ice{j}Thunder{j}Dragon{j}Poison{j}Paralysis{j}Sleep{j}None",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Equip Skill Book{j}Remove Skill Book",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "HR1～2{j}HR3～4{j}HR5～7{j}GR1～ {j}All",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Lynian{j}Herbivore{j}Neopteron{j}Bird Wyverns{j}Carapaceon{j}Piscine{j}Pelagus{j}Flying Wyvern{j}Brute Wyvern{j}Leviathan{j}Fanged Wyvern{j}Elder Dragon{j}Other{j}All",
+      "target": ""
+    }
+  ]
+}

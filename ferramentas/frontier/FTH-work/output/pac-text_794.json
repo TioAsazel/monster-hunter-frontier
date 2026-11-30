@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_794",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Combo Fiesta",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Tool Fiesta",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Food Fiesta",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Fiesta",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Official Hunting Contest",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Great Reward Clause",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Great Resolutions Clause",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Great Gem Clause",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Great Repuation Clause",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "エクストラコース節",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%s＆エクストラコース節",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Premium Clause",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%s & Premium Clause",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ブーストタイム",
+      "target": ""
+    }
+  ]
+}

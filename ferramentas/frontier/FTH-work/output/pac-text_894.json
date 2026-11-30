@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_894",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Your Item Pouch is full.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%s\n{c05}Quantity：  {/c} %2d",
+      "target": ""
+    }
+  ]
+}

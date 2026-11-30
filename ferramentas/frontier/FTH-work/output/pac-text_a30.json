@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a30",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "はじめに　　{k79}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Menu　　{k10}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Chat　　{k61}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Action　{k44}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Zoom　　{k250}{k252}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Move Menu{k352}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Menu　　{k10}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Chat　　{k61}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Zoom　　{k250}{k252}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Move Menu{k352}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Open your Item Pouch to see\nthe items you are carrying.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Combine items.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ステータス情報の確認を行います。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "クエスト達成状況や、依頼書の内容を\n確認します。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "各種情報の確認を行います。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "定型文の編集を行います。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Change various game settings.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "ゲームを一時停止します。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "アドバイスを再確認します。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "チャットログの確認や、\n定型分の編集を行います。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "自分のステータス状態を確認します。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Check detailed information on\nequipped equipment.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "教官のヒントを聞く事ができます。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "教官からの伝言を聞く事ができます。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "View the details of the\ncurrently accepted quest.",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Assign items and crafting\nto function keys.",
+      "target": ""
+    }
+  ]
+}

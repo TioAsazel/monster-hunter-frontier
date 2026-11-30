@@ -1,0 +1,476 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/article/title",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "村長からの手紙",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "霞龍、発見さる！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "収穫祭開催！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "炎王龍の襲撃",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "キミへ。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "船旅へ出発！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "大型船、ついに完成！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "古龍の化石発掘！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "炎妃龍の報告",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "古塔の手がかり",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "飲みくらべで勝負！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "坑道跡、採掘開始！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "雪の登山！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "風の古龍襲来！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "沼地への道",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "砂漠への道が開通！",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "村にハンターが！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "腕ずもう挑戦者募集！",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "ハンター急募！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ハンター物語最終回",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "高難度の部位破壊",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "対大型モンスター⑦",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "罠の設置数・続報",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "生態ファイル②",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "対大型モンスター⑥",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "調合クッキング⑤",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "≪Ｓ≫と≪Ｕ≫の特長",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "対大型モンスター⑤",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "属性の美学",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "撃つか斬るか叩くか",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "罠の設置数",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "対大型モンスター④",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "季節とアイテム",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "部位破壊の戦術性②",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "部位破壊の戦術性①",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "調合クッキング④",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "対大型モンスター③",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "調合クッキング③",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "寓話・マカ漬けの壷",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "調合クッキング②",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "生態ファイル①",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "対大型モンスター②",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "対大型モンスター①",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "調合クッキング①",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "クエスト失敗の謎",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "狩りの季節",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Meals Changed",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "シンボルカラー②",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "シンボルカラー①",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "可愛いブタの飼い方②",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "可愛いブタの飼い方①",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "モデルチェンジ！③",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "友好関係のマナー②",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "収納上手を買おう！",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "モデルチェンジ！②",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "モデルチェンジ！①",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "友好関係のマナー①",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "空からの来訪者",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ＷＡＮＴＥＤ委員会",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "赤と青のフキダシ",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "受注のマナー",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "納品のマナー②",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ＷＡＮＴＥＤ！",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Price Info Board",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "狩りと物価",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "実践スキル教本",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "睡眠生活のススメ",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "納品のマナー①",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "武具屋の利用法",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "加工屋の利用法",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "昼と夜の研究",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "伝説の職人",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "竜人族のお姉さま",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "行商ばあちゃん",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Poogie",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "調合屋のあるじ",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "ライバルハンター",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "工房のばあちゃん",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "船大工の親方",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "狩人道場・教官",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "酒場の看板娘",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "ジャンボ村の村長",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "道具屋がオープン！",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "工房に客人が！",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "食材屋、開店しました",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "弾薬屋オープン！",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "酒場がゴージャスに！",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "酒場の改装、完了！",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "調合屋はじめました",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "酒場へようこそ！",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "ネコの雑貨屋・開店！",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "造船所・弟子募集！",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "工房について",
+      "target": ""
+    }
+  ]
+}

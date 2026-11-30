@@ -1,0 +1,1751 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/key_config/action",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "移動・前",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "移動・後",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "移動・左",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "移動・右",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ダッシュ・前",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ダッシュ・後",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Dash・Left",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Dash・Right",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Walk",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Dash",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "方向・前",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "方向・後",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "方向・左",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "方向・右",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "方向・移動",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "方向・ダッシュ",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "会話／ボックス",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "会話／ボックス(ロビー)",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "調べる／段差を登る",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "しゃがむ／回避行動",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "回避行動",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Camera Reset",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "カメラ/ボウガン照準",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "カメラ/アイテム選択",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Item Bar",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "アイテム切替・左",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "アイテム切替・右",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "弾丸切替・上",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "弾丸切替・下",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Use Item",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "アイテムの使用(構え)",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Signal",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "カメラ操作　上",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "カメラ操作　下",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "カメラ操作　左",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "カメラ操作　右",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Scope Camera A↑",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Scope Camera A↓",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Scope Camera A←",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Scope Camera A→",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Scope Camera D↑",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Scope Camera D↓",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Scope Camera D←",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Scope Camera D→",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "スコープカメラ減速",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "スコープ倍率　拡大",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "スコープ倍率　縮小",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Kick",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "剣晶装填",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "モンスター注視",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "採集ポイント注視",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "コンボ再生",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "コンボ選択1",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "コンボ選択2",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "コンボ選択3",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "コンボ選択4",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "コンボ選択5",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "コンボ選択6",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "コンボ選択7",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "コンボ選択8",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "コンボ選択9",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "コンボ選択0",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "マルチ操作アクティブ",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "マルチ操作アタック",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "マルチ操作パッシブ",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "マルチ操作ブース",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "斬り下ろし",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "ジャンプ攻撃",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Roundslash",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Rising Slash",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ガード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Guard",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "ガード攻撃",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "斬り下ろし",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Lunging Strike",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Roundslash",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "鬼人化(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Clash Sharpen",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "攻撃01",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "攻撃02",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "パイル",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "武器出し(短)",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "ガード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Guard",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "EX Evade",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "ため斬り(ポータブル)",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "ため斬り(武器出し,ポータブル)",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Wide Sweep",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Rising Slash",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Kick",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Super Armor G",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "ガード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Guard",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "スーパーガード",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Step Slash",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Fade Slash",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Thrust",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "気刃斬り(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Spirit Blade",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "受け流し",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "締め斬り",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "武器出し受け流し",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Overhead Smash",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Side Smash",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Charge",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "ため(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "叩きつけ",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Hilt Stab",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "ぶん回し(ポータブル)",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Perform/Switch Strike",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "演奏(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Note 1",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Note 2・Left",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Note 2・Right",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Note 3",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Sonic Boom",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Mid Thrust",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "High Thrust",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Dash Attack",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "上段突き(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "ガード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Guard",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "スーパーガード",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "バフ",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Forward Thrust",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Rising Slash",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Shelling",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "ガード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Guard",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "スーパーガード",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Wyvern's Fire",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Reload Speed",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Element Blade",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "Melee Attack",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Reload Speed",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "武器出し",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "リロード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "Fire",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "スコープ画面 ON/OFF",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "照準モード",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "スコープ/照準",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "照準リセット",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "FPS移動 前",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "FPS移動 後",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "FPS移動 左",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "FPS移動 右",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "FPSカメラ 上",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "FPSカメラ 下",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "FPSカメラ 左",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "FPSカメラ 右",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "FPSスコープ 拡大",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "FPSスコープ 縮小",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "FPSリロード",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "FPS発射",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Melee Attack",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Draw Bow",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Arc Shot Type",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "ビンの装着",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "照準モード",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "照準移動↑",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "照準移動↓",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "照準移動←",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "照準移動→",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "近接攻撃(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "照準モード(武器出し)",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "照準リセット",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Crouch",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "回避行動",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "近接攻撃2",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "近接攻撃(武器出し)2",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Overhead Slash",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Rising Slash",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Side Slash",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Morph",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "抜刀変形斬り",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Element Discharge",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "抜刀特殊アクション2",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "特殊ガード",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "抜刀ガード2",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "抜刀溜め",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "攻撃R↑|△",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "攻撃R→|○",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "攻撃R↓|△○",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "トリガー(R1)",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "ガードカウンター(R←|R2)",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "回避(×)",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "変形(R3|SELECT)",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "トリガー(L2)",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "特殊アナログアクション↑",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "特殊アナログアクション↓",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "特殊アナログアクション←",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "特殊アナログアクション→",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "特殊(A)",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "特殊(Select)",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Menu/Back",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "F Key Side Swap",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "ACT Mode",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Map Display Switch",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "Scene Skip",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Screenshot",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Details",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "Test",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Organize Button",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "Search Button",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "Item Reset",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "Move Cursor Up",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "Move Cursor Down",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "Move Cursor Left",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Move Cursor Right",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "Page Feed A",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "Page Feed B",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Page Feed C",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "Page Feed D",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Scroll ↑",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Scroll ↓",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Screen Reduction (Open Only)",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Screen Reduction (Open Only)",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Member List Left",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Member List Right",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Member Display",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Member Display Toggle",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Circular navigation",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "Move Menu",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Caplink",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "Cheers",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "Drink",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "Drunk",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Drunk Sleep (Desk)",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Drunk Sleep (Chair)",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Hymn",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "方向指示Ａ・上",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "方向指示Ａ・下",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "方向指示Ａ・左",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "方向指示Ａ・右",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "方向指示Ｂ・上",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "方向指示Ｂ・下",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "方向指示Ｂ・左",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "方向指示Ｂ・右",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "特殊ボタンＡ",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "特殊ボタンＢ",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "Chat Mode",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "Cursor ↑",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "Cursor ↓",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "Cursor ←",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "Cursor →",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "Scroll ↑",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "Scroll ↓",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "送信先変更モード",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "タブ分割",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "Tab Switch ↓",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "モード切替→",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "モード切替←",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "Palette Switch",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "Edit Shoutouts",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "送受信選択",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "決定２",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "確定",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "ヘルプ表示",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "操作モード切替",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "３Ｄ操作モード",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "家具操作",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "Menu",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "Acceleration",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "Camera ↑",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "Camera ↓",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "Camera ←",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "Camera →",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "L Stick ↑",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "L Stick ↓",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "L Stick ←",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "L Stick →",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "R Stick ↑",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "R Stick ↓",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "R Stick ←",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "R Stick →",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "ボード切替",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "Cursor ↑",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "Cursor ↓",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "Back",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "Edit",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "New Post",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "個人メール",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "個人チャット",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "Delete",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "Fav",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "Help",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "Pad X",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "Pad Y",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "Pad R1",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "Pad A",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "Pad B",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "Pad L1",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "方向キー↑",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "方向キー↓",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "方向キー←",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "方向キー→",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "PCと会話",
+      "target": ""
+    }
+  ]
+}

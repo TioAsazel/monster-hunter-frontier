@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_180",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "皆の者、待たせたな！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "私たちが来たからもう安心！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "これはもう勝ったも同然！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "まぁ、最後まで気を抜かずにいこう！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "どうやら大分弱ってきているようだな。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ほう、どれどれ。確かにいい展開だな。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "私たちが出るまでもないかな？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "むぅ、もう少し早めに来るべきであったか。",
+      "target": ""
+    }
+  ]
+}

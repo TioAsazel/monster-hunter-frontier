@@ -1,0 +1,169 @@
+index,source,target
+0,Create Weapon,Criar Arma
+1,Upgrade Weapon,Melhorar Arma
+2,Create Armor,Criar Armadura
+3,Upgrade Armor,Melhorar Armadura
+4,Create Deco,Criar Decoracao
+5,Insert Deco,Colocar Decoracao
+6,Remove Deco,Tirar Decoracao
+7,Destroy Deco,Destruir Decoracao
+8,Head Armor,Armad. Cabeca
+9,Chest Armor,Armad. Peito
+10,Arm Armor,Armad. Bracos
+11,Waist Armor,Armad. Cintura
+12,Leg Armor,Armad. Pernas
+13,Create Cuff,Criar Pulseira
+14,Equip Skill Cuff,Equipar Pulseira
+15,Remove Skill Cuff,Tirar Pulseira
+16,No Cuffs can be created,Sem Pulseira p/ criar
+17,{K011}Info,{K011}Info
+18,Info,Info
+19,Sigil Production,Criar Sigilo
+20,Brand Sigil,Gravar Sigilo
+21,Remove Sigil,Tirar Sigilo
+22,Create Cuff,Criar Pulseira
+23,G Skill Cuff,Pulseira G
+24,Equip Skill Cuff,Equipar Pulseira
+25,Remove Skill Cuff,Tirar Pulseira
+26,Create Cuff,Criar Pulseira
+27,G Skill Cuff,Pulseira G
+28,Zenith Skill Cuff,Pulseira Zenith
+29,Equip Skill Cuff,Equipar Pulseira
+30,Remove Skill Cuff,Tirar Pulseira
+31,Sigil Production,Criar Sigilo
+32,{c05}Premium Sigils{/c},{c05}Sigilos Premium{/c}
+33,Zenith Sigils,Sigilos Zenith
+34,Brand Sigil,Gravar Sigilo
+35,Remove Sigil,Tirar Sigilo
+36,Create Weapon,Criar Arma
+37,{c05}Premium Weapons{/c},{c05}Armas Premium{/c}
+38,Create Armor,Criar Armadura
+39,{c05}Premium Armor{/c},{c05}Armadura Premium{/c}
+40,Insert Cat Deco,Colocar Deco Gato
+41,Remove Cat Deco,Tirar Deco Gato
+42,Insert Deco,Colocar Decoracao
+43,Remove Deco,Tirar Decoracao
+44,Craft Deco,Criar Decoracao
+45,Meld Decos,Fundir Decos
+46,Create Sigil,Criar Sigilo
+47,Insert Sigil,Colocar Sigilo
+48,Normal,
+49,Spread,
+50,Wide,
+51,Very Slow,
+52,Slow,
+53,Normal,
+54,Fast,
+55,Very Fast,
+56,Very large,
+57,Large,
+58,Medium,
+59,Small,
+60,Smaller,
+61,Very Small,
+62,Smallest,
+63,Rapid LV%d,
+64,Spread LV%,
+65,Pierce LV%,
+66,Slow,
+67,Slow,
+68,Fast,
+69,Fast,
+70,Wide,
+71,Narrow,
+72,Bomb,
+73,Slicing,
+74,Craft T. Sigil,Criar Sigilo T.
+75,Insert T. Sigil,Colocar Sigilo T.
+76,Remove T. Sigil,Tirar Sigilo T.
+77,Tower Weapons,Armas da Torre
+78,Tower Armor,Armadura da Torre
+79,Exotic Armor,Armadura Exotica
+80,Create Armor,Criar Armadura
+81,Upgrade Armor,Melhorar Armadura
+82,Gou Armor,Armadura Gou
+83,G Rank Armor,Armadura Rank G
+84,Refine G Armor,Refinar Armadura G
+85,Exotic Armor,Armadura Exotica
+86,Special Armor,Armadura Especial
+87,{c05}Premium Armor{/c},{c05}Armadura Premium{/c}
+88,Transmog,Transmog
+89,Zenith Armor,Armadura Zenith
+90,Apply Transmog,Aplicar Transmog
+91,Unlock Transmog,Liberar Transmog
+92,Remove Transmog,Tirar Transmog
+93,Standard,Padrao
+94,Event,Evento
+95,{c05}Billing{/c},{c05}Cobranca{/c}
+96,Unlocked,Liberado
+97,Create Weapon,Criar Arma
+98,Upgrade Weapon,Melhorar Arma
+99,Gou Weapons,Armas Gou
+100,G Suprem Weapons,Armas Supremas G
+101,G Rank Weapons,Armas Rank G
+102,Level GR Weapons,Armas Nivel GR
+103,Exotic Weapons,Armas Exoticas
+104,Evolution Weapons,Evoluir Armas
+105,{c05}Premium Weapons{/c},{c05}Armas Premium{/c}
+106,Zenith Weapons,Armas Zenith
+107,Meld Results,Result. Fusao
+108,{c02}【Send to Box】{/c},{c02}[Enviar p/ Caixa]{/c}
+109,"素材となる天廊石を選択して下さい。
+{c05}１００％{/c}になるまで{c05}素材を投入{/c}し、
+{c05}素材を確定{/c}で天廊石を再生します。",
+110,天廊石を再生します。,
+111,素材を選択して下さい。,
+112,"個数を選択して下さい。
+
+　{k00}決定する",
+113,"天廊石を再生します。
+よろしいですか？",
+114,{k03}Cancel Materials,
+115,アイテムボックスに空きがありません,
+116,――――――,
+117,Select Gem to be created.,Escolha a gema p/ criar.
+118,"How many?
+
+　{k00}Confirm","Quantas?
+
+　{k00}Confirmar"
+119,No gems can be made,Sem gemas p/ fazer
+120,Create Deco,Criar Decoracao
+121,G Decos,Decos G
+122,SP Decos,Decos SP
+123,G Grade Decos,Decos Rank G
+124,Refine GX Decos,Refinar Decos GX
+125,Insert Deco,Colocar Decoracao
+126,Remove Deco,Tirar Decoracao
+127,Power Phial,Frasco Poder
+128,Ele Phial,Frasco Elem.
+129,Status Phial,Frasco Status
+130,Stun Phial,Frasco Atordoar
+131,,
+132,Try to Remove All,Tirar Tudo
+133,Using,Usando
+134,Try to Craft All,Criar Tudo
+135,－－－－－－－－,
+136,{K011}Source Details,{K011}Detalhes Origem
+137,Source Details,Detalhes Origem
+138,[Source Weapon],[Arma Origem]
+139,{k00}Create,{k00}Criar
+140,"Confirm source weapon.
+
+                     {k03}Switch Details","Confirmar arma origem.
+
+                      {k03}Trocar Detalhes"
+141,Swap Mat,Trocar Mat.
+142,Show All,Mostrar Tudo
+143,Monster,Monstro
+144,Hunter Festival,Festival Cacador
+145,Content,Conteudo
+146,Events,Eventos
+147,Other,Outros
+148,Create Cuff,Criar Pulseira
+149,G Skill Cuff,Pulseira G
+150,Zenith Skill Cuff,Pulseira Zenith
+151,Hiden Cuffs,Pulseiras Hiden
+152,Equip Skill Cuff,Equipar Pulseira
+153,Remove Skill Cuff,Tirar Pulseira
+154,You may only attach 2 cuffs total.,Max. 2 pulseiras no total.

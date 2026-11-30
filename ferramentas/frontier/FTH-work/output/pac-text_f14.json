@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f14",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k202}　Downward Slash",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k218}　Jumping Evade Slash",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k231}　Left Roundslash",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k239}　Right Roundslash",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k298}　Clash Sharpen",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k151}　Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k360}　True Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k70}　Dodge",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k202}　Downward Slash",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k218}　Blade Dance+",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{k231}　2 Roundslash・Left",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{k239}　2 Roundslash・Right",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{k298}　Clash Sharpen",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k151}　Exit Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{k360}　True Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{k70}　Dodge",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{k202}　Downward Slash",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{k218}　Blade Dance+",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{k231}　2 Roundslash・Left",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{k239}　2 Roundslash・Right",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{k298}　Clash Sharpen",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{k151}　Exit True Demon Mode",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{k70}　True Demon Dodge",
+      "target": ""
+    }
+  ]
+}

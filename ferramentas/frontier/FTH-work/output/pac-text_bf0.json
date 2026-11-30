@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bf0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "「 {c05}%s{/c} 」のランクが上がりました",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%2d 種類のキャリアのランクが上がりました",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Loading Hunter Career・・・",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hunter Career data was not found.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hunter Career",
+      "target": ""
+    }
+  ]
+}

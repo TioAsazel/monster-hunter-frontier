@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d4c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Hunting Road Quests",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "District",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Contract：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Conditions",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Restrictions",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Hunting Road Quests",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Requirements",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "GR1+\nNo items in inventory",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Fail Cond.　：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "1st Dist",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "2nd Dist",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "3rd Dist",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "4th Dist",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "GR1+\nNo Items Allowed",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Completed Stage　%s　or more",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "%d Min",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Arrival at exit",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Time zero",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Required Stage %s or more",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Mystery Stage",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "－－",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Delegate　　：",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "調査予定ハンター表",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Area",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "GR1+\nNo Items Allowed",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "GSR1+\nNo Items Allowed",
+      "target": ""
+    }
+  ]
+}

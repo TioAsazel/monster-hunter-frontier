@@ -1,0 +1,291 @@
+index,source,target
+0,Sword & Shield,Espada e Escudo
+1,Dual Swords,Espadas Duplas
+2,Great Sword,Espadao
+3,Long Sword,Espada Longa
+4,Hammer,Martelo
+5,Hunting Horn,Trompa
+6,Lance,Lanca
+7,Gunlance,Lanca-Arma
+8,Switch Axe F,Machado V. F
+9,Tonfa,Tonfa
+10,Magnet Spike,Lanca Magnet.
+11,Light Bowgun,Besta Leve
+12,Heavy Bowgun,Besta Pesada
+13,Bow,Arco
+14,【%s SR】Unlocked.,
+15,【%s SR】Enhanced.,
+16,Not Unlocked.,
+17,SR Status,
+18,Type  ：,
+19,HR    ：,
+20,SRP   ：,
+21,　　　　　,
+22,HC Rarity Req　　　 ：,
+23,Attack      ：,
+24,Equipped    ：,
+25,Style　　　 ：,
+26,SR Skill    ：,
+27,Twin Hiden  ：,
+28,,
+29,,
+30,Reduced Damage  ：,
+31,Attack Ceiling  ：,
+32,Partial HP      ：,
+33,Status Recovery ：,
+34,(Next%d),
+35,%d%,
+36,Equip,
+37,Unequipped,
+38,Earth,
+39,Heaven,
+40,Storm,
+41,Extreme,
+42,Nothing,
+43,Def+10,
+44,Fire Res+5,
+45,Water Res+5,
+46,Thunder Res+5,
+47,Ice Res +5,
+48,Dragon Res+5,
+49,All Res+2,
+50,Sharpen UP,
+51,HP+5,
+52,Affinity+5%,
+53,Equip SR,
+54,Style,
+55,SR Skill,
+56,Twin Hiden,
+57,Obtain SR,
+58,About SR,
+59,"武器種別に存在する秘伝書から、
+どれか１冊を入手します。",
+60,"秘伝書の入手・装備についての
+説明を読むことができます。",
+61,試練の受注・確認,
+62,試練の取り消し,
+63,Listen to Explanation,
+64,"新スタイル「嵐ノ型」を取得するため
+の試練を受注、受注中の場合は確認を
+行うことができます。",
+65,"現在試練を受注している場合、その
+試練の取り消しを行います。
+{c05}※取り消し後の復帰はできません。{/c}",
+66,"新スタイル「嵐ノ型」の取得方法や
+試練についての説明が確認できます。",
+67,SR is required,
+68,ＨＣチケット不足のため参加できません,
+69,Not enough items,
+70,Consumed items,
+71,CP Cost ：%dCP,
+72,%4d(%3d)/%2d個,
+73,　【%s】を入手します。,
+74,　はい　　　いいえ,
+75,秘伝書入手できません,
+76,秘伝書強化できません,
+77,入手する秘伝書を選択してください。,
+78,強化する秘伝書を選択してください。,
+79,SnS SR,
+80,DS SR,
+81,GS SR,
+82,LS SR,
+83,Hammer SR,
+84,HH SR,
+85,Lance SR,
+86,GL SR,
+87,SAF SR,
+88,Tonfa SR,
+89,Magspike SR,
+90,LBG SR,
+91,HBG SR,
+92,Bow SR,
+93,Unlock SR,
+94,SR Settings,
+95,"【%s】がSR200になるまで、
+他の武器種の秘伝書は入手できません。
+
+　　　　　　よろしいですか？",
+96,本当によろしいですか？,
+97,【%s】を強化します。,
+98,"詳しくは「秘伝書とは？」をご覧ください。
+よろしいですか？",
+99,"{c02}＜秘伝書入手前に必ずご確認ください！＞{c01}
+一度入手した秘伝書の破棄や、
+別の秘伝書への交換はできません。
+また、２冊目の秘伝書を入手するには、
+【秘伝書のＳＲが２００以上】になっている
+必要があります。
+※３冊目以降も同様で、【所持している全て
+の秘伝書がＳＲ２００以上】になっていない
+と、新規の秘伝書を入手できません。
+※ＳＲ２００までには、ＨＲ２００までに
+要したのとほぼ同等のクエスト達成数が
+必要になります。
+詳しくは「秘伝書とは？」をご覧ください。
+
+　　　　　　　　　はい",
+100,「嵐ノ型」の取得方法,
+101,試練について,
+102,その他注意事項,
+103,試練を受けていません,
+104,"「嵐ノ型」を入手したい武器種を
+選択してください。",
+105,片手剣用「嵐ノ型」,
+106,双剣用「嵐ノ型」,
+107,大剣用「嵐ノ型」,
+108,太刀用「嵐ノ型」,
+109,ハンマー用「嵐ノ型」,
+110,狩猟笛用「嵐ノ型」,
+111,ランス用「嵐ノ型」,
+112,ガンランス用「嵐ノ型」,
+113,スラッシュアックスＦ用「嵐ノ型」,
+114,穿龍棍用「嵐ノ型」,
+115,マグネットスパイク用「嵐ノ型」,
+116,ライトボウガン用「嵐ノ型」,
+117,ヘビィボウガン用「嵐ノ型」,
+118,弓用「嵐ノ型」,
+119,取得項目,
+120,取得条件,
+121,制限事項,
+122,△▽,
+123,"試練をキャンセルするか、ゲームを終了するまでに
+対象モンスターの討伐数を「%d」にすること",
+124,討伐「%s」,
+125,目標討伐数「%d」,
+126,現在の達成数　%d,
+127,「秘伝書を装備した状態(スタイル問わず)」,
+128,「ハードコアモードのクエスト限定」,
+129,「参加したハンター全員が制限事項対象」,
+130,「試練受注者は対象武器種を装備すること」,
+131,"この試練を受けます。
+本当によろしいですか？",
+132,"この試練を取り消します。
+本当によろしいですか？",
+133,{k00}Ok,
+134,秘伝書用試練を受注しています。頑張りましょう。,
+135,秘伝書用試練対象外のため、カウントされません。,
+136,試練達成まであと「%d」,
+137,試練達成,
+138,秘伝書用試練を達成しました,
+139,早速ギルドマスターに報告してください,
+140,試練の受注・確認,
+141,%s用「%s」を習得しました,
+142,Nothing,
+143,Def+%d,
+144,Fire Res+%d,
+145,Water Res+%d,
+146,Tndr Res+%d,
+147,Ice Res+%d,
+148,Drag Res+%d,
+149,All Res+%d,
+150,Sharpen UP,
+151,Health+%d,
+152,Affinity+%d%,
+153,Sharpening Up,
+154,Max Sharpen,
+155,Twin Hiden equip failed.,
+156,Select GSR to obtain.,
+157,Select GSR to obtain.,
+158,Has GSR.,
+159,SnS GSR,
+160,DS GSR,
+161,GS GSR,
+162,LS GSR,
+163,Hammer GSR,
+164,HH GSR,
+165,Lance GSR,
+166,GL GSR,
+167,SAF GSR,
+168,Tonfa GSR,
+169,Magspike GSR,
+170,LBG GSR,
+171,HBG GSR,
+172,Bow GSR,
+173,Obtained[%s GSR].,
+174,Get GSR,
+175,GSR　：,
+176,GSRP：,
+177,Type  ：,
+178,GSR   ：,
+179,GSRP  ：,
+180,,
+181,Attack      ：,
+182,Equipped    ：,
+183,Style　　　 ：,
+184,SR Skill    ：,
+185,　　　　　　：,
+186,Twin Hiden  ：,
+187,,
+188,,
+189,Reduced Damage  ：,
+190,Attack Ceiling  ：,
+191,Partial HP      ：,
+192,Status Recovery ：,
+193,Equip SR,
+194,Style,
+195,SR Skill 1,
+196,SR Skill 2,
+197,Twin Hiden,
+198,Conq Def+%d,
+199,Conq Atk+%d,
+200,Passive Master,
+201,Soul Revival,
+202,GSR is required,
+203,Equip SR,
+204,{c10}Style{/c},
+205,SR Skill,
+206,Twin Hiden,
+207,Equip SR,
+208,{c10}Style{/c},
+209,SR Skill 1,
+210,SR Skill 2,
+211,Twin Hiden,
+212,Secret Tech,
+213,Progress,
+214,Mission %d,
+215,SR Selection,
+216,"ミッション達成証を使用する
+武器種を選択して下さい。",
+217,"ミッション達成証を使用する
+武器種を選択して下さい。
+{c05}秘伝書を持っていません。",
+218,"ミッション達成証を使用する
+武器種を選択して下さい。
+{c05}ＨＲが不足しています。",
+219,"ミッション達成証を使用する
+武器種を選択して下さい。
+{c05}これ以上育成できません。",
+220,"ミッション達成証を使用する
+武器種を選択して下さい。
+{c05}ＧＳＲが不足しています。",
+221,ミッション達成証が不足しています。,
+222,※穿龍棍の天ノ型が使用可能になります！,
+223,「Ｇ級ハードコアモードのクエスト限定」,
+224,きんぴか小判Ｇが不足しています。,
+225,"きんぴか小判Ｇを使用する
+武器種を選択して下さい。",
+226,"きんぴか小判Ｇを使用する
+武器種を選択して下さい。
+{c05}秘伝書を持っていません。",
+227,"きんぴか小判Ｇを使用する
+武器種を選択して下さい。
+{c05}ＨＲが不足しています。",
+228,"きんぴか小判Ｇを使用する
+武器種を選択して下さい。
+{c05}これ以上育成できません。",
+229,"きんぴか小判Ｇを使用する
+武器種を選択して下さい。
+{c05}ＧＳＲが不足しています。",
+230,"※スラッシュアックスＦの天ノ型が
+　　使用可能になります！",
+231,Unlocked 11 SRs!,
+232,SR My Missions,
+233,{c05}秘伝書を持っていません。,
+234,{c05}ＨＲが不足しています。,
+235,{c05}これ以上育成できません。,
+236,{c05}ＧＳＲが不足しています。,
+237,Unlocked all GSRs!,
+238,Unlocked [Heaven] and [Storm] Styles!,
+239,Unlocked [Storm] Style!,
+240,Unlocked [Extreme] Style!,
+241,UL Mode is not unlocked,

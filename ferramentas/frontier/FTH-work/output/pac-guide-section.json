@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/guide/section",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "About Guild Interception",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Interception Quests",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Interception Strategy",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "About Rewards",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "分岐とお宝",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "About Special Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "About Available Features",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "About Diva Song Effects",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "About Strategies",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "狩衛士とは？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "About Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Hunting Road Quests",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Hunting Road Skills",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "狩煉道受付（ポイント関連）",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Urgent Slaying Quests",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c14}About Sky Corridor Items{c17}",
+      "target": ""
+    }
+  ]
+}

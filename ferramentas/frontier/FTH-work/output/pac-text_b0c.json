@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b0c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "About Instructor",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "操作案内",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "クエスト準備案内",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "クエスト受注案内",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "クエスト参加案内",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "武器種練習案内",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "メニュー説明",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "チュートリアル",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "挑戦状",
+      "target": ""
+    }
+  ]
+}

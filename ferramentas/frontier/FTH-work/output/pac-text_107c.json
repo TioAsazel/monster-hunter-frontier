@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_107c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Use Item Warehouse{j}Use Equipment Warehouse{j}Listen to Explanation{j}Name Warehouses{j}Item Warehouse{j}Equipment Warehouse",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": " Yes{j}  No{j}利用可能時刻 : %d.%d.%d-%02d:%02d{j}取り出し専用倉庫{j}Additional Warehouse can be used {c02}%d{/c} times{j}Unavailable on Trial Course",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}Warning!{/c}{j}大変申し訳ありません。{j}現在から{c02}過去特定時間以内{/c}に{c02}規定回数の利用{/c}が{j}あったため、利用ができません。{j}{j}次回は{c02}下記の時刻以降に利用可能{/c}となります{j}(時刻はウインドウを開いた時点での計算){j}{j}{j}{j}大変申し訳ありませんが、時刻を確認のうえ{j}利用可能な時刻以降にお越しください。{j}{j} Yes",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}追加倉庫とは？{/c}{j}{j}マイハウスにあるアイテムボックスや{j}追加アイテムボックスから、{j}アイテムや装備の出し入れができます。{j}{j}ただし、現在から{c02}過去特定時間以内{/c}の利用回数が{j}決まっているので、注意が必要です。{j}{j}さらに詳細な注意事項を確認したい時は{j}【Webで詳細】で別途ブラウザを起動してください。{j}{j}Webで詳細　　　　閉じる",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}注意！{j}{/c}倉庫は、現在から{c02}過去特定時間以内{/c}に{j}{c02}規定回数の利用{/c}があった場合、{j}利用できなくなります。{j}{j}現在の利用は{c02}規定回数に達していません{/c}ので{j}このまま追加倉庫を利用することができます。{j}{j}{j}{j}はい　を選択すると利用回数が１回{j}カウントされます。利用してよろしいですか？{j}{j}Yes　　　  　No",
+      "target": ""
+    }
+  ]
+}

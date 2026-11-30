@@ -1,0 +1,65 @@
+index,source,target
+0,Great Arena Application Form,
+1,Password,
+2,Rules:,
+3,Time:,
+4,Comment：,
+5,Entry,
+6,Stop,
+7,Great Arena Entry,
+8,Check Monster Status,
+9,Overall Score,
+10,%s - Score,
+11,Battles:,
+12,Wins:,
+13,Losses:,
+14,Time:,
+15,Monster Overview,
+16,Condition,
+17,Name,
+18,Type,
+19,Not Set,
+20,－－－－－－－－－－－－－－－－－－－－,
+21,Monster not owned.,
+22,Select Monster,
+23,View Status,
+24,Rename,
+25,Return to Wild,
+26,Select what you will do.,
+27,Monster Info,
+28,Name,
+29,Type,
+30,Height,
+31,Amity,
+32,Condition,
+33,Strength,
+34,Battle Time:,
+35,Wins,
+36,Losses,
+37,Great Arena Preparation,
+38,{/c}Time Left{c05}% 2d{/c}s,
+39,"{/c}Select monster(s) to appear in the
+Great Arena.
+      {k00}: Confirm    {k03}: Status",
+40,"{c02}Select items from the Item Bag to give
+as food.
+                               {k00}:{/c} Confirm",
+41,You don't have any monster food.,
+42,"Please enter a name.
+(Enter with letters or numerals.)",
+43,Diva Defense,
+44,Hunt Prowess Match,
+45,Hunter Dojo,
+46,Martial Arts Society,
+47,"サーバー単位で祈歌効果を決め、
+その効果を受けることができます。
+{c05}※開催中のみ参加可能{/c}",
+48,"ハンター同士で段位を競い合う
+クエストに参加することができます。
+{c05}※ＨＲ５以上限定{/c}",
+49,"教官が選りすぐった装備で
+挑むことができる演習に
+参加することができます。",
+50,"捕獲し、飼育したモンスターと共に
+ハンター同士が競い合うクエストに
+参加することができます。",

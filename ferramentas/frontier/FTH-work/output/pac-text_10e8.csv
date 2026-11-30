@@ -1,0 +1,110 @@
+index,source,target
+0,"You don't have a Partnya!{j}パートニャーの同行設定を解除しました。{j}パートニャーの同行設定をしました。{j}%sStatus{j}{/c}パートニャーを解雇します
+よろしいですか？{j}{/c}パートニャーを解雇します
+本当によろしいですか？{j}同行中は派遣できません！{j}特訓中は派遣できません！{j}{/c}猟団部屋から呼び戻しますか？
+
+{c05}派遣は１日１回しか行えません。
+本日派遣した場合、再派遣は出来ません。{j}{/c}魂集めから呼び戻しますか？
+
+{c05}派遣は１日１回しか行えません。
+本日派遣した場合、再派遣は出来ません。{j}すでに派遣しているパートニャーが居ます！{j}猟団に所属していません！{j}今は入魂祭ではありません！{j}入魂祭残り１日切ってます！{j}{/c}派遣してもよろしいですか？{j}特訓ボーナスの振り直し{j}残りポイント{j}全ポイント{j}Confirm{j}Stop{j}{/c}猟団ポイントを消費して、
+特訓ボーナスをリセットします。
+よろしいですか？
+
+{c05}割り振り可能なポイントが
+やや減少します。{/c}{j}{j}{j}{/c}特訓を開始します。
+よろしいですか？{j}%sを%s個消費して、
+特訓を開始します。
+よろしいですか？{j}猟団ポイントを%d消費して、
+特訓を開始します。
+よろしいですか？{j}特訓できません！{j}{/c}パートニャーがいません！
+ホルク教官に話しかけて
+雇用してください。{j}{/c}%sを使用して、
+行動タイプを変更します。
+よろしいですか？{j}アイテムがありません！{j}{/c}パートニャーに%sを%s個
+プレゼントします。
+よろしいですか？{j}いくつプレゼントしますか？
+個数を選択してください。
+{k00} 決定{j}得意行動を変更しました。{j}特訓を開始しました。{j}特訓を中断しました。{j}{/c}あと%s回クエスト達成、または失敗で特訓完了！
+
+特訓を中断します。
+{c05}中断すると効果はありません。{/c}
+中断しますか？{j}Don't use Item{j}Use this Item?{j}Use no Item?{j}Item given to Partnya.{j}Item removed from Partnya.{j}%4d(%3d)個{j}パートニャーの雇用に失敗しました。{j}アイテムが不足しています。{j}１日に１回しか派遣できません{j}パートニャーが魂集めから戻りました！
+
+%d魂
+
+集まりました！{j}パートニャーが魂集めから戻りました！
+
+%d魂
+%d魂
+
+集まりました！{j}パートニャーが魂集めから戻りました！
+
+%d魂
+%d魂
+%d魂
+
+集まりました！{j}パートニャーが魂集めから戻りました！
+
+%d魂
+
+集まりました！{j}パートニャーが魂集めから戻りました！
+
+%d魂
+
+集まりました！{j}同行中のパートニャーは解雇できません！{j}派遣中は得意行動を変更できません！{j}派遣中は同行設定できません！{j}特訓中は同行設定できません！{j}派遣中は装備変更できません！{j}猟団部屋が使えません{j}派遣中のパートニャーは解雇できません！{j}このパートニャーはこれ以上ごきげん度があがりません！{j}パートニャーのごきげん度が最大になった！{j}必要なアイテム   %16s
+持っている数                %3d個
+得られる効果          %-8s+%d
+最大強化可能回数            %3d回{j}これ以上特訓できません{j}派遣中のパートニャーにはプレゼントできません{j}解雇に失敗しました。{j}パートニャーは２匹以上いないと解雇できません。{j}狩人祭に登録していません！{j}{/c}派遣してもよろしいですか？
+
+{c05}派遣情報はランド移動かログアウトすると反映されます。{j}猟団に所属していないので魂を受け取れません。{j}狩人祭に登録していないので魂を受け取れません。{j}入魂祭ではないので魂を受け取れません。{j}お宝発見！受け取りに行くニャ{j}{/c}マイトレから呼び戻しますか？
+
+{c05}派遣は１日１回しか行えません。
+本日派遣した場合、再派遣は出来ません。{j}マイトレが設置されていません！{j}雑貨屋、調合屋、冒険屋のいずれかを設置し、
+アイルーを配属させる必要があります！{j}%sを%s個消費して、
+特訓ボーナスをリセットします。
+{c05}(全てのパラメータが０になります){/c}
+よろしいですか？{j}アイテムを所持していません！{j}特訓ボーナスをリセットしました。{j}{k03}特訓リセット",
+1,Accompany Settings{j}Status{j}Gear Management{j}Special Training{j}Partnya Dispatch{j}Change Behavior{j}Present{j}Dismiss Partnya{j}About Partnyas,
+2,"同行設定HELP{j}ステータスHELP{j}装備管理HELP{j}特訓指示HELP{j}パートニャー派遣HELP{j}行動タイプ変更HELP{j}プレゼントHELP{j}パートニャーの解雇HELP{j}パートニャーとはHELP{j}クエストに同行させる
+パートニャーを選んで下さい。{j}ステータスを見る
+パートニャーを選んで下さい。{j}装備を変更する
+パートニャーを選んで下さい。
+{c02}(不在の場合は変更できません){/c}{j}特訓を指示する
+パートニャーを選んで下さい。{j}派遣する
+パートニャーを選んで下さい。{j}得意行動を変更する
+パートニャーを選んで下さい。{j}プレゼントする
+パートニャーを選んで下さい。{j}解雇するパートニャーを
+選択して下さい。{j}得意行動を選択してください。{j}派遣先を選択してください。{j}特訓を選択してください。{j}プレゼントするアイテムを
+選択してください。{j}必要なアイテム   %16s
+持っている数                %3d個
+得られる魂                 +%3d魂",
+3,Guild Hall{j}Get Souls{j}My Tore,
+4,None{j}Wait{j}Follow{j}Training{j}Guild Hall{j}Get Souls{j}My Tore,
+5,None{j}Lift{j}Abs{j}Sleep{j}Box{j}Swing{j}Zen,
+6,Stop Special Training{j}Train with Dumbbells{j}Work on Abs{j}Sleep{j}Shadow Boxing{j}Practice Swings{j}Meditate,
+7,Attack{j}Defense{j}Health{j}Bravery{j}Reflexes{j}Luck,
+8,---{j}---{j}Training impossible during travel!{j}---{j}Training impossible during dispatch!{j}Training impossible during dispatch!{j}Training impossible during dispatch!,
+9,Change Equipment{j}Sort Equipment{j}Sell Equipment{j}Insert Cat Deco{j}Remove Cat Deco,
+10,PNR　　：{j}Happiness ：{j}Nature    ：{j}Behavior ：{j}●{j}Trained No.：{j}：{j}Total　 Base　 Trained{j}%3d    ( %3d  ＋  %3d ){j}Color    ：,
+11,None{j}Command{j}Attack{j}Defense{j}Assistance{j}Recovery{j}Bomb{j}Steal{j}Gather,
+12,None{j}Hot Blooded{j}Patient{j}Serious{j}Careful{j}Naughty{j}Obedient{j}Naughty{j}Cozy,
+13,Attack{j}Defense{j}Health{j}Bravery{j}Reflexes{j}Luck,
+14,Nature{j}Behavior{j}Attack Type{j}Happiness{j}Status,
+15,Status{j}Melee and Boomerang{j}Melee and Boomerang{j}Melee and Boomerang{j}Melee and Boomerang{j}Melee and Boomerang{j}Bomb Only{j}Boomerang Only{j}Don't Attack,
+16,"%s{j}PNR{j}Basics     %d/%d{j}Equipment  %d/%d{j}Skills　   %d/%d{j}PNRP{j}%d
+(Next:%d){j}%d
+(Next:-)",
+17,Equipment{j}Attacking{j}Blademaster{j}Gunner,
+18,Weapons{j}Armors{j}Cat Decoration,
+19,スキル系統   武   頭   胴        計{j}発動スキル{j}%s~C%02d:    {j}%s~C%02d:~C%02d%+4d{j}%s~C%02d:~C%02d%10d{j}%s~C%02d:~C%02d%8d{j}%s~C%02d:~C%02d%9d{j}Skill Description,
+20,"{j}{j}{j}General Store{j}新しい商品が入荷するかもニャ～。{j}新しい商品が入荷中ニャ！{j}Adventurer{j}新しい素材が見つかるかニャ～？{j}新しい素材を見つけてくるニャ～！{j}Combiner{j}新しいレシピを一緒に考えてくるニャ～。{j}新しいレシピで調合できるのニャ！{j}Clothes Store{j}(服屋でできること)をできるように頑張るニャ{j}(服屋ででやったこと)をしてみたニャ{j}準備万端ニャ。{j}手伝いに行く店を選んでニャ～。{j}に手伝いに行くのかニャ？{j}の手伝い中ニャ～。{j}Confirm{j}Cancel{j}{/c}%sの手伝いをさせます。
+手伝い先の選択は１日１回までです。
+よろしいですか？{j}%sに手伝いに行きました！{j}手伝い先を%sに変更しました！{j}まだ手伝いがおわっていません。
+手伝い先が変更できるのは１日１回までです。{j}{/c}パートニャーの手伝い先を%sに変更しますか？
+手伝い先の変更は１日１回までです。
+よろしいですか？",
+21,Gear Management{j}Use Items,
+22,"装備を変更する
+パートニャーを選んで下さい。
+{c02}(不在の場合は変更できません){/c}{j}About Use Items",

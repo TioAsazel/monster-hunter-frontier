@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f7c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "What is Log In Boost?\n\nIt is a boost effect obtained by logging in once a week.\nIf you continue to log in, you can get a boost effect\nthat increases the effect up to 5 levels such as\n1st week, 2nd week, 3rd week, and so on.\n\nActivate its effect and when it ends, it returns to the\nstate before the acquisition. To get the effect again,\nyou need to log in during the whole week for each\neffect, like {c05}to unlock the 1st week boost you need\nto log in the whole week to unlock it{/c}.\nIf you don't log in, the counter will reset and you will\nneed to wait another 7 days.\n\n※The period after the regular maintenance is counted\n　as the start of \"1 week\".",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Boost Activation Effects\n\nThe Boost Effect will not activate upon unlocking it,\nso you can activate it any time you want.\n\n※Multiple Boost Effects cannot be activated at the\n　same time.\n※Cannot be activated while departing on a Quest.\n※Boost Effect does not work in the following quests.\n　Official Hunting Contest\n　VS. Quest\n　VS. Tournament\n　Hunting Skill Quests\n　Hunting Skill Test\n　Hunt Prowess Match",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Boost Effects\n\n◆ 1st Week Effect: Duration 120 minutes\n 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】\n◆ 2nd Week Effect: Duration 240 minutes\n 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】\n◆ 3rd Week Effect: Duration 120 minutes\n 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】\n　+【Carves+1】\n◆ 4th Week Effect: Duration 180 minutes\n 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】\n　+【Carves+1】\n◆ 5th Week Effect: Duration 240 minutes\n 【GRP/GSRP/Z/GZ x 5】+【Halk Pot Effect】\n　+【Carves+1】+【Great Luck Skill】",
+      "target": ""
+    }
+  ]
+}

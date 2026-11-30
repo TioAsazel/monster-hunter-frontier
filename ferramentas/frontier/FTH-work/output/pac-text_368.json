@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_368",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Take Out Furniture",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Remove Furniture",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Create Layout",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Load Layout",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Delete Layout",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Save Layout",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d7c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "技巧術のレベルが足りません",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "今は動かせません",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "既に装填されています",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%sが、宝箱を発見した！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "クエストクリア時の宝箱報酬を獲得！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "既に誰かが開けた後のようだ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "天廊の番人を討伐せよ！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "≪次のフロアへ移動します≫",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "天廊ネコから%dGm受け取った！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "討伐ボーナス%dGm獲得！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "宝箱の中は空だった・・・",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "バリスタが起動した！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "どうやら起動させる必要がありそうだ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "バリスタが停止した",
+      "target": ""
+    }
+  ]
+}

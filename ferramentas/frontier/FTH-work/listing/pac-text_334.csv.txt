@@ -1,0 +1,102 @@
+index | source
+0 | %s{/c} is the result.
+1 | Will be taken for free.
+2 | {/c}{k03}Skill Info
+3 | {/c}{k03}Back
+4 | {/c}{k00}Ok  　{k01}Cancel
+5 | {k03}Info
+6 | {k03}Back
+7 | Select %s to register
+8 | ◆
+9 | Color List {/c}
+10 |   %-20.20s    {/c}%2d/10
+11 | {c05}：~C%02d%s
+12 | Registration
+13 | 【Active Skill】
+14 | 【Status】
+15 | {c10}【Active Skill】
+16 | {c10}【Status】
+17 | {k03}Change Details
+18 | ~C%02d【%s】selected{/c}
+19 | No Equipment
+20 | {c02}Equipment Unvailable
+21 | %3d/%d
+22 | FILE
+23 | DATA
+24 | －コスト%d－
+25 | コスト  %d/%d
+26 | ◆
+27 | ≪　　%d/%d　　≫
+28 | －－－－－－－－
+29 | Cannot use Yet
+30 | {c04}Mystic Book Activated
+31 | <<Item Search>>
+32 | String search
+33 | Icon Type
+34 | Rarity
+35 | Search Start
+36 | Switch to Icon Control
+37 | All
+38 | <<Equipment Search>>
+39 | Normal Attribute
+40 | Status Type
+41 | Skill System A
+42 | Skill System B
+43 | Zenith System
+44 | Equipped Decoration
+45 | Equipped Decoration B
+46 | Enter yourself
+47 | －－
+48 | Above
+49 | Below
+50 | <<Icon Type>>
+51 | Select
+52 | Weapon Search
+53 | Armor Search
+54 | Skill/Decoration Search
+55 | Sigil Search
+56 | <<%s>>
+57 | Weapon Type
+58 | Attack
+59 | Defense
+60 | ※Half Width
+61 | Additional Item Box is not available
+62 | This Quest only
+63 | Edit Complete
+64 | SR100未満の秘伝書は装備できません
+65 | SR100未満の秘伝書装備中の為選択不可
+66 | SR100未満の秘伝書装備中の為マイセット選択不可
+67 | 装備条件を満たしていません。
+68 | 特殊効果系統Ａ
+69 | 特殊効果系統Ｂ
+70 | GR
+71 | %s個{c05}%s{/c}
+72 | 
+
+になります。よろしいですか？
+73 | 
+になります。よろしいですか？
+74 | パートニャーランクが不足しています
+75 | {c02}装着できない装飾品がありました
+76 | {c02}マイセットにラスタ装備が含まれています
+77 | {c02}シジルが装着されている為、武器に装飾品を装着できません
+78 | 遷悠武器の装飾品情報はマイセットに記憶されません
+79 | {c02}スキルカフを装着できませんでした
+80 | {c02}スキルカフをすべて回収できませんでした
+81 | {c02}装着できないスキルカフがありました
+82 | {c02}装着できないスキルカフがありました
+(ダイアログバージョン)
+83 | {c02}アイテムがいっぱいでスキルカフが装着できません
+84 | {i135}
+85 | 防具の着色設定
+86 | 通常時の猟団部屋をまだ取得していないため、
+利用することができません
+87 | かんたん操作設定が解除されました。
+88 | 辿異武器の装飾品情報はマイセットに記憶されません
+89 | 性別が異なるものは、装備できませんでした
+90 | 辿異進化武器の装飾品情報はマイセットに記憶されません
+91 | 【Sigil】
+92 | {c10}【Sigil】
+93 | {c02}焼き付けできないシジルがありました
+94 | {/c}アイテムボックス内の装飾品の状態で武具を装備しました。
+マイセットの発動スキルと異なる場合があります。

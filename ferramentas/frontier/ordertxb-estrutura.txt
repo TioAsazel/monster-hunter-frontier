@@ -1,0 +1,14 @@
+SIZE: 24465
+count campo[0]: 2
+tabela[4:36]: [20, 11817, 11837, 12628, 1196314761, 169478669, 218103808, 1380206665]
+off[0]=20 : 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 80 00 00 01 00 08 03 00 00 00 4c 27 8e | ascii=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x80\x00\x00\x01\x00'
+off[1]=11817 : 54 eb 56 60 4d df bb f9 00 00 00 00 49 45 4e 44 ae 42 60 82 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d | ascii=b'T\xebV`M\xdf\xbb\xf9\x00\x00\x00\x00IEND\xaeB`\x82\x89PNG'
+off[2]=11837 : 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 80 00 00 00 80 08 03 00 00 00 f4 e0 91 | ascii=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x80\x00\x00\x00\x80'
+off[3]=12628 : d5 bf a6 db bf a0 d7 c1 a9 da c4 ac dc c8 b1 e3 d0 b6 32 56 a6 34 00 00 00 79 74 52 4e 53 58 78 | ascii=b'\xd5\xbf\xa6\xdb\xbf\xa0\xd7\xc1\xa9\xda\xc4\xac\xdc\xc8\xb1\xe3\xd0\xb62V\xa64\x00\x00'
+off[4]=1196314761 FORA
+off[5]=169478669 FORA
+off[6]=218103808 FORA
+off[7]=1380206665 FORA
+PNGs em: [20, 11837]
+PNG@20 termina~11837
+PNG@11837 termina~24465

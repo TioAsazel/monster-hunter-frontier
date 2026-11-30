@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_228",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "STAMP SHEET",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "イベントコードを入力してください",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k00}入力決定",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}注意",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "イベントコード入力を{c02}５回ミス{/c}すると、{c02}３時間{/c}の間",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "すべてのイベントのコード認証ができません。",
+      "target": ""
+    }
+  ]
+}

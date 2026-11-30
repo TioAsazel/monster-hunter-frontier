@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d0c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%s 出発(リーダーを含む%d匹以上)",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%s ネコリスト並べ替え",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%s トレジャー隊ネコ外す",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%s 探しに行く！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%s 探すのやめる",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "(探し中の猟団員数)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "[List]",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "[特性色]",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "[編成済]",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "[Level]",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%s Skip",
+      "target": ""
+    }
+  ]
+}

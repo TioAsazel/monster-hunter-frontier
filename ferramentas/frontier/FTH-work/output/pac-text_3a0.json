@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3a0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Weapon Training",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Group Hunt Training",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Training Details",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Train Right Now!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "<Dream Training Rules>",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "- {/c}Only for {c02}weapon training{/c}.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "- {c02}Only a single Hunter{/c} can participate.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "- Select {c02}Advice{/c} from the",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Main Menu to view the controls.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "- Lasts for {c02}15 min{/c}. Wake when time’s up.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Also, exit by selecting {c02}Abandon{/c} or by",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c02}taking the path behind{/c} the start point.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "- Materials and items obtained in Dream",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Training {c02}cannot be brought back{/c}.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "- Try a {c02}Starter Quest{/c} for a real hunt.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "- Never doubt the almighty {c02}Instructor{/c}.",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfrcc.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "rcc/events_en",
+    "fingerprint": "c6d1a88eaf6910f1"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "イベント詳細モード　{k342}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "イベント詳細モード　{i157}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k93}{k94} 選択 {k01}キャンセル",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k03}受付へ移動",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k07}→",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "←{k04}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}※入門区では利用できません{/c}",
+      "target": ""
+    }
+  ]
+}

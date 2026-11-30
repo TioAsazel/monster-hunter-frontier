@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e18",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【猟団征伐戦】 %02d:%02d～%02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "総合実績pt",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "個人実績ptランキング",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%2d:%-12s",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%6d",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "累計実績",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%6d",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "総合勝率：%d％",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "個人実績pt 詳細",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%2d:%-12s",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%6d",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "猟団選定中…",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "対戦中！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "猟団征伐戦 実績",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "期間実績：",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "%d勝%d敗%d引き分け",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "モンスター討伐数：",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "%d体",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "累計実績：",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%d",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "猟団征伐戦報酬",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ＨＲ１～４",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ＨＲ５～７",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "GR",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "%dpt～",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "～%dpt",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%-20s　　%d個",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "【猟団征伐戦報酬の受取】",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "これらをアイテムボックスへ直送いたします。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "開催期間：",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "%d年%d月%d日",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "【%02d:%02d～%02d:%02d】",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "報酬受取期間",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "%d年%d月%d日%02d:%02d～%d年%d月%d日%02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{k00} Close",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{k03}実績詳細",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{k07}　",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "　{k04}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "データ取得に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "報酬は受け取り済みです",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "報酬受け取りの条件を満たしていません",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "猟団征伐戦の開始まで、あと%d分です",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "猟団征伐戦の開催です！\n{c05}残り時間:%02d:%02d:%02d{/c}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "対象の極征モンスター:%s",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "支援条件:%s %d%s",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "支援条件:%s %d%s 達成！",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "個人実績pt%d 獲得！",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "(現在の狩猟数 %d/%d)",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "対戦相手の取得に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "現在は開催期間外です",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "受取は褒賞期間中のみです",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "猟団征伐戦\n{c05}残り時間 %02d:%02d:%02d{/c}",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "絆ポイントボーナス発動！\n追加ポイントを獲得！",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "実績ptの確認",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "ノルマ達成ボーナス",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "支援条件達成の実績pt",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "猟団実績pt",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "猟団征伐戦の勝利ボーナス\n",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "    %d\n",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "猟団征伐戦 対象モンスターの討伐\n",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "%s1体 %d\n",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "%s %d%s",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "    %d\n",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "総合実績pt %d～",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "    %d\n",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "モンスターのLv実績pt",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "レベル %d～%d",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "    %d\n",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "極征ランキング実績pt",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "ランキング 1位",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "ランキング %d位～%d位",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ランキング %d位～",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "    %d\n",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "本日の猟団征伐戦 開催時間：",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "明日の猟団征伐戦 開催時間：",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "開催の予定はありません。",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "%d年%d月%d日～%d年%d月%d日",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "※すべての開催時間の確認は、ウェブページを\n　参照してください。",
+      "target": ""
+    }
+  ]
+}

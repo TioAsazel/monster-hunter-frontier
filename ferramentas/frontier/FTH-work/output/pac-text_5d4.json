@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5d4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "First, register as a Hunter at a\n<Hunter Registry Counter>, found\nin the west of Mezeporta Square\nand in Dundorma Town.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Initiate Quests, then head out\non the hunt. The Starter Quest\nCounter has training and\nQuests perfect for novices.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Next, head out on a Quest. You\ncan depart from the west of the\nSquare. Training is taken alone.\nOther Quests are for up to 4.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Next, head out on a Quest. You\ncan depart from the left of the\nBar. Training is taken alone.\nOther Quests are for up to 4.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Next, head out on a Quest.\nLeave from the Quest Departure\nArea. Training is taken alone.\nOther Quests are for up to 4.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Congratulations! Use the\nitems you carve or win from\nQuests in your <Hunter House>\nor the <Smithy> in Dundorma.",
+      "target": ""
+    }
+  ]
+}

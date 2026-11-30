@@ -1,0 +1,11 @@
+index,source,target
+0,Target Practce,
+1,Jungle Explrer,
+2,Desert Explrer,
+3,Swamp Explorer,
+4,Mntain Explrer,
+5,Volcano Explrr,
+6,POINT ：%5d,
+7,Ammo Left: %d,
+8,Exit,
+9,POINT ：%04d,

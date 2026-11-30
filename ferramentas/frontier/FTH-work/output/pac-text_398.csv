@@ -1,0 +1,319 @@
+index,source,target
+0,{c18}Quest Details{c17},
+1,{c18}Essential Conditions{c17},
+2,"{c18}Contract Tickets
+{c17}%d",
+3,"{c18}Prize
+{c17}%s",
+4,"{c18}Quest Restrictions
+{c17}%s",
+5,Nothing in Particular,
+6,Quest Restricted to HR 3 Plus,
+7,,
+8,"[Party] Death Restriction
+%d",
+9,"[You] Item Use Restriction
+%s",
+10,"[Party] Item Use Restriction
+%s",
+11,"[1 Member] Wpn Restriction
+%s",
+12,"[1 Member] Wpn Restriction
+%s",
+13,"[1 Member] Wpn Type Restriction
+%s",
+14,"[1 Member] Armor Restriction
+%s",
+15,"[1 Member] Armor Restriction
+%s",
+16,"[1 Member] Armor Restriction
+%s",
+17,"[1 Member] Armor Restriction
+%s",
+18,"[1 Member] Armor Restriction
+%s",
+19,"[Party] Wpn Restriction
+%s",
+20,"[Party] Wpn Restriction
+%s",
+21,"[Party] Wpn Type Restriction
+%s",
+22,"[Party] Armor Restriction
+%s",
+23,"[Party] Armor Restriction
+%s",
+24,"[Party] Armor Restriction
+%s",
+25,"[Party] Armor Restriction
+%s",
+26,"[Party] Armor Restriction
+%s",
+27,"[Party] Time Limit
+%s",
+28,"[You] Status Abnormality Rstrctn
+%s",
+29,Player Limit: %d,
+30,"[You] Item Acquisition Rstrctn.
+%s",
+31,"[You] Damage Attribute Restriction
+%s Banned",
+32,[You] Damaging Actions Banned,
+33,[Party] Damaging Actions Banned,
+34,"[Party] Status Abnormality Rstrctn
+%s",
+35,"[Party] Slay Restriction
+%s",
+36,[You] Stealing Banned,
+37,[You] Dropping Items Banned,
+38,[Party] Dropping Items Banned,
+39,[You] Weapon Use Banned,
+40,[Party] Weapon Use Banned,
+41,"Player Limit
+%d or more",
+42,[1 Member] Armor Banned,
+43,[Party] Armor Banned,
+44,,
+45,"[Party] Death Restriction
+%d",
+46,"[You] Item Use Restriction
+%s",
+47,"[Party] Item Use Restriction
+%s",
+48,"[1 Member] Wpn Restriction
+%s",
+49,"[1 Member] Wpn Restriction
+%s",
+50,"[1 Member] Wpn Type Restriction
+%s",
+51,[1 Member] No Head Armor,
+52,[1 Member] No Body Armor,
+53,[1 Member] No Arm Armor,
+54,[1 Member] No Waist Armor,
+55,[1 Member] No Leg Armor,
+56,"[Party] Wpn Restriction
+%s",
+57,"[Party] Wpn Restriction
+%s",
+58,"[Party] Wpn Type Restriction
+%s",
+59,[Party] No Head Armor,
+60,[Party] No Body Armor,
+61,[Party] No Arm Armor,
+62,[Party] No Waist Armor,
+63,[Party] No Leg Armor,
+64,"Time Limit
+%d",
+65,"[You] Status Abnormality Rstrctn
+%s",
+66,"Player Limit
+%d only",
+67,"[You] Item Acquisition Rstrctn.
+%s",
+68,"[You] Damage Attribute Restriction
+%s Banned",
+69,[You] Damaging Actions Banned,
+70,[Party] Damaging Actions Banned,
+71,"[Party] Status Abnormality Rstrctn
+%s",
+72,"[Party] Slay Restriction
+%s",
+73,[You] Stealing Banned,
+74,[You] Dropping Items Banned,
+75,[Party] Dropping Items Banned,
+76,[You] Weapon Use Banned,
+77,[Party] Weapon Use Banned,
+78,"Player Limit
+%d",
+79,[1 Member] Armor Banned,
+80,[Party] Armor Banned,
+81,,
+82,[Party] Slay %d x {c17}%s,
+83,[You] Get %d x {c17}%s,
+84,[You] Deliver %d x {c17}%s,
+85,[Party] Deliver %d x {c17}%s,
+86,Poison,
+87,Sleep,
+88,Stench,
+89,Paralysis,
+90,Snowman,
+91,Stun,
+92,None,
+93,We've got quite a collection!,
+94,Extra Quest completed!,
+95,Extra Quest failed...,
+96,Blunt,
+97,Cut,
+98,Fire,
+99,Blast,
+100,Water,
+101,Dragon,
+102,Thunder,
+103,Ice,
+104,Sleep,
+105,Paralysis,
+106,Snowman,
+107,Stun,
+108,Poison,
+109,{c05}Extra Quest{/c},
+110,{c05}Completion Conditions{/c},
+111,{c05}Essential Conditions{/c},
+112,{c05}Check Extra Quest Status{/c},
+113,,
+114,"{c05}Slay{/c}
+Slay %s%d%s",
+115,"{c05}Obtain{/c}
+%d x %s",
+116,"{c05}Deliver [You]{/c}
+%d x %s",
+117,"{c05}Deliver [Party]{/c}
+%d x %s",
+118,,
+119,"{c05}[Party] Death Limit
+No more than {/c}%d.",
+120,"{c05}[You] Item Use Restriction
+{/c}%s banned.",
+121,"{c05}[Party] Item Use Restriction
+{/c}%s banned.",
+122,"{c05}[1 Member] Weapon Restriction
+Equip {/c}%s.",
+123,"{c05}[1 Member] Weapon Restriction
+Equip {/c}%s.",
+124,"{c05}[1 Member] Weapon Type Restriction
+Equip {/c}%s.",
+125,"{c05}[1 Member] Helmet Restriction
+Equip {/c}%s.",
+126,"{c05}[1 Member] Body Armor Restriction
+Equip {/c}%s.",
+127,"{c05}[1 Member] Arm Armor Restriction
+Equip {/c}%s.",
+128,"{c05}[1 Member] Waist Armor Restriction
+Equip {/c}%s.",
+129,"{c05}[1 Member] Leg Armor Restriction
+Equip {/c}%s.",
+130,"{c05}[Party] Weapon Restriction
+Equip {/c}%s.",
+131,"{c05}[Party] Weapon Restriction
+Equip {/c}%s.",
+132,"{c05}[Party] Weapon Type Restriction
+Equip {/c}%s.",
+133,"{c05}[Party] Helmet Restriction
+Equip {/c}%s.",
+134,"{c05}[Party] Body Armor Restriction
+Equip {/c}%s.",
+135,"{c05}[Party] Arm Armor Restriction
+Equip {/c}%s.",
+136,"{c05}[Party] Waist Armor Restriction
+Equip {/c}%s.",
+137,"{c05}[Party] Leg Armor Restriction
+Equip {/c}%s.",
+138,"{c05}[Party] Time Limit
+Complete within {/c}%d mins.",
+139,"{c05}[You] Status Abnormality Restrctn.
+{/c}%s banned.",
+140,"{c05}Player Limit
+{/c}%d or fewer.",
+141,"{c05}[You] Item Acquisition Rstrctn.
+Don't get any {/c}%s.",
+142,"{c05}[You] Damage Attribute Restriction
+{/c}%s banned.",
+143,"{c05}[You] Damaging Actions Banned
+{/c}No damaging actions allowed.",
+144,"{c05}[Party] Damaging Actions Banned
+{/c}No damaging actions allowed.",
+145,"{c05}[Party] Status Abnrmlty Restrctn.
+{/c}%s banned.",
+146,"{c05}[Party] Slay Restriction
+Can't slay {/c}%s.",
+147,"{c05}[You] Stealing Banned
+{/c}Applies to all items.",
+148,"{c05}[You] Dropping Items Banned
+{/c}You can't drop a single item.",
+149,"{c05}[Party] Dropping Items Banned
+{/c}You can't drop a single item.",
+150,"{c05}[You] Weapon Use Ban
+{/c}Attacks with weapons are banned.",
+151,"{c05}[Party] Weapon Use Ban
+{/c}Attacks with weapons are banned.",
+152,"{c05}Player Limit
+{/c}%d or more.",
+153,"{c05}[1 Member] Armor Banned
+{/c}No armor can be equipped.",
+154,"{c05}[Party] Armor Banned
+{/c}No armor can be equipped.",
+155,,
+156,"{c05}[Party] Death Limit
+No more than {/c}%d.",
+157,"{c05}[You] Item Use Restriction
+{/c}%s banned.",
+158,"{c05}[Party] Item Use Restriction
+{/c}%s banned.",
+159,"{c05}[1 Member] Weapon Restriction
+Equip {/c}%s.",
+160,"{c05}[1 Member] Weapon Restriction
+Equip {/c}%s.",
+161,"{c05}[1 Member] Weapon Type Restriction
+Equip {/c}%s.",
+162,"{c05}[1 Member] Armor Type Rstrct.
+{/c}No helmets allowed.",
+163,"{c05}[1 Member] Armor Type Rstrct.
+{/c}No body armor allowed.",
+164,"{c05}[1 Member] Armor Type Rstrct.
+{/c}No arm guards allowed.",
+165,"{c05}[1 Member] Armor Type Rstrct.
+{/c}No waist armor allowed.",
+166,"{c05}[1 Member] Armor Type Rstrct.
+{/c}No leg armor allows.",
+167,"{c05}[Party] Weapon Restriction
+Equip {/c}%s.",
+168,"{c05}[Party] Weapon Restriction
+Equip {/c}%s.",
+169,"{c05}[Party] Weap. Type Rstrct.
+No gear allowed.",
+170,"{c05}[Party] Armor Type Rstrct.
+{/c}No helmets allowed.",
+171,"{c05}[Party] Armor Type Rstrct.
+{/c}No body armor allowed.",
+172,"{c05}[Party] Armor Type Rstrct.
+{/c}No arm guards allowed.",
+173,"{c05}[Party] Armor Type Rstrct.
+{/c}No waist armor allowed.",
+174,"{c05}[Party] Armor Type Rstrct.
+{/c}No leg armor allowed.",
+175,"{c05}[Party] Time Limit
+Complete within {/c}%d mins.",
+176,"{c05}[You] Status Abnormality Restrctn.
+{/c}%s banned.",
+177,"{c05}Player Limit
+{/c}%d only.",
+178,"{c05}[You] Item Acquisition Rstrctn.
+Don't get any {/c}%s.",
+179,"{c05}[You] Damage Attribute Restriction
+{/c}%s banned.",
+180,"{c05}[You] Damaging Actions Banned
+{/c}No damaging actions allowed.",
+181,"{c05}[Party] Damaging Actions Banned
+{/c}No damaging actions allowed.",
+182,"{c05}[Party] Status Abnrmlty Restrctn.
+{/c}%s banned.",
+183,"{c05}[Party] Slay Restriction
+Can't slay {/c}%s.",
+184,"{c05}[You] Stealing Banned
+{/c}Applies to all items.",
+185,"{c05}[You] Dropping Items Banned
+{/c}You can't drop a single item.",
+186,"{c05}[Party] Dropping Items Banned
+{/c}You can't drop a single item.",
+187,"{c05}[You] Weapon Use Ban
+{/c}Attacks with weapons are banned.",
+188,"{c05}[Party] Weapon Use Ban
+{/c}Attacks with weapons are banned.",
+189,"{c05}Player Limit
+{/c}%d",
+190,"{c05}[1 Member] Armor Banned
+{/c}No armor can be equipped.",
+191,"{c05}[Party] Armor Banned
+{/c}No armor can be equipped.",
+192,頭,
+193,匹,
+194,◎,
+195,Bright Hypnoc,

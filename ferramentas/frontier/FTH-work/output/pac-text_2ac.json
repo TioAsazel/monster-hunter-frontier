@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2ac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Great Arena Application Form",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Password",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Rules:",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Time:",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Comment：",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Entry",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Stop",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Great Arena Entry",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Check Monster Status",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Overall Score",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%s - Score",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Battles:",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Wins:",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Losses:",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Time:",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Monster Overview",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Condition",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Type",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Not Set",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "－－－－－－－－－－－－－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Monster not owned.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Select Monster",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "View Status",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Rename",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Return to Wild",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Select what you will do.",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Monster Info",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Type",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Height",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Amity",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Condition",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Strength",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Battle Time:",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Wins",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Losses",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Great Arena Preparation",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{/c}Time Left{c05}% 2d{/c}s",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{/c}Select monster(s) to appear in the\nGreat Arena.\n      {k00}: Confirm    {k03}: Status",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{c02}Select items from the Item Bag to give\nas food.\n                               {k00}:{/c} Confirm",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "You don't have any monster food.",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Please enter a name.\n(Enter with letters or numerals.)",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Diva Defense",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Hunt Prowess Match",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Hunter Dojo",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Martial Arts Society",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "サーバー単位で祈歌効果を決め、\nその効果を受けることができます。\n{c05}※開催中のみ参加可能{/c}",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ハンター同士で段位を競い合う\nクエストに参加することができます。\n{c05}※ＨＲ５以上限定{/c}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "教官が選りすぐった装備で\n挑むことができる演習に\n参加することができます。",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "捕獲し、飼育したモンスターと共に\nハンター同士が競い合うクエストに\n参加することができます。",
+      "target": ""
+    }
+  ]
+}

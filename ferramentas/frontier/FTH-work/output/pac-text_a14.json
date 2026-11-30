@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a14",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Personal Status",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Equipment Status",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Quest Confirmation",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Instructor's Message",
+      "target": ""
+    }
+  ]
+}

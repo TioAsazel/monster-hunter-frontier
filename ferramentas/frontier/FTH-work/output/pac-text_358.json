@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_358",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c10}Combine{/c}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Quest Confirmation",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Misc Info",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Edit Shoutouts",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Pause",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c10}Game End",
+      "target": ""
+    }
+  ]
+}

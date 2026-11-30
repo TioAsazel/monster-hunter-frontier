@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfsqd.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "sqd/star_rank",
+    "fingerprint": "e2b8fb3441639c66"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "★",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "★★",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "★★★",
+      "target": ""
+    }
+  ]
+}

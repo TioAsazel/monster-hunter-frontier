@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfjmp.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "jmp/menu/title",
+    "fingerprint": "881348497dceadd0"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Change Land",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Change World",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quest Board",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Bounty Board",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "My House",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Gacha Cat",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Mezeporta Square",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Pallone Caravan",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "My Gallery",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "My Garden",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "My Tore",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "My Support",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "My Mission",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Public Bar",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Exchange Tavern",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Public Tavern Entrance",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Exchange Bar Entrance",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Quest Board",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Chief Kihel",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Change Land",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Change World",
+      "target": ""
+    }
+  ]
+}

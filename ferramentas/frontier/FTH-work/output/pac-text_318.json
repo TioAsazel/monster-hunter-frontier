@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_318",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Item Set 1",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Item Set 2",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Item Set 3",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Item Set 4",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Item Set 5",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Item Set 6",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Item Set 7",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Item Set 8",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Item Set 9",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Item Set 10",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Item Set 11",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Item Set 12",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Item Set 13",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Item Set 14",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Item Set 15",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Item Set 16",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Item Set 17",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Item Set 18",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Item Set 19",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Item Set 20",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Item Set 21",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Item Set 22",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Item Set 23",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Item Set 24",
+      "target": ""
+    }
+  ]
+}

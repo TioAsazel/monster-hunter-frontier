@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b28",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Great Slaying Support",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Revival Support",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Sedation Support",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Poison Support",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Destruct Support",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【Required】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "【Delivered】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Delivered Number",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Contribution P",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Deliver amount\n\n　{k00}Deliver",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "No required items\n\n　{k00}Back",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Delivers %s of %s.\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%s of %s were delivered.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c05}%s{/c} activated.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Another Hunter is Supporting",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Support Cat gave up of the help",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Support Time %d",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Currently unavailable.",
+      "target": ""
+    }
+  ]
+}

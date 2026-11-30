@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_424",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "揃えて置く",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "1個も置かない",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "向きを正しく置く",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "１個だけ置く",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "５個以上置く",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "たくさん置く（８個以上）",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "とにかく置く（１０個以上）",
+      "target": ""
+    }
+  ]
+}

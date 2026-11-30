@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9d8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Weapon Power Reduced!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Weapon Power Increased!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Maximum Sharpness!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Song Invalid.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Unyielding Spirit!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Spirits Increase Further!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Feeling Good!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Despite Efforts, Attack Decreased.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Despite Efforts, Attack Decreased.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Despite Efforts, Attack Decreased.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Despite Efforts, Attack Decreased.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Maximum Sharpness!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Sharpness Restored!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Sharpness...!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Bullet...!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Bottle...!",
+      "target": ""
+    }
+  ]
+}

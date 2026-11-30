@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7a4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "加入申請管理",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "勧誘管理",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Guild Mail",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Reject",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Edit Logo",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Edit Motto",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Edit Comment",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Disband Guild",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Maint Reqs",
+      "target": ""
+    }
+  ]
+}

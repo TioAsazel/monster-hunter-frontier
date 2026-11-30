@@ -1,0 +1,130 @@
+dat-items-description.csv | 871 | A decoration that boosts
+Gunnery Master Skills.
+dat-items-description.csv | 919 | A decoration that boosts
+Gunnery Master Skills.
+dat-items-source.csv | 1580 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1581 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1582 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1583 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1584 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1585 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1586 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1587 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1588 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1589 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1612 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 1691 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 7982 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 7985 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-items-source.csv | 8032 | Awarded by the 
+{c05}Guild Master {/c}for 
+hunting many monsters.
+dat-items-source.csv | 10098 | Obtain from 
+{c05}Guild Assistance 
+{c02} [Guild Master Only]{/c}.
+dat-weapons-melee-name.csv | 184 | Master Blade F
+dat-weapons-melee-name.csv | 1500 | Master Kalinga SP Ⅰ
+dat-weapons-melee-name.csv | 1501 | Master Kalinga SP Ⅱ
+dat-weapons-melee-name.csv | 1502 | Master Kalinga SP Ⅲ
+dat-weapons-melee-name.csv | 1503 | Master Kalinga SP Ⅳ
+dat-weapons-melee-name.csv | 1504 | Master Kalinga SP Ⅴ
+dat-weapons-melee-name.csv | 1505 | Master Kalinga SP Ⅵ
+dat-weapons-melee-name.csv | 1506 | Master Kalinga SP Ⅶ
+dat-weapons-melee-name.csv | 3517 | Master Angler
+dat-weapons-melee-name.csv | 4588 | Master Breaker
+dat-weapons-melee-name.csv | 12375 | Master Sabers
+dat-weapons-melee-name.csv | 13495 | Master Odyssey
+dat-weapons-ranged-name.csv | 364 | P. Master Bow SPI
+dat-weapons-ranged-name.csv | 365 | P. Master Bow SPII
+dat-weapons-ranged-name.csv | 366 | P. Master Bow SPIII
+dat-weapons-ranged-name.csv | 367 | P. Master Bow SPIV
+dat-weapons-ranged-name.csv | 368 | P. Master Bow SPV
+dat-weapons-ranged-name.csv | 369 | P. Master Bow SPVI
+dat-weapons-ranged-name.csv | 370 | P. Master Bow SPVII
+inf-quests.csv | 239 | ≪Jungle Survey≫
+Master the Flash Bomb!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 240 | ≪Jungle Survey≫
+Master the Flash Bomb!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 242 | ≪Jungle Survey≫
+Master the Shock Trap!{j}Hunt 1 Bulldrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time Run
+inf-quests.csv | 243 | ≪Desert Survey≫
+Master the Shock Trap!{j}Hunt 1 Gendrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time Runs
+inf-quests.csv | 244 | ≪Jungle Survey≫
+Master the Shock Trap!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 458 | ≪Jungle Survey≫
+Master the Flash Bomb!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 459 | ≪Jungle Survey≫
+Master the Flash Bomb!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 461 | ≪Jungle Survey≫
+Master the Shock Trap!{j}Hunt 1 Bulldrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time Run
+inf-quests.csv | 462 | ≪Desert Survey≫
+Master the Shock Trap!{j}Hunt 1 Gendrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time Runs
+inf-quests.csv | 463 | ≪Jungle Survey≫
+Master the Shock Trap!{j}Hunt 1 Velocidrome{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time R
+inf-quests.csv | 1183 | ≪Gou Quest≫
+Master of Slicing Silver!{j}1 Harudomerugu{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Time Runs o
+pac-hunter_navi-chapter-title.csv | 4 | Master the effect of Sigils!
+pac-skills-caravan-name.csv | 22 | Master Carver (Sm)
+pac-skills-caravan-name.csv | 23 | Master Carver (Med)
+pac-skills-caravan-name.csv | 24 | Master Carver (Lg)
+pac-text_1064.csv | 15 | List by Now Recruiting.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}List by Date of Regi
+pac-text_5b8.csv | 8 | Master Trapper
+Activate this to improve
+trap-combining skills.
+pac-text_7cc.csv | 4 | G.Master ID
+pac-text_7cc.csv | 5 | G.Master Name
+pac-text_e0.csv | 0 | Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…
+pac-text_e0.csv | 1 | Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…
+pac-text_e0.csv | 2 | Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…
+pac-text_e0.csv | 3 | Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…
+pac-text_e0.csv | 7 | Master {u0}, 
+please stay safe…!

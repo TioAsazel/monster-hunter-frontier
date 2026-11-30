@@ -1,0 +1,25 @@
+0 | Unequipped
+1 | Leather Helm
+2 | Chainmail Helm
+3 | Hunter's Helm
+4 | Hunter's Cap
+5 | Bone Helm
+6 | Bone Cap
+7 | Veloci Helm
+8 | Veloci Cap
+9 | Battle Helm
+10 | Battle Cap
+11 | Vespoid Helm
+12 | Vespoid Cap
+13 | Hornetaur Helm
+14 | Hornetaur Cap
+15 | High Metal Helm
+16 | High Metal Cap
+17 | Gen Helm
+18 | Gen Cap
+19 | Io Helm
+20 | Io Cap
+21 | Gypceros Helm
+22 | Gypceros Cap
+23 | Cepha Helm
+24 | Cepha Cap

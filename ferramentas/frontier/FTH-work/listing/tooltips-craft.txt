@@ -1,0 +1,5 @@
+dat-party_search-comment.csv | 27 | Hunting & Gathering
+pac-text_2e4.csv | 125 | {c05}Craft{/c} Weapons by using
+Hunting & Gathering Materials.
+pac-text_2e4.csv | 136 | {c05}Upgrade{/c} Crafted Armors needs
+Hunting & Gathering Materials

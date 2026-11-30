@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_444",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Season:",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Location：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "現在地：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Message：",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "HR Rstrctns:",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Target：",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "No. in Land:",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "[Village Progress]",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Bar:",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Port:",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Workshop:",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Mine:",
+      "target": ""
+    }
+  ]
+}

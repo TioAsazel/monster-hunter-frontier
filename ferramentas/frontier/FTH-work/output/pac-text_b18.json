@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b18",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Unavailable  Help",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c18}ラスタが様々な粉塵を使用して\n{c18}回復補助を行ってくれる。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c18}ラスタが様々な笛を使用して\n{c18}支援してくれる。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c18}ラスタが状態異常の補助攻撃を\n{c18}行ってくれる。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c18}ラスタが罠を使用してくれる。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c18}塔用\n{c18}アイテムセット。",
+      "target": ""
+    }
+  ]
+}

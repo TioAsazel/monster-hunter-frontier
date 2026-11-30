@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_768",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "カプネーム検索",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "カプトモパス検索",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "＜検索対象は見つかりませんでした。＞",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "カプネームを入力",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "カプトモパスを入力",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "＜%sを検索中＞",
+      "target": ""
+    }
+  ]
+}

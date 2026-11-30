@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fd8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "トッツイ「%s」",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "A meowssive heat ray! \nNot even a furtress can withstand repeated hits from that・・・",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "If you don't do something about this guy, the heat build-up in its \narms and tail goes out of control.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "So you have to take it out befur that happens.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Too much heat build-up at the %s! \nWe have to do something about that!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Looks like you managed to dissipate the heat at the %s. \nPurrtty good job!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The %s is starting to overheat・・・ \nWe'll be in trouble if you don't take it out fast!!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "It's about to unleash a meowssive heat ray!! \nTry to get it to flinch!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You managed to bring it down!! \nThank you so much for purrtecting the town!!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "The furtress can take 1 shot like it's nothing!!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "This furtress is still holding up strong!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "I'm starting to get a little worried about the furtress・・・",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "It's all over meow・・・",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "The overheating seems to have subsided a little・・・",
+      "target": ""
+    }
+  ]
+}

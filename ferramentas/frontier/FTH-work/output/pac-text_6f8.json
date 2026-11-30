@@ -1,0 +1,896 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6f8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ＮＯ　ＤＡＴＡ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Rathian",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Fatalis",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Kelbi",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Mosswine",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Bullfango",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Yian Kut-Ku",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Lao-Shan Lung",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Cephadrome",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Felyne",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ジジィ",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Rathalos",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Aptonoth",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Genprey",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Diablos",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Khezu",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Velociprey",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Gravios",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "ニグルマ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Vespoid",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Gypceros",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Plesioth",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Basarios",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Melynx",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Hornetaur",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Apceros",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Monoblos",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Velocidrome",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Gendrome",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "イワ",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Ioprey",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Iodrome",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "コモス",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Kirin",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Cephalos",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Giaprey",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Crimson Fatalis",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Pink Rathian",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Blue Yian Kut-Ku",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Purple Gypceros",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Yian Garuga",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Silver Rathalos",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Gold Rathian",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Black Diablos",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "White Monoblos",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Red Khezu",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Green Plesioth",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Black Gravios",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Daimyo Hermitaur",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Azure Rathalos",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Ashen Lao-Shan Lung",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Blangonga",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Congalala",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Rajang",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Kushala Daora",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Shen Gaoren",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Great Thunderbug",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Shakalaka",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Yama Tsukami",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Chameleos",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Kushala Daora",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Blango",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Conga",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Remobra",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Lunastra",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Teostra",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Hermitaur",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Shogun Ceanataur",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Bulldrome",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Anteka",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Popo",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "White Fatalis",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Yama Tsukami",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Ceanataur",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Hypnoc",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Volganos",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Tigrex",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Akantor",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Bright Hypnoc",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Red Volganos",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Espinas",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Orange Espinas",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "White Hypnoc",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Akura Vashimu",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Akura Jebia",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Berukyurosu",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "覇王樹",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "エリア共通設置物",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "峡谷フィールド設置物",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Pariapuria",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "White Espinas",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Kamu Orugaron",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Nono Orugaron",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Raviente",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Dyuragaua",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Doragyurosu",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Gurenzeburu",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Burukku",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Erupe",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Rukodiora",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "UNKNOWN",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Gogomoa",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Kokomoa",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Taikun Zamuza",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Abiorugu",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Kuarusepusu",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Odibatorasu",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Disufiroa",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Rebidiora",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "Anorupatisu",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Hyujikiki",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "Midogaron",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Giaorugu",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "UNKNOWN",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Farunokku",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Pokaradon",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Shantien",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Pokara",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "Stage-dependent equipment",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Goruganosu",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Aruganosu",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Baruragaru",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Zerureusu",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Gougarf",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Uruki",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Forokururu",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Meraginasu",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Diorex",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Garuba Daora",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Inagami",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Varusaburosu",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Poborubarumu",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Duremudira",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Tower Gimmicks",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Road Cat",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Tower Guide",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Tower Dummy",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Tower Gimmick Plant",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Tower Manager",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Gureadomosu",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Harudomerugu",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Toridcless",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Gasurabazura",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Kusubami",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Yama Kurai",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Duremudira (2nd)",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Zinogre",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Deviljho",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Brachydios",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Berserk Raviente",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Toa Tesukatora",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Barioth",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Uragaan",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Stygian Zinogre",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Guanzorumu",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Deviljho",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Damage Test Rock",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Egyurasu",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Voljang",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Nargacuga",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Keoaruboru",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Zenaserisu",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "Gore Magala",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Nargacuga",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "Shagaru Magala",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Amatsu",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "Elzelion",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "Duremudira",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "Bento Event",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "Seregios",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "Bogabadorumu",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Volganos for MezFes",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Bogabadorumu",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Uruki for MezFes",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Zerureusu",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Rappy",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "King Shakalaka",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ac8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Lv1 : Temporary Hunter",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Lv2 : Barely a Hunter",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Lv3 : Hard Working Hunter",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lv4 : Familiar Hunter",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Lv5 : Tale Telling Hunter",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Lv6 : Positive Hunter",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Lv7 : Memorable Hunter",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Lv8 : Trustworthy Hunter",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Lv9 : Appreciated Hunter",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Lv10: Widely Trusted Hunter",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Lv11: Reliable Hunter",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Lv12: Successful Hunter",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Lv13: Exclusive Hunter",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Lv14: Aspiring Legend",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "MAX : Legendary Hunter",
+      "target": ""
+    }
+  ]
+}

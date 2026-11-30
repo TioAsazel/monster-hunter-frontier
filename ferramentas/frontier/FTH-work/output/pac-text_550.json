@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_550",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Novices Welcome",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Eager Hunter",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Ranking is All",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Veterans Only",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Fully Equipped",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Let's chat.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Morning Hunter",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunter by Day",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hunter by Night",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Currently accepting newcomers!",
+      "target": ""
+    }
+  ]
+}

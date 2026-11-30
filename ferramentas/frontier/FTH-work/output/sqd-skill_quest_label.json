@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "source_file": "mhfsqd.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "sqd/skill_quest_label",
+    "fingerprint": "e2b8fb3441639c66"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "発動可能クエスト回数：5回",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "発動可能クエスト回数：10回",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "発動可能クエスト回数：20回",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "反動：-1/装填速度：-1",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "反動：-1/装填速度：-1",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "反動：-2/装填速度：-2",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "反動：-3/装填速度：-2",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "反動：-3/装填速度：-3",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "反動：-4/装填速度：-3",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "反動：-4/装填速度：-4",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "斬属性以外でも尻尾切断可能",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "回復速度：中",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "回復速度：速",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "怯ませやすさ：微",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "怯ませやすさ：小",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "怯ませやすさ：中",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "怯ませやすさ：大",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "怯ませやすさ：微",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "怯ませやすさ：小",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "怯ませやすさ：中",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "怯ませやすさ：大",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "怯ませやすさ：微",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "怯ませやすさ：小",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "怯ませやすさ：中",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "怯ませやすさ：大",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "ダメージ増加：小",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "ダメージ増加：中",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ダメージ増加：大",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ダメージ増加：小",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "ダメージ増加：中",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "ダメージ増加：大",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "ダメージ増加：小",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "ダメージ増加：中",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ダメージ増加：大",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "持続時間延長：小",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "持続時間延長：中",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "持続時間延長：大",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "耐性低下：小",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "耐性低下：中",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "耐性低下：大",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "耐性低下：小",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "耐性低下：中",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "耐性低下：大",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "ダメージ増加：小",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "ダメージ増加：中",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ダメージ増加：大",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ダメージ増加：小",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ダメージ増加：中",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "ダメージ増加：大",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "時間経過によるエリア移動無効",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "交換品目追加：レベル1",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "交換品目追加：レベル2",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "交換品目追加：レベル3",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "攻撃力上昇：小",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "攻撃力上昇：中",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "攻撃力上昇：大",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "「女神の赦し」",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "「女神の抱擁」",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "「女神の抱擁」＋力尽きるのを1度回避",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "会心率上昇：小",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "会心率上昇：中",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "会心率上昇：大",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "火耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "火耐性上昇：中",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "火耐性上昇：大",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "水耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "水耐性上昇：中",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "水耐性上昇：大",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "氷耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "氷耐性上昇：中",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "氷耐性上昇：大",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "雷耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "雷耐性上昇：中",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "雷耐性上昇：大",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "龍耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "龍耐性上昇：中",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "龍耐性上昇：大",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "全耐性上昇：小",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "全耐性上昇：大",
+      "target": ""
+    }
+  ]
+}

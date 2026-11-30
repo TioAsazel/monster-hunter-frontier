@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5b0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Chance of breaking tools is reduced slightly.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Furniture may be purchased at a 10% discount.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Fixed stamina consumption has been halved.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Abnormal status attack has increased slightly.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "The chances of getting additional quest rewards has increased slightly.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Damage taken will sometimes be reduced.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Panic run stamina consumption has been halved.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Stamina consumption when carrying transport items has been halved.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Trap combination success rate increased.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "攻撃を受けた際、稀に鋼の如く皮膚が硬質化する",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Attack power is increased when equipped with a Great Sword.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Attack power is increased when equipped with a Long Sword.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Attack power is increased when equipped with a Lance.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Attack power is increased when equipped with a Gunlance.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Attack power is increased when equipped with a Sword & Shield.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Attack power is increased when equipped with Dual Blades.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Attack power is increased when equipped with a Bow.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Attack power is increased when equipped with a Light Bowgun.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Attack power is increased when equipped with a Hammer.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Attack power is increased when equipped with a Hunting Horn.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Attack power is increased when equipped with a Heavy Bowgun.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "You are no longer flinched by attacks while using recovery items.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "You no longer flinch when being spotted by a large monster.",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Trap combination success rate increased.",
+      "target": ""
+    }
+  ]
+}

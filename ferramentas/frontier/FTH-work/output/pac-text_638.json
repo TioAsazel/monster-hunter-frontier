@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_638",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Vibration",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Scope Controls",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quick Aim Controls",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Camera Controls",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Bowgun Camera Type",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Bow Camera Type",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Reset Settings",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Return",
+      "target": ""
+    }
+  ]
+}

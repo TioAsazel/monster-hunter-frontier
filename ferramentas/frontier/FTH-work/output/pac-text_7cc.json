@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7cc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c06}Now Recruiting{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Date",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Member Count",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Guild Name",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "G.Master ID",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "G.Master Name",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Guild Rank",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Motto",
+      "target": ""
+    }
+  ]
+}

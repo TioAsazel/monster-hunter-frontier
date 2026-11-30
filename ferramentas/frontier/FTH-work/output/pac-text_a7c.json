@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a7c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Time Left：　　%3d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Time Left：　　%3d",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "通信エラー",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "通信エラーが発生しました。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "クエストを中断し、街へ戻ります。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "プレイヤーの状態は",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "出発前の状態に戻ります。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Time Left：　　%3d",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "%s ∞",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "%s ×%d",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "このアイテムはすでにいっぱいです。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Time Remaining：%2d",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "アイテムボックスがいっぱいです。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "残り時間：　　∞",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "[特別]",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ギルドから特別報酬獲得！",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "極征龍水晶が反応している！",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{c05}獲得数：{/c}∞",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{c05}獲得数：{/c}×%d",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Reward",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Score",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Partner",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Hunting Record",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "ギルド貢献",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "踏破階数",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "フェスポイント精算",
+      "target": ""
+    }
+  ]
+}

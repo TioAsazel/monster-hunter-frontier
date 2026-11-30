@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_438",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Chat Log",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Edit Shoutouts",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "発言者一覧",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Chat Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c10}Speaker List{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c10}Chat Status",
+      "target": ""
+    }
+  ]
+}

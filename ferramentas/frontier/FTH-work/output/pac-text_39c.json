@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_39c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Explanations Galore",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Overachiever Award",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Knowing the Basics",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "How to Hunt",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Forging Alliances",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Where Am I Exactly?",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Look Here First",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Useful Knowledge",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "All About Dens",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hunting Basics",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Initiating Quests",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Quest Extras",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Be Prepared!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Extra Preparation",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Marvelous Meeting",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Gather Ye Allies",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "How to Recruit",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Basic Facilities",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Various Facilities",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Even More Facilities",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "A Little Excursion",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Hunting Life Rules",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Status Display",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Chat Away!",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Making New Friends",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "What's the Main Menu?",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Seek and Ye Shall Find",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Sending Letters",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Actions and Terms",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Self-Promotion",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Dens For Grown-Ups?",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Alliance",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "What is Hunting?",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Feel the Hunt",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "To Capture Or To Slay?",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "It's Good To Gather",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Take the Initiative!",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Counters And Quests",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Know Your Target",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Get Items & Rewards",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Training to Practice",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Ace The Test!",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Seasons & Times",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Bounty Fluctuation",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Sitting Tests",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Types Of Monsters",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Special Events",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Why Can't I Go?",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Dress For Success",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Slash? Smash? Shoot?",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "What's an Item Box?",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Crafty Combos",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Getting Hungry",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Skill Thrills",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Is Appearance Vital?",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Save At Fest Time",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Meeting & Greeting",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "On The Blacklist",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Who's This Guy?",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "The Quest Board",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Member Details",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Calling Your Allies",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "The Meeting Zone",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Hunter Camp",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Mezeporta Square",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Quest Counters",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Weapons & Quests",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Weapons & Items",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Seasonal Food",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Rookie Box & Combos",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Chairs & Curios",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Fishing & Guides",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Get a Haircut!",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Arranging Furniture",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "For Special Events",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Hunter Tests & Fests",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "What's Extra?",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Seasonal Verse",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Gather in Dundorma",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Staircase Secrets",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Siege Gate Secrets",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Arena Secrets",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Elder Palace Secrets",
+      "target": ""
+    }
+  ]
+}

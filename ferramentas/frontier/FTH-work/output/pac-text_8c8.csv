@@ -1,0 +1,10 @@
+index,source,target
+0,Select the items to claim,
+1,"No space in
+　pouch",
+2,"Cannot hold any　
+more of the item",
+3,%s ∞,
+4,%s ×%d,
+5,{c02}%d{/c}個の{c02}回復薬{/c}を取り出しました,
+6,{c02}%d{/c}個の{c02}%s{/c}を取り出しました,

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items{j}Combine{j}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Pause{j}Advice",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Items{j}{c10}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Pause{j}Advice",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Items{j}Combine{j}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}{c10}Pause{j}Advice",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Items{j}{c10}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}{c10}Pause{j}Advice",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c10}Items{j}Combine{j}{/c}Status{j}Quest Confirmation{j}Misc Info{j}Edit Shoutouts{j}Bind F Key{j}Options{j}Unpause{j}Advice",
+      "target": ""
+    }
+  ]
+}

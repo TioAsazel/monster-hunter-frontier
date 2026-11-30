@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_aec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ベルキュロス狩猟",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ヒプノック希少種狩猟",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "カム・オルガロン狩猟",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ノノ・オルガロン狩猟",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "エスピナス亜種狩猟",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "アクラ・ヴァシム狩猟",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "パリアプリア狩猟",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ラージャン狩猟",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ヴォルガノス狩猟",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "リオレイア狩猟",
+      "target": ""
+    }
+  ]
+}

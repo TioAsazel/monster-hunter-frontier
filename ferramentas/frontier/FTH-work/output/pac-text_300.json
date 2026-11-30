@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_300",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k17}{k18}: Turn\n{k19}{k20}{k21}{k22}: Camera",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k10}: Hide MENU",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k10}: Display MENU",
+      "target": ""
+    }
+  ]
+}

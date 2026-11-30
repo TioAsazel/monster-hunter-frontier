@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dc4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "SA Series",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "SB Series",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "SC Series",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}PA Series{/c}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}PB Series{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}PC Series{/c}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "SZ Series",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}PZ Series{/c}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Basic Cuff",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Upgraded Cuff",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "True Cuff",
+      "target": ""
+    }
+  ]
+}

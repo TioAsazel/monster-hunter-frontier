@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_47c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Lucky Watering Can\nRental Period: 5 Uses\nGain: Herbs, Liquids\n\nUsed to {c18}water plants{c17} in your\nHunter Garden. Purchase it to\nobtain {c18}higher-rank{c17} items.\nCollect {c18}Stamps{c17} to level\nup, gaining access to even\n{c18}higher-rank{c17} items.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Lucky Broom\nRental Period: 5 Uses\nGain: Containers, Claws\n\nUsed to {c18}sweep{c17} your\nHunter Garden. Purchase it to\nobtain {c18}higher-rank{c17} items.\nCollect {c18}Stamps{c17} to level\nup, gaining access to even\n{c18}higher-rank{c17} items.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Lucky BBQ Spit\nRental Period: 5 Uses\nGain:  Meat\n\nUsed to {c18}BBQ{c17} in your Hunter\nGarden. Purchase it to lower the\nchance of burning meat and\nproduce more meat. Collect\n{c18}Stamps{c17} to level up,\ngaining access to more types\nand higher amounts of meat.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lucky Pickaxe\nRental Period: 5 Uses\nGain: Ore\n\nUsed to {c18}mine{c17} in your Hunter\nGarden. Purchase it to obtain\n{c18}higher-rank{c17} items. Collect\n{c18}Stamps{c17} to level up, gaining\naccess to even {c18}higher-rank{c17}\nitems.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Lucky Bugnet\nRental Period: 5 Uses\nGain: Honey, Bugs\n\nUsed to {c18}tend to bugs{c17} in\nyour Hunter Garden. Purchase it to\nobtain {c18}higher-rank{c17} items.\nCollect {c18}Stamps{c17} to level\nup, gaining access to even\n{c18}higher-rank{c17} items.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Lucky Meowka Pot\nRental Period: 6 Uses\nGain: Consumable Items\n\n{c18}Meowka Pots{c17} can be used\nin your Hunter Garden. Purchase\none, and the number of pots\navailable to you will increase.\nCollect {c18}Stamps{c17} to level up,\nto a maximum of 6 pots.",
+      "target": ""
+    }
+  ]
+}

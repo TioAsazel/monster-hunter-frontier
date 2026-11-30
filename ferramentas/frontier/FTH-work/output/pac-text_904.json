@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_904",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Equipment{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Equipment {c02}Quest{/c}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Equipment {c02}Quest[ON]{/c}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Equipment {c04}Town{/c}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Equipment {c04}Town[ON]{/c}",
+      "target": ""
+    }
+  ]
+}

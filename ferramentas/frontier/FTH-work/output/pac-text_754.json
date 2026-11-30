@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_754",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "カプトーク詳細",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "＜解散しています＞",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "＜取得中＞",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "＜登録がありません＞",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "＞カプトーク再開",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "＞メンバー追加",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "＞退室",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "＞メンバー追加(グループトークに変更されます)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "個人トーク",
+      "target": ""
+    }
+  ]
+}

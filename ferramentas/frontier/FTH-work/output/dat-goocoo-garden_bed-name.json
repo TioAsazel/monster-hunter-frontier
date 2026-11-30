@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_bed/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "いつもの寝床",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "火山のベッド",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "シックなベッド",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ラブリーなベッド",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "宝箱のベッド",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンの寝床",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりのベッド",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ふんわりケーキ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "エスピナスな寝床",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "キノコな寝床",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfjmp.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "jmp/strings",
+    "fingerprint": "881348497dceadd0"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Move Menu",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k345} Target",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "The Move Menu is a new\nsimple jump function.\nPlease use it well!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{i131} Move Menu",
+      "target": ""
+    }
+  ]
+}

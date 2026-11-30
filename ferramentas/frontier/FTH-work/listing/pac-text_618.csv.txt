@@ -1,0 +1,42 @@
+index | source
+0 | {k194} Rotate {k197}
+1 | Enter a name.
+2 | You cannot use that name.
+3 | {k85}Back
+4 | Proceed with this character?
+5 | Want to save it here?
+6 | Are you sure about this character?
+7 | Cancel character creation?
+8 | Yes　　　  　No
+9 |   No
+10 |  Yes
+11 |   No
+12 | Select by moving the lever up and down
+13 | ○ Button to Confirm
+14 | Please select a character.
+15 | {k129}Confirm　　{k85}Cancel
+16 | Saving to Memory Card
+17 | Please do not insert or remove the Memory Card
+18 | Welcome to the world of Monster Hunter!
+19 | Start the game without saving.
+20 | Rotation
+21 | Sample
+22 | OK
+23 | TYPE
+24 | Return to gender selection?
+25 | Skin Tone
+26 | Age
+27 | Features
+28 | Length
+29 | Ornament
+30 | Contours
+31 | Bangs
+32 | Nothing within these conditions
+33 | Please set the conditions again.
+34 | Random{k185}
+35 | It cannot be used in the game because it 
+contains words that cannot be used in 
+36 | 　
+37 | Close
+38 | Base Hairstyle
+39 | Extra Hairstyle

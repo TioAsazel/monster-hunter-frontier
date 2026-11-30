@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_15c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "もきゅもきゅ。\nもきゅーもきゅー！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ももも！\nもきゅーん！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "もきゅ？\nもきゅ？\nもきゅ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "もきゅもきゅ？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "もきゅ！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "・・もきゅ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

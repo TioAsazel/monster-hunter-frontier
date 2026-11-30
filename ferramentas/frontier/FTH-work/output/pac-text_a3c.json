@@ -1,0 +1,566 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a3c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Material Green",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Powerful Red",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Seized White",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Festival Pink",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Friendly Blue",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Rare Navy",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Armored Cyan",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Combat Purple",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Guided Orange",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Gigantic Yellow",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Dining Grey",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Changing Rainbow",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "自然の緑 01",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "自然の緑 02",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "自然の緑 03",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "自然の緑 04",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "豪腕の赤 01",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "豪腕の赤 02",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "豪腕の赤 03",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "豪腕の赤 04",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "励祭の桜 01",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "励祭の桜 02",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "励祭の桜 03",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "励祭の桜 04",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "友情の青 01",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "友情の青 02",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "友情の青 03",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "友情の青 04",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "業物の紺 01",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "業物の紺 02",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "業物の紺 03",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "業物の紺 04",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "鎧銘の青緑 01",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "鎧銘の青緑 02",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "鎧銘の青緑 03",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "鎧銘の青緑 04",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "武勲の紫 01",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "武勲の紫 02",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "武勲の紫 03",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "武勲の紫 04",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "達成の朱 01",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "達成の朱 02",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "達成の朱 03",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "達成の朱 04",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "大物の黄 01",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "大物の黄 02",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "大物の黄 03",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "大物の黄 04",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "宴の白灰 01",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "宴の白灰 02",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "宴の白灰 03",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "宴の白灰 04",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "dummy",
+      "target": ""
+    }
+  ]
+}

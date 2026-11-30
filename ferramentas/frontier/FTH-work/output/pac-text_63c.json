@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_63c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Set Vibration On/Off.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Change the Scope Controls type.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Change the Quick Aim Controls type.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Change the Camera Controls type.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Change the Bowgun Camera type,\nwhen aiming with a Bowgun.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Change the Bow Camera type,\nwhen aiming with a Bow.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Reset Settings to Default.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Returns to the previous screen.",
+      "target": ""
+    }
+  ]
+}

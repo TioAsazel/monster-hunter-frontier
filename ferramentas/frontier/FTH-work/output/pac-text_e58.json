@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e58",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "その他のアイテムを交換します。\n（玉のかけらなどを使って交換）",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "パローネ関連のアイテムを\n交換します。\n（キャラバン秘箱などを使って交換）",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "歌姫狩衛戦・真説関連のアイテムを\n交換します。\n（祈りの小石などを使って交換）",
+      "target": ""
+    }
+  ]
+}

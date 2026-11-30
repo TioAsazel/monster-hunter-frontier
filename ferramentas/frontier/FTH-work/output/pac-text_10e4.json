@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【貢献報酬】{j}報酬内容",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "調査報酬{j}先行貢献報酬",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "踏破階数{j}貢献区",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%-7s  %-19s %d{j}%-7s  Nポイント           %dpt{j}%-7s  ギルド貢献ポイント  %dpt",
+      "target": ""
+    }
+  ]
+}

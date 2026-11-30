@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1094",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Talk{j}View Status{j}Contract{j}Partner",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Talk{j}View Status{j}Change Weapon{j}Use Items{j}Contract Order Change{j}Cancel{j}Partner",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Item Settings{j}Confirm{j}Change weapons?{j}愛称：{j}Name：{j}On{j}Off{j}【Personal Items】{j}【Active Skill】{j}【Profile】{j}【Active Skill】{j}【Personal Items】     Normal Use{j}【Personal Items】 Urgent Slaying{j}                         {k04}%d/%d{k07}{j}Contract Status{j}未契約{j}メインレジェンドラスタ{j}サブレジェンドラスタ{j}前のメニューに戻る{k01}{j}レジェンドラスタ切替 {k04}{k05}{k07}{k08}{j}メインレジェンドラスタの入替を\n行いたい場合は、レジェンドラスタ\n受付より解約を行ってください。{j}サブレジェンドラスタ１{j}サブレジェンドラスタ２{j}戻る{k01}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Talk to the Legendary Rasta.{j}Check the Legendary Rasta's\nequipment, skills, items and\nprofile.{j}Contract Legendary Rasta.\nActivate the {c05}【Assist Course】{/c} to\nhire two at once.{j}Introduce it to your Partner\nand teach him/her the\nsecrets of that Weapon.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Talk to the Legendary Rasta.{j}Check the Legendary Rasta's\nequipment, skills, items and\nprofile.{j}Change the Legendary Rasta's\nweapon from the selection.{j}Select the items used by the\nLegendary Rasta during quests.{j}他のレジェンドラスタとの契約順を\n変更します。\n{c05}（同行状態は確認できません）{/c}{j}Cancel the Legendary Rasta's\ncontract.{j}Introduce it to your Partner\nand teach him/her the\nsecrets of that Weapon.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{j}A young Legendary Rasta woman\nthat mastered the Sword & Shield.\nShe was taught by her Legendary\nRasta grandfather and at and early\nage her skills matched of her\nmaster. Her lightest movements and\nferocious attacks are the true\nvalue of her skills. She excells\nat offensive and defense and will\nhelp no matter the challenge.{j}A Legendary Rasta master of the\nHammer with a dynamic technique\nand personality. The mightiest\namongst the Legendary Rastas. He\nis delighted to show off his\nskills to help in the hunting. \nExpert at hunting large monsters\nwith his overwhelming destructive\narts unleashed by his right arm.{j}A beaufitul Legendary Rasta master\nof the Bow with a high-flying\npersonality. She has a high pride\nas a Legendary Rasta, but even\nwhen hired, none can escape her\npoisonous tongue. Her words and\nactions are strict, but her\nsupport is top notch. A\nbow-specific medium-range\nattacker always ready.{j}A millionaire Legendary Rasta lady\nthat uses the Light Bowgun. She\nbegan hunting as a hobby, but her\nshooting abilities blossomed and\nnow she is renowned as one of the\nlong-range Legendary Rastas.\nMaking full use of various ammo\ntypes she kills targets with her\noutstanding technique. Younger to\nher sister that uses Heavy Bowgun.{j}A millionaire Legendary Rasta lady\nthat uses the Heavy Bowgun. She\nbegan hunting with her sister\nwhich blossomed her shooting\nabilities, along with her sister,\nshe became famous as the best\nranged attacker. She makes sure\nto hunt down her target with\noutstanding tecnique of\nmanipulating a Heavy Bowgun.{j}A Legendary Rasta master of the\nDual Swords popular for her cute\nappearance and behavior. Once\nshe blundered forgetting one of\nher swords during a hunt and got\nrid of her adorable personality.\nThere are rumors in the Rasta Bar\nthat her nature is actually of a\ncalculist.{j}A Legendary Rasta with a roman\nGunlance. His roman for hunting\nhas grown so much that he has a\nbad habit of preaching the appeal\nof hunting to everyone, but he is\nno match Legendary Rasta. He acts\nas a reliable avant-garde with\na gunpowder bombardment ability\nand a Gunlance that boasts high\noverwhelming destructive power.{j}A warlike Legendary Rasta master\nof the Great Sword who makes\nhunting monster her ultimate joy.\nShe usually looks gentle and\npolite like any other Legendary\nRasta, but once she's hunting, she\ngets excited and indiscriminately\nrants. She doesn't seem to care at\nall and her skills are fearsome,\nshe is trustful and never fails.{j}A Legendary Rasta master of the\nLongsword that practiced in the\neastern country. During his\nsamurai training journey, he heard\nabout a Rasta Bar where brilliant\nhunters gathered, and in order to\nmaster his skills, he decided\nto stay. The eastern accent of\nhis training era cannot be erased\nand he speaks in a strange way.{j}A Legendary Rasta master of the\nHunting Horn. She used to be a\nreceptionist in a certain town,\nbut got fired because of her poor\nprocedure. Then she met a renowned\nHunting Horn user, which noticed\nher talent and then she became a\nLegendary Rasta at a young age.\nShe's great with Hunting Horn, but\nshe's bad with everything else.{j}A Legendary Rasta master of the\nLance handling it from afar. He\nis confident in his skills as a\nhunter, although sometimes he\nlooks down on others, his lance\nhandling is excellent. He seems\nto be from a good family, but\nhe doesn't want to talk much.{j}{j}{j}{j}A Legendary Rasta master of the\nTonfas with masculine personality,\nwearing bold equipment. She\nhandles the Tonfas, which said to\nbe difficult to handle, like her\nown limbs, and the fact of her\nhunting success suggests that she\nis an exceptional Tonfas' user.\nShe seems to love her eyepatch\neven though he eyes aren't bad.{j}{j}{j}A Legendary Rasta master of the\nSwitch Axe F who has both rigor\nand solid ability. Due to her\nhunting skills and guidance\naccuracy, she is often respected\nand admired... But at the Bar,\nit is often seen other Legendary\nRastas making fun of her.\nAccording to Frau, \"No child is\nworth playing with like that\".{j}{j}A unique Legendary Rasta master\nof the Magnet Spike that combines\ndynamic and unconventional hunting\nstyle and extraordinary ability.\nHe has made Mezeporta his home and\nhe has a good face. He considers\nhimself still young and active,\nhe hates being treated like an old\nman. However, he has been unable\nto hide his weakness these days.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Male{j}Female",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hot Blooded{j}Cool{j}Delicate{j}Naughty{j}Refreshing{j}Passionate{j}Great{j}Fine{j}Cool{j}Serious{j}Natural{j}Feminine{j}Single Minded{j}Shy",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You can now equip %s!{j}Proficiency has been released for %s!{j}All weapons have been released for %s!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Story{j}Contract",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "View Status{j}Change Weapon{j}Use Items{j}Cancel Contract",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Receive Legendary Rasta's request.{j}ストーリーを達成すると、１度だけ\nクエストに参加してもらえます。\n{c05}※猟団部屋から出発した時のみ有効。{/c}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Check the Legendary Rasta's\nequipment, skills, items and\nprofile.{j}Change the Legendary Rasta's\nweapon from the selection.{j}Select the items used by the\nLegendary Rasta during quests.{j}Cancel request.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "依頼することができません{j}1日1回しか受注できません{j}アシストコース加入時は選択できません{j}他のストーリーが進行中です{j}新米・復帰ハンター入団ボーナスにより、受注する必要はありません{j}同一のレジェンドラスタと契約中です\n現在の契約状態をリセットしてから同行依頼します\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Talk{j}Cancel Story",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "レジェンドラスタの話を\n聞くことができます。{j}現在進行中のストーリーを\nキャンセルできます。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}進行中のストーリーをキャンセルします。\n\n本当によろしいですか？",
+      "target": ""
+    }
+  ]
+}

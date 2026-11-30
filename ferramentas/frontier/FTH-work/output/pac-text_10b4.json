@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10b4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}斬り下ろし            {k198}{j}ジャンプ攻撃          {k213}{j}Roundslash              {k228}{j}Rising Slash              {k171}{j}Guard                {k148}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}斬り下ろし            {k202}{j}Lunging Strike              {k218}{j}Left Roundslash            {k231}{j}Right Roundslash            {k239}{j}Demon Mode                {k151}{j}True Demon Mode      {k151}Hold{j}Clash Sharpen                {k298}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Basic Combo              {k302}{j}Special Combo              {k303}{j}Dragon Spirit Piercer              {k304}{j}Guard                {k305}{j}リーチ変化【長】  {K305}＋{K302}{j}リーチ変化【短】  {K305}＋{K303}{j}Jumping Evade      {K305}＋{k70}{j}抜刀走り 移動操作2回入力",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Overhead Slash                {k203}{j}Charged Slash              {k219}{j}Wide Sweep              {k232}{j}Rising Slash              {k240}{j}不動          攻撃中に{k291}{j}Guard                {k152}{j}強ガード    ガード中に{k290}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Step Slash          {k204}{j}Fade Slash            {k220}{j}Thrust                  {k177}{j}Spirit Blade              {k153}{j}Spirit Release          {k299}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Overhead Smash                {k205}{j}Side Smash                {k221}{j}ため                  {k154}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}叩きつけ              {k200}{j}Hilt Stab              {k216}{j}ぶん回し      {k229}または{k237}{j}Perform/Switch Strike      {k150}{j}演奏１        {k230}または{k238}{j}Note 2                {k201}{j}Note 3                {k217}{j}Sonic Boom              {k289}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Mid Thrust              {k209}{j}High Thrust              {k224}{j}Dash Attack                  {k180}{j}Guard                {k157}{j}強ガード    ガード中に{k292}{j}範囲ガード  ガード中に{k300}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Forward Thrust              {k199}{j}Rising Slash              {k214}{j}Shelling                  {k172}{j}Wyvern's Fire                {k173}{j}Reload          {k149}＋{k215}{j}ガード                {k149}{j}強ガード    ガード中に{k293}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Melee Attack              {k241}{j}Reload              {k222}{j}Fire                  {k206}{j}スコープ画面ON/OFF    {k155}{j}Quick Aim Mode        {k136}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Melee Attack              {k223}{j}Draw Bow          {k207}{j}曲射      引き絞り中に{k294}{j}Take Aim          {k156}{j}ビンの装着            {k179}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}Overhead Slash                {k346}{j}Side Slash                {k347}{j}Rising Slash              {k348}{j}Element Discharge          {k349}{j}Morph                  {k350}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{j}移動            {k15}{k16}{k17}{k18}{j}カメラ操作      {k68}{k69}{k73}{k80}{j}縦斬り/振り下し       {k401}{j}横斬り/三連強打       {k402}{j}Rising Slash/B Stamp   {k403}{j}Morph                  {k404}{j}Guard                {K405}{j}抜刀走り 移動操作2回入力",
+      "target": ""
+    }
+  ]
+}

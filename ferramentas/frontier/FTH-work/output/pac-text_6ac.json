@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6ac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "位置取り優先Ａタイプ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "位置取り優先Ｂタイプ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "バトル優先Ａタイプ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "バトル優先Ｂタイプ",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "お手軽Ａタイプ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "お手軽Ｂタイプ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "個別設定タイプ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "テンキー有り設定",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Padless Type",
+      "target": ""
+    }
+  ]
+}

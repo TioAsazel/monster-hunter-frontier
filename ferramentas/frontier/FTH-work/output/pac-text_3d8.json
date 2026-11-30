@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3d8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Are you sure about\nthrowing away this furniture?",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Are you sure about\nstoring away this furniture?",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "  ギャラリー倉庫がいっぱいで\n  収納できません\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "  回転状態をどうしますか？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Are you sure you want\noverwrite this layout?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Are you sure you want\nload this layout?",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Are you sure you want\ndelete this layout?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Are you sure you want\nsave this layout?",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "  読み込むレイアウトの中で\n  家具などが売られるなどして、\n\t失われたものがあります。\n  その部分だけ削除しますか？\n  削除しない場合は、\n  その分、アイテムが置けません。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "  ギャラリー倉庫がいっぱいのため\n  収納出来ませんでした。\n  ギャラリー倉庫を整理して下さい。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "  ギャラリー倉庫がいっぱいのため\n  読み込みが出来ませんでした。\n  今のレイアウトを収納するだけの\n  スペースがギャラリー倉庫に\n  ありません。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Only 5 Armor Stand can be\nplaced at the same time.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "  ギャラリーに置ける限度を\n  超えてしまいます。\n  ギャラリーに置ける限度は\n  ５０個までです。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "  配置準備スペースにアイテムが\n  置いたままになっています。\n  配置して下さい。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "  家具のレイアウトを変更する場合には\n  現在ギャラリーにいる他のハンターや\n  入室しようとしている他のハンターに\n  {c05}退出して頂くことになります。\n  {/c}よろしいでしょうか？",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "  準備中です。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "  家具レイアウトモードを終了しますか",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "  家具で初期配置スペースに\n  置いたままのものがあります。\n  移動して下さい。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Are you sure you want to\nremove all Armor Stand's equipment?",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{k000}Confirm",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "  家具が上に設置されているため\n  この場所で収納出来ません。\n  設置可能場所か、床で収納して下さい。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "  家具が上に設置されているため\n  この場所で捨てる事が出来ません。\n  設置可能場所か、床で捨てて下さい。",
+      "target": ""
+    }
+  ]
+}

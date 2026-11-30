@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "チャットコマンド一覧",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "@here :発言時、クイックジャンプ用の「ココ!」に変換されます。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "@re   :クエスト受注時、残り参加人数に変換されます。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "@dice :1～100のランダムな整数を表示します。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "@a    :先頭に入力しておくと、「ワールド全体」に送信します。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "@f    :先頭に入力しておくと、「今いる場所」に送信します。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "@p    :先頭に入力しておくと、「パーティー」に送信します。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "@g    :先頭に入力しておくと、「猟団全員」に送信します。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "@u    :先頭に入力しておくと、「同盟全員」に送信します。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "@clr1    :会話ログのチャットログを削除します。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "@clr2    :会話ログⅡのチャットログを削除します。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "@clrall  :全てのチャットログを削除します。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "@clrpast :全ての入力履歴を削除します。",
+      "target": ""
+    }
+  ]
+}

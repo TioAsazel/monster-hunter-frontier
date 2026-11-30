@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d80",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Create Weapon",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Upgrade Weapon",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Change Type",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Tower Decos",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Tower Sigil",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Create Armor",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Tower Sigil",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c34",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "狩猟技昇段試合とは？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "狩猟技クエストとは？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "狩猟技段位とは？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "退出制限とは？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "会場内でのクエスト出発までの流れ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "狩猟技昇段試合会場の施設説明",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "もっと詳しく知りたい",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+index,source,target
+0,"{c05}≪ステータス≫{/c}を見る：
+グークの様子を確認します。{j}{c05}≪お着替え≫{/c}をする：
+洋服やアクセサリを付け替えます。{j}{c05}≪模様替え≫{/c}をする：
+部屋の模様替えをします。
+床、寝床、水場を変更できます。{j}{c05}≪おるすばん≫{/c}の設定をする：
+グークにおるすばん設定をします。
+ハンターさんのために頑張るかも？",
+1,"{c05}≪洋服≫{/c}を着替えます。{j}{j}{c05}≪帽子≫{/c}を着替えます。{j}{c05}≪眼鏡≫{/c}や{c05}≪マスク≫{/c}など、
+顔に付けるアクセサリを着替えます。{j}{c05}≪鞄≫{/c}や{c05}≪スカーフ≫{/c}など、
+胸元に付けるアイテムを着替えます。{j}{c05}≪尻尾≫{/c}に付ける飾りを着替えます。",
+2,{c05}≪床≫{/c}の模様替えをします。{j}{c05}≪寝床≫{/c}の模様替えをします。{j}{c05}≪水場≫{/c}の模様替えをします。,
+3,"Handed Egg{j}Egg{j}Let's be quiet{j}It's moving a little…{j}I heard a sound…{j}It's moving…!{j}It's almost hatching!{j}Invalid Name{j}{c05}%s{/c} seems to have ran away…{j}{c05}%s{/c} is back!{j}{c05}food{/c}          %2d/%2d{j}Give{j}Stop{j}%dx{j}%d Set{j}Housekeeping cat is frustrated{j}Received{j}[Items Received]{j}[Items Given]{j}Do you want to exchange?{j}There are no items.{j}There are a lot of items, come back after sorting.{j}How many to exchange?{j}%6dx{j}%6d Set{j}{K0} Confirm{j}Choose item to exchange.{j}[Rank]{j}[Race]{j}Choose rank of items to cook.{j}Choose species of items to cook.{j}No ingredients of that rank!
+Try hunting, maybe!{j}No ingredients from that species!
+Try hunting, maybe!{j}Cook in pot?{j}But there aren't {c05}%d {/c} available.{j}Choose ingredients to cook.{j}[Cooked Items]{j}[Half-Baked]{j}[Good Job]{j}[Charcoal]{j}%d-%dx{j}%-16s %3dx{j}を何セット煮込むのかニャ？{j}%sを%dセット煮込んでもよいかニャ？{j}一度にやるから、結果はまとめて教えるニャ。
+%sを%dセット煮込んでもよいかニャ？",
+4,Carry{j}Feed{j}Goodbye,
+5,Name{j}Birthday %4u/%2u/%2u{j}Personality{j}Mood,
+6,Surprises{j}Sad…{j}Dejected…{j}Cheerful{j}Optimistic{j}Tense{j}Overjoyed,
+7,Don't Tell{j}Fish{j}Bugs{j}Junk{j}Bargains,
+8,Item Exchange{j}Guuku Pot{j}Make with Blueprints{j}Make with Tore points{j}Listen to Explanation,
+9,Make Clothes{j}Remake Clothes,
+10,About Care{j}About Changing Clothes{j}About Household{j}About Mood{j}About Personality{j}About Items{j}About Pot,
+11,HR1～2{j}HR3～4{j}HR5～{j}HR1～2(HC){j}HR3～4(HC){j}HR5～(HC){j}GR1～{j}GR500～{j}GSR1～{j}All,
+12,Owned Costumes{j}Change Owned Costumes,

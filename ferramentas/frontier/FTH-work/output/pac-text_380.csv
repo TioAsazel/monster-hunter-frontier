@@ -1,0 +1,3 @@
+index,source,target
+0,{c02}[Save]  {/c} End Without Saving,
+1,{/c} Save  {c02} [End Without Saving],

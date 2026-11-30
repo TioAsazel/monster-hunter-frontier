@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ffc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Host serious Hunting Road Quests\nto slay monsters continuously.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Explanation about Hunting Road.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Exchange earned Road Points (Rd P)\nduring Hunting Road Quests\nfor a lot of different items.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Exchange earned Guild Medals here.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Besides claiming Guild Medals you\ncan also claim Road Points if you\ncould not receive them earlier.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Check the Maximum Progress and\nHunting P Ranking in a single Quest.",
+      "target": ""
+    }
+  ]
+}

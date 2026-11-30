@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c80",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Felyne",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Melynx",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Tiger",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Solid",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Bi Color",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Calico",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "White",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Red",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Blue",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Green",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Yellow",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Purple",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Classic",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Floppy",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Cool",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Classic",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Bun",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Pikachu",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Classic",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Tiger",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Mad",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Gnarl",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Happy",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Scar",
+      "target": ""
+    }
+  ]
+}

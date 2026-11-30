@@ -1,0 +1,239 @@
+dat-weapons-melee-name.csv#1337 src=11 tgt=14 +3 | Espadas Duplas
+dat-weapons-melee-name.csv#1339 src=10 tgt=12 +2 | Espada Longa
+dat-weapons-melee-name.csv#1340 src=6 tgt=7 +1 | Martelo
+dat-weapons-melee-name.csv#1343 src=8 tgt=10 +2 | Lanca-Arma
+dat-weapons-ranged-name.csv#289 src=3 tgt=4 +1 | Arco
+dat-weapons-ranged-name.csv#494 src=3 tgt=4 +1 | Arco
+dat-weapons-ranged-name.csv#495 src=3 tgt=4 +1 | Arco
+dat-weapons-ranged-name.csv#499 src=3 tgt=4 +1 | Arco
+pac-menu-smith.csv#2 src=12 tgt=14 +2 | Criar Armadura
+pac-menu-smith.csv#3 src=13 tgt=17 +4 | Melhorar Armadura
+pac-menu-smith.csv#4 src=11 tgt=15 +4 | Criar Decoracao
+pac-menu-smith.csv#5 src=11 tgt=17 +6 | Colocar Decoracao
+pac-menu-smith.csv#6 src=11 tgt=15 +4 | Tirar Decoracao
+pac-menu-smith.csv#7 src=12 tgt=18 +6 | Destruir Decoracao
+pac-menu-smith.csv#8 src=10 tgt=13 +3 | Armad. Cabeca
+pac-menu-smith.csv#9 src=11 tgt=12 +1 | Armad. Peito
+pac-menu-smith.csv#10 src=9 tgt=13 +4 | Armad. Bracos
+pac-menu-smith.csv#11 src=11 tgt=14 +3 | Armad. Cintura
+pac-menu-smith.csv#12 src=9 tgt=13 +4 | Armad. Pernas
+pac-menu-smith.csv#13 src=11 tgt=14 +3 | Criar Pulseira
+pac-menu-smith.csv#20 src=11 tgt=13 +2 | Gravar Sigilo
+pac-menu-smith.csv#22 src=11 tgt=14 +3 | Criar Pulseira
+pac-menu-smith.csv#26 src=11 tgt=14 +3 | Criar Pulseira
+pac-menu-smith.csv#32 src=23 tgt=24 +1 | {c05}Sigilos Premium{/c}
+pac-menu-smith.csv#33 src=13 tgt=14 +1 | Sigilos Zenith
+pac-menu-smith.csv#34 src=11 tgt=13 +2 | Gravar Sigilo
+pac-menu-smith.csv#38 src=12 tgt=14 +2 | Criar Armadura
+pac-menu-smith.csv#39 src=22 tgt=25 +3 | {c05}Armadura Premium{/c}
+pac-menu-smith.csv#40 src=15 tgt=17 +2 | Colocar Deco Gato
+pac-menu-smith.csv#42 src=11 tgt=17 +6 | Colocar Decoracao
+pac-menu-smith.csv#43 src=11 tgt=15 +4 | Tirar Decoracao
+pac-menu-smith.csv#44 src=10 tgt=15 +5 | Criar Decoracao
+pac-menu-smith.csv#45 src=10 tgt=12 +2 | Fundir Decos
+pac-menu-smith.csv#47 src=12 tgt=14 +2 | Colocar Sigilo
+pac-menu-smith.csv#74 src=14 tgt=15 +1 | Criar Sigilo T.
+pac-menu-smith.csv#75 src=15 tgt=17 +2 | Colocar Sigilo T.
+pac-menu-smith.csv#77 src=13 tgt=14 +1 | Armas da Torre
+pac-menu-smith.csv#78 src=11 tgt=17 +6 | Armadura da Torre
+pac-menu-smith.csv#79 src=12 tgt=16 +4 | Armadura Exotica
+pac-menu-smith.csv#80 src=12 tgt=14 +2 | Criar Armadura
+pac-menu-smith.csv#81 src=13 tgt=17 +4 | Melhorar Armadura
+pac-menu-smith.csv#82 src=9 tgt=12 +3 | Armadura Gou
+pac-menu-smith.csv#83 src=12 tgt=15 +3 | Armadura Rank G
+pac-menu-smith.csv#84 src=14 tgt=18 +4 | Refinar Armadura G
+pac-menu-smith.csv#85 src=12 tgt=16 +4 | Armadura Exotica
+pac-menu-smith.csv#86 src=13 tgt=17 +4 | Armadura Especial
+pac-menu-smith.csv#87 src=22 tgt=25 +3 | {c05}Armadura Premium{/c}
+pac-menu-smith.csv#89 src=12 tgt=15 +3 | Armadura Zenith
+pac-menu-smith.csv#90 src=14 tgt=16 +2 | Aplicar Transmog
+pac-menu-smith.csv#91 src=15 tgt=16 +1 | Liberar Transmog
+pac-menu-smith.csv#94 src=5 tgt=6 +1 | Evento
+pac-menu-smith.csv#95 src=16 tgt=17 +1 | {c05}Cobranca{/c}
+pac-menu-smith.csv#107 src=12 tgt=13 +1 | Result. Fusao
+pac-menu-smith.csv#108 src=24 tgt=26 +2 | {c02}[Enviar p/ Caixa]{/c}
+pac-menu-smith.csv#118 src=25 tgt=26 +1 | Quantas? /  / 　{k00}Confirmar
+pac-menu-smith.csv#120 src=11 tgt=15 +4 | Criar Decoracao
+pac-menu-smith.csv#124 src=15 tgt=16 +1 | Refinar Decos GX
+pac-menu-smith.csv#125 src=11 tgt=17 +6 | Colocar Decoracao
+pac-menu-smith.csv#126 src=11 tgt=15 +4 | Tirar Decoracao
+pac-menu-smith.csv#127 src=11 tgt=12 +1 | Frasco Poder
+pac-menu-smith.csv#128 src=9 tgt=12 +3 | Frasco Elem.
+pac-menu-smith.csv#129 src=12 tgt=13 +1 | Frasco Status
+pac-menu-smith.csv#130 src=10 tgt=15 +5 | Frasco Atordoar
+pac-menu-smith.csv#133 src=5 tgt=6 +1 | Usando
+pac-menu-smith.csv#136 src=20 tgt=21 +1 | {K011}Detalhes Origem
+pac-menu-smith.csv#137 src=14 tgt=15 +1 | Detalhes Origem
+pac-menu-smith.csv#140 src=64 tgt=66 +2 | Confirmar arma origem. /  /                       {k03}Trocar De
+pac-menu-smith.csv#141 src=8 tgt=11 +3 | Trocar Mat.
+pac-menu-smith.csv#142 src=8 tgt=12 +4 | Mostrar Tudo
+pac-menu-smith.csv#144 src=15 tgt=16 +1 | Festival Cacador
+pac-menu-smith.csv#145 src=7 tgt=8 +1 | Conteudo
+pac-menu-smith.csv#146 src=6 tgt=7 +1 | Eventos
+pac-menu-smith.csv#147 src=5 tgt=6 +1 | Outros
+pac-menu-smith.csv#148 src=11 tgt=14 +3 | Criar Pulseira
+pac-menu-smith.csv#151 src=11 tgt=15 +4 | Pulseiras Hiden
+pac-text_2c0.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_2c0.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_2c0.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_2c0.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_2c0.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_2c0.csv#10 src=3 tgt=4 +1 | Arco
+pac-text_2c0.csv#11 src=6 tgt=8 +2 | Capacete
+pac-text_2c0.csv#13 src=4 tgt=6 +2 | Bracos
+pac-text_2c0.csv#14 src=5 tgt=7 +2 | Cintura
+pac-text_2c0.csv#15 src=4 tgt=6 +2 | Pernas
+pac-text_2d0.csv#1 src=6 tgt=9 +3 | Armaduras
+pac-text_2dc.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_2dc.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_2dc.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_2dc.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_2dc.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_2dc.csv#12 src=3 tgt=4 +1 | Arco
+pac-text_2e0.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_2e0.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_2e0.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_2e0.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_2e0.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_2e0.csv#10 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_2e0.csv#13 src=3 tgt=4 +1 | Arco
+pac-text_2e4.csv#7 src=60 tgt=62 +2 | Escolha armadura p/ melhorar /  /                        {k03}In
+pac-text_2e4.csv#47 src=64 tgt=66 +2 | {/c}Escolha a armadura p/ criar. /  /                        {k0
+pac-text_2e4.csv#83 src=31 tgt=32 +1 | {/c}Escolha Pulseiras p/ equipar
+pac-text_2e4.csv#88 src=51 tgt=52 +1 | {/c}Escolha Pulseira p/ equipar. / {c05}Slots Livres:1
+pac-text_2e4.csv#89 src=51 tgt=52 +1 | {/c}Escolha Pulseira p/ equipar. / {c05}Slots Livres:2
+pac-text_2e4.csv#127 src=54 tgt=56 +2 | Criar armas Gou / precisa de mats de monstros {c05}Gou{/c}
+pac-text_2e4.csv#136 src=67 tgt=68 +1 | {c05}Melhorar{/c} armaduras criadas / precisa de mats de caca 
+pac-text_2e4.csv#139 src=60 tgt=64 +4 | Criar armadura {c05}Rank G{/c} / precisa de moeda {c05}≪Gz≫{/c
+pac-text_2e4.csv#143 src=54 tgt=62 +8 | Criar armaduras {c05}de Guilda, Evento{/c} / {c05}SP e Hiden{/
+pac-text_2e4.csv#144 src=36 tgt=39 +3 | Criar armaduras {c05}Premium{/c} etc...
+pac-text_2e4.csv#183 src=15 tgt=16 +1 | [Melhorar Itens]
+pac-text_2e4.csv#184 src=4 tgt=5 +1 | Custo
+pac-text_2e4.csv#213 src=9 tgt=11 +2 | Sem mudanca
+pac-text_2e4.csv#216 src=23 tgt=24 +1 | Sim 　　             Nao
+pac-text_2e4.csv#218 src=5 tgt=8 +3 | Com voce
+pac-text_2e4.csv#277 src=55 tgt=58 +3 | Criar Pulseiras PA / Precisa de {c05}Tickets Pulseira PA{/c}
+pac-text_2e4.csv#278 src=55 tgt=58 +3 | Criar Pulseiras PB / Precisa de {c05}Tickets Pulseira PB{/c}
+pac-text_2e4.csv#279 src=55 tgt=58 +3 | Criar Pulseiras PC / Precisa de {c05}Tickets Pulseira PC{/c}
+pac-text_2e4.csv#299 src=55 tgt=58 +3 | Criar Pulseiras PZ / Precisa de {c05}Tickets Pulseira PZ{/c}
+pac-text_324.csv#22 src=11 tgt=13 +2 | Esconder Arma
+pac-text_324.csv#23 src=18 tgt=19 +1 | Mostrar Menu Compra
+pac-text_330.csv#3 src=4 tgt=6 +2 | Bracos
+pac-text_330.csv#4 src=5 tgt=7 +2 | Cintura
+pac-text_330.csv#5 src=4 tgt=6 +2 | Pernas
+pac-text_344.csv#132 src=6 tgt=7 +1 | Martelo
+pac-text_344.csv#134 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_344.csv#136 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_344.csv#137 src=10 tgt=12 +2 | Espada Longa
+pac-text_344.csv#139 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_344.csv#140 src=3 tgt=4 +1 | Arco
+pac-text_344.csv#143 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_510.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_510.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_510.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_510.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_510.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_510.csv#10 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_510.csv#13 src=3 tgt=4 +1 | Arco
+pac-text_5ec.csv#28 src=6 tgt=7 +1 | Martelo
+pac-text_5ec.csv#30 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_670.csv#189 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_6a4.csv#1 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_6a4.csv#2 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_6a4.csv#5 src=10 tgt=12 +2 | Espada Longa
+pac-text_6a4.csv#6 src=6 tgt=7 +1 | Martelo
+pac-text_6a4.csv#9 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_6a4.csv#11 src=3 tgt=4 +1 | Arco
+pac-text_6c.csv#3 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_6c.csv#4 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_6c.csv#6 src=10 tgt=12 +2 | Espada Longa
+pac-text_6c.csv#7 src=6 tgt=7 +1 | Martelo
+pac-text_6c.csv#10 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_6c.csv#16 src=3 tgt=4 +1 | Arco
+pac-text_860.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_860.csv#2 src=6 tgt=7 +1 | Martelo
+pac-text_860.csv#5 src=3 tgt=4 +1 | Arco
+pac-text_860.csv#10 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_860.csv#13 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_940.csv#2 src=6 tgt=7 +1 | Martelo
+pac-text_940.csv#4 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_940.csv#6 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_940.csv#7 src=10 tgt=12 +2 | Espada Longa
+pac-text_940.csv#9 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_940.csv#10 src=3 tgt=4 +1 | Arco
+pac-text_940.csv#13 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_9b8.csv#1 src=3 tgt=4 +1 | Arco
+pac-text_af8.csv#24 src=3 tgt=4 +1 | Arco
+pac-text_af8.csv#25 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_af8.csv#26 src=10 tgt=12 +2 | Espada Longa
+pac-text_af8.csv#27 src=6 tgt=7 +1 | Martelo
+pac-text_af8.csv#30 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_af8.csv#36 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_af8.csv#37 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_af8.csv#39 src=10 tgt=12 +2 | Espada Longa
+pac-text_af8.csv#40 src=6 tgt=7 +1 | Martelo
+pac-text_af8.csv#43 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_af8.csv#46 src=3 tgt=4 +1 | Arco
+pac-text_af8.csv#50 src=5 tgt=7 +2 | Cintura
+pac-text_b48.csv#1 src=9 tgt=13 +4 | {c05}Com voce
+pac-text_b48.csv#3 src=11 tgt=12 +1 | {c05}Result.
+pac-text_b48.csv#6 src=12 tgt=13 +1 | Extracao auto
+pac-text_b48.csv#27 src=25 tgt=26 +1 | {c04}Pronto p/ criar!{c01}
+pac-text_b48.csv#65 src=9 tgt=11 +2 | {k01}Voltar
+pac-text_b58.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_b58.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_b58.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_b58.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_b58.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_b58.csv#10 src=12 tgt=13 +1 | Lanca Magnet.
+pac-text_b58.csv#13 src=3 tgt=4 +1 | Arco
+pac-text_b98.csv#0 src=12 tgt=14 +2 | <<Busca Arma>>
+pac-text_b98.csv#1 src=12 tgt=18 +6 | <<Busca Armadura>>
+pac-text_b98.csv#2 src=14 tgt=17 +3 | <<Busca Inversa>>
+pac-text_b98.csv#3 src=14 tgt=19 +5 | <<Busca Decoracao>>
+pac-text_b98.csv#5 src=12 tgt=13 +1 | {k301} Limpar
+pac-text_b98.csv#9 src=3 tgt=4 +1 | Tudo
+pac-text_b98.csv#12 src=5 tgt=6 +1 | Abaixo
+pac-text_b98.csv#13 src=12 tgt=14 +2 | ※Meia largura
+pac-text_b98.csv#15 src=11 tgt=12 +1 | Sem cobranca
+pac-text_b98.csv#17 src=6 tgt=8 +2 | Raridade
+pac-text_b98.csv#20 src=6 tgt=8 +2 | Atirador
+pac-text_b98.csv#25 src=8 tgt=9 +1 | Afinidade
+pac-text_b98.csv#31 src=13 tgt=14 +1 | Sistema Zenith
+pac-text_b98.csv#32 src=12 tgt=13 +1 | Slots Necess.
+pac-text_b98.csv#34 src=12 tgt=13 +1 | Zenny Necess.
+pac-text_b98.csv#44 src=9 tgt=14 +5 | Gz necessarios
+pac-text_ba0.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_ba0.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_ba0.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_ba0.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_ba0.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_ba0.csv#8 src=3 tgt=4 +1 | Arco
+pac-text_c30.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_c30.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_c30.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_c30.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_c30.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_c30.csv#10 src=3 tgt=4 +1 | Arco
+pac-text_ce8.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_ce8.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_ce8.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_ce8.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_ce8.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_ce8.csv#10 src=3 tgt=4 +1 | Arco
+pac-text_d90.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_d90.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_d90.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_d90.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_d90.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_d90.csv#12 src=3 tgt=4 +1 | Arco
+pac-text_d94.csv#0 src=14 tgt=15 +1 | Espada e Escudo
+pac-text_d94.csv#1 src=11 tgt=14 +3 | Espadas Duplas
+pac-text_d94.csv#3 src=10 tgt=12 +2 | Espada Longa
+pac-text_d94.csv#4 src=6 tgt=7 +1 | Martelo
+pac-text_d94.csv#7 src=8 tgt=10 +2 | Lanca-Arma
+pac-text_d94.csv#10 src=3 tgt=4 +1 | Arco
+pac-text_dc4.csv#8 src=10 tgt=15 +5 | Pulseira Basica
+pac-text_dc4.csv#9 src=13 tgt=18 +5 | Pulseira Melhorada
+pac-text_dc4.csv#10 src=9 tgt=19 +10 | Pulseira Verdadeira
+pac-text_de8.csv#1 src=13 tgt=15 +2 | Arma de Impacto

@@ -1,0 +1,201 @@
+dat-armors-head.csv | 24 | Cepha Cap
+dat-armors-head.csv | 43 | Mosswine Mask
+dat-items-name.csv | 2156 | Power Gem
+dat-weapons-melee-name.csv | 10 | Iron Katana
+dat-weapons-melee-name.csv | 1292 | Karate Chop
+dat-weapons-melee-name.csv | 1337 | Dual Swords
+dat-weapons-melee-name.csv | 1338 | Great Sword
+dat-weapons-melee-name.csv | 1339 | Long Sword
+dat-weapons-melee-name.csv | 1340 | Hammer
+dat-weapons-melee-name.csv | 1341 | Hunting Horn
+dat-weapons-melee-name.csv | 1342 | Lance
+dat-weapons-melee-name.csv | 1343 | Gunlance
+dat-weapons-ranged-name.csv | 287 | Heavy Bowgun
+dat-weapons-ranged-name.csv | 288 | Light Bowgun
+dat-weapons-ranged-name.csv | 496 | Light Bowgun
+dat-weapons-ranged-name.csv | 497 | Light Bowgun
+dat-weapons-ranged-name.csv | 498 | Heavy Bowgun
+pac-menu-smith.csv | 0 | Create Weapon
+pac-menu-smith.csv | 1 | Upgrade Weapon
+pac-menu-smith.csv | 36 | Create Weapon
+pac-menu-smith.csv | 97 | Create Weapon
+pac-menu-smith.csv | 98 | Upgrade Weapon
+pac-menu-smith.csv | 104 | Evolution Weapons
+pac-text_280.csv | 7 | Decorations
+pac-text_2c0.csv | 0 | Sword & Shield
+pac-text_2c0.csv | 1 | Dual Swords
+pac-text_2c0.csv | 2 | Great Sword
+pac-text_2c0.csv | 3 | Long Sword
+pac-text_2c0.csv | 4 | Hammer
+pac-text_2c0.csv | 5 | Hunting Horn
+pac-text_2c0.csv | 6 | Lance
+pac-text_2c0.csv | 7 | Gunlance
+pac-text_2c0.csv | 8 | Light Bowgun
+pac-text_2c0.csv | 9 | Heavy Bowgun
+pac-text_2d0.csv | 0 | Weapons
+pac-text_2d0.csv | 1 | Armors
+pac-text_2d0.csv | 2 | Decorations
+pac-text_2d0.csv | 3 | Skill Cuff
+pac-text_2d0.csv | 4 | Popular
+pac-text_2dc.csv | 0 | Sword & Shield
+pac-text_2dc.csv | 1 | Dual Swords
+pac-text_2dc.csv | 2 | Great Sword
+pac-text_2dc.csv | 3 | Long Sword
+pac-text_2dc.csv | 4 | Hammer
+pac-text_2dc.csv | 5 | Hunting Horn
+pac-text_2dc.csv | 6 | Lance
+pac-text_2dc.csv | 7 | Gunlance
+pac-text_2dc.csv | 10 | Light Bowgun
+pac-text_2dc.csv | 11 | Heavy Bowgun
+pac-text_2e0.csv | 0 | Sword & Shield
+pac-text_2e0.csv | 1 | Dual Swords
+pac-text_2e0.csv | 2 | Great Sword
+pac-text_2e0.csv | 3 | Long Sword
+pac-text_2e0.csv | 4 | Hammer
+pac-text_2e0.csv | 5 | Hunting Horn
+pac-text_2e0.csv | 6 | Lance
+pac-text_2e0.csv | 7 | Gunlance
+pac-text_2e0.csv | 11 | Light Bowgun
+pac-text_2e0.csv | 12 | Heavy Bowgun
+pac-text_310.csv | 3 | Skill Cuff
+pac-text_344.csv | 130 | Great Sword
+pac-text_344.csv | 131 | Heavy Bowgun
+pac-text_344.csv | 132 | Hammer
+pac-text_344.csv | 133 | Lance
+pac-text_344.csv | 134 | Sword & Shield
+pac-text_344.csv | 135 | Light Bowgun
+pac-text_344.csv | 136 | Dual Swords
+pac-text_344.csv | 137 | Long Sword
+pac-text_344.csv | 138 | Hunting Horn
+pac-text_344.csv | 139 | Gunlance
+pac-text_344.csv | 160 | Evolution Weapons
+pac-text_4d4.csv | 33 | Decorations
+pac-text_4d4.csv | 40 | Decorations
+pac-text_4d4.csv | 47 | Decorations
+pac-text_510.csv | 0 | Sword & Shield
+pac-text_510.csv | 1 | Dual Swords
+pac-text_510.csv | 2 | Great Sword
+pac-text_510.csv | 3 | Long Sword
+pac-text_510.csv | 4 | Hammer
+pac-text_510.csv | 5 | Hunting Horn
+pac-text_510.csv | 6 | Lance
+pac-text_510.csv | 7 | Gunlance
+pac-text_510.csv | 11 | Light Bowgun
+pac-text_510.csv | 12 | Heavy Bowgun
+pac-text_5ec.csv | 26 | Great Sword
+pac-text_5ec.csv | 28 | Hammer
+pac-text_5ec.csv | 29 | Lance
+pac-text_5ec.csv | 30 | Sword & Shield
+pac-text_6a4.csv | 1 | Sword & Shield
+pac-text_6a4.csv | 2 | Dual Swords
+pac-text_6a4.csv | 4 | Great Sword
+pac-text_6a4.csv | 5 | Long Sword
+pac-text_6a4.csv | 6 | Hammer
+pac-text_6a4.csv | 7 | Hunting Horn
+pac-text_6a4.csv | 8 | Lance
+pac-text_6a4.csv | 9 | Gunlance
+pac-text_6c.csv | 3 | Sword & Shield
+pac-text_6c.csv | 4 | Dual Swords
+pac-text_6c.csv | 5 | Great Sword
+pac-text_6c.csv | 6 | Long Sword
+pac-text_6c.csv | 7 | Hammer
+pac-text_6c.csv | 8 | Hunting Horn
+pac-text_6c.csv | 9 | Lance
+pac-text_6c.csv | 10 | Gunlance
+pac-text_860.csv | 0 | Sword & Shield
+pac-text_860.csv | 2 | Hammer
+pac-text_860.csv | 3 | Lance
+pac-text_860.csv | 4 | Light Bowgun
+pac-text_860.csv | 9 | Hunting Horn
+pac-text_860.csv | 10 | Gunlance
+pac-text_860.csv | 11 | Heavy Bowgun
+pac-text_940.csv | 0 | Great Sword
+pac-text_940.csv | 1 | Heavy Bowgun
+pac-text_940.csv | 2 | Hammer
+pac-text_940.csv | 3 | Lance
+pac-text_940.csv | 4 | Sword & Shield
+pac-text_940.csv | 5 | Light Bowgun
+pac-text_940.csv | 6 | Dual Swords
+pac-text_940.csv | 7 | Long Sword
+pac-text_940.csv | 8 | Hunting Horn
+pac-text_940.csv | 9 | Gunlance
+pac-text_aac.csv | 180 | Skill Cuff
+pac-text_af8.csv | 23 | Great Sword
+pac-text_af8.csv | 25 | Dual Swords
+pac-text_af8.csv | 26 | Long Sword
+pac-text_af8.csv | 27 | Hammer
+pac-text_af8.csv | 28 | Hunting Horn
+pac-text_af8.csv | 29 | Lance
+pac-text_af8.csv | 30 | Gunlance
+pac-text_af8.csv | 31 | Heavy Bowgun
+pac-text_af8.csv | 32 | Light Bowgun
+pac-text_af8.csv | 36 | Sword & Shield
+pac-text_af8.csv | 37 | Dual Swords
+pac-text_af8.csv | 38 | Great Sword
+pac-text_af8.csv | 39 | Long Sword
+pac-text_af8.csv | 40 | Hammer
+pac-text_af8.csv | 41 | Hunting Horn
+pac-text_af8.csv | 42 | Lance
+pac-text_af8.csv | 43 | Gunlance
+pac-text_af8.csv | 44 | Light Bowgun
+pac-text_af8.csv | 45 | Heavy Bowgun
+pac-text_b58.csv | 0 | Sword & Shield
+pac-text_b58.csv | 1 | Dual Swords
+pac-text_b58.csv | 2 | Great Sword
+pac-text_b58.csv | 3 | Long Sword
+pac-text_b58.csv | 4 | Hammer
+pac-text_b58.csv | 5 | Hunting Horn
+pac-text_b58.csv | 6 | Lance
+pac-text_b58.csv | 7 | Gunlance
+pac-text_b58.csv | 11 | Light Bowgun
+pac-text_b58.csv | 12 | Heavy Bowgun
+pac-text_ba0.csv | 0 | Sword & Shield
+pac-text_ba0.csv | 1 | Dual Swords
+pac-text_ba0.csv | 2 | Great Sword
+pac-text_ba0.csv | 3 | Long Sword
+pac-text_ba0.csv | 4 | Hammer
+pac-text_ba0.csv | 5 | Hunting Horn
+pac-text_ba0.csv | 6 | Lance
+pac-text_ba0.csv | 7 | Gunlance
+pac-text_c30.csv | 0 | Sword & Shield
+pac-text_c30.csv | 1 | Dual Swords
+pac-text_c30.csv | 2 | Great Sword
+pac-text_c30.csv | 3 | Long Sword
+pac-text_c30.csv | 4 | Hammer
+pac-text_c30.csv | 5 | Hunting Horn
+pac-text_c30.csv | 6 | Lance
+pac-text_c30.csv | 7 | Gunlance
+pac-text_c30.csv | 8 | Light Bowgun
+pac-text_c30.csv | 9 | Heavy Bowgun
+pac-text_ce8.csv | 0 | Sword & Shield
+pac-text_ce8.csv | 1 | Dual Swords
+pac-text_ce8.csv | 2 | Great Sword
+pac-text_ce8.csv | 3 | Long Sword
+pac-text_ce8.csv | 4 | Hammer
+pac-text_ce8.csv | 5 | Hunting Horn
+pac-text_ce8.csv | 6 | Lance
+pac-text_ce8.csv | 7 | Gunlance
+pac-text_ce8.csv | 8 | Light Bowgun
+pac-text_ce8.csv | 9 | Heavy Bowgun
+pac-text_d80.csv | 0 | Create Weapon
+pac-text_d80.csv | 1 | Upgrade Weapon
+pac-text_d90.csv | 0 | Sword & Shield
+pac-text_d90.csv | 1 | Dual Swords
+pac-text_d90.csv | 2 | Great Sword
+pac-text_d90.csv | 3 | Long Sword
+pac-text_d90.csv | 4 | Hammer
+pac-text_d90.csv | 5 | Hunting Horn
+pac-text_d90.csv | 6 | Lance
+pac-text_d90.csv | 7 | Gunlance
+pac-text_d90.csv | 10 | Light Bowgun
+pac-text_d90.csv | 11 | Heavy Bowgun
+pac-text_d94.csv | 0 | Sword & Shield
+pac-text_d94.csv | 1 | Dual Swords
+pac-text_d94.csv | 2 | Great Sword
+pac-text_d94.csv | 3 | Long Sword
+pac-text_d94.csv | 4 | Hammer
+pac-text_d94.csv | 5 | Hunting Horn
+pac-text_d94.csv | 6 | Lance
+pac-text_d94.csv | 7 | Gunlance
+pac-text_d94.csv | 8 | Light Bowgun
+pac-text_d94.csv | 9 | Heavy Bowgun

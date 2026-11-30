@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_97c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "：~C%02d%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Zoom Scope",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Fixed Scope",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Long Barrel",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Power Barrel",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Silencer",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Shield",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "－",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Load　{c06}LV 1  2  3        LV 1  2",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Loading",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "~C%02d%s%s",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "~C%02dDef~C%02d%+d",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "：~C%02d%3d0",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "：~C%02d%3d0",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "~C%02d%s~C%02d：%s",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "~C%02d%2d",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "~C%02d%2d~C%02d/~C%02d%2d",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "~C%02d%2d~C%02d/~C%02d%2d~C%02d/~C%02d%2d",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "【Notes          】",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Charge\n1      2      3",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Charge\n1      2      3      4",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "[Deco Details]",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Available Coatings",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Affinity",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "%3d%%",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "[Deco 1 Details]",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "[Deco 2 Details]",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "[Deco 3 Details]",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Unloaded",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Unequipped",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Heat Beam",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Heavy Barrel",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "：~C%02d",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "(Total)：~C%02d",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "%3d％",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "★",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Results",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "--------------------------------",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "【Ok】",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "LV%d",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Power (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Poison (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Para (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Sleep (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Blast (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Slice (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Impact (Up+%d)",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "[1st Sigil]",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "[2nd Sigil]",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "[3rd Sigil]",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "No Sigil",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "：~C%02d%3d",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Cannot use Sigil",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "[1st Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "[2nd Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "[Tower Decoration Details]",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "[1st Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "[2nd Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "[3rd Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "[Tower Sigil Details]",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "[1st Tower Deco Details]",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "[2nd Tower Deco Details]",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "[1st Tower Deco Details]",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "[2nd Tower Deco Details]",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "[3rd Tower Deco Details]",
+      "target": ""
+    }
+  ]
+}

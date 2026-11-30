@@ -1,0 +1,577 @@
+index,source,target
+0,Open Monster List.{j}Open Combine List.,
+1,"編集する文章を選択して下さい。{j}変更内容を入力して下さい。
+（全角２２文字まで）",
+2,"Select the Item to Store.{j}Item(s) stored.{j}{c05}Item Box is full.{j}Select the Item to Take Out.{j}Select Where to Place the Item.{j}Take how many?
+
+
+　{K000}Take{j}{c05}Cannot carry more of that Item.{j}Item(s) taken.{j}Swap Items?{j}{j}Select the Equipment to Change.{j}Change Equipment. {c05}Armor can be removed
+due to a different weapon type.{j}{c05}Weapon cannot be removed.{j}{c05}Cannot be equipped with
+current weapon type.{j}{c05}Cannot be equipped.{j}Change Equipment.{j}Remove Equipment.{j}Remove.{j}{c03}Changing Equipment.{j}Equipment Changed.{j}Select the Item to swap.{j}Select Equipment to swap.{j}Select the item you want to sell.{j}Select selling amount.{j}Select selling amount.
+
+
+　{K000}Sell{j}
+Are you sure?{j}{c05}Equipped items cannot be sold.{j}Select the equipment to sell.
+{c05}This equipment is registered.{j}Change Equipment.{j}Edit.{j}Register current equipment.{j}Select the Set to equip.
+
+　{K000}Equip{j}Select the Set to edit.
+
+　{K000}Edit{j}Editing complete.
+Would you like to save it?{j}Change equipment. Confirm?{j}Select the equipment to register.{j}Select a weapon to register.{j}{c05}Cannot be equipped with
+current registered weapon.{j}Registered.
+Do you want to rename it?{j}Is this name ok?{j}Register the current equipment.
+Select where to resgiter.
+　{K000}Register{j}Register the current equipment.
+Are you sure?{j}Registered.{j}Select a Part to Edit.{j}{c05}Includes a part that is not
+compatible with the weapon. Confirm?{j}Register this Equipment.{j}Delete Registered Equipment.{j}Enter a Name.{j}{j}{j}Select a Symbol Color.{j}Change Equipment.{j}Edit your Favorite Sets
+and Save Them as you Like.{j}Equip Registered Sets.{j}Register Current Equipped
+Weapon, Armor, Decos,
+Sigils and Skill Cuffs.{j}Change the Symbol Color of
+S Armor Series.{j}Confirm Sorting?{j}{j}{j}{j}ギルドへ≪採取≫の貢献度が一番
+高いハンターの証。{j}ギルドへ≪討伐≫の貢献度が一番
+高いハンターの証。{j}ギルドへ≪捕獲≫の貢献度が一番
+高いハンターの証。{j}狩人の祭で大きく貢献した
+ハンターの証。{j}一度でもフレンドリストに50人登録
+したことのあるハンターの証。{j}入手が困難な武器を数多く所有して
+いるハンターの証。{j}入手が困難な防具を数多く所有して
+いるハンターの証。{j}大闘技会で勝利したことのある
+ハンターの証。{j}多くのハンターナビを達成した
+ハンターの証。{j}15匹以上モンスターがキングサイズ
+になっているハンターの証。{j}マイハウスで10皿以上まかなわれ
+たことのあるハンターの証。{j}全てのシンボルカラーを
+手に入れたハンターの証。{j}Switch Between Town and
+Quest Equipment.{j}Do you want to enable the
+Town Equipment?{j}Do you want to enable the
+Quest Equipment?{j}Equip which one?{j}Select the item to send
+to the Item Box.{j}{c05}Item Box is full.{j}{c05}Item Box is full.{j}{j}Load Registered Item set.{j}Register current pouch Items.{j}Load Selected Item Set.{j}Select where to save the
+current pouch items.{j}Select the Item to send
+to the 2nd Box.{j}{c05}2nd Item Box is full.{j}Select Items to send to
+the Warehouse.{j}Store how many?
+
+
+　{K000}Store{j}Select Equipment to send
+to the Warehouse.{j}Select Equipment to send
+to the Equipment Box.{j}Select a Warehouse to
+store the Equipment.{j}Swap Items?{j}Replace Equipment.
+Are you sure?{j}{c05}Equipment cannot be selected
+while it's equipped.{j}Equipment Added.{j}Item Added.{j}Select Item to send
+to the Item Box.{j}{c05}Item Warehouse is full.{j}{c05}Equipment Warehouse is full.{j}装備倉庫に送る装備品を
+選択して下さい。{c05}(マイセット){j}装備倉庫に送る装備品を
+選択して下さい。(武具人形){j}Equip Hunter Gem Skills.{j}{c05}Requires a higher LVNLINE>to be equipped.{j}{c05}Cannot be Equipped.{j}装備の表示を変更しました。{j}装備の表示を変更中です。{j}{c05}武器種が解放されていないため
+装備出来ません。{j}{c05}装着不可設定
+のため、装備出来ません。{j}装備の表示を戻しました。{j}{c05}取り出し専用です。
+アイテムを入れることはできません。{j}{c05}取り出し専用です。
+装備品を入れることはできません。{j}Equip SR.{j}Select an SR.{j}Equip or Unequip SR.
+If Equipped, it will only be
+applied to the valid type.{j}Change Weapon Style.{j}ＨＲを上げることで発動できるよう
+になる特殊効果。複数の特殊効果か
+ら１つを設定して発動します。{j}{j}追加ボックスを追加し
+{c05}アイテムセット4～24を削除{/c}します。{j}追加ボックスを削除し
+{c05}アイテムセット4～24を追加{/c}します。{j}すでに追加ボックスを
+使用しています。{j}追加ボックスに
+アイテムが残っています。{j}すでにアイテムセット4～24を
+使用しています。{j}追加ボックスを追加し
+{c05}アイテムセット4～24を削除{/c}します。
+実行しますか？{j}追加ボックスを削除し
+{c05}アイテムセット4～24を追加{/c}します。
+実行しますか？{j}狩人珠スキルを装着します。
+{c02}おていれ有効期限が切れているため、
+設定することができません。{/c}{j}取り出すアイテムを選択して下さい。
+{c06}装填可能！{j}入れ替えるアイテムを
+選択して下さい。　　　　{c06}装填可能！{j}売却するアイテムを選択して下さい。
+{c06}装填可能！{j}アイテムボックスに送る
+アイテムを選択して下さい。
+{c06}装填可能！{j}{c05}アイテムボックスがいっぱいです。{/c}
+{c06}装填可能！{j}追加アイテムボックスに送る
+アイテムを選択して下さい。
+{c06}装填可能！{j}{c05}追加アイテムボックスが
+いっぱいです。{/c}
+{c06}装填可能！{j}アイテム倉庫に送るアイテムを選択
+して下さい。　　　　　{c06}装填可能！{j}狩猟技クエストの装備を編集します。
+{c05}この設定は狩猟技昇段試合中のみ
+（クエスト中のみ）反映されます。{/c}{j}編集したマイセットの装備をします。
+{c05}この設定は狩猟技昇段試合中のみ
+（クエスト中のみ）反映されます。{/c}{j}Equip Hunter Gem Skills.{j}Equip SR.{j}この装備で編集を完了します。{j}編集を完了しました。{j}秘伝二重装備を装備する・しない
+を設定します。装備をしても、有効
+な装備でないと適用されません。{j}取り出すアイテムを選択して下さい。
+{c05}これ以上持てません。{j}取り出すアイテムを選択して下さい。
+{c05}これ以上持てません。{c06}装填可能！{j}売却するシジルを選択して下さい。{j}入れ替えるシジルを選択して下さい。{j}取り出すアイテムを選択して下さい。
+{c05}Ｇ級キャラクターのみ受取可能。{j}売却するアイテムを選択して下さい。
+{c05}Ｇ級キャラクターのみ売却可能。{j}アイテムボックスに送る
+アイテムを選択して下さい。
+{c05}Ｇ級アイテムは送れません。{j}追加アイテムボックスに送る
+アイテムを選択して下さい。
+{c05}Ｇ級アイテムは送れません。{j}No Effect.{j}Increases Defense.{j}Increases Fire Resistance.{j}Increases Water Resistance.{j}Increases Thunder Resistance.{j}Increases Ice Resistance.{j}Increases Dragon Resistance.{j}Increases All Resistances.{j}Increases Whetstone Effects.{j}Increases HP.{j}Increases Affinity.{j}Increases Defense during
+Conquests.{j}Increases Attack during
+Conquests.{j}Will fall on your feet
+after receiving an attack.{j}体力が0以下になったとき、力尽きず
+体力が完全に回復します。
+{c05}※スキル「不退ノ構」発動時は無効。{/c}{j}キックボタンで秘伝技が発動します。
+秘伝を極めた武器種数に応じて威力が
+上昇します。{c05}※一日一回のみ使用可。{/c}{j}砥石の効果がさらに上昇します。{j}砥石を使用したとき、斬れ味が
+全回復します。{j}Special Skills unlocked by
+increasing the GSR.
+Select and Equip 1 of them.{j}Press the Confirm Button to
+sell everything selected.{j}Press the Confirm Button to
+sell everything selected.{j}Select the Equipment to Sell.
+{c05}No more than one can be chosen.{c01}{j}Do you want to Sort them?
+{c05}Multiple selections are canceled.{c01}{j}Select the Equipment to
+give to your Partner.{j}{c05}Cannot give what is equipped.{j}{c05}Cannot give what is
+Registered.{j}{c05}Cannot give what
+has Decorations.{j}{c05}Cannot give what
+has Sigils.{j}{c05}Already has this equipment.{j}{c05}Partner Box is full.{j}{c05}Cannot give because
+of the exclusive gender.{j}{c05}Given Weapons cannot be
+recovered.{j}{c05}Given Armor pieces cannot
+be recovered.{j}{c05}If you give your Equipment,
+you won't be able equip it. Ok?{/c}{j}{c05}Once the Armor is given you
+cannot retrieve it back. Are you sure?{/c}{j}{c05}RNGou Weapons cannot be given.{j}Select items to place in the Box
+{c05}ＧRank items will not be stored{j}Equip a Poogie's Skill Cuff.{j}穿龍棍は
+攻撃スタイルを変更できません。{j}Unequip a Poogie's Skill Cuff.{j}{c05}他のパートニャーが
+装備している武具は装備できません。{j}パートニャーランクが不足しているた
+め、使用することができません。{j}アシストコース加入時に
+使用することができます。{j}Select a Sigil to Sell.
+{c05}No more than one can be chosen.{c01}{j}{c05}Tower Armor cannot be given.{j}Insert Decorations.{j}Remove Decorations.{j}新スタイルを入手していません。{j}アイテムを入れる場所を
+選択して下さい。
+{c05}Ｇ級アイテムは送れません。{j}狩人珠スキルを装着します。
+{c05}Ｎブーストコース効果により、
+一部の狩人珠が解放されています。{j}このアイテムは宅配ボックスに
+預けられません。{j}{c05}Ｇ級進化武器は譲れません。{j}{c05}この武器種は装備出来ません。{j}その武器種は{c05}かんたん操作{/c}には
+対応していません。変更しますか？{j}かんたん操作中は装備出来ません。{j}{c05}キャラクターがアイテムを入手でき
+るランクに到達することで受取可能。{j}かんたん操作設定が解除されます。
+よろしいですか？{j}変更する装備を選択して下さい。
+{c04}外装変更している装備です。{j}{c05}外装が付いているものは
+譲れません。{j}Earth Style
+Same movements as before.{j}Heaven Style
+Some movements are different.{j}Storm Style
+Some movements are different.{j}Extreme Style
+New movements were added.
+Some previous movements available.{j}装備を変更します。宜しいですか？
+{c05}性別が異なるものは装備できません。{j}{c05}装飾品が付いているものは
+売却できません。{j}登録しました。アイテムセットの
+名前を変更しますか？{j}Would you like to sort the items?
+{c05}Ammo・Phials will be sorte too.{j}Brand Sigil.{j}Remove Sigil.{j}{c05}辿異進化武器は譲れません。{j}現在装備中の武具と装飾品、
+ならびにスキルカフをマイセットに
+登録します。",
+3,"Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Select the Item to swap.
+　　　　　　　　　　　　　　Info{j}Items have been swapped.{j}Sell all and exit?{j}{c02}【Yes】{/c} No{j} Yes {c02}【No】{/c}{j}{c05}The Item Box is full.{j}Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Send all items to Item Box?{j}{k11}{/c}Toggle display of Lucky Charm effect.{j}Toggle display of Lucky Charm effect.{j}Main Reward{j}サブ報酬{j}部位破壊・捕獲報酬など{j}Main Reward{j}Journey Rewards{j}Special Slay Rewards{j}その他報酬{j}Select the Item to receive it.",
+4,Select the Item to Store.{j}Item(s) stored.{j}{c02}アイテムボックスがいっぱいです。{j}並べ替えてよろしいですか？,
+5,"ベッドで休憩し、体力や毒などの
+状態異常を回復します。{j}サブターゲット達成の報酬を
+受け取り、街へ帰ります。{j}Stop the Quest and return to town.{j}ベッドで休憩し、体力や毒などの
+状態異常を回復します。{j}サブターゲット達成の報酬を
+受け取り、村へ帰ります。{j}Stop the Quest and return to village.",
+6,"Set appeal marks to show
+other hunters what is your
+hunting playstyle.{j}Check your Personal Status
+information.{j}Check detailed information on
+equipped equipment.{j}Check Hunting Road information.{j}Check Diva Defense information.{j}Check SR information.{j}Check Transcendence information.{j}Check your Hunter Career
+information.{j}Check your Series Quests
+progression.{j}現在地の情報を表示します。{j}Open Monster List.{j}古宝品に関する情報を確認します。{j}設定したマークを解除し、
+未設定の状態に戻します。{j}公式やフリークエストに参加を
+希望する場合に設定します。{j}狩人道場に参加を希望する場合に
+設定します。{j}大闘技会に参加を希望する場合に
+設定します。{j}忙しくて手が離せないような場合に
+設定します。{j}１人で遊びたい場合に設定します。{j}席を外す場合に設定します。{j}ゲームパッドを併用していない場合に
+設定します。{j}{c05}接続状態を隠したい時に設定します。
+設定すると、他者から検索された時に
+自分の名前が表示されなくなります。{j}猟団に入りたい場合に設定します。{j}ボイスチャットが使用できる環境に
+ある場合に設定します。{j}Check your equipment used
+in Quest information.{j}Check your equipment used
+in Town information.{j}Let everybody know what
+your playstyle is.{j}Let everybody know what
+your play schedule is.{j}Let everybody know what
+your real identity is.{j}Let everybody know what
+you are interested in.{j}設定したマークを解除し、
+未設定の状態に戻します。{j}It is a Casual Playstyle that
+doesn't mind succeeding or
+failing.{j}It is a Flexible Playstyle for
+those who can join in all
+quests and all playstyles.{j}A Playstyle for those who enjoy
+hunting efficiently and make
+full use of their knowledge.{j}設定したマークを解除し、
+未設定の状態に戻します。{j}A rough schedule for those who
+plays for... only 30min～1hr.{j}A nice schedule for those who
+plays for... consistently for
+2hrs～3hrs.{j}A no life schedule for those who
+plays forever non-stop.{j}設定したマークを解除し、
+未設定の状態に戻します。{j}Meant for a society member.{j}Meant for students.{j}Meant for those who wants
+to keep it a secret from others.{j}設定したマークを解除し、
+未設定の状態に戻します。{j}Represents a busy person.
+""Sorry, I'm busy so I can't join!""{j}Represents a devoted Solo Hunter.{j}Represents an away person
+that left for a few seconds.{j}Represents an away person
+that left for a ten minutes.{j}Represents an away person
+that left for unknown minutes.{j}Represents a person without
+a gamepad. ""Sorry, I might
+be confused in quests"".{j}Represents a person playing
+in an official NetCafe or
+that has the N Course.{j}Set when you want to hide your
+status connection. Your name will
+not appear when others search.{j}For hunters recruting new
+Guild members.{j}For hunters that wants to
+join a Guild.{j}Represents a novice hunter
+who is learning.{j}For hunters that wants to
+chat with others. ""I want to
+express my feelings"".{j}For hunters playing with
+friends. ""I might not get involved
+with anyone else for now"".{j}Represents female players.
+Male players, please be respectful
+and talk to them gently.{j}For hunters seeking for friends.
+""Let's be friends!"".{j}For hunters that are worried
+about strategies and wants
+to learn from experienced hunters.{j}For experienced hunters that
+are worried about other hunters
+and wants to share knowledge.{j}For hunters that shares the
+helping spirit. ""I'm ready to
+help whenever you need"".{j}Represents someone that is
+looking for a special someone.{j}Represents those ready to
+reply since they have a
+keyboard. ""I can reply!"".",
+7,"現在地の情報を表示します。{j}Open Combine List.{j}Open Monster List.{j}（仮）{j}グループメンバーの詳細情報を
+表示します。{j}大闘技会でモンスターに与えられる
+エサの情報を確認します。",
+8,"チャットのログ（記録）を
+確認します。{j}定型文を編集します。{j}エリアチャットの発言者一覧を開き、
+受信制限などを行います。{j}チャット状態の切り替えを行います。{j}チャット状態の確認を行います。{j}このエリア全体のプレイヤーと
+チャットを行います。{j}グループ内のプレイヤーと
+チャットを行います。",
+9,"コクピット表示のＯＮ／ＯＦＦを
+設定します。
+{c05}【クエスト中】{/c}{j}マップ表示のＯＮ／ＯＦＦを
+設定します。
+{c05}【クエスト中】{/c}{j}ガンナーのスコープ画面での
+カメラの操作方法を設定します。
+{c05}【クエスト中】{/c}{j}ボウガン又は弓で狙いを定める時の
+カメラの挙動タイプを設定します。
+{c05}【クエスト中】{/c}{j}通常時のカメラの操作方法を
+設定します。
+{c05}【クエスト中、ロビー中(一部除く)】{/c}{j}振動機能のＯＮ／ＯＦＦを
+設定します。
+（一部操作タイプでは設定無効）{j}会話ウインドウの文字の大きさを
+設定します。{j}名前の表示をＩＤにするか名前もしく
+は所持ＲＰ表示にするかを
+設定します。{j}チャット起動操作の設定です。
+TYPE 2は{c05}文字入力{/c}でもチャット起動。
+（一部操作タイプでは設定無効）{j}進行方向矢印表示のＯＮ／ＯＦＦを
+設定します。{j}Ｆキー表示のＯＮ／ＯＦＦを
+設定します。
+{c05}【クエスト中】{/c}{j}Ｆキーのページ切替え挙動設定です。
+{c05}【クエスト中】{/c}
+（一部操作タイプでは設定無効）{j}音楽のボリュームを設定します。
+最小０～最大７。{j}効果音のボリュームを設定します。
+最小０～最大７。{j}チャットウィンドウの背景透過率を
+設定します。
+高／中／低{j}チャットログ常時表示のＯＮ／ＯＦＦ
+を設定します。{j}チャットログの表示行数を最少／可変
+（チャットウィンドウの{c05}表示行数{/c}設定
+と連動）から選択します。{j}チャットログファイルの
+出力タイミングを設定します。{j}Set titles display On/Off.
+
+{c05}【In Town】{/c}{j}Set the color of the name
+displayed over the character head.
+{c05}【In Town】{/c}{j}Set NPCs name display size
+and set it On/Off.{j}Set facility name display size
+and set it On/Off.{j}Set the character display range.
+Name is displayed outside range.
+Large／Medium／Smaller{j}Set the HP・Stamina gauge display.
+
+{c05}【In Quest】{/c}{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}Set the accompanying
+Rasta's chat.{j}Set the specific direction type
+to evade after attacking.
+{c05}【In Quest】{/c}{j}Set Weapon display On/Off.
+
+{c05}【In Town】{/c}{j}チャットログの種類表示スタイルを
+アイコン／テキストカラー
+から選択します。{j}操作アイコン表示を
+キーボードタイプ／パッドタイプ
+から選択します。{j}ソフトキーボードのＯＮ／ＯＦＦを
+設定します。{j}採集アイコン表示のＯＮ／ＯＦＦを
+設定します。
+{c05}【クエスト中】{/c}{j}自動アイテム採集機能のＯＮ／ＯＦＦ
+を設定します。
+{c05}【クエスト中】{/c}{j}n/a{j}n/a{j}ガンナーの簡易照準時の操作方法を
+設定します。
+{c05}【クエスト中】{/c}{j}カメラを左右に回転する速度を
+設定します。
+{c05}【ロビー中】{/c}{j}Set the Great Slaying Navigation
+function On/Off.{j}ハンターに同行するホルクの同行許可
+を設定します。
+{c05}(ロビー中クエスト受注前のみ変更可){/c}{j}狩猟技段位表示の
+ＯＮ／ＯＦＦを設定します。
+{c05}【ロビー中】{/c}{j}画面に表示されているハンター名を
+非表示に変更します。
+{c05}システムメッセージ非表示になります{/c}{j}ボウガン又は弓で狙いを定める時の
+仰角保持設定を変更します。
+{c05}【クエスト中】{/c}{j}ガンナーのスコープ画面での
+アクションの操作方法を設定します。
+{c05}【クエスト中】{/c}{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}ハンターに同行するフォスタの
+チャット機能を設定します。
+{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}キー入力の設定を行います。{j}マウス入力のＯＮ／ＯＦＦを
+設定します。{j}マウスカーソルの移動を
+ゲームウィンドウに固定します。
+（パッド無しタイプでは常に有効）{j}Set Screenshot ＯＮ／ＯＦＦ.
+A new image is generated each time
+so only the lastest can be posted.{j}Set HUD display ＯＮ／ＯＦＦ
+in the Screenshot.{j}ＳＳ掲示板への投稿と同時に
+他のＳＮＳにも投稿します。
+{c05}（マイページで連携設定が必要です）{/c}{j}画像をＳＳ掲示板へ投稿します。
+画像は投稿、もしくはログアウトを
+すると消えます。{c05}（保存されません）{/c}{j}個人ステータスの背景画像の
+透過度を設定します。{j}n/a{j}n/a{j}ボウガンのLV1通常弾の装填の
+ＯＮ／ＯＦＦを設定します。{j}n/a{j}Change some armor sways physics.
+{c05}Applied to Town／Applied
+to Quests{/c}{j}名前とオンラインIDの表示切り替えを
+設定します。
+{c05}【クエスト中】{/c}{j}n/a{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}ハンターに同行するパートナーの
+チャット機能を設定します。
+{j}Confirm：Change order(Not Halk)
+D-Pad：Set accompany On/Off
+{c05}(Only changeable before taking quest){/c}{j}ハンターに同行するパートニャーの
+チャット機能を設定します。
+{j}n/a{j}n/a{j}表情(瞬き、口の開閉)のＯＮ／ＯＦＦ
+を設定します。{c05}自分を含むロビー／
+クエストの表示に適用されます。{/c}{j}メゼポルタで表示される天廊情報の
+チャット機能を設定します。
+{j}ロックオンカメラの設定
+TYPE 1 … {k137}１度押しでロックオン
+TYPE 2 … {k137}２度押しでロックオン{j}メゼポルタで表示されるＧ級大討伐
+情報のチャット機能を設定します。
+{j}かんたん操作の設定のＯＮ／ＯＦＦ
+を設定します。
+{c05}（対応武器種のみ設定可）{/c}{j}体力が一定以下の時に回復アイテムを
+使用する操作のＯＮ／ＯＦＦを
+設定します。{c05}【クエスト中】{/c}{j}操作ガイド表示のＯＮ／ＯＦＦを
+設定します。
+{c05}（対応画面サイズのみ設定可）{/c}{j}TYPE 1 … ＮＰＣのみを簡易表示
+TYPE 2 … 自分以外全てを簡易表示
+{c05}【クエスト中】{/c}{j}ハンターに同行する狩衛士の同行許可
+を設定します。
+{c05}(ロビー中クエスト受注前のみ変更可){/c}{j}ハンターに同行する狩衛士の
+チャット機能を設定します。
+{j}他のプレイヤーの表示エフェクトを
+一部非表示にし、処理を軽減します。
+{c05}【クエスト中】{j}会話専用カメラの
+ＯＮ／ＯＦＦを設定します。{j}入魂を自動で行います。{j}ハードコアモードへの切替が可能な
+クエスト受注時の初期モードを設定
+します。{j}カメラの高さ調整設定を行います。{j}カメラの高さ調整速度を
+設定します。{j}ボウガンの照準入力の切り替え設定
+TYPE 1 … 長押しで簡易照準モード
+TYPE 2 … 単押しで簡易照準モード{j}ボウガンで狙いを定める時の
+カメラの挙動タイプを設定します。
+{c05}【クエスト中】{/c}{j}弓で狙いを定める時の
+カメラの挙動タイプを設定します。
+{c05}【クエスト中】{/c}{j}シジル生産時の当たり演出について、
+再生有無を設定します。{j}アンリミテッドモードへの切替が可
+能なクエスト受注時の初期モードを
+設定します。{j}辿異シジルのロック機能設定
+ＯＮ…発動のロック状態を切替可能
+ＯＦＦ…常時発動可能{j}TYPE 1 … 歩きとダッシュを使用可能
+TYPE 2 … ダッシュのみ使用可能
+TYPE 3 … TYPE 1 を反転{j}「状態を見る」の操作方法を設定
+TYPE 1 … {k101}で状態を見る
+TYPE 2 … {k436}で状態を見る",
+10,"Assign an Item to F Key.{j}Assign a Combine Recipe
+to F Key.{j}Select Item to Assign.{j}Press an F Key to Assign.
+（{K012}Change Page）{j}Press an F Key to Remove.
+（{K012}Change Page）{j}キーボードの{i48}～{i59}を
+押すと登録・解除ができます。
+（{K012}でページ切り替え）",
+11,"フレンドリストを開きます。
+フレンドリストには
+{c05}最大５０人{/c}まで登録できます。{j}受信メールの確認や、新規メールの
+送信などを行います。{j}公式サイト上での、掲示板の利用や
+情報の閲覧が行えます。
+{c05}（ブラウザを起動します）{/c}{j}今いるランド、もしくは大衆酒場の
+メンバーのリストを表示します。{j}ワールドをまたいでのメンバーの
+名前検索、ＩＤ検索が行えます。{j}勝手にフレンド登録されることを
+防ぐ設定を行います。{j}猟団に勧誘されることを制限する
+設定を行います。{j}迷惑リストを開きます。
+迷惑リストには
+{c05}最大５０人{/c}まで登録できます。{j}チャットで使用できる定型文の編集を
+行います。{j}名前検索を行います。{j}ＩＤ検索を行います。{j}フレンド登録を制限しません。{j}{c05}他のプレイヤーは、あなたの送った
+メールからしか、あなたのことを
+フレンド登録できなくなります。{/c}{j}猟団からの勧誘を制限しません。{j}{c05}猟団からの勧誘をすべて
+受信しないようにします。{/c}{j}公式サイト上での、初心者ガイドの
+閲覧をすることができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、Ｑ＆Ａを閲覧する
+事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上からの、問い合わせを
+することができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上に掲載された、不具合
+状況を確認することができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、お支払いページを
+閲覧する事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、特別イベント等の
+情報を閲覧する事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、ゲームデータの
+閲覧をする事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、猟団のきまりに
+ついての閲覧をする事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、掲示板の
+閲覧をする事ができます。
+{c05}（ブラウザを起動します）{/c}{j}公式サイト上での、マニュアルの
+閲覧をする事ができます。
+{c05}（ブラウザを起動します）{/c}",
+12,"Select the Item to Store.{j}Item(s) stored.{j}{c05}宅配ボックスがいっぱいです。{j}Confirm Sorting?{j}Select the Item to Take Out.{j}Select Where to Place the Item.{j}{c05}Cannot carry more of that Item.{j}Item(s) taken.{j}Swap Items?{j}Select the item you want to sell.{j}This will be $ｚ.
+Are you sure to sell it?{j}Item(s) sold.{j}Connecting...{j}取り出すアイテムを選択して下さい。
+{c05}そのアイテムはこれ以上持てません。{j}This will be $Ｇｚ.
+Are you sure to sell it?",
+13,"自分が所属している猟団の詳細情報を
+確認します。猟団長の場合は内容の
+編集が行えます。{j}自分が所属している猟団の
+メンバーリストを開きます。{j}勝手に猟団登録されることを
+防ぐ設定を行います。",
+14,"ステータスを表示します。{j}メールを送信します。{j}個人チャットを行います。{j}ジャンプします。{j}フレンド登録します。{j}迷惑登録します。{j}登録を削除します。{j}　{j}このユーザーにカプトモ申請します。
+申請が承諾されると、カプトークを
+行なうことが可能になります。",
+15,"List by Now Recruiting.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}List by Date of Registration.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}List by Member Count.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}Search by Guild Name.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}Search by Guild Master ID.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}Search by Guild Master Name.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}Search by Guild Rank.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}Search by Guild Motto.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}List by Newest.{j}List by Oldest.{j}List by Largest.{j}List by Smallest.{j}List by Highest.{j}List by Lowest.{j}猟団名称を入力してください。{j}半角６桁のＩＤを
+入力してください。{j}全角６桁（半角１２桁）までの
+名前を入力してください。{j}全角１２桁（半角２４桁）までの
+猟団名を入力してください。{j}登録されている
+モットーの組み合わせで検索します。
+（現在、メインモットー選択中）{j}登録されている
+モットーの組み合わせで検索します。
+（現在、サブモットー選択中）{j}同盟名称を入力してください。{j}List by Date of Registration.
+{c05}(You can't apply to Alliances that
+ are full or closed recruitment){/c}{j}List by Member Count.
+{c05}(You can't apply to Alliances that
+ are full or closed recruitment){/c}{j}Search by Alliance Name.
+{c05}(You can't apply to Alliances that
+ are full or closed recruitment){/c}{j}Search by Alliance Leader ID.
+{c05}(You can't apply to Alliances that
+ are full or closed recruitment){/c}{j}Search by Alliance Leader Name.
+{c05}(You can't apply to Alliances that
+ are full or closed recruitment){/c}{j}登録されている同盟の一覧を
+早い（古い）順で表示します。{j}登録されている同盟の一覧を
+遅い（新しい）順で表示します。{j}登録されている同盟の一覧を
+同盟員数の多い順で表示します。{j}登録されている同盟の一覧を
+同盟員数の少ない順で表示します。",
+16,"Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Select the Item to swap.
+　　　　　　　　　　　　　　Info{j}Items have been swapped.{j}Sell all and exit?{j}{c02}【Yes】{/c} No{j} Yes {c02}【No】{/c}{j}{c05}The Item Box is full.{j}Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Send all items to Item Box?{j}Select the Item to receive it.",
+17,"
+
+　　　　　　　　　　　　　　詳細{j}
+{c05}ポーチがいっぱいです
+{/c}　　　　　　　　　　　　　　詳細{j}
+{c05}このアイテムはすでに
+いっぱいです{/c}　　　　　　　　詳細{j}
+{c05}このアイテムは
+これ以上もてません{/c}　　　　　詳細{j}一括送付",
+18,"Change the Town display
+settings.{j}Change the Town General
+and Quest display settings.{j}Change Controls and
+Camera settings.{j}Change accompanying NPCs
+settings like the Rasta.{j}Change Chat related settings
+like logs and others.{j}Change BGM・SE
+sound settings.{j}Change other settings.{j}Post Screenshots you've taken
+in the SS Board.
+The limit is 1 per hour.{j}グラフィックの
+表示設定を行います。",
+19,"View the details of the
+currently accepted quest.{j}Cancel current Quest.",
+20,{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j}{j},
+21,"歌姫や御付きのネコにまつわる
+ストーリーを進めることができます。{j}御付きのネコを通して、
+歌姫に贈り物をすることができます。{j}歌姫のステージが観賞できます。
+{c05}（得られる歌の効果は、歌姫との
+　親密度によって変化します）{/c}{j}ストーリー中で受け取れなかった
+報酬を受け取ることができます。{j}Main Story about the Diva
+Enjoy.{j}歌姫や御付きのネコたちの
+サイドストーリーを楽しめます。",
+22,"Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Select the Item to swap.
+　　　　　　　　　　　　　　Info{j}Items have been swapped.{j}Sell all and exit?{j}{c02}【Yes】{/c} No{j} Yes {c02}【No】{/c}{j}{c05}The Item Box is full.{j}Select the Item to receive it.
+
+　　　　　　　　　　　　　　Info{j}Send all items to Item Box?{j}{k11}{/c}Toggle display of Lucky Charm effect.{j}Toggle display of Lucky Charm effect.{j}Main Reward{j}Sub A Reward{j}Sub B Reward{j}Additional Target・Other Rewards{j}Part Break Rewards{j}Capture Rewards{j}Area Rewards{j}NetCafe Course Benefits{j}N Course・Premium Course Benefits{j}Legendary Rasta・Poogie Items{j}Partner Items{j}Partnya items{j}Main Reward{j}Journey Rewards{j}Special Slay Rewards{j}Treasure Chest・Other Rewards{j}Interception Rewards",
+23,"かんたん操作設定が{c02}ＯＮ{/c}になります。
+キーボードとマウスでかんたんに操作できるモードです。
+体力が一定以下の時のかんたん回復設定もできます。{j}かんたん操作設定が{c02}ＯＦＦ{/c}になります。
+オプションでキー設定変更も可能な通常の操作モードです。",
+24,"歌姫の歌を聴くことができます。
+{c05}※聴く時に特別猟団部屋にいる団員{/c}
+{c05}　にも歌の効果が反映されます。{/c}{j}「歌迎の調べ」をアイテムと
+交換できます。{j}特別猟団部屋についての説明です。",
+25,"猟団員限定の迎撃戦クエストが
+受注できます。{j}迎撃ポイントを多めに獲得できる
+ボーナスクエストを確認できます。{j}戦況や獲得エリアの状態が
+確認できます。{j}個人の迎撃ポイント累計確認と
+猟団の戦況（獲得エリア）が
+確認できます。{j}各種報酬内容の確認と
+受取が行えます。{j}猟団別に獲得エリアの数を用いた
+ランキングが確認できます。
+{c05}１日３回（初日のみ２回）更新{/c}{j}猟団迎撃戦についての説明です。",
+26,"個人、猟団の達成報酬品を
+確認できます。{j}個人、猟団の達成報酬品を
+受け取ることができます。{j}特別猟団部屋で行える歌迎特別
+アイテム交換の品目を確認できます。",
+27,"猟団迎撃戦で個人が獲得した、
+迎撃ポイント数に応じて得られる
+報酬の受取ができます。{j}猟団迎撃戦で猟団が獲得した、
+獲得エリアに応じて得られる
+報酬の受取ができます。{j}入手したお宝の
+報酬受取ができます。{j}猟団迎撃戦で猟団が獲得した、
+獲得エリアの数を用いたランキングの
+報酬受取ができます。",
+28,"個人が獲得した迎撃ポイント数に
+応じて得られる報酬の確認が
+できます。{j}猟団の獲得エリアに応じて
+得られる報酬の確認ができます。{j}猟団別に獲得エリアの数を用いた
+ランキングが確認できます。",
+29,"ギルド貢献ポイントをチャージして
+迎撃戦クエストに同行させる狩衛士を
+設定できます。{j}迎撃戦略についての説明です。",
+30,"「おすすめクエスト」の中から
+希望するクエストを選び、
+パーティーを探します。{j}希望するクエスト条件を指定して
+パーティーを探します。{j}クエストを指定してパーティーを
+探します。現在地により検索できる
+クエストが変わる場合があります。{j}条件を指定せずに参加可能な
+パーティーを探します。{j}クイックＰＴについての
+説明を表示します。",
+31,行きたいＨＲクエストを探します。{j}行きたいＧＲクエストを探します。,
+32,"メインルート用の
+Ｇ級クエストが受注できます。{j}メインルート用の
+クエストが受注できます。{j}分岐ルート用の
+クエストが受注できます。",
+33,"カメラ上下を段階式に設定します。{j}カメラ上下を微調整可能に
+設定します。斜め方向の
+入力角度が制限されます。{j}カメラ上下を微調整可能に
+設定します。斜め方向の
+入力角度が制限されません。",
+34,"メインルート用の
+クエストが受注できます。{j}分岐ルート用の
+クエストが受注できます。",

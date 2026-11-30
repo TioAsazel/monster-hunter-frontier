@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6b8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ホイール前回転",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ホイール押し前回転",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "左ボタン押し",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "右ボタン押し",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ホイール押し",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ホイール後ろ回転",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ホイール押し後ろ回転",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "マウス移動",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ホイール回転",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "左ボタン押し\n（Shift押下時）",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ホイール回転\n（Ctrl押下時）",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "左ボタン押し",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "右ボタン押し\n（武器収納時）",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ホイール回転",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "右ボタン押し\n（武器出し時）",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ホイール回転\n（Alt押下時）",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "マウス移動",
+      "target": ""
+    }
+  ]
+}

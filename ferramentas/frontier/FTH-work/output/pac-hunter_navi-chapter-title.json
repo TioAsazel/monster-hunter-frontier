@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/hunter_navi/chapter/title",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Welcome to the world of MHF-Z!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "To G Rank! Rush through the SR!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Welcome to G Rank!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Master the effect of Sigils!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Through the Ultimate quests!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Benefit from the diva's story!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "MHF-Z to the extreme! (G rank)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Let's hunt at the top of HR!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Let's engage in a Great Slaying!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Get your Book of Secrets!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Get ready for the front line!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Let's hunt the best of G Rank!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Let's start from here!",
+      "target": ""
+    }
+  ]
+}

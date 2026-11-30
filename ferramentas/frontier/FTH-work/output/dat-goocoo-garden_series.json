@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_series",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "きほんシリーズ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ミニチュアシリーズ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "シックシリーズ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ラブリーシリーズ",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "砦シリーズ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンシリーズ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりシリーズ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "お菓子シリーズ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "モンスターシリーズ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "採集シリーズ",
+      "target": ""
+    }
+  ]
+}

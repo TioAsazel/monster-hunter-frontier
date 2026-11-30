@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3fc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "This Evaluation",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Last Evaluation",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Evaluation Before Last",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Evaluation Before That",
+      "target": ""
+    }
+  ]
+}

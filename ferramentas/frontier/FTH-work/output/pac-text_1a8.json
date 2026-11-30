@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1a8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "おっ、大分弱ってきてるな。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "これは、チャーンス！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "いい展開になってきたじゃないか！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "まぁ、さっさと終わらせて帰りましょ。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "弱っても攻撃は半端ねぇな。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "こんな修羅場は久々だぜ。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ピンチはチャーンス！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "はいはい、なんでもいいから手動かしてねー。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "好き放題暴れてくれちゃって…。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "やっかいな仕事引き受けたもんだぜ。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "けど、その分、報酬がきっとチャーンス！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "…だと、いいがねー。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "チャーンス！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "…本当にチャンスなのか？",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "どっちかって言うとピンチでしょ。",
+      "target": ""
+    }
+  ]
+}

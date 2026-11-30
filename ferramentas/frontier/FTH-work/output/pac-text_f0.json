@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "HR Unit",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Navigation for HR\nhunters. These are \nthe topics.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "GR Unit",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Navigation for GR\nhunters. These are \nthe topics.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Cannot be selected \nuntil GR.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Other",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "In addition, there\nare these topics.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

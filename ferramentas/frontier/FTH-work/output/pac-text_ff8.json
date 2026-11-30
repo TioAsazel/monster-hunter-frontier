@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ff8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Hunting Road Quests",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "About Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Guild Medal Exchange",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Unclaimed Rewards",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Ranking",
+      "target": ""
+    }
+  ]
+}

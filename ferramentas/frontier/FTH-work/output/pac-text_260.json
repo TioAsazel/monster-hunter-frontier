@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_260",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Jumbo Village Bulletin Board",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "You can check all the hip and\nhappening village info here!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Select section to browse.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Select article to read.",
+      "target": ""
+    }
+  ]
+}

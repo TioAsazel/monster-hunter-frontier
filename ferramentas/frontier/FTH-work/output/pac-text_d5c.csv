@@ -1,0 +1,9 @@
+index,source,target
+0,Time Limit is %d Minutes,
+1,Time Limit is %d Seconds,
+2,Time Limit increased by %d Minutes,
+3,Time Limit increased by %d Seconds,
+4,Time Limit decreased by %d Minutes,
+5,Time Limit decreased by %d Seconds,
+6,Time Limit has %d Minutes left,
+7,Time Limit has %d Seconds left,

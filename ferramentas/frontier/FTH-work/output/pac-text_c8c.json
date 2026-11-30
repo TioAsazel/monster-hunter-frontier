@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c8c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%dｚを渡した。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%dＧｚを渡した。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%sを%d個渡した。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%dｚを受け取った。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%dＧｚを受け取った。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%sを%d個受け取った。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%sを%d個アイテムボックスに送りました。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Some items have been sent to your box.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Blessed by song!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "The Diva liked it",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "The Diva was indifferent",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "The Diva disliked it",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Bond with Diva deepened",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Bond with Diva lessened…",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Cleared Episode %d!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Cleared Chapter %d!",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Already claimed",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Loading information・・・",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "シナリオが配信されていません。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "サイドストーリーをクリアした！",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "未受取の報酬を受け取った",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "未受取の報酬があります",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "パートナーがいません",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "進行中のストーリークエストをキャンセルしました。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ストーリーをクリアした！",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "レジェンドラスタたちが新たな武器を\n装備できるようになった！",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+00001d0.bin runs=14 JP=1 ≪クエスト確認≫
+00002d0.bin runs=12 JP=0 
+00003d0.bin runs=13 JP=1 ≪ハチミツ≫を
+00004d0.bin runs=12 JP=0 
+00005d0.bin runs=12 JP=0 
+00006d0.bin runs=12 JP=0 
+00007d0.bin runs=12 JP=0 
+00008d0.bin runs=12 JP=0 
+00009d0.bin runs=12 JP=0 
+00010d0.bin runs=12 JP=0 
+00011d0.bin runs=12 JP=0 
+00012d0.bin runs=12 JP=0 
+00013d0.bin runs=12 JP=0 
+00014d0.bin runs=12 JP=0 
+00015d0.bin runs=12 JP=0 
+00016d0.bin runs=12 JP=0 
+00017d0.bin runs=12 JP=0 
+00018d0.bin runs=12 JP=0 
+00019d0.bin runs=10 JP=1 ら≪キャンプマーク≫
+00020d0.bin runs=12 JP=0 

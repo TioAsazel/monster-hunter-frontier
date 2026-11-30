@@ -1,0 +1,63 @@
+index,source,target
+0,<<武器検索>>,<<Busca Arma>>
+1,<<防具検索>>,<<Busca Armadura>>
+2,<<逆引き検索>>,<<Busca Inversa>>
+3,<<装飾品検索>>,<<Busca Decoracao>>
+4,<<スキルカフ検索>>,<<Busca Pulseira>>
+5,{k301} Clear,{k301} Limpar
+6,{k10} Start Search,{k10} Buscar
+7,{k147} Operation List,{k147} Operacoes
+8,Enter yourself,Digite voce
+9,All,Tudo
+10,－－,
+11,Above,Acima
+12,Below,Abaixo
+13,※Half Width,※Meia largura
+14,課金,
+15,Non-billing,Sem cobranca
+16,String search,Busca texto
+17,Rarity,Raridade
+18,Extraction Condition,Cond. Extracao
+19,Blademaster,Espadachim
+20,Gunner,Atirador
+21,Either,Ambos
+22,Normal Attribute,Atrib. Normal
+23,Status Type,Tipo Status
+24,Attack,Ataque
+25,Affinity,Afinidade
+26,Slot Number,Num. Slots
+27,Defense,Defesa
+28,Equipped Type,Tipo Equipado
+29,Skill System A,Hab. Sistema A
+30,Skill System B,Hab. Sistema B
+31,Zenith System,Sistema Zenith
+32,Needed Slots,Slots Necess.
+33,Needed Materials,Mats Necess.
+34,Needed Zenny,Zenny Necess.
+35,No matches found,Sem resultados
+36,Returned matching decos!,Decos encontradas!
+37,"%s collected, sent to item pouch.","%s coletado, enviado ao item."
+38,"%s collected, sent to item box.","%s coletado, enviado a caixa."
+39,"%s collected, sent to additional box.","%s coletado, enviado a caixa extra."
+40,Decoration couldn't be recovered.,Deco nao recuperada.
+41, Yes, Sim
+42,Successfully upgraded G Weapon!,Arma G melhorada!
+43,Failed to upgrade G Weapon…,Falha ao melhorar arma G...
+44,Needed Gz,Gz necessarios
+45, ＧＲ,
+46,n/a,
+47,n/a,
+48,Skill Points A,Pts Hab A
+49,Skill Points B,Pts Hab B
+50,Do not search,Nao buscar
+51,【%s】,
+52,,
+53,,
+54,No specified skills.,Sem hab. definida.
+55,"Search for skills with the
+entered string.","Busque hab. com
+o texto digitado."
+56,"Refined decorations aren't searched.
+Search in 'Refine GX Decos'","Decos refinadas nao buscadas.
+Busque em 'Refinar Decos GX'"
+57,Only refined decos searched.,So decos refinadas.

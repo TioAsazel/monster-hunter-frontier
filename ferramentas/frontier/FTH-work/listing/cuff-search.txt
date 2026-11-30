@@ -1,0 +1,101 @@
+inf-quests.csv | 1584 | ≪Diva Story Exclusive≫
+Search for Lost Bonds{j}1 Inagami{j}None{j}None{j}Achieve Main Objective{j}Faint 3 time
+inf-quests.csv | 2577 | ≪Jungle Survey≫
+Gook Corps Search{j}Deliver 5 Gook Memories{j}None{j}None{j}Achieve Main Objective{j}Zero Rewa
+inf-quests.csv | 2608 | ≪Jungle Survey≫
+Searching the Jungle{j}Deliver 1 Map{j}None{j}None{j}Achieve Main Objective{j}Zero Rewards
+Tim
+pac-key_config-action.csv | 248 | Search Button
+pac-text_1030.csv | 33 | {k10} Start Search
+pac-text_1064.csv | 15 | List by Now Recruiting.
+{c05}(You can't apply to Guilds that
+ are full or closed recruitment){/c}{j}List by Da
+pac-text_108c.csv | 0 | {j}Event Quests{j}Hunter Quests{j}Special Quests{j}Guild Quests{j}Caravan Quest{j}VS. Quests{j}Urgent Quest{j}
+pac-text_108c.csv | 1 | {j}This quest required
+%dz
+contract fee。
+Are you sure?{j}This quest does not require
+a contract fee。
+Are you s
+pac-text_108c.csv | 2 | ↑↓選択　{k0}決定　{k1}キャンセル　{k3}ウェブ解説({i100}マークありの時）{j}↑↓選択 ←→詳細改ページ {k0}決定　{k1}キャンセル　{k3}検索　{k11}ソート{j}↑↓選択　{k00}決定
+pac-text_108c.csv | 7 | 毎週さまざまなクエストが配信され、
+旬なクエストが受注できます。{j}基本的なクエストを受注することができ
+ます。{k5}{k8}で表示切替が可能。
+{c05}※エクストラクエストは黄文字で表示{/c}{j}Accept
+pac-text_244.csv | 34 | Search
+pac-text_244.csv | 36 | Player Search
+pac-text_244.csv | 37 | Quest Search
+pac-text_294.csv | 26 | Public Bar Search
+pac-text_294.csv | 27 | Start Search
+pac-text_294.csv | 28 | Group Search Results
+pac-text_294.csv | 57 | Search results have exceeded 99…
+pac-text_294.csv | 58 | Search Public Bars in Tavern.
+The search extends to all Worlds,
+and can yield up to 100 results.
+pac-text_2e4.csv | 62 | {/c}Select the one(s) to Craft.
+pac-text_324.csv | 6 | Search
+pac-text_324.csv | 11 | <<Item Search>>
+pac-text_324.csv | 13 | Searching．．．
+pac-text_334.csv | 31 | <<Item Search>>
+pac-text_334.csv | 35 | Search Start
+pac-text_334.csv | 38 | <<Equipment Search>>
+pac-text_334.csv | 52 | Weapon Search
+pac-text_334.csv | 53 | Armor Search
+pac-text_334.csv | 54 | Skill/Decoration Search
+pac-text_334.csv | 55 | Sigil Search
+pac-text_340.csv | 4 | Search by Area
+pac-text_340.csv | 5 | Search by Monster
+pac-text_344.csv | 21 | 《Search Quest》
+pac-text_344.csv | 24 | 《Area Search》
+pac-text_344.csv | 154 | ≪Search for Quests≫
+pac-text_348.csv | 6 | Search
+pac-text_34c.csv | 7 | Search
+pac-text_350.csv | 7 | Search
+pac-text_370.csv | 33 | Search for players in the area.
+Can list up to 99 players that
+are detected in the area.
+pac-text_370.csv | 34 | Search by name, listing results
+from all lands.
+pac-text_370.csv | 35 | Search by ID, listing results
+from all lands.
+pac-text_40.csv | 97 | {/c}Searching for Groups...
+pac-text_40.csv | 135 | {/c}Searching.
+pac-text_40.csv | 156 | {/c}
+Public Bar in this Land
+
+Search for a Public Bar
+
+
+ {/c}{k00} Confirm    {k01} Back
+
+pac-text_520.csv | 5 | Searching...
+pac-text_5e8.csv | 64 | Start Search
+pac-text_71c.csv | 4 | Member Search
+pac-text_730.csv | 5 | User Search
+pac-text_740.csv | 2 | Hunter Name Search
+pac-text_740.csv | 3 | Hunter ID Search
+pac-text_7e0.csv | 50 | Guild Search Processing・・・
+pac-text_8b0.csv | 18 | Member Search
+pac-text_b98.csv | 6 | {k10} Start Search
+pac-text_b98.csv | 55 | Search for skills with the
+entered string.
+pac-text_b98.csv | 56 | Refined decorations aren't searched.
+Search in 'Refine GX Decos'
+pac-text_bb4.csv | 1 | Search
+pac-text_bb8.csv | 0 | My Series Search functions
+pac-text_c58.csv | 0 | Search for a Guild to join.
+pac-text_c58.csv | 1 | Search for a Guild to join.
+※Returnees can join a
+  Return Guild
+pac-text_c58.csv | 2 | Search for recruting and
+a Guild that suits you.
+pac-text_c58.csv | 22 | Search for Guilds.
+pac-text_dc4.csv | 0 | SA Series
+pac-text_dc4.csv | 1 | SB Series
+pac-text_dc4.csv | 2 | SC Series
+pac-text_dc4.csv | 3 | {c05}PA Series{/c}
+pac-text_dc4.csv | 4 | {c05}PB Series{/c}
+pac-text_dc4.csv | 5 | {c05}PC Series{/c}
+pac-text_dc4.csv | 6 | SZ Series
+pac-text_de8.csv | 0 | Cutting Weapon
+pac-text_de8.csv | 1 | Impact Weapon

@@ -1,0 +1,5846 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_aac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "マイトレＰ：%02d P\n雇用ネコ　：%d 匹\nプーギー　：%d 匹\n購入済みプーギー服：\n　%s\n　%s\n　%s\n　%s\n　%s\n　%s\n　%s\n　%s\n　%s\n　%s\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "人物選択",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Aoi",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Akane",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Akari",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Asami",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Annie",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Annette",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Amanda",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Ayane",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Ayane",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Ayaka",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Alice",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Alissa",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Almeria",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Ann",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Anna",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "アンナ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Anne",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Eve",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Isabella",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Imanor",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Emma",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Emmy",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Emily",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Aria",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Erika",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Elsa",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Elda",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Elba",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Elena",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Ellen",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Garnet",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Carla",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Kaede",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Kaede",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Kaori",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Catherine",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Karina",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Kardina",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Carmen",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Karen",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Carolina",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Kanna",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Catherine",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Kyan",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Kiyo",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Kyouko",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Clara",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Claris",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Kurumi",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Clema",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Chloe",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Kate",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Cassie",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Kokoro",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Kotone",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Kotone",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Coralie",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Saori",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Sakura",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Satsuki",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Sarah",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Sally",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Santorina",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Jen",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Jesse",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "ジェシカ",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Sherri",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Gisele",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Charlotte",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Mel",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Jasmine",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Janet",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Sammy",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Charles",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "ジャンヌ",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Judy",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ジュリア",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "ジョゼット",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "シンシア",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "スザンナ",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "セシリア",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "ソニア",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "ソフィア",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "ターニャ",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "ダイアナ",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "ダイアン",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "ダニエル",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "チェリー",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "ちひろ",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "千尋",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "デイジー",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "ティナ",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "ドロシー",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "なつき",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "のぞみ",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "バーバラ",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "ハサリュー",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "バジル",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "はづき",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Hazuki",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Patricia",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "ハナ",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "遥",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Haruka",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Barbara",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "美緒",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "美音",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "Victor",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "美咲",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "美桜",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "ひな",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "ひなた",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "美羽",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "ひより",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "日和",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "フランカ",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "フランシス",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "フリージア",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "ブリジット",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Flora",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "ベラ",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "ヘレン",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "ベロニカ",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "マーガレット",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "マーナ",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "まい",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "舞",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "マコ",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "マリー",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "マリーズ",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Marin",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "マロウ",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "ミーナ",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "みう",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "みお",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "澪",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "みさき",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "ミシェル",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "ミッチー",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "ミント",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "結衣",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "恵",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "モナルダ",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "モモ",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "ゆい",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "ゆな",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "由菜",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "ラウラ",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "ラビド",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "ラモン",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "蘭",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "ラン",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "ランコ",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "りお",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "リオン",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "リカルド",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "莉央",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "リョウ",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "リョス",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "りん",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "凛",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Ruu",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "Ruchiru",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Reiko",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "Roberia",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "Speak",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "Give Clothes",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "Give Item",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Poogie",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Get Points",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Redeem Points",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Special Requests",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Felyne Square",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Check Status",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Poogie Ranch Expansion",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "Poogie Extension",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Change Clothes",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "Skill Cuff",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Use Items",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Felyne Square Expansion",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Felyne Square Sales",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Break Time",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Obstacle Course",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Climbing Facility",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Running Facility",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Study Facility",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Departure",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Return from Quest",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "About Poogie Ranch",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Check Status",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Change Location",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Name Display (Off)",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Name Display (Owner)",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Name Display (Poogie)",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Don't Show",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "Show Poogie Name",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Show Owner Name",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Received 1 Point",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Received %d Points",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "No points to claim",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "%sをもらった",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "P",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "残り%dP",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "-------",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Cannot be chosen until the previous clothes have been changed",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "No clothes to buy",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "No facilities to expand",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "No parts to extend",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "これ以上、プーギーは増やせません",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "実行中の指示がありますが\n中断してよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "クエスト中にプーギーの\n飼い主の名前を\n表示しますか？",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "売上はありません",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "%dzをもらった",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "雇える枠がありません",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "指示内容選択",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "指示する分野",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "指示する内容",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Give Instructions",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "（※ Limited to one per instruction）",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "Balanced",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "合計",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "Great Rep",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "Good Rep",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "Poor Rep",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "Terrible Rep",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "（※Can't be assigned to same store）",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "（※Can't be assigned to same facility）",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Are you sure?",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "Use how many points\ndo you use?",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Are you sure you \nwant to spend points?",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "No Poogie",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "Enter 'negotiations' amount",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "Not enough money",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Item not taken",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "%dz\nConfirm amount?",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Equip which Felyne?",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "No Felyne available",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "Select equipment to purchase",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Can't reassign during adventure",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Complete adventure before reassigning",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Can't change during adventure",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Complete adventure before changing",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "You can't get an introduction",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "Select Felyne to introduce",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "Select Felyne to use",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "Referral fee %dz\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "Felyne already referred",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "No Felyne hired",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "Changing clothing.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "It tasted great!",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "No Poogie to place",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "Inspect Poogie",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "z",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "{K000} Confirm",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "No points",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Already installed",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Not Worn",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Attached Cuff",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Your Item Pouch is full.",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "{c05}■{/c}：スキルカフ装着の制限なし\n■：スキルカフ装着の制限あり",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "ポイントを交換しました。",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "ポイントが足りません",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "現在のマイトレポイント　　",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "現在のギルド貢献ポイント　",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "ギルド貢献ポイントがいっぱいです。",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Here, I will explain the functions",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "available in My Tore (Select options displayed",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "mainly by talking to the manager).",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Speak",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Give Clothes",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Give Item",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "Poogie",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Get Points",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "Redeem Points",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "Special Requests",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "Felyne Square",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "【説明を聞く】\n現在ご覧いただいている画面で、マイトレで\n利用可能な機能についての説明を確認する\nことができます。\n\nこの機能の表示に関しては、彼女の気持ちは\n一切変化しないため、気兼ねなく何回でも\n確認することができます。\n\n今後の機能拡張により、表示する内容や項目\nに、追加や修正が入ることがあるので、分か\nらないことがあった場合には、まずこちらを\n確認することをおすすめします。\n",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "【話す】\nマイトレを管理担当している、彼女との会話\nを行います。\n\n会話の内容はさまざまですが、ほとんどが\n仕事とは関係のない、日常的な内容の会話と\nなっています。\n\n会話の内容や返答の選択によって彼女の気持\nちが変化します。あまり彼女をがっかりさせ\nる返答や行動をとると、通常の対応も距離を\n置いたものになったりします。\n\n逆に喜ぶような対応にすると、とても親密に\n明るく接してくれるようになります。\n",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "【服をプレゼント】\nマイトレを管理している彼女に、ギルドから\n支給されるポイントを３０使用することで、\nプレゼントできるようになります。\n\n項目を選択後、現在プレゼントできる服の\nイメージ名称と、それを買うまでの残り\nポイントが表示されているので、買いたい\n（着てもらいたい）項目を選び、ポイントを\n消費します。\n\nポイントを３０消費すると、項目からプレ\nゼントした服が消えます。\n",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "彼女がプレゼントした服に着替えるかどうか\nは、彼女の気持ち次第です。こまめに会話を\nして、親密な状態になっていれば、着替えて\nくれるかも知れません。\n\n彼女の気持ちの状態と服の種類が増えること\nで、着替える回数が増えることがあります。\n\nマイトレの管理者を交代した場合、それまで\nにプレゼントした服は共通扱いとなっている\nので、彼女の気持ち次第で着替えてくれます。\n",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "【アイテムをプレゼント】\nマイトレを管理担当している彼女に、アイテ\nムをプレゼントすることができます。\n\nプレゼントできるアイテムは、現在あなたが\nアイテムポーチに持っているものになります。\n\n１日に２つまでプレゼントすることが可能で\nそれ以上はアイテムを受け取ってくれません。\n（１回につき１個ずつプレゼントします。）\n\nプレゼントをすることで、逆に彼女からプレ\nゼントをもらうことが、あるかも知れません。\n",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "【プーギー】\n最初からマイトレにプーギーは登場していま\nせん。プーギーはポイントを貯めることで、\nマイトレにやって来ます。\n\nプーギーの項目で利用できる機能は、次の\n４つです。\n\n[１]状態を確認する\nプーギーの状態を確認することができます。\n\n確認できる項目は、「名前」「誕生日」\n「空腹度」「健康具合」「服装」\n「ＬＶ（レベル）」「かしこさ」「運動力」\n「頑張り力」です。\n",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "[２]プーギー牧場の拡張\nマイトレの３段目にある、プーギーを育てる\n施設の拡張（設置）を行います。施設の設置\nには、マイトレポイントを使用します。\n\nリストに表示された施設の設置を行います。\n（３０ポイントにつき１箇所。全５箇所）\n\n設置の反映は、ポイントが貯まった翌日以降\nに入り直すことで行われます。\n\nプーギーを施設で育てる設定を行う際は、\nマイトレ管理人ではなく、３段目正面にある\n《プーギー牧場指示板》で行います。\n",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "[３]プーギーの拡張\nプーギーの拡張には《プーギー拡張》と\n《（服名）と交換》の２種類があります。\n\n《プーギー拡張》では、ポイントを消費\nすることでプーギーがやって来ます。\n（３０ポイントにつき１匹。最大３匹まで）\n\nプーギーは、ポイントが貯まった翌日以降に\n入り直すことで反映されます。\n",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "《（服名）と交換》\nプーギーに着せる服を、ポイントと交換して\n入手することができます。\n（ポイント交換以外で入手できる服は、この\nリストには表示されていません）\n\n項目を選択後、現在交換が可能な服の名前と\n残りポイントが表示されているので、交換\nしたい服を選び、ポイントを消費します。\n\n購入完了した服はリストから消え、グレーに\nなっていた新しい服が購入できるようになり\nます。（一度にポイントを振れる服は３種迄）",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "[４]服を着替える\n複数の服を持っている場合、ここで着替えの\n設定を行うことができます。\n\nまず、どのプーギーに対して行うか選択し、\n続いて服の選択を行います。\n\n着替えたい服を選択すると、一瞬画面が暗転\nした後、着替え完了となります。\n\nこの項目にある服は、何回着替えても消える\nことはないし、ポイントも使いません。\n（服に合わせてプーギーの色を変えるなど、\nおしゃれをお楽しみください）\n",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "【ポイントをもらう】\nギルドから支給されたポイントを、彼女から\n受け取ることができます。ポイントは１日\n１か２ポイントとなっており、１日は０時を\n境に区切っています。\n\nポイントは受け取っておけば、使用せずに蓄\nえておくことが可能です（最大９９ポイント\nまで）が、受け取らなければポイント蓄積\nの対象にはならないので、ご注意ください。\n\nまた、０時前にログインをしても、０時以降\nに選択してマイトレでポイントを受け取った\n場合、そのポイントは昨日の分ではなく、\n",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "０時以降となった本日分のポイントを受け\n取ったことになっています。\n\n数日、受け取れないポイントがあった場合、\nまれに彼女がポイントを取り貯めてくれてい\nることがあります。こまめに話し掛けてみま\nしょう。\n",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "【ポイントを交換する】\nマイトレポイント３０ポイントを、\nギルド貢献ポイント３０００ポイントに\n交換します。\n\n１度交換すると元に戻す\nことはできません。\n\nギルド貢献ポイントについては\nラスタ酒場でお問い合わせください。\n\n",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "【ギルド特別依頼】\nギルド経由で、新しいアイテムに関わる特別\nな依頼をまとめています。\n\nアイテムの開発関係者が指定モンスターの\n討伐を依頼しており、達成後にこの《ギルド\n特別依頼》を選択することで、アイテムを\nマイトレ管理者から受け取ることができる\nようになります。\n\n欲しいと思うアイテムの依頼内容を受注し、\n指定モンスターを討伐してください。\n",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "特別依頼は、複数をまとめて受注することは\nできません。また、受注後にログアウトした\n場合、その受注は自動的にキャンセルされ\nます。\n\n特別依頼は、モンスターの種類と討伐のみを\n確認しているので、パーティー構成やクエス\nトのランクは関係ありません。\n",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "【アイルー広場】\nマイトレの２段目にある、アイルー達が集う\n施設（広場）です。\n\n各地からやって来たアイルーが、遊びに来た\nり買い物をしにやって来ます。\n\n買い物をしてもらうには、マイトレ管理人に\n話し掛けて《アイルー広場拡張》項目内の\n《（店舗名）拡張》にポイントを消費して店\n舗を建てるほか、《雇用枠拡張》にポイント\nを消費してアイルーと交渉し、店番として雇\nえる状態を作る必要があります。\n",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "【アイルー広場拡張】\n拡張には大きく分けて２種類あり、《雇用枠\nを増やす》と《店舗の設置拡張》の２種類\nになります。\n\n[１]雇用枠を増やす\n店舗を営業するには、店番をするアイルーを\n雇う必要があります。アイルーは最初から雇\nえることは出来ず、《雇用枠拡張》にポイン\nトを消費して、権利を得る必要があります。\n（３０ポイントにつき１枠。最大５枠まで）\nアイルーを雇うためには「ゼニー」、「アイ\nテム」、「話術」と３種類ある交渉手段のど\nれかによって、交渉を行い、それを成功させ\nる必要があります。\n",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "交渉相手となるアイルーにも、それぞれ交渉\n好き嫌いがあるため、事前に会話を\nして傾向を探るなど試してみてください。\n交渉内容の変更は３回まで可能ですが、交渉\n失敗すると、そのアイルーとは２度と交渉で\nきなくなります。どうしても雇用したい場合\nは、多少の思い切りも必要かも知れません。\nこの機能は、ポイントが貯まった直後に適用\nされるので、目の前にいるアイルーとすぐ交\n渉を始めることも可能となっています。\n",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "[２]店舗の設置拡張\nリストに表示された店舗の設置拡張を行う\nことができます。\n店舗を設置しただけでは何も起こらず、店番\nアイルーを雇い、配置することができて、\nようやく店舗の営業がはじまります。店番ア\nイルーの配属設定や解雇は、管理者ネコが\n担当しています。\n実際の反映は、ポイントが貯まった翌日以降\nに入り直すことで行われます。\n店舗によっては、実際に購入したり新商品の\n開発を行わせることが可能になります。\n※ＬＶ１の拡張に３０ポイント必要で、\n　ＬＶ２、ＬＶ３の拡張にはそれぞれ\n　５０ポイント必要です。\n",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "【アイルー広場売上】\nアイルー広場に店舗が建ち、営業が始まると\n１日に１回、売上をゼニーで受け取ることが\nできます。受け取る売上は本日分ではなく、\n昨日の売上となります。数日間ログインして\nいなかった場合も売上計算を行い、まとめて\n受け取ることができます。（ただし、ログ\nインしていなかった日数と受け取り金額には\n上限が設けられているので、上限を超える受\nけ取りはできません）\n売上額は店舗数のほか、客アイルーの評価に\nよって変化します。\n",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "【アイルー広場営業方法】\n店舗を営業すると、アイルー広場を訪れて来\nるアイルー達が店舗を利用します。各店舗は\n店番アイルーに話し掛けることで設定を変更\nすることが可能となっており、客として訪れ\nて来ている客アイルー達の反応を確認しなが\nら満足してもらえる＝気持ちよく利用しても\nらえるように設定を変えていきましょう。\n客アイルーの反応の確認方法は、それぞれの\n頭上に表示されているアイコンの矢印方向で\n簡易的に確認できるほか、直接話し掛けて\n《評判を聞く》を選択することで、どの店舗\nのどんな状況にどう思っているかを聞くこと\nができます。\n",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "{K000} 確認",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "アビィ",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "Alice",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "Wellington",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "Umi",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "エル",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "オールバンズ",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "Oscar",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "カール",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "カチュア",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "Cookie",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "グラーフトン",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "Kuro",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "Ken",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "コーディ",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "小太郎",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "Koro",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "Gon",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "Sutherland",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "ザック",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "三郎",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "サブロー",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "Sam",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "Sally",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "Sandy",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "Jake",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "Jimmy",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "Jackie",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "Jack",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "John",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "Solid",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "次郎",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "ジロー",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "ジンジャー",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "スーティ",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "スポット",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "スモーキー",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "ソフィー",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "そら",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "大地",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "タマ",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "Tama",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "太郎",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "タロー",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "チェリー",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "チビ",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "チャーリー",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "チャコ",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "ティガー",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "デヴォンシャー",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "デューク",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "テリー",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "トビー",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "トム",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "トレプー",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "トントン",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "ナナ",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "パイパー",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "バクルー",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "バスター",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "パッチ",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "ハッピー",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "バディ",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "はな",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "ハリー",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "ピップ",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "瞳",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "ブー",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "プー",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "プー子",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "プー助",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "プー太郎",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "プープー",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "双葉",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "ブランドン",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "フレッド",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "ベイリー",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "ペペ",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "Bell",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "ボス",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "ボビー",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "Popo",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "ボン",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "マーフィー",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "Max",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "マルロ",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "ミスティ",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "光恵",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "ムク",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "モモ",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "ラッキー",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "リキ",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "りく",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "リッチモンド",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "リンスター",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "Lucy",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "ルチーナ",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "Ruby",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "Leo",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "レノックス",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "Rocky",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "名前　%s",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "誕生日　%d月%d日",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "空腹度　%s",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "健康具合　%s",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "はらぺこ",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "ふつう",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "まんぞく",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "Gourmand",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "健康",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "病気",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "{c18}【%s】{c17}\n\n画期的なたまごの利用方法が判明しました！\n量産体制に入るため、採集を行おうとして\nいたのですが、行く先々を\n《{c18}%s{c17}》によって邪魔されています。\n多くは望みません。どこでも良いので、\n安全な道を進むために１頭の討伐をお願い\nできませんか？\n\n協力者、募っています。\n\n　　依頼主　たまごに人生を賭けた青年\n",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "{c18}【%s】{c17}\n\n驚かないでください！\nたまごを用いた研究の結果、新しい利用方法が\n判明しました。\n…が、選抜隊による採集を行おうとすると必ず\n《{c18}%s{c17}》に襲われ、選抜隊は毎回\n壊滅する破目に…\n\nしかし、何としてもある程度の数を確保し、\n検証をしないことには、先に進めません。\nこの際、場所は問いません。\n１頭の討伐をしていただき、我々に道を\n築いてください。\nぜひ、よろしくお願いします。\n\n　　依頼主　たまごに人生を賭けた青年\n",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "{c18}【%s】{c17}\n\n我々は未知の実を発見した！！\n\n…しかし、実が採れる場所には、\n《{c18}%s{c17}》が生息している。\n\nとてもではないが、このままでは\n採集することは不可能だ…\n誰か１頭でいいから、討伐してくれないか？\n\n　　依頼主　寡黙な植物研究者一同\n",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "{c18}【%s】{c17}\n\n色々な環境に適応出来るように\nハンター支援のドリンクを開発しました。\nしかし、生産素材に貴重なものが多く含まれるため\n無料でお渡しは出来ません。\n\n《{c18}%s{c17}》を１頭討伐していただければ、\nお渡しすることも可能です。\n\nドリンクをお試しになりたい方はご一報下さい。\n\n　　依頼主　商売上手な研究員\n",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "{c18}【%s】{c17}\n\n今の砥石では満足出来ないのじゃ。\n誰か、わしの新しい砥石作りに協力して\nもらえないじゃろうか？\n\nとりあえず、\n《{c18}%s{c17}》１頭の討伐をお願いしたいのじゃ。\nあやつの素材が、この砥石を作るために、\n必要不可欠であるのじゃ。\n\nよろしく頼むのじゃ。\n\n　　依頼主　研究熱心な工房職人\n",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "{c18}【%s】{c17}\n\n砥石の可能性は無限にあるのじゃ。\nわしは、その新しい可能性の扉を\n一緒に開いてくれるハンターを募集しているのじゃ。\n《{c18}%s{c17}》１頭の討伐をお願いしたいのじゃ。\nこやつの素材を分析すれば、\n新しい砥石の可能性が開かれるじゃろ。\n\n　　依頼主　研究熱心な工房職人\n",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "{c18}【%s】{c17}\n\n複雑な生成法によって、\n新たな薬品開発に成功しました。\nまだまだ、稀少品であるため、\n一般には流通させることが出来ません。\n\nしかしながら、この薬品の素材の元となる\n《{c18}%s{c17}》１頭の討伐をしていただければ、\nいくつかお譲り出来ます。\n\n　　依頼主　売り出し直前の研究員\n",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "{c18}【%s】{c17}\n\n数多くのハンターがモンスターに挑んだ。\nしかし、咆哮の恐怖から逃れられたハンターは、\n極めて稀な例である。\n\nそこで私は、恐ろしいモンスターの\n咆哮に打ち勝つためのアイテム作成を決意した！\n\n《{c18}%s{c17}》１頭の討伐をしてくれ。\nその素材がモンスターに打ち勝つための、\nアイテム作成に必要なのだ！\n\n　　依頼主　研究熱心な元ハンター\n",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "{c18}【%s】{c17}\n\nモンスターの咆哮に対抗する手段を考えた！\nこのアイテムさえあれば、\n恐ろしいモンスターとも互角に\n戦えるであろう！\n\n《{c18}%s{c17}》１頭の討伐をしてくれ。\n話はそれからだ！！\n\n　　依頼主　研究熱心な元ハンター\n",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "{c18}【%s】{c17}\n\n落とし穴に新しい機能を加えてみました。\n対モンスターのトラップツールとして、\n大いに活躍することが期待出来ます。\n\nただし、試作品のため数が多くありません。\nそのため、素材の元となる\n《{c18}%s{c17}》１頭の討伐をしてくれた方に、\n優先してお譲りします。\n\n　　依頼主　仕掛けアイテム向上委員会\n",
+      "target": ""
+    },
+    {
+      "index": 423,
+      "source": "Cool Blue Clothes",
+      "target": ""
+    },
+    {
+      "index": 424,
+      "source": "Light Orange Clothes",
+      "target": ""
+    },
+    {
+      "index": 425,
+      "source": "Healthy Cyan Clothes",
+      "target": ""
+    },
+    {
+      "index": 426,
+      "source": "Graceful White Clothes",
+      "target": ""
+    },
+    {
+      "index": 427,
+      "source": "Dangerous",
+      "target": ""
+    },
+    {
+      "index": 428,
+      "source": "暴れん坊",
+      "target": ""
+    },
+    {
+      "index": 429,
+      "source": "Cool",
+      "target": ""
+    },
+    {
+      "index": 430,
+      "source": "Liar",
+      "target": ""
+    },
+    {
+      "index": 431,
+      "source": "Careless",
+      "target": ""
+    },
+    {
+      "index": 432,
+      "source": "Glutton",
+      "target": ""
+    },
+    {
+      "index": 433,
+      "source": "Easy",
+      "target": ""
+    },
+    {
+      "index": 434,
+      "source": "Unfocused",
+      "target": ""
+    },
+    {
+      "index": 435,
+      "source": "Clown",
+      "target": ""
+    },
+    {
+      "index": 436,
+      "source": "New",
+      "target": ""
+    },
+    {
+      "index": 437,
+      "source": "Whim",
+      "target": ""
+    },
+    {
+      "index": 438,
+      "source": "Jelly",
+      "target": ""
+    },
+    {
+      "index": 439,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 440,
+      "source": "Near",
+      "target": ""
+    },
+    {
+      "index": 441,
+      "source": "Icy",
+      "target": ""
+    },
+    {
+      "index": 442,
+      "source": "Wandering",
+      "target": ""
+    },
+    {
+      "index": 443,
+      "source": "Tightly",
+      "target": ""
+    },
+    {
+      "index": 444,
+      "source": "Bottomless",
+      "target": ""
+    },
+    {
+      "index": 445,
+      "source": "Twilight",
+      "target": ""
+    },
+    {
+      "index": 446,
+      "source": "Untied",
+      "target": ""
+    },
+    {
+      "index": 447,
+      "source": "Tokoko",
+      "target": ""
+    },
+    {
+      "index": 448,
+      "source": "Naive",
+      "target": ""
+    },
+    {
+      "index": 449,
+      "source": "Floral",
+      "target": ""
+    },
+    {
+      "index": 450,
+      "source": "Forest",
+      "target": ""
+    },
+    {
+      "index": 451,
+      "source": "Pure",
+      "target": ""
+    },
+    {
+      "index": 452,
+      "source": "Lively",
+      "target": ""
+    },
+    {
+      "index": 453,
+      "source": "Hearty",
+      "target": ""
+    },
+    {
+      "index": 454,
+      "source": "Round",
+      "target": ""
+    },
+    {
+      "index": 455,
+      "source": "Ambitious",
+      "target": ""
+    },
+    {
+      "index": 456,
+      "source": "Dream",
+      "target": ""
+    },
+    {
+      "index": 457,
+      "source": "ラッキー",
+      "target": ""
+    },
+    {
+      "index": 458,
+      "source": "Loose",
+      "target": ""
+    },
+    {
+      "index": 459,
+      "source": "Lonely",
+      "target": ""
+    },
+    {
+      "index": 460,
+      "source": "Wild",
+      "target": ""
+    },
+    {
+      "index": 461,
+      "source": "Suspicious",
+      "target": ""
+    },
+    {
+      "index": 462,
+      "source": "Spoiled",
+      "target": ""
+    },
+    {
+      "index": 463,
+      "source": "Noble",
+      "target": ""
+    },
+    {
+      "index": 464,
+      "source": "気分屋",
+      "target": ""
+    },
+    {
+      "index": 465,
+      "source": "Firm",
+      "target": ""
+    },
+    {
+      "index": 466,
+      "source": "Rugged",
+      "target": ""
+    },
+    {
+      "index": 467,
+      "source": "Rough",
+      "target": ""
+    },
+    {
+      "index": 468,
+      "source": "Gale",
+      "target": ""
+    },
+    {
+      "index": 469,
+      "source": "Unloved",
+      "target": ""
+    },
+    {
+      "index": 470,
+      "source": "Light",
+      "target": ""
+    },
+    {
+      "index": 471,
+      "source": "Concern",
+      "target": ""
+    },
+    {
+      "index": 472,
+      "source": "Ultimate",
+      "target": ""
+    },
+    {
+      "index": 473,
+      "source": "Bullet",
+      "target": ""
+    },
+    {
+      "index": 474,
+      "source": "Mysterious",
+      "target": ""
+    },
+    {
+      "index": 475,
+      "source": "Subtle",
+      "target": ""
+    },
+    {
+      "index": 476,
+      "source": "Wind",
+      "target": ""
+    },
+    {
+      "index": 477,
+      "source": "Elegant",
+      "target": ""
+    },
+    {
+      "index": 478,
+      "source": "Tempting",
+      "target": ""
+    },
+    {
+      "index": 479,
+      "source": "Soaking",
+      "target": ""
+    },
+    {
+      "index": 480,
+      "source": "Mountain",
+      "target": ""
+    },
+    {
+      "index": 481,
+      "source": "Hole",
+      "target": ""
+    },
+    {
+      "index": 482,
+      "source": "Bomb",
+      "target": ""
+    },
+    {
+      "index": 483,
+      "source": "Fire",
+      "target": ""
+    },
+    {
+      "index": 484,
+      "source": "Safe",
+      "target": ""
+    },
+    {
+      "index": 485,
+      "source": "Healthy",
+      "target": ""
+    },
+    {
+      "index": 486,
+      "source": "Lifechanging",
+      "target": ""
+    },
+    {
+      "index": 487,
+      "source": "Your",
+      "target": ""
+    },
+    {
+      "index": 488,
+      "source": "Rumor",
+      "target": ""
+    },
+    {
+      "index": 489,
+      "source": "Scrounge",
+      "target": ""
+    },
+    {
+      "index": 490,
+      "source": "Please",
+      "target": ""
+    },
+    {
+      "index": 491,
+      "source": "Carefree",
+      "target": ""
+    },
+    {
+      "index": 492,
+      "source": "Glitter",
+      "target": ""
+    },
+    {
+      "index": 493,
+      "source": "Lazy",
+      "target": ""
+    },
+    {
+      "index": 494,
+      "source": "Lonely",
+      "target": ""
+    },
+    {
+      "index": 495,
+      "source": "Slack",
+      "target": ""
+    },
+    {
+      "index": 496,
+      "source": "Rainy",
+      "target": ""
+    },
+    {
+      "index": 497,
+      "source": "Fluffy",
+      "target": ""
+    },
+    {
+      "index": 498,
+      "source": "Stargaze",
+      "target": ""
+    },
+    {
+      "index": 499,
+      "source": "Manager",
+      "target": ""
+    },
+    {
+      "index": 500,
+      "source": "Aishu",
+      "target": ""
+    },
+    {
+      "index": 501,
+      "source": "Alex",
+      "target": ""
+    },
+    {
+      "index": 502,
+      "source": "Walt",
+      "target": ""
+    },
+    {
+      "index": 503,
+      "source": "Ada",
+      "target": ""
+    },
+    {
+      "index": 504,
+      "source": "Amy",
+      "target": ""
+    },
+    {
+      "index": 505,
+      "source": "Elise",
+      "target": ""
+    },
+    {
+      "index": 506,
+      "source": "Odori",
+      "target": ""
+    },
+    {
+      "index": 507,
+      "source": "Kaneru",
+      "target": ""
+    },
+    {
+      "index": 508,
+      "source": "Kagechiyo",
+      "target": ""
+    },
+    {
+      "index": 509,
+      "source": "Gato",
+      "target": ""
+    },
+    {
+      "index": 510,
+      "source": "Clint",
+      "target": ""
+    },
+    {
+      "index": 511,
+      "source": "Kikuchiyo",
+      "target": ""
+    },
+    {
+      "index": 512,
+      "source": "Cathy",
+      "target": ""
+    },
+    {
+      "index": 513,
+      "source": "Camel",
+      "target": ""
+    },
+    {
+      "index": 514,
+      "source": "Gin",
+      "target": ""
+    },
+    {
+      "index": 515,
+      "source": "Kindei",
+      "target": ""
+    },
+    {
+      "index": 516,
+      "source": "Quinn",
+      "target": ""
+    },
+    {
+      "index": 517,
+      "source": "Cookie",
+      "target": ""
+    },
+    {
+      "index": 518,
+      "source": "Chloe",
+      "target": ""
+    },
+    {
+      "index": 519,
+      "source": "Kate",
+      "target": ""
+    },
+    {
+      "index": 520,
+      "source": "Gary",
+      "target": ""
+    },
+    {
+      "index": 521,
+      "source": "Cosette",
+      "target": ""
+    },
+    {
+      "index": 522,
+      "source": "Connelly",
+      "target": ""
+    },
+    {
+      "index": 523,
+      "source": "Sasuke",
+      "target": ""
+    },
+    {
+      "index": 524,
+      "source": "Sacchi",
+      "target": ""
+    },
+    {
+      "index": 525,
+      "source": "Sanji",
+      "target": ""
+    },
+    {
+      "index": 526,
+      "source": "Sandra",
+      "target": ""
+    },
+    {
+      "index": 527,
+      "source": "Jester",
+      "target": ""
+    },
+    {
+      "index": 528,
+      "source": "Jack",
+      "target": ""
+    },
+    {
+      "index": 529,
+      "source": "Sharon",
+      "target": ""
+    },
+    {
+      "index": 530,
+      "source": "Judy",
+      "target": ""
+    },
+    {
+      "index": 531,
+      "source": "Short",
+      "target": ""
+    },
+    {
+      "index": 532,
+      "source": "ショコラ",
+      "target": ""
+    },
+    {
+      "index": 533,
+      "source": "Johnny",
+      "target": ""
+    },
+    {
+      "index": 534,
+      "source": "Jolly",
+      "target": ""
+    },
+    {
+      "index": 535,
+      "source": "Susan",
+      "target": ""
+    },
+    {
+      "index": 536,
+      "source": "Stan",
+      "target": ""
+    },
+    {
+      "index": 537,
+      "source": "Suno",
+      "target": ""
+    },
+    {
+      "index": 538,
+      "source": "Smith",
+      "target": ""
+    },
+    {
+      "index": 539,
+      "source": "Sarah",
+      "target": ""
+    },
+    {
+      "index": 540,
+      "source": "Seagal",
+      "target": ""
+    },
+    {
+      "index": 541,
+      "source": "Cedi",
+      "target": ""
+    },
+    {
+      "index": 542,
+      "source": "タマ",
+      "target": ""
+    },
+    {
+      "index": 543,
+      "source": "Cedi",
+      "target": ""
+    },
+    {
+      "index": 544,
+      "source": "Taro",
+      "target": ""
+    },
+    {
+      "index": 545,
+      "source": "Chara",
+      "target": ""
+    },
+    {
+      "index": 546,
+      "source": "Charles",
+      "target": ""
+    },
+    {
+      "index": 547,
+      "source": "Tycho",
+      "target": ""
+    },
+    {
+      "index": 548,
+      "source": "Thomas",
+      "target": ""
+    },
+    {
+      "index": 549,
+      "source": "Toriko",
+      "target": ""
+    },
+    {
+      "index": 550,
+      "source": "Nile",
+      "target": ""
+    },
+    {
+      "index": 551,
+      "source": "Neil",
+      "target": ""
+    },
+    {
+      "index": 552,
+      "source": "Nicholas",
+      "target": ""
+    },
+    {
+      "index": 553,
+      "source": "Niche",
+      "target": ""
+    },
+    {
+      "index": 554,
+      "source": "Nyata",
+      "target": ""
+    },
+    {
+      "index": 555,
+      "source": "Flannel",
+      "target": ""
+    },
+    {
+      "index": 556,
+      "source": "Hanako",
+      "target": ""
+    },
+    {
+      "index": 557,
+      "source": "Billy",
+      "target": ""
+    },
+    {
+      "index": 558,
+      "source": "Fin",
+      "target": ""
+    },
+    {
+      "index": 559,
+      "source": "Fugasi",
+      "target": ""
+    },
+    {
+      "index": 560,
+      "source": "Buscemi",
+      "target": ""
+    },
+    {
+      "index": 561,
+      "source": "Fusha",
+      "target": ""
+    },
+    {
+      "index": 562,
+      "source": "Bright",
+      "target": ""
+    },
+    {
+      "index": 563,
+      "source": "Brad",
+      "target": ""
+    },
+    {
+      "index": 564,
+      "source": "Franc",
+      "target": ""
+    },
+    {
+      "index": 565,
+      "source": "Frank",
+      "target": ""
+    },
+    {
+      "index": 566,
+      "source": "Flone",
+      "target": ""
+    },
+    {
+      "index": 567,
+      "source": "Perrine",
+      "target": ""
+    },
+    {
+      "index": 568,
+      "source": "Poti",
+      "target": ""
+    },
+    {
+      "index": 569,
+      "source": "Bob",
+      "target": ""
+    },
+    {
+      "index": 570,
+      "source": "Hoffman",
+      "target": ""
+    },
+    {
+      "index": 571,
+      "source": "Polyana",
+      "target": ""
+    },
+    {
+      "index": 572,
+      "source": "Porta",
+      "target": ""
+    },
+    {
+      "index": 573,
+      "source": "Martha",
+      "target": ""
+    },
+    {
+      "index": 574,
+      "source": "Macaron",
+      "target": ""
+    },
+    {
+      "index": 575,
+      "source": "Miyan",
+      "target": ""
+    },
+    {
+      "index": 576,
+      "source": "Myu",
+      "target": ""
+    },
+    {
+      "index": 577,
+      "source": "Mirufi",
+      "target": ""
+    },
+    {
+      "index": 578,
+      "source": "ミント",
+      "target": ""
+    },
+    {
+      "index": 579,
+      "source": "Moore",
+      "target": ""
+    },
+    {
+      "index": 580,
+      "source": "Moblan",
+      "target": ""
+    },
+    {
+      "index": 581,
+      "source": "ライアン",
+      "target": ""
+    },
+    {
+      "index": 582,
+      "source": "Russell",
+      "target": ""
+    },
+    {
+      "index": 583,
+      "source": "Ralph",
+      "target": ""
+    },
+    {
+      "index": 584,
+      "source": "Rio",
+      "target": ""
+    },
+    {
+      "index": 585,
+      "source": "Lucy",
+      "target": ""
+    },
+    {
+      "index": 586,
+      "source": "Remy",
+      "target": ""
+    },
+    {
+      "index": 587,
+      "source": "Rolf",
+      "target": ""
+    },
+    {
+      "index": 588,
+      "source": "Arthur",
+      "target": ""
+    },
+    {
+      "index": 589,
+      "source": "Uni",
+      "target": ""
+    },
+    {
+      "index": 590,
+      "source": "Edison",
+      "target": ""
+    },
+    {
+      "index": 591,
+      "source": "Queue",
+      "target": ""
+    },
+    {
+      "index": 592,
+      "source": "Daifuku",
+      "target": ""
+    },
+    {
+      "index": 593,
+      "source": "Char",
+      "target": ""
+    },
+    {
+      "index": 594,
+      "source": "Nanashi",
+      "target": ""
+    },
+    {
+      "index": 595,
+      "source": "Nun",
+      "target": ""
+    },
+    {
+      "index": 596,
+      "source": "Cat",
+      "target": ""
+    },
+    {
+      "index": 597,
+      "source": "Lizard",
+      "target": ""
+    },
+    {
+      "index": 598,
+      "source": "Buta",
+      "target": ""
+    },
+    {
+      "index": 599,
+      "source": "Furalin",
+      "target": ""
+    },
+    {
+      "index": 600,
+      "source": "Peigno",
+      "target": ""
+    },
+    {
+      "index": 601,
+      "source": "Lily",
+      "target": ""
+    },
+    {
+      "index": 602,
+      "source": "Ruprier",
+      "target": ""
+    },
+    {
+      "index": 603,
+      "source": "Cat",
+      "target": ""
+    },
+    {
+      "index": 604,
+      "source": "雇用枠拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 605,
+      "source": "雇用枠拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 606,
+      "source": "雇用枠拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 607,
+      "source": "雇用枠拡張ＬＶ４",
+      "target": ""
+    },
+    {
+      "index": 608,
+      "source": "雇用枠拡張ＬＶ５",
+      "target": ""
+    },
+    {
+      "index": 609,
+      "source": "雇用枠拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 610,
+      "source": "雑貨屋拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 611,
+      "source": "雑貨屋拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 612,
+      "source": "雑貨屋拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 613,
+      "source": "雑貨屋拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 614,
+      "source": "調合屋拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 615,
+      "source": "調合屋拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 616,
+      "source": "調合屋拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 617,
+      "source": "調合屋拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 618,
+      "source": "服屋拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 619,
+      "source": "服屋拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 620,
+      "source": "服屋拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 621,
+      "source": "服屋拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 622,
+      "source": "飲み屋拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 623,
+      "source": "飲み屋拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 624,
+      "source": "飲み屋拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 625,
+      "source": "飲み屋拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 626,
+      "source": "冒険屋拡張ＬＶ１",
+      "target": ""
+    },
+    {
+      "index": 627,
+      "source": "冒険屋拡張ＬＶ２",
+      "target": ""
+    },
+    {
+      "index": 628,
+      "source": "冒険屋拡張ＬＶ３",
+      "target": ""
+    },
+    {
+      "index": 629,
+      "source": "冒険屋拡張ＭＡＸ",
+      "target": ""
+    },
+    {
+      "index": 630,
+      "source": "Speak",
+      "target": ""
+    },
+    {
+      "index": 631,
+      "source": "Listen to Reputation",
+      "target": ""
+    },
+    {
+      "index": 632,
+      "source": "Scout",
+      "target": ""
+    },
+    {
+      "index": 633,
+      "source": "Check Status",
+      "target": ""
+    },
+    {
+      "index": 634,
+      "source": "Hire with Money",
+      "target": ""
+    },
+    {
+      "index": 635,
+      "source": "Hire with Items",
+      "target": ""
+    },
+    {
+      "index": 636,
+      "source": "Hire with Charisma",
+      "target": ""
+    },
+    {
+      "index": 637,
+      "source": "Speak",
+      "target": ""
+    },
+    {
+      "index": 638,
+      "source": "Give Instructions",
+      "target": ""
+    },
+    {
+      "index": 639,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 640,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 641,
+      "source": "Change Assignment",
+      "target": ""
+    },
+    {
+      "index": 642,
+      "source": "Adventure Departure",
+      "target": ""
+    },
+    {
+      "index": 643,
+      "source": "Receive Reward",
+      "target": ""
+    },
+    {
+      "index": 644,
+      "source": "Buy Cat Equipment",
+      "target": ""
+    },
+    {
+      "index": 645,
+      "source": "Check Status",
+      "target": ""
+    },
+    {
+      "index": 646,
+      "source": "Listen to Information",
+      "target": ""
+    },
+    {
+      "index": 647,
+      "source": "Hospitality (On)",
+      "target": ""
+    },
+    {
+      "index": 648,
+      "source": "Hospitality (Off)",
+      "target": ""
+    },
+    {
+      "index": 649,
+      "source": "Hospitality Help",
+      "target": ""
+    },
+    {
+      "index": 650,
+      "source": "Felyne Intro",
+      "target": ""
+    },
+    {
+      "index": 651,
+      "source": "Buy to Box",
+      "target": ""
+    },
+    {
+      "index": 652,
+      "source": "根性入れニャおし",
+      "target": ""
+    },
+    {
+      "index": 653,
+      "source": "Public Area (On)",
+      "target": ""
+    },
+    {
+      "index": 654,
+      "source": "Public Area (Off)",
+      "target": ""
+    },
+    {
+      "index": 655,
+      "source": "Price Adjustment",
+      "target": ""
+    },
+    {
+      "index": 656,
+      "source": "Service Adjustment",
+      "target": ""
+    },
+    {
+      "index": 657,
+      "source": "Color Adjustment",
+      "target": ""
+    },
+    {
+      "index": 658,
+      "source": "Change Products",
+      "target": ""
+    },
+    {
+      "index": 659,
+      "source": "Price Adjustment",
+      "target": ""
+    },
+    {
+      "index": 660,
+      "source": "Service Adjustment",
+      "target": ""
+    },
+    {
+      "index": 661,
+      "source": "Change Product Focus",
+      "target": ""
+    },
+    {
+      "index": 662,
+      "source": "Change Products",
+      "target": ""
+    },
+    {
+      "index": 663,
+      "source": "Price Adjustment",
+      "target": ""
+    },
+    {
+      "index": 664,
+      "source": "Service Adjustment",
+      "target": ""
+    },
+    {
+      "index": 665,
+      "source": "Color Adjustment",
+      "target": ""
+    },
+    {
+      "index": 666,
+      "source": "Change Products",
+      "target": ""
+    },
+    {
+      "index": 667,
+      "source": "Price Adjustment",
+      "target": ""
+    },
+    {
+      "index": 668,
+      "source": "Service Adjustment",
+      "target": ""
+    },
+    {
+      "index": 669,
+      "source": "Taste Adjustment",
+      "target": ""
+    },
+    {
+      "index": 670,
+      "source": "Change Products",
+      "target": ""
+    },
+    {
+      "index": 671,
+      "source": "Price Adjustment",
+      "target": ""
+    },
+    {
+      "index": 672,
+      "source": "Service Adjustment",
+      "target": ""
+    },
+    {
+      "index": 673,
+      "source": "Speaking Time",
+      "target": ""
+    },
+    {
+      "index": 674,
+      "source": "Change Products",
+      "target": ""
+    },
+    {
+      "index": 675,
+      "source": "Quite Expensive",
+      "target": ""
+    },
+    {
+      "index": 676,
+      "source": "A Little Expensive",
+      "target": ""
+    },
+    {
+      "index": 677,
+      "source": "Slightly Cheap",
+      "target": ""
+    },
+    {
+      "index": 678,
+      "source": "Very Cheap",
+      "target": ""
+    },
+    {
+      "index": 679,
+      "source": "Poor Service",
+      "target": ""
+    },
+    {
+      "index": 680,
+      "source": "Moderate Service",
+      "target": ""
+    },
+    {
+      "index": 681,
+      "source": "Good Service",
+      "target": ""
+    },
+    {
+      "index": 682,
+      "source": "Excessive Service",
+      "target": ""
+    },
+    {
+      "index": 683,
+      "source": "Very Few Types",
+      "target": ""
+    },
+    {
+      "index": 684,
+      "source": "Few Types",
+      "target": ""
+    },
+    {
+      "index": 685,
+      "source": "Multiple Types",
+      "target": ""
+    },
+    {
+      "index": 686,
+      "source": "Many Types",
+      "target": ""
+    },
+    {
+      "index": 687,
+      "source": "No Change",
+      "target": ""
+    },
+    {
+      "index": 688,
+      "source": "Change Sometimes",
+      "target": ""
+    },
+    {
+      "index": 689,
+      "source": "Change Frequency",
+      "target": ""
+    },
+    {
+      "index": 690,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 691,
+      "source": "Quite Expensive",
+      "target": ""
+    },
+    {
+      "index": 692,
+      "source": "A Little Expensive",
+      "target": ""
+    },
+    {
+      "index": 693,
+      "source": "Slightly Cheap",
+      "target": ""
+    },
+    {
+      "index": 694,
+      "source": "Very Cheap",
+      "target": ""
+    },
+    {
+      "index": 695,
+      "source": "Poor Service",
+      "target": ""
+    },
+    {
+      "index": 696,
+      "source": "Moderate Service",
+      "target": ""
+    },
+    {
+      "index": 697,
+      "source": "Good Service",
+      "target": ""
+    },
+    {
+      "index": 698,
+      "source": "Excessive Service",
+      "target": ""
+    },
+    {
+      "index": 699,
+      "source": "Many Quests",
+      "target": ""
+    },
+    {
+      "index": 700,
+      "source": "Few Quest",
+      "target": ""
+    },
+    {
+      "index": 701,
+      "source": "Slightly Casual",
+      "target": ""
+    },
+    {
+      "index": 702,
+      "source": "Very Casual",
+      "target": ""
+    },
+    {
+      "index": 703,
+      "source": "No Change",
+      "target": ""
+    },
+    {
+      "index": 704,
+      "source": "Change Sometimes",
+      "target": ""
+    },
+    {
+      "index": 705,
+      "source": "Change Frequency",
+      "target": ""
+    },
+    {
+      "index": 706,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 707,
+      "source": "Quite Expensive",
+      "target": ""
+    },
+    {
+      "index": 708,
+      "source": "A Little Expensive",
+      "target": ""
+    },
+    {
+      "index": 709,
+      "source": "Slightly Cheap",
+      "target": ""
+    },
+    {
+      "index": 710,
+      "source": "Very Cheap",
+      "target": ""
+    },
+    {
+      "index": 711,
+      "source": "Poor Service",
+      "target": ""
+    },
+    {
+      "index": 712,
+      "source": "Moderate Service",
+      "target": ""
+    },
+    {
+      "index": 713,
+      "source": "Good Service",
+      "target": ""
+    },
+    {
+      "index": 714,
+      "source": "Excessive Service",
+      "target": ""
+    },
+    {
+      "index": 715,
+      "source": "Very Few Types",
+      "target": ""
+    },
+    {
+      "index": 716,
+      "source": "Few Types",
+      "target": ""
+    },
+    {
+      "index": 717,
+      "source": "Multiple Types",
+      "target": ""
+    },
+    {
+      "index": 718,
+      "source": "Many Types",
+      "target": ""
+    },
+    {
+      "index": 719,
+      "source": "No Change",
+      "target": ""
+    },
+    {
+      "index": 720,
+      "source": "Change Sometimes",
+      "target": ""
+    },
+    {
+      "index": 721,
+      "source": "Change Frequency",
+      "target": ""
+    },
+    {
+      "index": 722,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 723,
+      "source": "Quite Expensive",
+      "target": ""
+    },
+    {
+      "index": 724,
+      "source": "A Little Expensive",
+      "target": ""
+    },
+    {
+      "index": 725,
+      "source": "Slightly Cheap",
+      "target": ""
+    },
+    {
+      "index": 726,
+      "source": "Very Cheap",
+      "target": ""
+    },
+    {
+      "index": 727,
+      "source": "Poor Service",
+      "target": ""
+    },
+    {
+      "index": 728,
+      "source": "Moderate Service",
+      "target": ""
+    },
+    {
+      "index": 729,
+      "source": "Good Service",
+      "target": ""
+    },
+    {
+      "index": 730,
+      "source": "Excessive Service",
+      "target": ""
+    },
+    {
+      "index": 731,
+      "source": "Very thin",
+      "target": ""
+    },
+    {
+      "index": 732,
+      "source": "Quite thin",
+      "target": ""
+    },
+    {
+      "index": 733,
+      "source": "Quite Dark",
+      "target": ""
+    },
+    {
+      "index": 734,
+      "source": "Very Dark",
+      "target": ""
+    },
+    {
+      "index": 735,
+      "source": "No Change",
+      "target": ""
+    },
+    {
+      "index": 736,
+      "source": "Change Sometimes",
+      "target": ""
+    },
+    {
+      "index": 737,
+      "source": "Change Frequency",
+      "target": ""
+    },
+    {
+      "index": 738,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 739,
+      "source": "Quite Expensive",
+      "target": ""
+    },
+    {
+      "index": 740,
+      "source": "A Little Expensive",
+      "target": ""
+    },
+    {
+      "index": 741,
+      "source": "Slightly Cheap",
+      "target": ""
+    },
+    {
+      "index": 742,
+      "source": "Very Cheap",
+      "target": ""
+    },
+    {
+      "index": 743,
+      "source": "Poor Service",
+      "target": ""
+    },
+    {
+      "index": 744,
+      "source": "Moderate Service",
+      "target": ""
+    },
+    {
+      "index": 745,
+      "source": "Good Service",
+      "target": ""
+    },
+    {
+      "index": 746,
+      "source": "Excessive Service",
+      "target": ""
+    },
+    {
+      "index": 747,
+      "source": "Very Long",
+      "target": ""
+    },
+    {
+      "index": 748,
+      "source": "Long",
+      "target": ""
+    },
+    {
+      "index": 749,
+      "source": "Short",
+      "target": ""
+    },
+    {
+      "index": 750,
+      "source": "Very Short",
+      "target": ""
+    },
+    {
+      "index": 751,
+      "source": "No Change",
+      "target": ""
+    },
+    {
+      "index": 752,
+      "source": "Change Sometimes",
+      "target": ""
+    },
+    {
+      "index": 753,
+      "source": "Change Frequency",
+      "target": ""
+    },
+    {
+      "index": 754,
+      "source": "------------",
+      "target": ""
+    },
+    {
+      "index": 755,
+      "source": "------",
+      "target": ""
+    },
+    {
+      "index": 756,
+      "source": "Waiting",
+      "target": ""
+    },
+    {
+      "index": 757,
+      "source": "General Store",
+      "target": ""
+    },
+    {
+      "index": 758,
+      "source": "Combiner",
+      "target": ""
+    },
+    {
+      "index": 759,
+      "source": "Clothes Store",
+      "target": ""
+    },
+    {
+      "index": 760,
+      "source": "Bar",
+      "target": ""
+    },
+    {
+      "index": 761,
+      "source": "Adventurer",
+      "target": ""
+    },
+    {
+      "index": 762,
+      "source": "Dismiss",
+      "target": ""
+    },
+    {
+      "index": 763,
+      "source": "Funny Story",
+      "target": ""
+    },
+    {
+      "index": 764,
+      "source": "Brag",
+      "target": ""
+    },
+    {
+      "index": 765,
+      "source": "Wholesome Story",
+      "target": ""
+    },
+    {
+      "index": 766,
+      "source": "Sad Story",
+      "target": ""
+    },
+    {
+      "index": 767,
+      "source": "Religious Story",
+      "target": ""
+    },
+    {
+      "index": 768,
+      "source": "Scary Story",
+      "target": ""
+    },
+    {
+      "index": 769,
+      "source": "Hilarious Story",
+      "target": ""
+    },
+    {
+      "index": 770,
+      "source": "緑が生い茂った平地",
+      "target": ""
+    },
+    {
+      "index": 771,
+      "source": "足の裏が熱い砂漠の平地",
+      "target": ""
+    },
+    {
+      "index": 772,
+      "source": "寒い湖畔",
+      "target": ""
+    },
+    {
+      "index": 773,
+      "source": "霧の掛かった湿地",
+      "target": ""
+    },
+    {
+      "index": 774,
+      "source": "きれいな湖岸",
+      "target": ""
+    },
+    {
+      "index": 775,
+      "source": "巨木のある深緑の平地",
+      "target": ""
+    },
+    {
+      "index": 776,
+      "source": "溶岩流れる洞窟",
+      "target": ""
+    },
+    {
+      "index": 777,
+      "source": "危険な毒の沼地",
+      "target": ""
+    },
+    {
+      "index": 778,
+      "source": "遺跡が見える場所",
+      "target": ""
+    },
+    {
+      "index": 779,
+      "source": "秘密の抜け穴",
+      "target": ""
+    },
+    {
+      "index": 780,
+      "source": "何かの巣",
+      "target": ""
+    },
+    {
+      "index": 781,
+      "source": "ランゴスタの巣",
+      "target": ""
+    },
+    {
+      "index": 782,
+      "source": "大闘技場付近",
+      "target": ""
+    },
+    {
+      "index": 783,
+      "source": "遺跡となった場所",
+      "target": ""
+    },
+    {
+      "index": 784,
+      "source": "吹雪いた山頂",
+      "target": ""
+    },
+    {
+      "index": 785,
+      "source": "熱すぎる火口付近",
+      "target": ""
+    },
+    {
+      "index": 786,
+      "source": "襲撃されやすい場所",
+      "target": ""
+    },
+    {
+      "index": 787,
+      "source": "伝説が生まれそうな場所",
+      "target": ""
+    },
+    {
+      "index": 788,
+      "source": "ジメっとして生臭い場所",
+      "target": ""
+    },
+    {
+      "index": 789,
+      "source": "緑が生い茂った平地",
+      "target": ""
+    },
+    {
+      "index": 790,
+      "source": "足の裏が熱い砂漠の平地",
+      "target": ""
+    },
+    {
+      "index": 791,
+      "source": "寒い湖畔",
+      "target": ""
+    },
+    {
+      "index": 792,
+      "source": "霧の掛かった湿地",
+      "target": ""
+    },
+    {
+      "index": 793,
+      "source": "きれいな湖岸",
+      "target": ""
+    },
+    {
+      "index": 794,
+      "source": "巨木のある深緑の平地",
+      "target": ""
+    },
+    {
+      "index": 795,
+      "source": "溶岩流れる洞窟",
+      "target": ""
+    },
+    {
+      "index": 796,
+      "source": "危険な毒の沼地",
+      "target": ""
+    },
+    {
+      "index": 797,
+      "source": "遺跡が見える場所",
+      "target": ""
+    },
+    {
+      "index": 798,
+      "source": "秘密の抜け穴",
+      "target": ""
+    },
+    {
+      "index": 799,
+      "source": "何かの巣",
+      "target": ""
+    },
+    {
+      "index": 800,
+      "source": "ランゴスタの巣",
+      "target": ""
+    },
+    {
+      "index": 801,
+      "source": "大闘技場付近",
+      "target": ""
+    },
+    {
+      "index": 802,
+      "source": "遺跡となった場所",
+      "target": ""
+    },
+    {
+      "index": 803,
+      "source": "吹雪いた山頂",
+      "target": ""
+    },
+    {
+      "index": 804,
+      "source": "熱すぎる火口付近",
+      "target": ""
+    },
+    {
+      "index": 805,
+      "source": "襲撃されやすい場所",
+      "target": ""
+    },
+    {
+      "index": 806,
+      "source": "伝説が生まれそうな場所",
+      "target": ""
+    },
+    {
+      "index": 807,
+      "source": "ジメっとして生臭い場所",
+      "target": ""
+    },
+    {
+      "index": 808,
+      "source": "風が強い赤土の谷",
+      "target": ""
+    },
+    {
+      "index": 809,
+      "source": "落雷、落石注意の平地",
+      "target": ""
+    },
+    {
+      "index": 810,
+      "source": "潮の香りがする水辺",
+      "target": ""
+    },
+    {
+      "index": 811,
+      "source": "風が強い赤土の谷",
+      "target": ""
+    },
+    {
+      "index": 812,
+      "source": "落雷、落石注意の平地",
+      "target": ""
+    },
+    {
+      "index": 813,
+      "source": "潮の香りがする水辺",
+      "target": ""
+    },
+    {
+      "index": 814,
+      "source": "長く険しい道",
+      "target": ""
+    },
+    {
+      "index": 815,
+      "source": "身を焦がす灼地",
+      "target": ""
+    },
+    {
+      "index": 816,
+      "source": "緑豊かな水辺",
+      "target": ""
+    },
+    {
+      "index": 817,
+      "source": "輝く壁面の洞穴",
+      "target": ""
+    },
+    {
+      "index": 818,
+      "source": "地面が凍る場所",
+      "target": ""
+    },
+    {
+      "index": 819,
+      "source": "甘い香りのする草原",
+      "target": ""
+    },
+    {
+      "index": 820,
+      "source": "花弁が舞い散る平地",
+      "target": ""
+    },
+    {
+      "index": 821,
+      "source": "驟雨の降る丘",
+      "target": ""
+    },
+    {
+      "index": 822,
+      "source": "氷雪吹き巻く頂",
+      "target": ""
+    },
+    {
+      "index": 823,
+      "source": "光が射す場所",
+      "target": ""
+    },
+    {
+      "index": 824,
+      "source": "危険植物の洞窟",
+      "target": ""
+    },
+    {
+      "index": 825,
+      "source": "草木の生えない荒地",
+      "target": ""
+    },
+    {
+      "index": 826,
+      "source": "{c05}【冒険可能ＬＶ】\n　{/c}冒険屋に配属アイルー\n　ＬＶ%d以上から冒険可能",
+      "target": ""
+    },
+    {
+      "index": 827,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 828,
+      "source": "{c05}名前　　：{/c}%s%s",
+      "target": ""
+    },
+    {
+      "index": 829,
+      "source": "{c05}ＬＶ　　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 830,
+      "source": "{c05}カッチリ力　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 831,
+      "source": "{c05}ロマン力　　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 832,
+      "source": "{c05}毛並み　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 833,
+      "source": "{c05}性格　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 834,
+      "source": "{c05}装備　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 835,
+      "source": "{c05}出会い　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 836,
+      "source": "自分で見つけてきた",
+      "target": ""
+    },
+    {
+      "index": 837,
+      "source": "紹介してもらった",
+      "target": ""
+    },
+    {
+      "index": 838,
+      "source": "Empty",
+      "target": ""
+    },
+    {
+      "index": 839,
+      "source": "ネコキャップ【たれ耳】",
+      "target": ""
+    },
+    {
+      "index": 840,
+      "source": "ネコキャップ【まる耳】",
+      "target": ""
+    },
+    {
+      "index": 841,
+      "source": "肉球ヘルム【白】",
+      "target": ""
+    },
+    {
+      "index": 842,
+      "source": "ハンターフェイク【男】",
+      "target": ""
+    },
+    {
+      "index": 843,
+      "source": "ハンターフェイク【女】",
+      "target": ""
+    },
+    {
+      "index": 844,
+      "source": "ニャーシャツ【アフロ】",
+      "target": ""
+    },
+    {
+      "index": 845,
+      "source": "ニャーシャツ【大長老】",
+      "target": ""
+    },
+    {
+      "index": 846,
+      "source": "ニャーシャツ【歌姫】",
+      "target": ""
+    },
+    {
+      "index": 847,
+      "source": "ニャーシャツ【メラルー】",
+      "target": ""
+    },
+    {
+      "index": 848,
+      "source": "ニャーシャツ【アイルー】",
+      "target": ""
+    },
+    {
+      "index": 849,
+      "source": "ニャーシャツ【どんぐり】",
+      "target": ""
+    },
+    {
+      "index": 850,
+      "source": "ニャケット【アフロ】",
+      "target": ""
+    },
+    {
+      "index": 851,
+      "source": "ニャケット【歌姫】",
+      "target": ""
+    },
+    {
+      "index": 852,
+      "source": "ニャケット【アイルー】",
+      "target": ""
+    },
+    {
+      "index": 853,
+      "source": "ネコメイル【ニャ】",
+      "target": ""
+    },
+    {
+      "index": 854,
+      "source": "ネコメイル【ニャー】",
+      "target": ""
+    },
+    {
+      "index": 855,
+      "source": "肉球ベスト【白】",
+      "target": ""
+    },
+    {
+      "index": 856,
+      "source": "肉球ベスト【黒】",
+      "target": ""
+    },
+    {
+      "index": 857,
+      "source": "ネコグローブ【赤】",
+      "target": ""
+    },
+    {
+      "index": 858,
+      "source": "ネコグローブ【黄】",
+      "target": ""
+    },
+    {
+      "index": 859,
+      "source": "ネコグローブ【桃】",
+      "target": ""
+    },
+    {
+      "index": 860,
+      "source": "ネコパンツ【アフロ】",
+      "target": ""
+    },
+    {
+      "index": 861,
+      "source": "ネコパンツ【大長老】",
+      "target": ""
+    },
+    {
+      "index": 862,
+      "source": "ネコパンツ【歌姫】",
+      "target": ""
+    },
+    {
+      "index": 863,
+      "source": "ネコパンツ【メラルー】",
+      "target": ""
+    },
+    {
+      "index": 864,
+      "source": "ネコパンツ【アイルー】",
+      "target": ""
+    },
+    {
+      "index": 865,
+      "source": "ネコパンツ【どんぐり】",
+      "target": ""
+    },
+    {
+      "index": 866,
+      "source": "マタタビベルト",
+      "target": ""
+    },
+    {
+      "index": 867,
+      "source": "ツタの葉ベルト",
+      "target": ""
+    },
+    {
+      "index": 868,
+      "source": "ニャンダル【赤】",
+      "target": ""
+    },
+    {
+      "index": 869,
+      "source": "ニャンダル【黄】",
+      "target": ""
+    },
+    {
+      "index": 870,
+      "source": "ニャンダル【桃】",
+      "target": ""
+    },
+    {
+      "index": 871,
+      "source": "ニャンダル【白】",
+      "target": ""
+    },
+    {
+      "index": 872,
+      "source": "ネコブーツ【ニャ】",
+      "target": ""
+    },
+    {
+      "index": 873,
+      "source": "ネコブーツ【ニャー】",
+      "target": ""
+    },
+    {
+      "index": 874,
+      "source": "ネコキャップ【立て耳】",
+      "target": ""
+    },
+    {
+      "index": 875,
+      "source": "肉球ヘルム【黒】",
+      "target": ""
+    },
+    {
+      "index": 876,
+      "source": "肉球ヘルム【金】",
+      "target": ""
+    },
+    {
+      "index": 877,
+      "source": "ニャーシャツ【マタタビ】",
+      "target": ""
+    },
+    {
+      "index": 878,
+      "source": "ニャーシャツ【肉球】",
+      "target": ""
+    },
+    {
+      "index": 879,
+      "source": "ニャケット【大長老】",
+      "target": ""
+    },
+    {
+      "index": 880,
+      "source": "ニャケット【メラルー】",
+      "target": ""
+    },
+    {
+      "index": 881,
+      "source": "ニャケット【どんぐり】",
+      "target": ""
+    },
+    {
+      "index": 882,
+      "source": "ニャケット【マタタビ】",
+      "target": ""
+    },
+    {
+      "index": 883,
+      "source": "ニャケット【肉球】",
+      "target": ""
+    },
+    {
+      "index": 884,
+      "source": "ネコメイル【ニャニャ】",
+      "target": ""
+    },
+    {
+      "index": 885,
+      "source": "肉球ベスト【金】",
+      "target": ""
+    },
+    {
+      "index": 886,
+      "source": "ネコグローブ【青】",
+      "target": ""
+    },
+    {
+      "index": 887,
+      "source": "ネコグローブ【緑】",
+      "target": ""
+    },
+    {
+      "index": 888,
+      "source": "ネコグローブ【白】",
+      "target": ""
+    },
+    {
+      "index": 889,
+      "source": "ネコグローブ【黒】",
+      "target": ""
+    },
+    {
+      "index": 890,
+      "source": "ネコグローブ【金】",
+      "target": ""
+    },
+    {
+      "index": 891,
+      "source": "ネコパンツ【マタタビ】",
+      "target": ""
+    },
+    {
+      "index": 892,
+      "source": "ネコパンツ【肉球】",
+      "target": ""
+    },
+    {
+      "index": 893,
+      "source": "ニャンダル【青】",
+      "target": ""
+    },
+    {
+      "index": 894,
+      "source": "ニャンダル【緑】",
+      "target": ""
+    },
+    {
+      "index": 895,
+      "source": "ニャンダル【黒】",
+      "target": ""
+    },
+    {
+      "index": 896,
+      "source": "ニャンダル【金】",
+      "target": ""
+    },
+    {
+      "index": 897,
+      "source": "ネコブーツ【ニャニャ】",
+      "target": ""
+    },
+    {
+      "index": 898,
+      "source": "プーギーフェイク【小】",
+      "target": ""
+    },
+    {
+      "index": 899,
+      "source": "プーギーフェイク【中】",
+      "target": ""
+    },
+    {
+      "index": 900,
+      "source": "プーギーフェイク【大】",
+      "target": ""
+    },
+    {
+      "index": 901,
+      "source": "スニャーカー【赤】",
+      "target": ""
+    },
+    {
+      "index": 902,
+      "source": "スニャーカー【青】",
+      "target": ""
+    },
+    {
+      "index": 903,
+      "source": "スニャーカー【黄】",
+      "target": ""
+    },
+    {
+      "index": 904,
+      "source": "スニャーカー【緑】",
+      "target": ""
+    },
+    {
+      "index": 905,
+      "source": "グークフェイク【茶】",
+      "target": ""
+    },
+    {
+      "index": 906,
+      "source": "プーギーミトン【白】",
+      "target": ""
+    },
+    {
+      "index": 907,
+      "source": "ニャケット【教官】",
+      "target": ""
+    },
+    {
+      "index": 908,
+      "source": "ネコパンツ【教官】",
+      "target": ""
+    },
+    {
+      "index": 909,
+      "source": "{c19}装備スキル一覧{/c}",
+      "target": ""
+    },
+    {
+      "index": 910,
+      "source": "植物王【小】",
+      "target": ""
+    },
+    {
+      "index": 911,
+      "source": "植物王【大】",
+      "target": ""
+    },
+    {
+      "index": 912,
+      "source": "植物嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 913,
+      "source": "植物嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 914,
+      "source": "採掘王【小】",
+      "target": ""
+    },
+    {
+      "index": 915,
+      "source": "採掘王【大】",
+      "target": ""
+    },
+    {
+      "index": 916,
+      "source": "採掘嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 917,
+      "source": "採掘嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 918,
+      "source": "虫獲王【小】",
+      "target": ""
+    },
+    {
+      "index": 919,
+      "source": "虫獲王【大】",
+      "target": ""
+    },
+    {
+      "index": 920,
+      "source": "虫獲嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 921,
+      "source": "虫獲嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 922,
+      "source": "漁獲王【小】",
+      "target": ""
+    },
+    {
+      "index": 923,
+      "source": "漁獲王【大】",
+      "target": ""
+    },
+    {
+      "index": 924,
+      "source": "漁獲嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 925,
+      "source": "漁獲嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 926,
+      "source": "剥ぎ王【小】",
+      "target": ""
+    },
+    {
+      "index": 927,
+      "source": "剥ぎ王【大】",
+      "target": ""
+    },
+    {
+      "index": 928,
+      "source": "剥ぎ嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 929,
+      "source": "剥ぎ嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 930,
+      "source": "発明王【小】",
+      "target": ""
+    },
+    {
+      "index": 931,
+      "source": "発明王【大】",
+      "target": ""
+    },
+    {
+      "index": 932,
+      "source": "発明嫌【小】",
+      "target": ""
+    },
+    {
+      "index": 933,
+      "source": "発明嫌【大】",
+      "target": ""
+    },
+    {
+      "index": 934,
+      "source": "安さ爆発【小】",
+      "target": ""
+    },
+    {
+      "index": 935,
+      "source": "安さ爆発【大】",
+      "target": ""
+    },
+    {
+      "index": 936,
+      "source": "安さ撃沈【小】",
+      "target": ""
+    },
+    {
+      "index": 937,
+      "source": "安さ撃沈【大】",
+      "target": ""
+    },
+    {
+      "index": 938,
+      "source": "高さ爆発【小】",
+      "target": ""
+    },
+    {
+      "index": 939,
+      "source": "高さ爆発【大】",
+      "target": ""
+    },
+    {
+      "index": 940,
+      "source": "高さ撃沈【小】",
+      "target": ""
+    },
+    {
+      "index": 941,
+      "source": "高さ撃沈【大】",
+      "target": ""
+    },
+    {
+      "index": 942,
+      "source": "接客爆発【小】",
+      "target": ""
+    },
+    {
+      "index": 943,
+      "source": "接客爆発【大】",
+      "target": ""
+    },
+    {
+      "index": 944,
+      "source": "接客撃沈【小】",
+      "target": ""
+    },
+    {
+      "index": 945,
+      "source": "接客撃沈【大】",
+      "target": ""
+    },
+    {
+      "index": 946,
+      "source": "品替爆発【小】",
+      "target": ""
+    },
+    {
+      "index": 947,
+      "source": "品替爆発【大】",
+      "target": ""
+    },
+    {
+      "index": 948,
+      "source": "品替撃沈【小】",
+      "target": ""
+    },
+    {
+      "index": 949,
+      "source": "品替撃沈【大】",
+      "target": ""
+    },
+    {
+      "index": 950,
+      "source": "受け上手【小】",
+      "target": ""
+    },
+    {
+      "index": 951,
+      "source": "受け上手【大】",
+      "target": ""
+    },
+    {
+      "index": 952,
+      "source": "受け下手【小】",
+      "target": ""
+    },
+    {
+      "index": 953,
+      "source": "受け下手【大】",
+      "target": ""
+    },
+    {
+      "index": 954,
+      "source": "怠け上手【小】",
+      "target": ""
+    },
+    {
+      "index": 955,
+      "source": "怠け上手【大】",
+      "target": ""
+    },
+    {
+      "index": 956,
+      "source": "戻り上手【小】",
+      "target": ""
+    },
+    {
+      "index": 957,
+      "source": "戻り上手【大】",
+      "target": ""
+    },
+    {
+      "index": 958,
+      "source": "戻り下手【小】",
+      "target": ""
+    },
+    {
+      "index": 959,
+      "source": "戻り下手【大】",
+      "target": ""
+    },
+    {
+      "index": 960,
+      "source": "Felyne",
+      "target": ""
+    },
+    {
+      "index": 961,
+      "source": "うす桃",
+      "target": ""
+    },
+    {
+      "index": 962,
+      "source": "うす栗",
+      "target": ""
+    },
+    {
+      "index": 963,
+      "source": "うす水",
+      "target": ""
+    },
+    {
+      "index": 964,
+      "source": "うす藤",
+      "target": ""
+    },
+    {
+      "index": 965,
+      "source": "うす紅",
+      "target": ""
+    },
+    {
+      "index": 966,
+      "source": "うす緑",
+      "target": ""
+    },
+    {
+      "index": 967,
+      "source": "茶",
+      "target": ""
+    },
+    {
+      "index": 968,
+      "source": "Water",
+      "target": ""
+    },
+    {
+      "index": 969,
+      "source": "赤",
+      "target": ""
+    },
+    {
+      "index": 970,
+      "source": "赤橙",
+      "target": ""
+    },
+    {
+      "index": 971,
+      "source": "影",
+      "target": ""
+    },
+    {
+      "index": 972,
+      "source": "紺",
+      "target": ""
+    },
+    {
+      "index": 973,
+      "source": "藤",
+      "target": ""
+    },
+    {
+      "index": 974,
+      "source": "黄金",
+      "target": ""
+    },
+    {
+      "index": 975,
+      "source": "Melynx",
+      "target": ""
+    },
+    {
+      "index": 976,
+      "source": "Pink Cat",
+      "target": ""
+    },
+    {
+      "index": 977,
+      "source": "Chestnut Cat",
+      "target": ""
+    },
+    {
+      "index": 978,
+      "source": "Red Cat",
+      "target": ""
+    },
+    {
+      "index": 979,
+      "source": "Shadow Cat",
+      "target": ""
+    },
+    {
+      "index": 980,
+      "source": "Blue Cat",
+      "target": ""
+    },
+    {
+      "index": 981,
+      "source": "Brown Cat",
+      "target": ""
+    },
+    {
+      "index": 982,
+      "source": "Green Cat",
+      "target": ""
+    },
+    {
+      "index": 983,
+      "source": "Deep and Wide",
+      "target": ""
+    },
+    {
+      "index": 984,
+      "source": "Deep and Narrow",
+      "target": ""
+    },
+    {
+      "index": 985,
+      "source": "Shallow and Wide",
+      "target": ""
+    },
+    {
+      "index": 986,
+      "source": "Shallow and Narrow",
+      "target": ""
+    },
+    {
+      "index": 987,
+      "source": "Traveler",
+      "target": ""
+    },
+    {
+      "index": 988,
+      "source": "Walker",
+      "target": ""
+    },
+    {
+      "index": 989,
+      "source": "Zenny Account",
+      "target": ""
+    },
+    {
+      "index": 990,
+      "source": "Zenny Death",
+      "target": ""
+    },
+    {
+      "index": 991,
+      "source": "Obstacle Course",
+      "target": ""
+    },
+    {
+      "index": 992,
+      "source": "Climbing Facility",
+      "target": ""
+    },
+    {
+      "index": 993,
+      "source": "Running Facility",
+      "target": ""
+    },
+    {
+      "index": 994,
+      "source": "Study Facility",
+      "target": ""
+    },
+    {
+      "index": 995,
+      "source": "Departure Facility",
+      "target": ""
+    },
+    {
+      "index": 996,
+      "source": "Add a Poogie (%d)",
+      "target": ""
+    },
+    {
+      "index": 997,
+      "source": "%s exchange",
+      "target": ""
+    },
+    {
+      "index": 998,
+      "source": "G Rank License",
+      "target": ""
+    },
+    {
+      "index": 999,
+      "source": "Change to %s",
+      "target": ""
+    },
+    {
+      "index": 1000,
+      "source": "First Costume",
+      "target": ""
+    },
+    {
+      "index": 1001,
+      "source": "Kirin Costume",
+      "target": ""
+    },
+    {
+      "index": 1002,
+      "source": "Smart Costume",
+      "target": ""
+    },
+    {
+      "index": 1003,
+      "source": "Cheerful Costume",
+      "target": ""
+    },
+    {
+      "index": 1004,
+      "source": "Wild Costume",
+      "target": ""
+    },
+    {
+      "index": 1005,
+      "source": "Hypnoc Costume",
+      "target": ""
+    },
+    {
+      "index": 1006,
+      "source": "Volganos Costume",
+      "target": ""
+    },
+    {
+      "index": 1007,
+      "source": "Espinas Costume",
+      "target": ""
+    },
+    {
+      "index": 1008,
+      "source": "Comrade Costume",
+      "target": ""
+    },
+    {
+      "index": 1009,
+      "source": "Sporty Costume",
+      "target": ""
+    },
+    {
+      "index": 1010,
+      "source": "Lively Costume",
+      "target": ""
+    },
+    {
+      "index": 1011,
+      "source": "Akura Costume",
+      "target": ""
+    },
+    {
+      "index": 1012,
+      "source": "Azul Costume",
+      "target": ""
+    },
+    {
+      "index": 1013,
+      "source": "Cool Costume",
+      "target": ""
+    },
+    {
+      "index": 1014,
+      "source": "Fine Costume",
+      "target": ""
+    },
+    {
+      "index": 1015,
+      "source": "Beru Costume",
+      "target": ""
+    },
+    {
+      "index": 1016,
+      "source": "Gospel Costume",
+      "target": ""
+    },
+    {
+      "index": 1017,
+      "source": "Winning Costume",
+      "target": ""
+    },
+    {
+      "index": 1018,
+      "source": "Miner Costume",
+      "target": ""
+    },
+    {
+      "index": 1019,
+      "source": "Paria Costume",
+      "target": ""
+    },
+    {
+      "index": 1020,
+      "source": "Magisa Costume",
+      "target": ""
+    },
+    {
+      "index": 1021,
+      "source": "Mischievous Costume",
+      "target": ""
+    },
+    {
+      "index": 1022,
+      "source": "Gatherer Costume",
+      "target": ""
+    },
+    {
+      "index": 1023,
+      "source": "Kamu Costume",
+      "target": ""
+    },
+    {
+      "index": 1024,
+      "source": "Nono Costume",
+      "target": ""
+    },
+    {
+      "index": 1025,
+      "source": "Tasty Costume",
+      "target": ""
+    },
+    {
+      "index": 1026,
+      "source": "Fishing Costume",
+      "target": ""
+    },
+    {
+      "index": 1027,
+      "source": "Legendary Costume",
+      "target": ""
+    },
+    {
+      "index": 1028,
+      "source": "Rainbow Costume",
+      "target": ""
+    },
+    {
+      "index": 1029,
+      "source": "Hope Costume",
+      "target": ""
+    },
+    {
+      "index": 1030,
+      "source": "Pokara Costume",
+      "target": ""
+    },
+    {
+      "index": 1031,
+      "source": "Poogie Costume 31",
+      "target": ""
+    },
+    {
+      "index": 1032,
+      "source": "Poogie Costume 32",
+      "target": ""
+    },
+    {
+      "index": 1033,
+      "source": "Poogie Costume 33",
+      "target": ""
+    },
+    {
+      "index": 1034,
+      "source": "Poogie Costume 34",
+      "target": ""
+    },
+    {
+      "index": 1035,
+      "source": "Poogie Costume 35",
+      "target": ""
+    },
+    {
+      "index": 1036,
+      "source": "Poogie Costume 36",
+      "target": ""
+    },
+    {
+      "index": 1037,
+      "source": "Poogie Costume 37",
+      "target": ""
+    },
+    {
+      "index": 1038,
+      "source": "Poogie Costume 38",
+      "target": ""
+    },
+    {
+      "index": 1039,
+      "source": "Poogie Costume 39",
+      "target": ""
+    },
+    {
+      "index": 1040,
+      "source": "Poogie Costume 40",
+      "target": ""
+    },
+    {
+      "index": 1041,
+      "source": "Poogie Costume 41",
+      "target": ""
+    },
+    {
+      "index": 1042,
+      "source": "Poogie Costume 42",
+      "target": ""
+    },
+    {
+      "index": 1043,
+      "source": "Poogie Costume 43",
+      "target": ""
+    },
+    {
+      "index": 1044,
+      "source": "Poogie Costume 44",
+      "target": ""
+    },
+    {
+      "index": 1045,
+      "source": "Poogie Costume 45",
+      "target": ""
+    },
+    {
+      "index": 1046,
+      "source": "Poogie Costume 46",
+      "target": ""
+    },
+    {
+      "index": 1047,
+      "source": "Poogie Costume 47",
+      "target": ""
+    },
+    {
+      "index": 1048,
+      "source": "Poogie Costume 48",
+      "target": ""
+    },
+    {
+      "index": 1049,
+      "source": "Poogie Costume 49",
+      "target": ""
+    },
+    {
+      "index": 1050,
+      "source": "Poogie Costume 50",
+      "target": ""
+    },
+    {
+      "index": 1051,
+      "source": "Poogie Costume 51",
+      "target": ""
+    },
+    {
+      "index": 1052,
+      "source": "Poogie Costume 52",
+      "target": ""
+    },
+    {
+      "index": 1053,
+      "source": "Poogie Costume 53",
+      "target": ""
+    },
+    {
+      "index": 1054,
+      "source": "Poogie Costume 54",
+      "target": ""
+    },
+    {
+      "index": 1055,
+      "source": "Poogie Costume 55",
+      "target": ""
+    },
+    {
+      "index": 1056,
+      "source": "Poogie Costume 56",
+      "target": ""
+    },
+    {
+      "index": 1057,
+      "source": "Poogie Costume 57",
+      "target": ""
+    },
+    {
+      "index": 1058,
+      "source": "Poogie Costume 58",
+      "target": ""
+    },
+    {
+      "index": 1059,
+      "source": "Poogie Costume 59",
+      "target": ""
+    },
+    {
+      "index": 1060,
+      "source": "Poogie Costume 60",
+      "target": ""
+    },
+    {
+      "index": 1061,
+      "source": "Poogie Costume 61",
+      "target": ""
+    },
+    {
+      "index": 1062,
+      "source": "Poogie Costume 62",
+      "target": ""
+    },
+    {
+      "index": 1063,
+      "source": "Poogie Costume 63",
+      "target": ""
+    },
+    {
+      "index": 1064,
+      "source": "Poogie Costume 64",
+      "target": ""
+    },
+    {
+      "index": 1065,
+      "source": "Poogie Costume 65",
+      "target": ""
+    },
+    {
+      "index": 1066,
+      "source": "Poogie Costume 66",
+      "target": ""
+    },
+    {
+      "index": 1067,
+      "source": "Poogie Costume 67",
+      "target": ""
+    },
+    {
+      "index": 1068,
+      "source": "Poogie Costume 68",
+      "target": ""
+    },
+    {
+      "index": 1069,
+      "source": "Poogie Costume 69",
+      "target": ""
+    },
+    {
+      "index": 1070,
+      "source": "Poogie Costume 70",
+      "target": ""
+    },
+    {
+      "index": 1071,
+      "source": "Poogie Costume 71",
+      "target": ""
+    },
+    {
+      "index": 1072,
+      "source": "Poogie Costume 72",
+      "target": ""
+    },
+    {
+      "index": 1073,
+      "source": "Poogie Costume 73",
+      "target": ""
+    },
+    {
+      "index": 1074,
+      "source": "Poogie Costume 74",
+      "target": ""
+    },
+    {
+      "index": 1075,
+      "source": "Poogie Costume 75",
+      "target": ""
+    },
+    {
+      "index": 1076,
+      "source": "Poogie Costume 76",
+      "target": ""
+    },
+    {
+      "index": 1077,
+      "source": "Poogie Costume 77",
+      "target": ""
+    },
+    {
+      "index": 1078,
+      "source": "Poogie Costume 78",
+      "target": ""
+    },
+    {
+      "index": 1079,
+      "source": "Poogie Costume 79",
+      "target": ""
+    },
+    {
+      "index": 1080,
+      "source": "Poogie Costume 80",
+      "target": ""
+    },
+    {
+      "index": 1081,
+      "source": "Poogie Costume 81",
+      "target": ""
+    },
+    {
+      "index": 1082,
+      "source": "Poogie Costume 82",
+      "target": ""
+    },
+    {
+      "index": 1083,
+      "source": "Poogie Costume 83",
+      "target": ""
+    },
+    {
+      "index": 1084,
+      "source": "Poogie Costume 84",
+      "target": ""
+    },
+    {
+      "index": 1085,
+      "source": "Poogie Costume 85",
+      "target": ""
+    },
+    {
+      "index": 1086,
+      "source": "Poogie Costume 86",
+      "target": ""
+    },
+    {
+      "index": 1087,
+      "source": "Poogie Costume 87",
+      "target": ""
+    },
+    {
+      "index": 1088,
+      "source": "Poogie Costume 88",
+      "target": ""
+    },
+    {
+      "index": 1089,
+      "source": "Poogie Costume 89",
+      "target": ""
+    },
+    {
+      "index": 1090,
+      "source": "Poogie Costume 90",
+      "target": ""
+    },
+    {
+      "index": 1091,
+      "source": "Poogie Costume 91",
+      "target": ""
+    },
+    {
+      "index": 1092,
+      "source": "Poogie Costume 92",
+      "target": ""
+    },
+    {
+      "index": 1093,
+      "source": "Poogie Costume 93",
+      "target": ""
+    },
+    {
+      "index": 1094,
+      "source": "Poogie Costume 94",
+      "target": ""
+    },
+    {
+      "index": 1095,
+      "source": "Poogie Costume 95",
+      "target": ""
+    },
+    {
+      "index": 1096,
+      "source": "Poogie Costume 96",
+      "target": ""
+    },
+    {
+      "index": 1097,
+      "source": "Poogie Costume 97",
+      "target": ""
+    },
+    {
+      "index": 1098,
+      "source": "Poogie Costume 98",
+      "target": ""
+    },
+    {
+      "index": 1099,
+      "source": "Poogie Costume 99",
+      "target": ""
+    },
+    {
+      "index": 1100,
+      "source": "Poogie Costume 100",
+      "target": ""
+    },
+    {
+      "index": 1101,
+      "source": "Poogie Costume 101",
+      "target": ""
+    },
+    {
+      "index": 1102,
+      "source": "Poogie Costume 102",
+      "target": ""
+    },
+    {
+      "index": 1103,
+      "source": "Poogie Costume 103",
+      "target": ""
+    },
+    {
+      "index": 1104,
+      "source": "Poogie Costume 104",
+      "target": ""
+    },
+    {
+      "index": 1105,
+      "source": "Poogie Costume 105",
+      "target": ""
+    },
+    {
+      "index": 1106,
+      "source": "Poogie Costume 106",
+      "target": ""
+    },
+    {
+      "index": 1107,
+      "source": "Poogie Costume 107",
+      "target": ""
+    },
+    {
+      "index": 1108,
+      "source": "Poogie Costume 108",
+      "target": ""
+    },
+    {
+      "index": 1109,
+      "source": "Poogie Costume 109",
+      "target": ""
+    },
+    {
+      "index": 1110,
+      "source": "Poogie Costume 110",
+      "target": ""
+    },
+    {
+      "index": 1111,
+      "source": "Poogie Costume 111",
+      "target": ""
+    },
+    {
+      "index": 1112,
+      "source": "Poogie Costume 112",
+      "target": ""
+    },
+    {
+      "index": 1113,
+      "source": "Poogie Costume 113",
+      "target": ""
+    },
+    {
+      "index": 1114,
+      "source": "Poogie Costume 114",
+      "target": ""
+    },
+    {
+      "index": 1115,
+      "source": "Poogie Costume 115",
+      "target": ""
+    },
+    {
+      "index": 1116,
+      "source": "Poogie Costume 116",
+      "target": ""
+    },
+    {
+      "index": 1117,
+      "source": "Poogie Costume 117",
+      "target": ""
+    },
+    {
+      "index": 1118,
+      "source": "Poogie Costume 118",
+      "target": ""
+    },
+    {
+      "index": 1119,
+      "source": "Poogie Costume 119",
+      "target": ""
+    },
+    {
+      "index": 1120,
+      "source": "Poogie Costume 120",
+      "target": ""
+    },
+    {
+      "index": 1121,
+      "source": "Poogie Costume 121",
+      "target": ""
+    },
+    {
+      "index": 1122,
+      "source": "Poogie Costume 122",
+      "target": ""
+    },
+    {
+      "index": 1123,
+      "source": "Poogie Costume 123",
+      "target": ""
+    },
+    {
+      "index": 1124,
+      "source": "Poogie Costume 124",
+      "target": ""
+    },
+    {
+      "index": 1125,
+      "source": "Poogie Costume 125",
+      "target": ""
+    },
+    {
+      "index": 1126,
+      "source": "Poogie Costume 126",
+      "target": ""
+    },
+    {
+      "index": 1127,
+      "source": "Poogie Costume 127",
+      "target": ""
+    },
+    {
+      "index": 1128,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 1129,
+      "source": "{c05}名前　　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1130,
+      "source": "{c05}誕生日　　：{/c}%d月%d日",
+      "target": ""
+    },
+    {
+      "index": 1131,
+      "source": "{c05}空腹度　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1132,
+      "source": "{c05}健康具合　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1133,
+      "source": "{c05}服装　　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1134,
+      "source": "{c05}ＬＶ　　　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 1135,
+      "source": "{c05}かしこさ　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 1136,
+      "source": "{c05}運動力　　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 1137,
+      "source": "{c05}頑張り力　：{/c}%d",
+      "target": ""
+    },
+    {
+      "index": 1138,
+      "source": "{c05}スキルカフ：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1139,
+      "source": "{c05}　　　　　：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 1140,
+      "source": "{c05}服装　　　：%s",
+      "target": ""
+    },
+    {
+      "index": 1141,
+      "source": "Poogie's Ranch functions",
+      "target": ""
+    },
+    {
+      "index": 1142,
+      "source": "and its appearances in Quests",
+      "target": ""
+    },
+    {
+      "index": 1143,
+      "source": "will be explained below.",
+      "target": ""
+    },
+    {
+      "index": 1144,
+      "source": "About Poogie Ranch",
+      "target": ""
+    },
+    {
+      "index": 1145,
+      "source": "施設の設置について",
+      "target": ""
+    },
+    {
+      "index": 1146,
+      "source": "クエスト中のプーギー",
+      "target": ""
+    },
+    {
+      "index": 1147,
+      "source": "配置変更について",
+      "target": ""
+    },
+    {
+      "index": 1148,
+      "source": "名前表示",
+      "target": ""
+    },
+    {
+      "index": 1149,
+      "source": "スキルカフについて",
+      "target": ""
+    },
+    {
+      "index": 1150,
+      "source": "スキルカフの生産と装着、回収",
+      "target": ""
+    },
+    {
+      "index": 1151,
+      "source": "スキルカフの注意点",
+      "target": ""
+    },
+    {
+      "index": 1152,
+      "source": "【プーギー牧場とは？】\nマイトレの３段目にある、プーギーを育成\nするための施設です。\n\nポイントを消費してやって来るプーギーに、\nさまざまな行動・運動をさせて「運動力」や\n「がんばり力」「かしこさ」といったものを\n育成させることができます。\n（３０ポイントにつき１匹やって来る）\n\n施設の中には、育成させたプーギーを飼い主\nが出発したクエストに出現させ、アイテムを\n渡して（落として）くれるものがあります。",
+      "target": ""
+    },
+    {
+      "index": 1153,
+      "source": "【施設の設置について】\nプーギー牧場は、初期状態では何も設置され\nていません。ポイントを消費することで施設\nを建設し、設置することができます。\n（３０ポイントにつき１箇所の設置が可能）\n\n実際の反映は、ポイントが貯まった翌日以降\nに入り直すことで行われます。\n\nひとつの施設に複数のプーギーを同時に設置\nすることはできないので、その場合はどちら\nかのプーギーを別の施設に設置するか、休憩\nを取らせてください。",
+      "target": ""
+    },
+    {
+      "index": 1154,
+      "source": "【クエスト中のプーギー】\n出発施設に配置したプーギーは、実際のクエ\nスト中に登場し、アイテムを置いて（落とし\nて）くれます。\n\nどのタイミングで、どんなアイテムを持って\nきてくれるか、１回のクエスト中に何回登場\nしてくれるのかは、そのプーギーの育成状態\nによって変化するので、他の施設も利用して\nプーギーを育成させてください。\n\nプーギーが持ってくるアイテムは、飼い主が\n持っているアイテムではないので、倉庫から\n減ることはありません。",
+      "target": ""
+    },
+    {
+      "index": 1155,
+      "source": "基本は飼い主が出発したクエストに登場する\nのですが、次のクエストには登場しません。\n　　・はじめてのクエスト受付からの受注\n　　・公式狩猟大会用クエスト\n　　　（韋駄天杯、猟団対抗韋駄天杯）\n　　・アイテム持込制限のクエスト\n　　・大闘技会\n　　・狩人道場の各種演習\n　　・睡眠学習\n\n一度出発設定を行えば、他の設定に変更する\nまで反映されます。また、その間にマイトレ\nで見かけることが出来ませんが、逃げ出した\nわけではないので、ご安心ください。\n",
+      "target": ""
+    },
+    {
+      "index": 1156,
+      "source": "出発設定の後、設定を変更しただけでは戻っ\nて来ません。クエストに行ってからマイトレ\nに来ると、マイトレに戻ってきています。\n\n出発施設でプーギーをクエスト中に登場させ\nているときは、クエストから戻ってきたら、\n一度マイトレに足を運び、出発施設のそばに\nある「わらの山」を調べてみてください。\n飼い主の真似をしてアイテムを持ち帰って\n来ているかも知れません。",
+      "target": ""
+    },
+    {
+      "index": 1157,
+      "source": "【配置変更について】\n設置した施設にプーギーを配置したり、すで\nに施設に配置しているプーギーの配置場所を\n変更するための項目です。\n\nこの指示板にある「配置変更」を選択し、\n配置したい（変更をしたい）プーギーを選択\nして、そのプーギーをどこに設置したいか、\nもしくは休憩させたいかを選択します。\n\n決定すると一旦画面が暗転し、復帰すると\n設定が反映された状態になります。\n",
+      "target": ""
+    },
+    {
+      "index": 1158,
+      "source": "出発施設に関しては、暗転から戻った後に、\n専用の出発イベントが開始されますが、\nキャンセル操作で固定カメラを解除すること\nができます。\n\n配置変更は、１回の設定変更で複数をまとめ\nて行うことが出来ます。\nその中に出発施設があった場合も、設定が\n完了した後に出発イベントが再生されます。\n",
+      "target": ""
+    },
+    {
+      "index": 1159,
+      "source": "【名前表示】\n出発用施設に配置したプーギーがクエスト中\nに登場する際、プーギーの頭上に名前の表示\nをする・しない設定を行うための項目です。\n設定内容は次の３つです。\n\n「プーギー名を表示」\n　　　　…プーギーの名前を表示します。\n「飼い主名を表示」\n　　　　…飼い主の名前を表示します。\n「表示しない」\n　　　　…頭上の表示を行いません。\n",
+      "target": ""
+    },
+    {
+      "index": 1160,
+      "source": "これにより、見た目が全く同じのプーギーで\nも、どれが自分のプーギーかを、簡単に確認\nすることができるようになります。\n\nなお、この設定はクエスト中のみが対象とな\nり、それ以外の場所では対象外となります。\n",
+      "target": ""
+    },
+    {
+      "index": 1161,
+      "source": "【スキルカフについて】\nスキルカフとは、プーギーの服に装着させる\n装飾品をいいます。\n\nこれまでの武具構成で「あと＋１あれば発動\nするのに」といったスキルなども、スキルカ\nフの性能が適していれば、装着させることで\n発動させることができるようになります。\n\nまた、スキルカフの種類によっては、スキル\nカフ単体で発動するだけの能力を持ったもの\nも存在しています。\n",
+      "target": ""
+    },
+    {
+      "index": 1162,
+      "source": "【スキルカフの生産と装着、回収】\nスキルカフは、これまでの装飾品同様、\n武具工房で生産することで、入手できます。\n\n生産したスキルカフは、武具工房で装着・回\n収することができるほか、マイトレでも装着\nと回収が行えます。マイトレの場合は、マイ\nトレ管理人に話しかけ、「プーギー」の項目\n内にある「スキルカフ」を選択することで\n行えます。\n",
+      "target": ""
+    },
+    {
+      "index": 1163,
+      "source": "【スキルカフの注意点】\nプーギーは最大で３匹まで飼うことができま\nすが、ステータスに反映されるプーギーは、\n【出発用施設から出発しているプーギー】\nのみとなります。\n（スキルカフを装着させても、出発設定に\nなっていないと、スキル反映しません。\n＝ステータス画面にも反映されません）\n",
+      "target": ""
+    },
+    {
+      "index": 1164,
+      "source": "また、スキルカフには、\n・服に装着可能なスロットは２つ\n・スキルカフの必要スロットは１～２\n・ポイントで購入した服には一部の\n　スキルカフが装着できない\nといったルールがあります。\n（スキルカフの詳細や、実際に装着する際に\n表示されるメッセージを確認してください）\n",
+      "target": ""
+    },
+    {
+      "index": 1165,
+      "source": "クエスト中にプーギーが使用\nするアイテムを設定します。\n（※アイテムボックスから使用します）",
+      "target": ""
+    },
+    {
+      "index": 1166,
+      "source": "{c05}アイテム　：{/c}%s",
+      "target": ""
+    }
+  ]
+}

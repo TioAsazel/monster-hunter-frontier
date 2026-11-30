@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfgao.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "gao/skill_names_zenith",
+    "fingerprint": "a012ba94fbc9d090"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "状態異常を無効化",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "状態異常をすべて無効化",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "スタミナ減少無効【小】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "スタミナ減少無効【大】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "属性攻撃力強化",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "会心率上昇【小】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "会心率上昇【大】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "女神の赦し",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "女神の抱擁",
+      "target": ""
+    }
+  ]
+}

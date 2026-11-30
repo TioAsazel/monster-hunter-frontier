@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4c0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Meowka Pot - Empty",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Meowka Pot - White",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Meowka Pot - Puce",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Meowka Pot - Blue",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Meowka Pot - Green",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Meowka Pot - Gold",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Meowka Pot - Red",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Meowka Pot - Rnbw",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "----------------",
+      "target": ""
+    }
+  ]
+}

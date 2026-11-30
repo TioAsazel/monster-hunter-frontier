@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_150",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "…。\n\n…。\n\n…気が散るニャ。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "な、なにかニャ？\n\nあまり話し掛けると危ないニャ。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "…ニャ？\n\nなにか用かニャ？\n運転中につき、会話はお断りしているニャ。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "…。\n\n…もう話せないニャ。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ニャッ…\n\nニャッ…\n\n楽しいニャッ。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "うんニャッ…\n\nうんニャッ…\n\nこれで鍛えて、オリオールみたいになるニャ。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "…ふうっ。\n\n結構、重労働ニャ。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ニャッ…\n\nニャッ…",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "…。\n\n…。\n||さん、…気が散るニャ。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "||さん。\nな、なにかニャ？\n\nあまり話し掛けると危ないニャ。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "…ニャ？\nあぁ、||さん。\n\nなにか用かニャ？\n運転中につき、会話はお断りしているニャ。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "…もう話は無理ニャ。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ニャッ…\n\nニャッ…\n\nいい汗かけるニャ。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "うんニャッ…\n\nうんニャッ…\n\n追い越せ！\nオリオールの筋肉ニャ！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "||さん、\n交代するかニャ？\n\n…うそだニャ。\n仕事を奪わないでニャ。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ニャッ漕ぎ…\n\nニャッ漕ぎ…",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "…。\n\n…。\n\n||さん。\n申し訳ないんニャけど、気が散るニャ。",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "な、なにかニャ？\n\n||さん、\nあまり話し掛けると危ないニャよ？",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "…ニャ？\nあぁ、||さんでしたかニャ。\n\n運転に集中したいので\n会話はごめんなさいですニャ。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "||さん、\nもう話は無理ニャ。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ニャッ…\n\nニャッ…\n\n||さん、\nこれがボクにとってのクエストなんだニャ。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "うんニャッ…\n\nうんニャッ…\n\nなかなかオリオールのような筋肉が付かないニャ！",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "これ以上の加速は無理\nニャけど、||さんのためにも、\n頑張って漕ぐニャ！",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ふうっ…\n\nニャッ…\n\nニャッニャッ…",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ニャ！！\n\n凄い大活躍だニャ！\n\nニャ！ニャ！",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ニャ、ニャ！！\n\n頑張れ！\n頑張れニャ！",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

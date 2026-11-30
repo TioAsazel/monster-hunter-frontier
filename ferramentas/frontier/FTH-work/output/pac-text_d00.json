@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d00",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "トレジャー隊を編成し\nお宝探しに出発させます。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "トレジャー隊から届いた\nお宝発見報告を確認できます。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "トレジャー隊の\n説明ページへ遷移します。",
+      "target": ""
+    }
+  ]
+}

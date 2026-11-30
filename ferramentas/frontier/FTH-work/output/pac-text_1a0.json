@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1a0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "我らが四姉妹、一太刀浴びせん！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "我らが太刀に曇り無し！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "我らが心に迷い無し！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "いざ、参る！！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "中々手応えが得られぬ…。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "思った以上に手強い…。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "各自、油断するな！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "うっ、攻撃がかすったか…。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ひるむな！それぐらい、怪我に入らぬ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "倍返しの気構えで行け！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "我らの攻撃をまだ耐えうるか！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "これはなんという好敵手！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "何としてもしとめん！",
+      "target": ""
+    }
+  ]
+}

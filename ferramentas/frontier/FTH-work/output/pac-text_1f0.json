@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1f0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "うちの猟団もやればできるんだ（多分、奇跡）。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "や、勝っちゃったー？でもーなんかビミョー。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "まだ息ありそうだよ～？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "まぁ、何はともあれお疲れ様でしたー。",
+      "target": ""
+    }
+  ]
+}

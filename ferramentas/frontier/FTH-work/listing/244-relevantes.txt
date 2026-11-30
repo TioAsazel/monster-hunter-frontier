@@ -1,0 +1,41 @@
+24 | Info
+25 | {k03}Info
+30 | Move
+38 | Info
+40 | Event Info
+41 | Personal Info
+55 | Bounty Info
+81 | Back to Food Select
+94 | {c18}Time Attack
+238 | {k15}{k16}{k17}{k18}Move
+    {k21}{k22}Zoom
+239 | {k01}Back
+248 | {k15}{k16}{k17}{k18}:Rotate
+    {k21}{k22}:Zoom
+261 | {k09}{/c}: Fire Bullet
+332 | Sit in Backup Pact Seat
+364 | {K001}{K011}: Back
+426 | {k04}Display ：All 　{k07}
+427 | {k04}Display ：HR　　{k07}
+428 | {k04}Display ：HC　　{k07}
+429 | {k04}Display ：G 　　{k07}
+430 | {k04}Display ：UL　　{k07}
+431 | {k04}Display ：Road　{k07}
+432 | Market Info
+437 | {k301}Baseline Stats
+438 | {k301}Equipped Stats
+439 | Info
+440 | {k05} {k08}　Change List
+442 | {k05}↑　　Change List　　 ↓{k08}
+457 | Route CP Price Info
+458 | Route CP Market Info
+490 | Move Menu is Unavailable
+516 | Move Menu
+530 | {k15}{k16}{k17}{k18}Move
+    {k21}{k22}Zoom
+      {k10}Preview
+532 | Toggle Preview      {k10}
+Remove Try On       {k04}
+Craft Try On        {k07}
+567 | Normal CP Price Info
+568 | Normal CP Market Info

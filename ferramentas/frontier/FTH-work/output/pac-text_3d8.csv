@@ -1,0 +1,59 @@
+index,source,target
+0,"Are you sure about
+throwing away this furniture?",
+1,"Are you sure about
+storing away this furniture?",
+2,"  ギャラリー倉庫がいっぱいで
+  収納できません
+",
+3,  回転状態をどうしますか？,
+4,"Are you sure you want
+overwrite this layout?",
+5,"Are you sure you want
+load this layout?",
+6,"Are you sure you want
+delete this layout?",
+7,"Are you sure you want
+save this layout?",
+8,"  読み込むレイアウトの中で
+  家具などが売られるなどして、
+	失われたものがあります。
+  その部分だけ削除しますか？
+  削除しない場合は、
+  その分、アイテムが置けません。",
+9,"  ギャラリー倉庫がいっぱいのため
+  収納出来ませんでした。
+  ギャラリー倉庫を整理して下さい。",
+10,"  ギャラリー倉庫がいっぱいのため
+  読み込みが出来ませんでした。
+  今のレイアウトを収納するだけの
+  スペースがギャラリー倉庫に
+  ありません。",
+11,"Only 5 Armor Stand can be
+placed at the same time.",
+12,"  ギャラリーに置ける限度を
+  超えてしまいます。
+  ギャラリーに置ける限度は
+  ５０個までです。",
+13,"  配置準備スペースにアイテムが
+  置いたままになっています。
+  配置して下さい。",
+14,"  家具のレイアウトを変更する場合には
+  現在ギャラリーにいる他のハンターや
+  入室しようとしている他のハンターに
+  {c05}退出して頂くことになります。
+  {/c}よろしいでしょうか？",
+15,  準備中です。,
+16,  家具レイアウトモードを終了しますか,
+17,"  家具で初期配置スペースに
+  置いたままのものがあります。
+  移動して下さい。",
+18,"Are you sure you want to
+remove all Armor Stand's equipment?",
+19,{k000}Confirm,
+20,"  家具が上に設置されているため
+  この場所で収納出来ません。
+  設置可能場所か、床で収納して下さい。",
+21,"  家具が上に設置されているため
+  この場所で捨てる事が出来ません。
+  設置可能場所か、床で捨てて下さい。",

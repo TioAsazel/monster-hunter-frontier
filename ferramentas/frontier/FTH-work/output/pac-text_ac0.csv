@@ -1,0 +1,14 @@
+index,source,target
+0,"Buy how many?
+
+　{k00}Purchase",
+1,Purchase for %dCP?,
+2,{/c}Select the item to purchase.,
+3,"{/c}購入するアイテムを選択して下さい。
+{c02}アイテムポーチがいっぱいです。
+（２０種類以上は持てません）",
+4,%7d CP,
+5,%dCP,
+6,"{/c}購入するアイテムを選択して下さい。
+
+{c06}装填可能！",

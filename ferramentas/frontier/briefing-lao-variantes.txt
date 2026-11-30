@@ -1,0 +1,51 @@
+=============== 06002d0.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Local: Fortaleza do Cerco (dia).
+Recompensa: 6400z.
+Boa cacada!
+=============== 06002d1.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Local: Fortaleza do Cerco (dia).
+Recompensa: 6400z.
+Boa cacada!
+=============== 06002d2.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Local: Fortaleza do Cerco (dia).
+Recompensa: 6400z.
+Boa cacada!
+=============== 06002n0.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Recompensa: 6400z.
+Boa cacada!
+=============== 06002n1.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Recompensa: 6400z.
+Boa cacada!
+=============== 06002n2.bin
+[subA] 龍薬石１個の納品
+[fail] Nao repelir a tempo / 報酬金ゼロ 拠点の耐久値ゼロ
+[contractor] 伝説 de Artesao
+[desc] 伝説 de Artesao.
+Alvo: LaoShan Lung. Abata o LaoShan Lung.
+Recompensa: 6400z.
+Boa cacada!

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_594",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "$ seems to love it!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "It seems pretty happy.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "It seems a little cheerful.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "$ got angry with you!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "・・・・・・・・",
+      "target": ""
+    }
+  ]
+}

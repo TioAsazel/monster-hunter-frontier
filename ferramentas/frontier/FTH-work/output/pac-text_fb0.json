@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fb0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%d/%d",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%d/{c02}%d{/c}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%s/%spt",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%s/{c02}%s{/c}pt",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%s / %spt",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%s…等",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{i140}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{i140}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{i142}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{i154}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{i133}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%02d:%02d   %s",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "\"%d\"Pt獲得。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "%sが\"%d\"Pt獲得。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "獲得エリア数が\"%d\"を突破しました！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "%sの累計獲得ポイントが\"%d\"Ptを突破しました！",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "モンスターの勢いが増しています。\n各所の必要ポイントが増加しました！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "I found a treasure!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "─ %4d.%2d.%2d ─",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%sが%dつ目の分岐ルート用に\"%d\"Pt獲得。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ーーーーー",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{c04}猟団優勢↑{/c}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{c05}猟団劣勢↓{/c}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c02}猟団劣勢↓↓{/c}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{c03}均衡状態{/c}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Acquisition area:",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Guild base",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Guild occupied territory",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Monster base",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Monster occupied territory",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Monster Battlefield",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Neutral zone",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "■場所：%s",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "■状況：%s",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "■迎撃ポイント：",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "■報酬：%s",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "■効果：%s",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "発動中",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "■クエスト：%s\n",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "マップ更新まで",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "分",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{i167}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{i14}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{i167}エリア選択",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{i14}エリア選択",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{k003}ログ表示",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "{i122}スクロール",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{k001}戻る",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{k001}戻る",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{/c}次のモンスター侵攻時間が{c05}【%02d:%02d】{/c}に迫っています！",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "猟団迎撃戦の戦況が変化しました！",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "GCP",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Achieved Special Guild Hall Requirements",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "%d more until Special Guild Hall",
+      "target": ""
+    }
+  ]
+}

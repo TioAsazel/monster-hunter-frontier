@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_248",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "City Gate",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Central Square",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Public Bar",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Arena",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Grand Priest",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Jumbo Village",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Tunnel",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Tunnel",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Tunnel",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Kokoto Village",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "My House",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "My House",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "My House",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "My House",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Mezeporta Square",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Beauty Salon",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "My Gallery",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "My Garden",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Special Event House",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "My Tore",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Hunter Camp",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Changing Room",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Pallone Caravan",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Guest House",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Guest House 2nd Floor",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Changing Room",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Suspicious Cat Hideout",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Blacksmith",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Public Bar",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Rasta Bar",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Exchange Bar",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "My Support",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "My Missions",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Hunting Skill Venue",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Prayer Fountain",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Special Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "MezFes Square",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "MezFes Square",
+      "target": ""
+    }
+  ]
+}

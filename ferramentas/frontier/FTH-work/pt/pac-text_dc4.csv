@@ -1,0 +1,12 @@
+index,source,target
+0,SA Series,Serie SA
+1,SB Series,Serie SB
+2,SC Series,Serie SC
+3,{c05}PA Series{/c},{c05}Serie PA{/c}
+4,{c05}PB Series{/c},{c05}Serie PB{/c}
+5,{c05}PC Series{/c},{c05}Serie PC{/c}
+6,SZ Series,Serie SZ
+7,{c05}PZ Series{/c},{c05}Serie PZ{/c}
+8,Basic Cuff,Pulseira Basica
+9,Upgraded Cuff,Pulseira Melhorada
+10,True Cuff,Pulseira Verdadeira

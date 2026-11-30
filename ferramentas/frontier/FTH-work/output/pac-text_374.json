@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_374",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Inbox",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "New Mail",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Sent Mail",
+      "target": ""
+    }
+  ]
+}

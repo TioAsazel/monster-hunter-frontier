@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_adc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}Now, hold up just a second!{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "We’re heading to Hunter Central:",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c02}<Mezeporta Square>{/c}.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "You’re still a rookie Hunter, so",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "don’t be alarmed if you find you",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "can't use all the facilities.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "That’s why it’s best to study some",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c02}<Hunting ABCs>{/c} at {c02}<Hunter Camp>{/c}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "with your fellow rookies first.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Then you'll be fine in the Square.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Next",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+2e4 rows 346 r15='\u3010Required Mats\u3011' r46='{/c}Select the weapon to craft.\n\n            '
+2d0 rows 7 r0=Weapons r1=Armors

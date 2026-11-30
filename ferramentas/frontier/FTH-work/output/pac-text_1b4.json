@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1b4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "己を磨いて、人目を引いて。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "洒落た身なりで、いざ絶島でともに舞おうぞ。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "仲間を信じて我剣を振るい、伐ってみせよう大巌竜。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "さあ来い、巌を纒いしものよ！　我々が相手になろう！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "いまこそ、9つの獣が奇跡の変態合体だ！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "……。（内容はともかく、口上が決まったからいいか。）",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "しかし、２人はキラキラしててお似合いだねー。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "こっちは大胆な胸元に目が釘付けだわ～。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "私の装備のどれかと目が合った人、手を挙げたまえ！",
+      "target": ""
+    }
+  ]
+}

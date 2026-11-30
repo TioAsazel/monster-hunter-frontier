@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_900",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Vagrant",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Vagrant",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Stranger",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Ranger",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Rookie Hunter",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ウッドマン",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Warden",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Egg Thief",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Beast Slayer",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Bone Duster",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Warrior",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ブルファイター",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Berserker",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Mercenary",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Bounty Hunter",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ベテランアタッカー",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "アイアンブレイカー",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Samurai",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "グランドウォーカー",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Strider",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Explorer",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Weapon Master",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Battle Master",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Black Dragon Destroyer",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Forest Guardian",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ロードオブハンター",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Glorious Braver",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Champion",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Hero",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Monster Hunter",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Monster Hunter G",
+      "target": ""
+    }
+  ]
+}

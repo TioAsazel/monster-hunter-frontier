@@ -1,0 +1,6 @@
+index,source,target
+0,Equipment{/c},
+1,Equipment {c02}Quest{/c},
+2,Equipment {c02}Quest[ON]{/c},
+3,Equipment {c04}Town{/c},
+4,Equipment {c04}Town[ON]{/c},

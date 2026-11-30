@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1090",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Floor/Wall/Ceiling{j}Table (S){j}Table (L){j}Kitchen{j}Bed{j}Bookshelf",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Purchase Theme{j}Change Theme{j}Change Furniture",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Purchase Complete{j}Renovation is not complete,\nso this cannot be used.{j}That'll be %d points.\nDoes that sound reasonable?{j}Purchase for %d Points?",
+      "target": ""
+    }
+  ]
+}

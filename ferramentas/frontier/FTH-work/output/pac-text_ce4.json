@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ce4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Weapon Art (Sm)",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Weapon Art (Med)",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Weapon Art (Lg)",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "The attack power of the weapon increases a little.\nThe effect increases with small, medium, and large.",
+      "target": ""
+    }
+  ]
+}

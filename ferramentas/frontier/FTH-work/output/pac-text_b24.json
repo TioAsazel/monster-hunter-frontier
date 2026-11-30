@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b24",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "HL Stamp",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "EX Stamp",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Check/Exchange Stamps",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Press HL Stamp",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "What's the HL Plan?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Press Extra Stamp",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "What's the Extra Plan?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Exchange Hunter Life Ticket",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exchange Extra Ticket",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Exchange One Year Perk Ticket",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "What are Smithy Tickets?",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k00}:Back",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Check stamps.\n\n{k00}:Use         {k01}:Back",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Perk for Playing from %d/%d",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Stamps Pressed: %d",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Stamp Cost: %d",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Obtainable Items: %s %d",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Exchange?",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Stamps Used: %d",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Items Obtained: %s %d",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%s has been sent to the",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Smithy Pick-up Box.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "You don't have enough stamps.",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "To exchange for %s,",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "you'll need %d more.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "HL Reward",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "ＨＬリワードを",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%d個獲得しました。",
+      "target": ""
+    }
+  ]
+}

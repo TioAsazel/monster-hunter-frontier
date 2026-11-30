@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_220",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}イベント（クエスト）名",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c05}%s",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}特典アイテム",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}%s",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}特別イベント終了日",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}%d.%02d.%02d",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c02}※この特別イベントは終了しています。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "１２３４５６７８９０１２３４５６",
+      "target": ""
+    }
+  ]
+}

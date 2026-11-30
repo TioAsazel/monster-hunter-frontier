@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_62c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ワールド内全体(最大1000人)に対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "今いる場所(広場、街)の全施設内に対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "猟団メンバーに対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "同盟メンバーに対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "クエストパーティーメンバーに対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "あなただけに対しての発言を表示します",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "あなたがどこに対して発言をするのか指定します",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%s %s へジャンプします。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%s %s %s へジャンプします。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ジャンプ先が不正です。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ハンターランクがエリアとマッチしません。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "現在、貴方が居る場所です。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "特定の操作中はジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "クエスト受注中はジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ジャンプ操作を行えない場所に居ます。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "全員",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "ワールドチャットを短時間内に連続で利用することはできません。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "同じ文章を短時間内に連続で入力することはできません。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Ravi",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ジャンプ先が【狩猟技昇段試合会場】のためジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "ハードがエリアとマッチしません。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "復帰区を利用する権限がありません。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ジャンプ先が【メゼフェス・ミニゲーム】のためジャンプできません。",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c54",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Ｇ級ギルド要請中\nまたはＧ級ハンター",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ＧＲ２ギルド要請中\nまたはＧＲ１以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ＧＲ３ギルド要請中\nまたはＧＲ２以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ＧＲ４ギルド要請中\nまたはＧＲ３以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ＧＲ５ギルド要請中\nまたはＧＲ４以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ＧＲ６ギルド要請中\nまたはＧＲ５以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ＧＲ７ギルド要請中\nまたはＧＲ６以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ＧＲ８ギルド要請中\nまたはＧＲ７以上のハンター",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

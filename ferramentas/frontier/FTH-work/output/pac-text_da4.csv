@@ -1,0 +1,45 @@
+index,source,target
+0,Arcane Info,
+1,Transcend Info,
+2,{c17}Requirement  : {c11}%s,
+3,{c17}Item Reqs    : {c11}%s,
+4,TR %d,
+5,%s%d個,
+6,"{/c}どの「%s」を使用しますか？
+使用するアイテムと個数を決めてください。",
+7,{c17}超越秘儀の使用設定{c18}【%s】,
+8,有効,
+9,無効,
+10,{/c}Upgrade Menu Display,
+11,{c17}≪%s≫,
+12,{c18}Learning Complete!,
+13,X%2d:,
+14,{/c}Upgrade,
+15,{/c}Back,
+16,{/c}Lock,
+17,"{/c}Not enough items.
+「%s」is required.",
+18,{/c}Already at max depth.,
+19,"{/c}%s
+の習得深度を高めますか？
+
+消費アイテム：
+%s
+合計  +%-5d",
+20,{c17}Active Effect,
+21,[None],
+22,[XS],
+23,[Sm],
+24,[Med],
+25,[Lg],
+26,[XL],
+27,[Target Item],
+28,%4d(%3d),
+29,"%s
+
+決定  合計  +%-5d",
+30,"%s%s  %d個
+",
+31,"習得深度が最大になるため、一部の
+アイテムは効果を発揮できませんが
+よろしいですか？",

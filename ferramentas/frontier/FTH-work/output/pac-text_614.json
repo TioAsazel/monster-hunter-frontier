@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_614",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Clothing",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Face",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hair",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hair Color",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Voice",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Next",
+      "target": ""
+    }
+  ]
+}

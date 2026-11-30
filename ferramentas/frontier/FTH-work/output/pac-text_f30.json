@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f30",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k346}　Overhead Slash",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k347}　Axe:Side Slash",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k347}　Swd:Continuous Slash",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k348}　Lightsword/Morph",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k349}　Axe:Rising Slash",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k349}　Swd:Nova Discharge",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k350}　Guard Absorb",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k70}　Dodge",
+      "target": ""
+    }
+  ]
+}

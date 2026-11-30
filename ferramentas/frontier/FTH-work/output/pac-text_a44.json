@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a44",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "　≪モンスター取引価格≫　",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": " Low Medium Hard",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "                ：変動状況",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "　　　　≪ＧＲ%dモンスター価格≫",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Monster Name       Pricing  Previous",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "                              ▲",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "                              ▼",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "                              ＝",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "                              ▲▲",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "                                 %-d",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "   ≪G Rank Monster Bounty Info≫",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "　　　『ギルドからのお知らせ』",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "現在はありません。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "現在相場の変動は停止しています。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "現在下記のモンスターに",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Ｇｚボーナスが付いています。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "     ≪G Rank Monster Pricing≫",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "現在下記のモンスターの",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "価格変動が停止しています。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": " ≪G Rank Monster Pricing≫",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Monster Name         Pricing",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "<<狩人珠情報>>",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "獲得可能な狩人色",
+      "target": ""
+    }
+  ]
+}

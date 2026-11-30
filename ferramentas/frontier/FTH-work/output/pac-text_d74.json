@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d74",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Display (Quality)",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Maximum",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quality Priority",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Performance Priority",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Custom",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "On",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Off",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Realistic Shadows (Town)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Realistic Shadows (Quest)",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Depth of Field",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "High Dynamic Range",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "SSAO",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "God Rays",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Anti-Aliasing",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Soft Particles",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Exit",
+      "target": ""
+    }
+  ]
+}

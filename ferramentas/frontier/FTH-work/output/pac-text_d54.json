@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d54",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Tower Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "General Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Party Investigation Status",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sighted Monsters",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Discovered Material",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%s%4d/%4d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Sky Corridor expedition has started",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "\nギルドは天廊内の調査のため、\n未知なる脅威に立ち向かう勇気\nあるハンターを募集中です。\n\nあなたの活躍で天廊の謎を\n解き明かしましょう！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%sの調査が進み安全が確保\nされました！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%sでカジュアルモードが\n選択可能になりました",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ギルドの征伐隊により、一時的\nに%sの安全が確保されてい\nます！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%sでカジュアルモードが\n選択可能になりました",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_714",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Quit Game",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Retire Quest",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Return to town",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Cancel Quest",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Rescue Signal",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Items",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Combine",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Quest Info",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Community",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Guild",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Bind F Key",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Hunter Navi",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Options",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "{c11}Cap Link{/c}",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Log In Info",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Retreat",
+      "target": ""
+    }
+  ]
+}

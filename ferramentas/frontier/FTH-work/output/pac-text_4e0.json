@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Exchange Ticket",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Daily Gift",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Poogie",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hunter Bento",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Buy to Box",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Bento Settings",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Saloon Lunch",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c18",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Mezeporta Guide",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Receive Instructor's Advice",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunt Prowess Match",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "狩猟技昇段試合会場へ移動する",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "狩猟技昇段試合とは？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c05}対象モンスター　：",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c05}退出制限　　　　：",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}発生中(あと%d秒)",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{/c}制限なし",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hunt Prowess Match",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "狩猟技段位ポイントが%dされました。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "？？？？？",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c05}出発まで　　　　：",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{/c}あと%d秒",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{/c}出発中",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "狩猟技クエストとは？",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "狩猟技段位とは？",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "退出制限って？",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "クエスト出発までの流れ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "狩猟技昇段試合会場内の説明",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "狩猟技昇段試合会場内では使用できません。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Henshu",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": " HC",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Zenith Species",
+      "target": ""
+    }
+  ]
+}

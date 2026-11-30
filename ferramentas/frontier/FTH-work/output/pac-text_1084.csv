@@ -1,0 +1,16 @@
+index,source,target
+0,{c05}Which monster is the target?{/c}{j}{j}{c02}≪Raviente≫{/c} at {c05}≪HR2≫{/c}{j}{c02}≪Violent Raviente≫{/c} at {c05}≪HR5≫{/c}{j}You may join if the requirements are met.{j}{j}Raviente{j}{j}Violent Raviente,
+1,"{c05}Participating in the Great Slaying{/c}{j}{j}You can check how many in the caravan have{j}joined the Great Slaying at the {c02}≪Top Left≫{/c}.{j}{j}{c02}≪Registration≫{/c} is currently underway. This{j}event is held after starting {c02}≪Great Slaying≫{/c}.{j}{j}In order to start {c02}≪Great Slaying≫{/c},{j}a minimum of 4P is required.{j}{c05}≪Great Slaying begins in 10 minutes{/c}{j}{c05} or if started earlier≫{/c}{j}{j}{k00} Close",
+2,Starburst Risotto{j}Pounding Ankake{j}Paella Priya{j}Golden Pilaf{j}Sticky Pasta{j}Crispy Fry{j}Toro Toro Stew{j}Crisp Salad{j}Sappari Marine{j}Melomeloquiche{j}Meow Noodle{j}Dan Soup{j}Dorri Grill{j}Fluffy Saute{j}Bee Steak{j}Explosion Burger{j}Secret Secret,
+3,"{c05}Participating in the Great Slaying{/c}{j}{j}You can check how many in the caravan have{j}joined the Great Slaying at the {c02}≪Top Left≫{/c}.{j}{j}{c02}≪Registration≫{/c} is currently underway. This{j}event is held after starting {c02}≪Great Slaying≫{/c}.{j}{j}In order to start {c02}≪Great Slaying≫{/c},{j}a minimum of 24P is required.{j}{c05}≪Great Slaying begins in 10 minutes{/c}{j}{c05} or if started earlier≫{/c}{j}{j}{k00} Close",
+4,{c05}Which monster is the target?{/c}{j}{j}{c02}≪Raviente≫{/c} at {c05}≪HR2≫{/c}{j}{c02}≪Violent Raviente≫{/c} at {c05}≪HR5≫{/c}{j}{c02}≪Berserk Raviente≫{/c} at {c05}≪GR1≫{/c}{j}You may join if the requirements are met.{j}{j}Raviente{j}{j}Violent Raviente{j}{j}Berserk Raviente,
+5,"{c05}≪大討伐≫を開始する前に
+
+{/c}大討伐はランド単位でモンスター討伐を目的と
+しています。参加人数に達していれば任意に
+開始することができますが、その場合は
+みんなと開始の相談をしてから行いましょう。
+{c05}【誰とも相談せずに開始することは控えましょう】{/c}",
+6,{c05}Which monster is the target?{/c}{j}{j}{c02}≪Raviente≫{/c} at {c05}≪HR2≫{/c}{j}{c02}≪Violent Raviente≫{/c} at {c05}≪HR5≫{/c}{j}{c02}≪Berserk Raviente≫{/c} at {c05}≪GR1≫{/c}{j}{c02}≪Extreme Raviente≫{/c} at {c05}≪GR1≫{/c}{j}You may join if the requirements are met.{j}{j}Raviente{j}{j}Violent Raviente{j}{j}Berserk Raviente{j}{j}Extreme Raviente,
+7,{c05}Which monster is the target?{/c}{j}{j}{c02}≪Raviente≫{/c} at {c05}≪HR2≫{/c}{j}{c02}≪Violent Raviente≫{/c} at {c05}≪HR5≫{/c}{j}{c02}≪Berserk Raviente (Practice)≫{/c} at {c05}≪GR1≫{/c}{j}{c02}≪Berserk Raviente≫{/c} at {c05}≪GR1≫{/c}{j}{c02}≪Extreme Raviente≫{/c} at {c05}≪GR1≫{/c}{j}You may join if the requirements are met.{j}{j}Raviente{j}{j}Violent Raviente{j}{j}Berserk Raviente (Practice){j}{j}Berserk Raviente{j}{j}Extreme Raviente,
+8,"{c05}Participating in the Great Slaying{/c}{j}{j}You can check how many in the caravan have{j}joined the Great Slaying at the {c02}≪Top Left≫{/c}.{j}{j}{c02}≪Registration≫{/c} is currently underway. This{j}event is held after starting {c02}≪Great Slaying≫{/c}.{j}{j}In order to start {c02}≪Great Slaying≫{/c},{j}a minimum of 4P is required.{j}{c05}≪Great Slaying begins in 10 minutes{/c}{j}{c05} or if started earlier≫{/c}{j}{j}{k00} Close",

@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_478",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Super Watering Can\nRental Period: 10 Uses\nGain: Herbs, Liquids",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Super Broom\nRental Period: 10 Uses\nGain: Containers, Claws",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Super BBQ Spit\nRental Period: 10 Uses\nGain: Meat",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Super Pickaxe\nRental Period: 10 Uses\nGain: Ore",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Super Bugnet\nRental Period: 10 Uses\nGain: Honey, Bugs",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Super Meowka Pot\nRental Period: 12 Uses\nGain: Consumable Items",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c18}Lucky Watering Can:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c18}Lucky Broom:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c18}Lucky BBQ Spit:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c18}Lucky Pickaxe:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c18}Lucky Bugnet:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c18}Lucky Meowka Pot:\nCan still be used or has\nalready been purchased.{c17}",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_cd8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "スキル習得条件【体力・スタミナ系】",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "スキル習得条件【攻撃系】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "スキル習得条件【防御系】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "スキル習得条件【剣士系】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "スキル習得条件【ガンナー系】",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "スキル習得条件【耐性系】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "スキル習得条件【状態異常系】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "スキル習得条件【ダメージ保護系】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "スキル習得条件【アイテム使用系】",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "スキル習得条件【マップ・探知系】",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "スキル習得条件【その他】",
+      "target": ""
+    }
+  ]
+}

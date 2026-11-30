@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_264",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Jumbo Breaking News",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunter Life Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Local Life",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Villager Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Facility Guide",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "The hottest village topics.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Useful info for all Hunters.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Useful info for living here.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Articles about the local folk.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Info about village facilities.",
+      "target": ""
+    }
+  ]
+}

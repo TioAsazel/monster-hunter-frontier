@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_470",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Super Watering Can",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Super Broom",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Super BBQ Spit",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Super Pickaxe",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Super Bugnet",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Super Meowka Pot",
+      "target": ""
+    }
+  ]
+}

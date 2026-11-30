@@ -1,0 +1,771 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-%s-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i101}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{i102}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lv%d",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "★",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}祈りを込める祈珠を選択して下さい。{c17}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c05}本日はすでに祈珠を選択しています。{c17}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}この章では、祈珠は選択できません。{c17}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c05}祈珠の色を変更しました。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c05}祈珠の色を変更できませんでした。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c05}レベルが最大のため、選択できません。{c17}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c05}祈珠情報の集計中につき、祈珠を選択できません。{c17}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c85}{i101}発動者のみ{c84}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c85}{i102}ＰＴ全体{c84}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【総歌玉数/祈歌回数】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "【全体結果】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "【祈歌の獲得条件/鏗鏗の祈珠発動条件】",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "【個人結果】",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "サーバー合計",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "%s",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "%2d回 %s個 達成",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "合計",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "%d日目",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "%d回",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "-----",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "%s個",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "鏗鏗Lv%d",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "鏗鏗Lv%d %s個 達成",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "%3d",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "【%s】",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "There is no bonus currently.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Time",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "%d.%d.%d",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "%02d:%02d～%02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "No time specified",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Rank Band",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "ＨＲ２～ＨＲ４",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "ＨＲ５～ＨＲ７",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "ＧＲ１～",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Rank Band Not Set",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Destination",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Day or Night",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Day Time",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Night Time",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Species",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Type",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Monster Name",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Quest Name",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Burst Species",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Origin Species",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Exotic Species",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Zenith Species",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "★1 Zenith",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "★2 Zenith",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "★3 Zenith",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "★4 Zenith",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "%d.%d.%d %02d:%02d～",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "%d.%d.%d %02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Do you wish to activate the effect?",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Effect activated.",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "■祈歌の残り回数：　あと%d回",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "■状態　　　　　：　発動中（残り時間　あと%d分）",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "■状態　　　　　：　未発動",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "■祈歌武器　　　：　効果発動中(残り時間 あと%d分)",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "■祈歌武器　　　：　発動中(コース継続)",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "■祈歌武器　　　：　未発動",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "■祈歌武器　　　：　装備なし",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "■効果内容　　　：",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "ー",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "%d回",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "■スキル内容（ギルド貢献ポイントと交換）：",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "■説明：",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "{c85}{i101}…発動者のみ効果を発揮／{i102}…パーティ全体に効果を発揮{c84}",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "{c18}【個人】{c17}",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "累計歌玉",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "個人達成スコア",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "%9d",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "{c18}【猟団】{c17}",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "猟団に所属していません。",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "%3d:",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "%-18s",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "%9d",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{c18}【Current Ranking】{c17}",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "%5d:",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "歌玉",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "報酬内容",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "参加日数",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Ranking",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "%7d",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "%2d日参加",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "%d :",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "%-20s%5d個",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "個人達成スコア: %d",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "猟団に所属していません",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{c18}現在の順位:{c17} %s",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "個人達成スコア: %d",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "%d～%d位: ",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "GCP",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "%-20s%5dpt",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "%d位: ",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "個人歌玉数が0のためデータが取得できません",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ランキング集計中",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "歌玉数が0のためデータが取得できません",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "復帰猟団はランキング対象外です",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "{c05}個人達成報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "{c05}毎日報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "{c05}個人ランキング報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "{c05}猟団ランキング報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "{c05}アイテムはポーチかアイテムボックスへ送られます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "{c05}ギルド貢献ポイント報酬{/c}",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "受け取る報酬がありません",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "個人達成スコア　　　　　　%9d",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "猟団の累計歌玉　　　　　　%9d",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "ギルド貢献ポイントに換算",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "↓　　　↓　　　↓",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "ギルド貢献ポイント　　　　%9d",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "{c18}個人ランキング{c17}",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "{c18}猟団ランキング{c17}",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "{c18}【ランキング】{c17}",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "サーバー１",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "サーバー４",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "サーバーＷ1",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "解放レベル：%d",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "発動数",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "{c18}スキル名",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "{c18}スキル内容",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "{c18}解放レベル",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "{c17}レベル：%d",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "{c18}制限事項",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "{c17}・交換後、すぐ利用可能となります。\n{c17}・複数種の交換はできないので、\n{c17}　残りがあっても上書きされます。",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "{c02}スキルを交換する前に\n{/c}・スキルは「戦歌の章」でのみ利用可能です。\n{/c}・すでに交換して残り数のある状態で、\n{/c}異なるスキルの交換をする場合、\n{/c}スキル情報はリセット（上書き）されます。\n\n{/c}よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "スキル「%s」が%d回分発動します。",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "{k039}Change View",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "{k003}Change View",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "{i167}Select",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "{k000}Confirm",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "{i167}All/Own Swap",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "{k004}　　　　　{k007}",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "{k003}Info",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "{k000}Activate",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "{k000}Close",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "{k001}戻る",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "{i101}",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "{i102}",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "{i168}",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "%s　%s",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "%s　%s　%s",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "{k003}Check Status",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "{k003}Select Prayer",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "{k003}Page Forward",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "【Bonus Quest】",
+      "target": ""
+    }
+  ]
+}

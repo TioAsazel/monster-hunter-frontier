@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_77c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "すべてを受信",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "プロフィールの通知",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "カプトモ申請の通知",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "タイムラインの通知",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "新着カプトークへの招待通知",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "新しいゲームの招待通知",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "＞戻る",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "受信しない",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": " 受信する ",
+      "target": ""
+    }
+  ]
+}

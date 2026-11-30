@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1008",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%3d:",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%-18s",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "%9d",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【Ranking】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c18}【Current Ranking】{c17}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Maximum Progress Ranking",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Hunting P Ranking",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "It will be displayed when you participate in the Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "You can see it if you're part of a Guild",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "復帰猟団では表示されません",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "＜Overall＞",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "＜Guild＞",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "＜Overall (Solo)＞",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "＜Guild (Solo)＞",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Maximum Progress Ranking",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Hunting P Ranking",
+      "target": ""
+    }
+  ]
+}

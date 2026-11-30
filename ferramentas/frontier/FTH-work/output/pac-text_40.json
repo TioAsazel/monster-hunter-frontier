@@ -1,0 +1,3046 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_40",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}Showing World Select・・・",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}Preparing Network・・・",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}Preparing Quest・・・",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}Returning to Public Bar・・・ Please wait・・・",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}Returning to Arena・・・ Please wait・・・",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}Returning to His Immenseness・・・ Please wait・・・",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}Returning to Town・・・ Please wait・・・",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "\n\n\n\n\n{/c}上記のＩＤを使用して接続します。\nよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{/c}新しいＩＤを取得して接続します。\nＩＤは最大３つまで取得できます。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}Logging Out・・・",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}Disconnecting due to idleness・・・",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{/c}Disconnecting due to idleness・・・",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{/c}Preparing to log out.\nPlease wait.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{/c}Disconnected due to instability.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{/c}Disconnected due to instability.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{/c}Hunter Rank insufficient.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}Entering Mezeporta Square・・・",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{/c}Moving to Mezeporta Square・・・",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{/c}Failed to move to Mezeporta Square.\nDisconnected from network.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{/c}Failed to swap rooms.\nReturning to original location.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{/c}Cannot enter, area full.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{/c}Failed to swap servers.\nReturning to original location.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{/c}Could not return to Mezeporta Square.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{/c}Selected Mezeporta Square unavailable.",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{/c}Cannot move from current Square.",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{/c}No where to move to.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{/c}Moving to Mezeporta Square・・・",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{/c}Retrieving World Information・・・",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{/c}Quest search failed.",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{/c}Moving・・・",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "\n                             \n\n{/c}上記のプレイヤーをリストから削除します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "\n                             \n\n{/c}            を削除しました。            \n",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{/c}プレイヤーを検索しています…。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{/c}No Results Found.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{/c}条件検索に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{/c}６桁のＩＤを入力してください。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{/c}１文字以上の名前を入力してください。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "\n\n\n{/c}上記のプレイヤーを、フレンドリストに登録しますか？",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{/c}自分自身を登録することはできません。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{/c}自分自身に送信することはできません。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{/c}フレンドリスト登録を中止しました。  ",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{/c}フレンドリストへの登録が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{/c}フレンドリストの上書きが完了しました。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{/c}フレンドリストへ上書き登録して\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{/c}フレンドリストへ新規登録します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{/c}フレンドリスト登録数に空きがありません。\n新規登録するには\n既存のデータを削除するなどの必要があります。",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "\n\n\n{/c}上記のプレイヤーの申請または登録を選択してください\n\nカプリンクでカプトモ申請をする\nMHFフレンドに登録する\n",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{/c}カプトモ申請が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{/c}既にカプトモ登録されています。",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{/c}何らかのエラーが発生しました。(1)",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "{/c}対象のCOGアカウントが見つからないので申請できません。",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{/c}カプトモパスが正しくありません。",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{/c}カプトモパスを入力せずにゲームを開始します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{/c}カプトモパスの入力を中止します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{/c}カプトモ申請済みです。",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{/c}カプトモ申請数の上限に達しています。",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "{/c}既にカプトモです。",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "{/c}カプトモ数の上限に達しています。",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "{/c}カプトーク一覧から削除します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "{/c}招待を削除します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "{/c}ジャンプすることができない場所です。",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "\n\n\n{/c}上記のプレイヤーを迷惑リストに登録し、\nメール、チャットの受信を拒否します。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "{/c}迷惑リスト登録を中止しました。",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "{/c}迷惑リストへの登録が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "{/c}迷惑リストの上書きが完了しました。",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "{/c}迷惑リストへ上書き登録して\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "{/c}迷惑リストへ新規登録します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "{/c}迷惑リスト登録数に空きがありません。\n新規登録するには\n既存のデータを削除するなどの必要があります。",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "\n\n\n{/c}上記のプレイヤーを迷惑リストから削除します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "{/c}削除の手続きを中止しました。",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "{/c}削除しました。",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "{/c}すでに８人まで指定されています。\nこれ以上は指定できません。",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "{/c}メールを送信しました。",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "{/c}The game will close.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "{/c}村(シングルプレイ)へ向かいます\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "{/c}The game will close.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "{/c}Returing to land selection.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "{/c}Specified player is offline.",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "{/c}Sending short mail.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "{/c}All searches failed.",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "{/c}ID is invalid.",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "{/c}Sending mail…",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{/c}You cannot send mail to yourself.",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{/c}Already entered.",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "{/c}Do you want to jump?",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "{/c}Would you like to join this group?",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "{/c}Selected group has been disbanded.",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "{/c}Selected group is full.",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "{/c}Initializing…",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "{/c}＜メール送信＞\n                                                  \n\n\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "{/c}\n    フレンドリストから選択    \n\nＩＤを入力\n\n\n {k01} 戻る     {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "{/c}\n          名前を入力          \n\nフレンドリストから選択\n\n\n {k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "{/c}\nＩＤを入力\n\n    フレンドリストから選択    \n\n\n {k01} 戻る     {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "{/c}自分自身を検索することはできません。",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{/c}      ネットワークを切断して      \nゲームメニューに戻ります。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "{/c}\nエリア内全検索\n\n      エリア内条件検索      \n\n全ランド検索\n\n\n {k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "{/c}\nクエスト全検索\n\n      クエスト条件検索      \n\n\n {k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "{/c}Searching for Groups...",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "{/c}該当するグループは\n見つかりませんでした。",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "{/c}詳細情報を取得しています…。",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "{/c}クエストに参加できません。\n選択中の街は解散になりました。",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "{/c}クエストの詳細は確認できません。\n\n受注されているクエストは解散、\nもしくは出発しています。",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "{/c}この街には現在ジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "{/c}このエリアには現在ジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "{/c}現在地にジャンプすることはできません。",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "{/c}\nチャット受信制限\n\n      メール受信制限      \n\n\n {k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "{/c}これまでのゲームデータを\nメモリーカード(PS2)に保存しますか？",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "{/c}   この部屋に入りますか？   ",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "{/c}入室者が制限されているため入室できません。",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "{/c}   パスワードが違います。   ",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "{/c}クエストに参加しました。\n出発口前で{k00}を押すと、\nクエスト出発準備が完了します。",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "{/c}クエストデータが一致していないため、\n参加することができません。\n\n①街へ入り直すことでイベント用データを\n　取得し、参加することが可能です。\n\n②もしくは、受注者のクエストデータが\n　最新のイベント用データでないため、\n　クエストに参加することはできません。",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "{/c}イベントクエストのダウンロードに失敗しました。\n街へ入り直すことでイベント用データを\n再度取得しなおす必要があるかもしれません。",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "{/c}Quest Requirements not met",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "{/c}クエスト参加条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "{/c}モンスターを飼っていない人は\n参加することができないクエストです。",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "{/c}モンスターを飼っていない人は\nリーダーを務めることができません。",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "{/c}ＷＡＮＴＥＤ契約料が不足しています。",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "{/c}    Quest reception is crowded.",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "{/c}Another player has already joined.",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "{/c}Quest has been dissolved.",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "{/c}Connection error.",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "{c05}Some members are not ready.\nAre you sure you want to depart?",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "{/c}Cancel Quest departure.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "{/c}Departing on Quest. Are you sure?",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "{/c}You cannot take any exams currently.",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "{/c}現在、古龍の襲撃はありません。\n古龍襲撃は{c05}毎週金曜～月曜{/c}です。\n\nWebで詳細を見る{c05}(ブラウザを起動します)\n{/c}閉じる",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "{/c}メモリーカード差込口~A00の\nメモリーカード(PS2)に\nＮＥＴファイルをセーブしました。",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "{/c}このメールの差出人は登録できません。",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "{/c}このメールには返信できません。",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "{c05}ご注意！\n\n{/c}現在のお客様のコースでは\nこのサービスのご利用はできません。\n{c02}ハンターライフコース{/c}に変更しますか？\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "{c05}ご注意！\n\n{/c}このサービスは、\nMHF公認ネットカフェでプレイ\nされているお客様専用です。\n\nMHF公認ネットカフェについて\n閉じる\n\n{c05}お近くのMHF公認ネットカフェから\n接続してください。",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "{/c}Operation cancelled.",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "{/c}Processing・・・",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "{/c}Connection error.",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "{/c}Searching.",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "{/c}Return to Mezeporta Square?",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "{/c}半角８文字をこえる\n名前は選択できません。",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "{/c}\n武具工房へ移動\n\n      {c10}大老殿へ移動      \n\n\n {/c}{k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "{/c}\n武具工房へ移動\n\n      大老殿へ移動      \n\n\n {/c}{k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "{/c}\n大衆酒場へ移動\n\n      {c10}大老殿へ移動      \n\n\n {/c}{k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "{/c}\n大衆酒場へ移動\n\n      大老殿へ移動      \n\n\n {/c}{k01} 戻る    {k00} 決定\n",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "{/c}このクエストの受付期間は終了しています。\nギルド受付でクエストキャンセル手続きを行ない、\n新たなクエストを受注してください。",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "{/c}  クエストの特殊条件と合っていません。  ",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "{/c}ランドへ移動(別の広場)\n\nワールドへ移動(別の区画)\n\nクエストボードへ移動\n\n求人板へ移動\n\n猟団部屋へ移動\n\n {/c}{k00} 決定    {k01} 戻る\n",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "{/c}\nExit Game\n\nReturn to Login Screen\n\n\n {k00} Confirm  {k01} Cancel\n",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "{/c} Would you like to join this group?",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "{/c}このグループに参加しますか？\n{c02}(ワールド、またはランドを移動する必要があります)",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "{/c}グループの参加条件に\nハンターランクがマッチしていません。",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "{/c}ジャンプしますか？\n{c02}(ランドを移動する必要があります)",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "{/c}Do you want to jump?",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "{/c}    この酒場に入りますか？    ",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "{/c}   本当に野にかえしますか？   ",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "{/c}リーダーがモンスターに与えるエサを選択中です。\nそのまましばらくお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "{/c}しばらくそのままお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "{/c}\nPublic Bar in this Land\n\nSearch for a Public Bar\n\n\n {/c}{k00} Confirm    {k01} Back\n",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "{/c}   無効なパスワードです。   ",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "{/c}     大闘技会は夜のみの開催     \nとなっています。",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "{/c}特殊条件を満たしていません。\n大闘技会では捕獲用アイテムの持ち込み\n及び、使用は禁止されています。\n    捕獲用アイテムを所持していない状態で    \n参加してください。",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "{/c}フレンド登録を制限しているプレイヤーです。\nこのプレイヤーから送られたメールからしか\nフレンド登録することはできません。",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "{/c}  募集文を選択してください。  ",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "{/c}    この演習のハイスコアとクリアタイムを    \nリセットしますか？",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "{/c}このクエストへの参加受付は終了しました。",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "{/c}保護設定が可能なメールは20件以下です",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "{/c}保護設定にしますか？",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "{/c}保護設定を解除しますか？",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "{/c}このメールは保護されています",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "{/c}このメールを削除してよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "{/c}自動選択に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "{c02}ユーザーＩＤ{/c}と{c02}パスワード{/c}を入力して下さい\nユーザーＩＤ：　　　　　\nパスワード：　　　　　　\n入力完了\n\n\n",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "{/c}受注可能なクエストがありません",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "{/c}参加権利がありません",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "{/c}クエストの受注条件を満たしていません。\n当該キャンペーンのシリアル認証を行って下さい。",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "{/c}猟団データを取得できなかった、または\n猟団に加入していないため使用できません。",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "{/c}無効な名前または文字列が含まれています。",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "{/c}猟団の作成は正常に終了しました。\n「猟団メニュー」をご確認ください。",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "{/c}猟団への加入申請は正常に行われました。\n猟団からの入団許可メールの通知をお待ち下さい。",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "{/c}猟団への加入申請を取り消しました。",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "{/c}猟団への加入申請処理を適用しました。",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "{/c}この名前の猟団を作成します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "{/c}猟団作成処理が正常に終了しませんでした。\n再度お試し下さい。",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "{/c}Disband Guild.\nConfirm?\n{c05}※All Guild Members will be removed.{/c}",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "{/c}猟団の解散を実行します。本当によろしいですか？\n{c05}※しばらくの間、猟団の作成または\n加入申請を行うことができなくなります。{/c}",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "{/c}猟団の解散は正常に終了しました。\n\n{c05}しばらくの間、猟団の作成または\n加入申請を行うことはできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "{/c}処理が正常に終了しませんでした。\n猟団の解散に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "{/c}Already joined a Guild\nor have applied to one",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "{/c}猟団に加入申請中か、すでに猟団を作成\nまたは加入しているため使用できません。",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "{/c}処理に失敗しました。\nしばらくしてから再度お試し下さい。",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "{/c}猟団へ加入申請します。\n本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "{/c}処理を中断しました。",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "\n\n\n{/c}上記のプレイヤーの処理に失敗しました。\n加入申請が取り消されている場合があります。",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "\n\n\n{/c}退団（除名）処理を行います。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "\n\n\n{/c}退団（除名）を実行します。\n{c05}取り消しはできません。本当によろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "{/c}退団（除名）処理は正常に終了しました。",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "{/c}加入申請を取り消します。本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "{/c}猟団長を辞任します。\nよろしいですか？\n{c05}※辞任した場合通常の猟団員となります。",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "{/c}猟団長の辞任を実行します。本当によろしいですか？\n{c05}※次の猟団長候補者がいない場合、辞任できません。\n{/c}",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "{/c}猟団長を辞任できませんでした。\n{c05}※辞任処理に失敗したか、\n次の猟団長候補がいない場合があります。",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "\n\n\n{/c}猟団長を辞任しました。\n上記のプレイヤーが新しい猟団長となりました。",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "{/c}その猟団名はすでに使われています。\n違う名前をご使用ください。",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "{c05}ご注意！{/c}\n\nＨＲ（ハンターランク）が{c05}１以上{/c}\nなければ猟団の作成はできません。",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "{/c}Learn more at the Official Website.\n{c05}(Launch Web Browser/NOT FUNCTIONAL!){/c}",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "{/c}しばらくの間、猟団の作成または\n加入申請を行うことはできません。\n\n詳しくは{c05}「猟団のきまり」{/c}を\nごらんください。{/c}",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "{/c}猟団に加入していないため\nポイントを寄付することはできません。",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "{/c}指定した猟団ポイントを寄付します。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "{/c}一度でも寄付した猟団ポイントは\n返却されることはありません。\n本当に寄付しますか？\n{c05}※上限に達していた場合は差額が返却されます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "{/c}猟団ポイントの寄付が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "{/c}猟団ポイントの寄付に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "{/c}猟団ポイントの寄付が完了しました。\n\n{c05}※上限値を超えたため、あまった\n猟団ポイントが返却されました。",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "{/c}ユーザーが見つかりませんでした。",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "{/c}Motto editing will end after confirmation.\nConfirm?",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "{/c}終了すると７日間は変更できません。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "{/c}猟団部屋の設置されている\n場所へジャンプします。\n{c02}(ランドを移動する必要があります)",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "{/c}猟団部屋に戻ります...しばらくお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "{/c}全てアイテムボックスに送りました。",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "{/c}送るアイテムがありません。",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "{/c}アイテムボックスに収まりません。",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "{/c}全てアイテムボックスに送ります。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "{/c}この機能は現在使用できません。\n今後のアップデートをお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "{/c}他の猟団員が操作中のため、\n現在は利用できません。\n終了を待ってからご利用ください。",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "{/c}ｘｘ未使用ｘｘ",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "{/c}Communication Failed.\nPlease try later.",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "{/c}Communicating・・・\nPlease wait・・・",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "{/c}Please wait until after maintenance\nto enter the Guild Hall.",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "{/c}猟団部屋の維持条件に満たない状態が\n３ヶ月経過し、改善されていないので、\n現在は猟団部屋に入れません。",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}エクストラコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n\n{c05}すでに預けられているアイテムは\n再度ご利用まで保管されています。",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}エクストラコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n\n{c05}すでに預けられているアイテムは、\nアイテムボックスや工房ボックスからしか出せません。",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}エクストラコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n\n{c05}すでに以前ご利用になり、その際にご購入\nいただいた品物は、そのままご使用いただけます。",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "{/c}Guild Hall cannot currently be used.",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "{/c}Only available to Guild Leader.",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "{/c}In use by another player.",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "{/c}No contest is in progress.",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "{c05}ご注意！\n\n{/c}現在のお客様のコースでは\nこのサービスのご利用はできません。\n{c02}ハンターライフコース{/c}に変更しますか？\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。\n\nまた以前ご利用になり、その間に預けてある\nアイテムがある場合、そのアイテムは\n再度ご利用まで保管されています。",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "{c05}ご注意！\n\n{/c}このサービスをご利用になるには\n{c02}ハンターライフコース{/c}と{c02}エクストラコース{/c}の\n購入が必要になります。\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。\n\nまた以前ご利用になり、その間に預けてある\nアイテムがある場合、そのアイテムは\n再度ご利用まで保管されています。",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}エクストラコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "{/c}追加依頼の報酬を受け取ってください。",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "{/c}同盟データを取得できなかった、または\n同盟に加入していないため使用できません。",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "{/c}無効な名前または文字列が含まれています。",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "{/c}同盟の作成は正常に終了しました。\n「同盟情報」をご確認ください。",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "{/c}同盟への加入申請は正常に行われました。\n同盟長からの加入許可メールの通知をお待ち下さい。",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "{/c}同盟への加入申請を取り消しました。",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "{/c}同盟への加入申請処理を適用しました。",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "{/c}この名前の同盟を作成します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "{/c}同盟作成処理が正常に終了しませんでした。\n再度お試し下さい。",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "{/c}同盟を解散します。\nよろしいですか？\n{c05}※盟友の猟団もすべて除名処分となります。{/c}",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "{/c}同盟の解散を実行します。本当によろしいですか？\n{c05}※しばらくの間、同盟の作成または\n加入申請を行うことができなくなります。{/c}",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "{/c}同盟の解散は正常に終了しました。\n\n{c05}しばらくの間、同盟の作成または\n加入申請を行うことはできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "{/c}処理が正常に終了しませんでした。\n同盟の解散に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "{/c}猟団ランク１以上の猟団長のみ\n同盟を作成することができます。",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "{/c}同盟に加入申請中か、すでに同盟を作成\nまたは加入しているため使用できません。",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "{/c}処理に失敗しました。\nしばらくしてから再度お試し下さい。",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "{/c}この同盟へ加入申請します。\n本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "{/c}処理を中断しました。",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "\n\n\n{/c}上記の猟団の処理に失敗しました。\n加入申請が取り消されている場合があります。",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "\n\n\n{/c}同盟からの脱退（または除名）処理を行います。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "\n\n\n{/c}同盟からの脱退（または除名）を実行します。\n{c05}取り消しはできません。本当によろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "{/c}同盟からの脱退（または除名）処理は正常に終了しました。",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "{/c}加入申請を取り消します。本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "{/c}同盟長を辞任します。\nよろしいですか？\n{c05}※辞任した場合通常の同盟員となります。",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "{/c}同盟長の辞任を実行します。本当によろしいですか？\n{c05}※次の同盟長候補者がいない場合、辞任できません。\n{/c}",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "{/c}同盟長を辞任できませんでした。\n{c05}※辞任処理に失敗したか、\n次の同盟長候補がいない場合があります。",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "\n\n\n{/c}同盟長を辞任しました。\n上記のプレイヤーが新しい同盟長となりました。",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "{/c}その同盟名はすでに使われています。\n違う名前をご使用ください。",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "{c05}ご注意！{/c}\n\nＨＲ（ハンターランク）が{c05}５以上{/c}\nなければ同盟の作成はできません。",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "{/c}Learn more at the Official Website.\n{c05}(Launch Web Browser/NOT FUNCTIONAL!){/c}",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "{/c}しばらくの間、同盟の作成または\n加入申請を行うことはできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "{/c}同盟から脱退します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "{/c}同盟からの脱退を実行します。\n{c05}取り消しはできません。本当によろしいですか？{/c}",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "{/c}新人猟団へ加入します。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "{c05}ご注意\n\n{/c}退団時のペナルティ期間。\n既に何かしらの猟団に加入している。\n\n等の理由で、新人猟団への加入が出来ません。",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "{/c}１文字以上入力してください。",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "{/c}無効な文字列が含まれています。",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "{/c}空白のみは無効です。",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "{/c}\n保存して終了します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "{/c}猟団マークの保存が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "{/c}猟団マークの保存に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "{/c}ランドへ移動(別の広場)\n\nワールドへ移動(別の区画)\n\nクエストボードへ移動\n\n求人板へ移動\n\n {/c}{k00} 決定    {k01} 戻る\n",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "{/c}\nExit without saving.\nAre you sure？",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "{/c}ここでは猟団マーク編集はできません。",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "{c05}<<公式狩猟試験>>{/c}突破、おめでとうございます！\n\n<<新人用ガイド>>から<<卒業証書>>を\n受け取ってください。",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "{c05}準備完了前のメンバーがいます。\nクエストに出発してよろしいですか？\n(対戦相手の出発準備を待って出発します)",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "{/c}クエストに出発します。よろしいですか？\n(対戦相手の出発準備を待って出発します)",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "{c05}Some members are not ready.\nAre you sure you want to depart?",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "{/c}対戦相手が居ません。",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "{/c}対戦相手の出発準備が整っていません。",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "{c05}ＶＳ.クエストで敗北した場合、リタイアした場合、\n契約の金品は全て没収され戻りません。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "{/c}選択した試練に投票します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "{/c}このクエストへの対戦受付は終了しました。",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "{/c}契約条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースでは\nこのサービスのご利用はできません。\n\n{c02}ハンターライフ継続コース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n\n{c05}コースをご購入された場合は、\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "{/c}\n終了します。\n作成中のメールは破棄されます。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}プレミアムコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "{c05}ご注意！\n{/c}大変申し訳ありません。\n現在から{c02}過去特定時間以内{/c}に{c02}規定回数の利用{/c}が\nあったため、利用ができません。\n\n申し訳ありませんが、ご了承ください。",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "{c05}ご注意！\n{/c}倉庫は、現在から{c02}過去特定時間以内{/c}に\n{c02}規定回数の利用{/c}があった場合、\n利用できなくなります。\n\n現在の利用は{c02}規定回数に達していません{/c}ので\nこのまま追加倉庫を利用することができます。\n\nはい　を選択すると利用回数が１回\nカウントされます。利用してよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "{c05}ご注意！\n{/c}{c02}はい{/c}を選択すると、次回の倉庫利用の際に\n再び利用回数が{c02}１回カウントされます{/c}。\n(アイテムの移動に関係なくカウント)\n\n{c02}いいえ{/c}なら回数は{c02}カウントされません{/c}。\n続けて倉庫の利用や名前変更ができます。\n",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "{/c}この名前でいいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "{/c}禁則事項が含まれてます！",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "{/c}褒賞祭中に猟団加入した場合、受注できません。",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "{/c}キャラバンに戻ります...しばらくお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "{/c}指定した猟団ポイントを寄付します。\n\n{c05}※猟団ポイントの使用方法は猟団長によって\n決定されます。また、猟団長と猟団員の間で、\n猟団ポイントの使用方法に関しての意見の\n相違やトラブルが生じても、カプコンでは\n一切関与いたしません。猟団ポイントを\n寄付した際は、以上の内容を了承したとみなし、\n猟団員は猟団長に猟団ポイントの運用方法を\n一任することを事前に承認したものとします。\n{/c}\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "{/c}(仮)この名前で登録します\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "{/c}(仮)登録中です。",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "{/c}(仮)登録しました。",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "{/c}(仮)その名前は既に使われています。",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "{/c}(仮)接続に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "{c05}この操作を行なうと指定のアイテムは失われます。\n{/c}「はい」を選択すると、即座に武具データは　　　\n消去されます。操作を取り消すことはできません。\nまた、消去された武具データは復旧することは　　\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "{c05}この操作を行なうと指定のアイテムは失われます。\n{/c}「はい」を選択すると、即座にアイテムデータは　\n消去されます。操作を取り消すことはできません。\nまた、消去されたアイテムデータは復旧することは\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "{/c}クエスト作成に失敗しました。\nチュートリアルを終了します。\n\n{c05}\n※教官見習ネコに話しかけ、「チュートリアル」\n　を選択すると、同じ内容を行うことができます。\n※一連の基本操作・流れを知ることができるので、\n再度実行していただくことをお勧めします。",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "{/c}Stop the Tutorial?",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "{/c}Are you sure?",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "{/c}Talking to the Apprentice Cat\nagain will allow you to restart",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "{c05}ご注意！\n\n{/c}現在のお客様のコースでは\nＨＲ５以上のサービスのご利用はできません。\n{c02}ハンターライフコース{/c}に変更しますか？\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "{c05}ご注意！\n{/c}現在ポーチに入っているアイテムの内容を\nアイテムセットに{c02}登録{/c}します。\n\n上書きしてもよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "{c05}ご注意！\n{/c}アイテムセットの内容を\nアイテムポーチに{c04}呼出{/c}します。\n\n上書きしてもよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "{c05}イメチェンP（ポイント）が足りません！\n{/c}\nイメチェンサービスをご購入いただく事で\nイメチェンPを入手することができます。\n\nイメチェンサービスを購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "{c05}ご注意！\n{/c}部屋を出ますと\n現在のイメチェンの内容を保存します。\n{c04}イメチェンPが消費されます{/c}\n\n{c02}保存するとやり直しが出来ません。{/c}\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "{c05}最終確認！\n{c02}イメチェンを確定して、保存します。\n\n{/c}本当によろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "{/c}　",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "{c05}【選択項目】の開拓情報を初期化します。\n{c02}※一度初期化すると元に戻すことができません。\n{c02}※初期化の際に査定を行い、開拓情報をCPに替えます。\n{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "{/c}【選択項目】を初期化しました。",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "{/c}ＶＳ.トーナメント対戦情報を取得できませんでした。\nＶＳ.トーナメントボードを確認してください。",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "{/c}このクエストでは剛種武器\n剛猫武器を使用できません。",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "{/c}MHF-Ｚにおいて使用できない単語が含まれるため、\nゲーム内で使用することができません。",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "{/c}Xbox LIVEにおいて使用できない単語が含まれる\nため、ゲーム内で使用することができません。",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "{/c}\nLearn more at the Official Website.\n{c05}(Launch Web Browser/NOT FUNCTIONAL!){/c}",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}Ｌラスタ同行券{/c}を所持または\n{c02}アシストコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "{c05}【選択項目】の開拓情報を移行します。\n{c02}※一度移行すると元に戻すことができません。\n\n{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "{/c}【選択項目】の移行が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "{/c}査定の結果が\n\n{/c}になりました。\n{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "{/c}クエストが受注できませんでした。\n指定ネットカフェからのみ受注できます。",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースだけでは\nこのサービスのご利用はできません。\n\n{c02}エクストラコース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースをご購入された場合は、\n広場入口のガイドから「利用権情報の更新」を選ぶか\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "{/c} Due to the Competitive nature of these quests, we want to make\nsure that everyone has a friendly rival experience.\nMake sure to respect your fellow competitors and\nrefrain from any sabotaging or harmful bullying.\n\nIf you can accept these basic ground rules, then \nwe wish you a good competition and may the\nbetter Hunter win!\n\n{c05}Let´s get along and have a good Hunt! {/c}",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "{/c}マイトレポイント　　{c05}  30ポイント{/c}を　　　　　\n{/c}ギルド貢献ポイント　{c05}3000ポイント{/c}に交換します\n\n{/c}{c05}1度交換すると元に戻すことはできません\n\n{/c}\n{/c}\n{/c}\n{/c}\n{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "{c05}大討伐に参加します\n\n{/c}ラヴィエンテとラヴィエンテ亜種の\nどちらかの大討伐に参加できます。\nどちらの大討伐に参加しますか？\nラヴィエンテ\n\nラヴィエンテ亜種\nラヴィエンテはHR17から、\nラヴィエンテ亜種はHR100から\n参加可能です。\n",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "{c05}ご注意！\n\n{c05}アイテムセット5～24{/c}を削除することで\n追加アイテムボックスを4ページ追加することが可能です。\n実行しますか？\n{c05}削除したアイテムセットは復元することはできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "{/c}{u4}を作ると、\nマイトレポイント{c05}{u6}ポイント{/c}を消費します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "{c05}ご注意！\n\n{/c}追加アイテムボックスを4ページ(すべて)削除することで\n{c05}アイテムセット5～24{/c}を追加することが可能です。\n実行しますか？",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "{/c}追加アイテムボックスを4ページ追加しました。\n{c05}(アイテムセット5～24を削除){/c}",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "{/c}追加アイテムボックスを4ページ削除しました。\n{c05}(アイテムセット5～24を追加){/c}",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "{/c}追加アイテムボックスを削除するには\n{/c}追加アイテムボックス内を空にして下さい。",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "{/c}シリーズクエストのダウンロードに失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "{/c}{u8}とお別れしますか？",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "{/c}{u8}と本当にお別れしても良いですか？",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "{/c}{c05}ホルク{/c}がやって来ました！\n\nこれからのハンター生活において\nあなたの心強い仲間となるべく、\n{c05}ホルク{/c}がマイシリーズ内の\n「{c05}マイホルク{/c}」にやって来ました。\n\nエサを与えたり訓練の指示を行い、\n「{c05}学びの書{/c}」を装着させて\nあなただけのホルクに育てましょう。\n成長の結果は、クエスト中の行動で\n体感できます。\n\n詳しくは、{c05}マイホルク{/c}にいる管理担当\n「{c05}ホルク教官{/c}」にお尋ねください。\n\nWebで詳細{c05}(ブラウザ起動)\n{/c}閉じる",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "{c05}ご注意！\n{/c}現在のお客様のコースでは\nこのサービスのご利用はできません。\n\n{c02}エクストラ継続コース{/c}を別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n\n{c05}コースをご購入された場合は、\nゲームを終了して再ログインして下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "{/c}これはミッション対象外の\nクエストです。\n\n",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "{/c}デイリークエストに参加する\n権利がありません。\n",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "{/c}  参加人数が不足しています。  ",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "{/c}{c05}注意{/c}\n\n現在は退出制限発生中につき、\nこの状態で部屋を退出する場合は\n狩猟技段位ポイントがマイナスされます。\nそれでも退出しますか？\n\n",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "{/c}今回の狩猟技昇段試合は\n終了しました。\nパーティーを解散し、\nメゼポルタ広場に戻ります。\n(３秒後に自動的に退出します)\n",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "{/c}ミッション中は\n装備の変更ができません。\nミッションをキャンセルしてから\nやり直してください。\n",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "{/c}部屋に入室できませんでした。",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "{/c}現在装備している\n武器種のＳＲが不足しているため\nこれ以上受けることが\n出来ません。\n",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "{/c}現在装備している\n武器種の秘伝書育成を、\nこれ以上受けることが\n出来ません。\n",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "{/c}現在表示している\n章に切り替えますか？\n",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "{/c}現在表示中の章です。\n切り替えできません。\n",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "{/c}クエストに出発します。",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "{/c}処理に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "{/c}クエストスタート準備中。",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "{/c}クエスト出発準備状態になります。\n一度決定するとキャンセルできません。\nよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "{/c}{c02}ワールド、またはランドを\n移動する可能性があります{/c}\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "{/c}＜入団希望の登録にあたって＞\n猟団への入団希望の登録を行います。\n条件を設定して登録をすると、\n猟団長からショートメールやチャットで\n猟団への勧誘をうけることができる\n「入団希望一覧」に表示されます。\n\nステキな猟団との出会いがありますように！\n\n{c05}＜ご注意＞{/c}\n・登録後、２ヵ月以上ログインしないと、\n自動的に登録が解除されます。\n・登録後、いずれかの猟団に加入申請\nすると、自動的に登録が解除されます。",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "{/c}すでに猟団に加入されているため、\n入団希望の登録を行うことはできません。",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "{/c}「設定なし」の項目があるため、\n登録を完了できません。\n全ての項目を設定してください。",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "{/c}＜入団希望の登録解除について＞\n入団希望の登録解除を行います。\n解除をすると「入団希望一覧」に\n表示されなくなります。\n\n入団希望の登録解除を行いますか？",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "{/c}入団希望の登録を解除しました。",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "{/c}入団希望の登録が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "{/c}条件に一致する登録者がいません。",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "{/c}＜入団希望一覧について＞\nここから猟団の入団希望一覧を確認できます。\n入団希望一覧からは、猟団員になって欲しい\nハンターを探し、そのハンターにショートメールを\n送ったり、お互いログイン中であればチャットで\n猟団への勧誘をすることができます。\n\nステキな猟団員との出会いがありますように！\n\n{c05}＜ご注意＞{/c}\n・ショートメールやチャットは、\n繰り返し送信したりしないよう\n節度をもって行ってください。\n・ショートメールやチャットを送る時には、\nMHF利用規約を遵守してください。",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "{/c}すでに登録済みのため、\n入団希望の登録を行うことはできません。",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "{/c}入団希望の登録を行っていないので、\n登録を解除することはできません。",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "{/c}猟団に加入していないので、\n猟団部屋に入ることができません。",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "{/c}まだ猟団部屋が存在しないので、\n猟団部屋に入ることができません。",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "{/c}猟団に加入していないので、\nポイントを寄付することはできません。",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "{/c}猟団に加入していないので、\n猟団イベント支援を行うことができません。",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "{/c}同盟は猟団長しか作成することが\nできません。",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "{/c}同盟に加入申請中か、すでに同盟を作成\nまたは加入しているため使用できません。",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "{/c}猟団ランクが不足しているので、\n同盟を作成することができません。",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "{/c}装飾品の回収先がいっぱいです！\nこのまま強化をすると\n装飾品を失ってしまいますが\n強化を続けてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "{/c}{c05}注意{/c}\n\n狩猟技昇段試合会場では\nラスタはクエストに参加することができません。\nパートニャーはクエストに参加することができません。\nホルクはクエストに参加することができません。\nフィーチャー ウェポンは、無効です。\n秘伝食事効果は、無効です。\n",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "{/c}ジャンプ先が【狩猟技昇段試合会場】のため\nジャンプできません。",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "{/c}利用権情報を更新しますか？",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "{/c}利用権情報を更新しました。",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "{/c}利用権情報の更新に失敗しました。\n時間を置いてもう一度お試しください。",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "{/c}利用権情報の更新が行えませんでした。\n更新を行うためには再度ログインを行ってください。",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "{/c}【狩猟技昇段試合会場】では使用できません。",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "{/c}契約金が不足しています。",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "{c05}この操作を行なうと指定のシジルは失われます。\n{/c}「はい」を選択すると、即座にシジルデータは　\n消去されます。操作を取り消すことはできません。\nまた、消去されたシジルデータは復旧することは\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "{/c}装飾品の回収先がいっぱいです！\nアイテムボックスに空きを作ってください",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "{/c}{c05}注意{/c}\n\n１度焼き付けたシジルを取り外すには、\n専用のアイテムが必要になります。\n\n一部レベルの無い武器については\n例外としてアイテムは不要となります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "{/c}{c05}注意{/c}\n\n一度焼き付けたシジルの取り外しには、\n専用のアイテムが必要になります。\n\n一部レベルの無い武器については\n例外としてアイテムは不要となります。\n\nまた、上書きして焼き付ける場合、\n古いシジルは無くなり、\n二度と使用できなくなります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "{c05}Ｇｚの所持できる上限を超えようとしています。　\n{/c}選択されたアイテムの売却を行った場合、　　　　\n超過分のＧｚは失われます。　　　　　　　　　　\n\n\n{c05}この操作を行なうと指定のアイテムは失われます。\n{/c}「はい」を選択すると、即座に武具データは　　　\n消去されます。操作を取り消すことはできません。\nまた、消去された武具データは復旧することは　　\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "{c05}Ｇｚの所持できる上限を超えようとしています。　\n{/c}選択されたアイテムの売却を行った場合、　　　　\n超過分のＧｚは失われます。　　　　　　　　　　\n\n\n{c05}この操作を行なうと指定のアイテムは失われます。\n{/c}「はい」を選択すると、即座にアイテムデータは　\n消去されます。操作を取り消すことはできません。\nまた、消去されたアイテムデータは復旧することは\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "{c05}Ｇｚの所持できる上限を超えようとしています。　\n{/c}選択されたアイテムの売却を行った場合、　　　　\n超過分のＧｚは失われます。　　　　　　　　　　\n\n\n{c05}この操作を行なうと指定のシジルは失われます。\n{/c}「はい」を選択すると、即座にシジルデータは　\n消去されます。操作を取り消すことはできません。\nまた、消去されたシジルデータは復旧することは\nできません。　　　　　　　　　　　　　　　　　\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "{/c}Course effects to increase attack\nand \"Halk Pot\" effects does not\napply to this Quest.",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "{/c}このクエストはプーギーやホルクなどの\n同行が無効になります。",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "{/c}このクエストはコース効果による\n攻撃力の向上、及び元気のみなもとの\n効果が適用されません。\n\n\nこのクエストはプーギーやホルクなどの\n同行が無効になります。",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "{c05}ご注意！\n\n{/c}現在のお客様のコースでは\nこのサービスのご利用はできません。\n{c02}ハンターライフコース{/c}に変更しますか？\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "{c05}ご注意！\n\n{/c}現在のお客様のコースでは\nＨＲ５以上のサービスのご利用はできません。\n{c02}ハンターライフコース{/c}に変更しますか？\n\n会員ランクを変更する{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}コースを変更された場合は、\nゲームを終了して再ログインして下さい。",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "{/c}アップロードを行っている最中は、\nゲームの操作が行えなくなります。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "{/c}Receive ≪%s≫\nof【%s】. \nAre you sure?\nRecieving Amount：%d Total",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "{/c}受取可能な全ての\n≪%s≫を受取ります。\nよろしいですか？\n受取り個数：%d個",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "{/c}≪%s≫を\n%d個受取りました。\n\n{k01}閉じる",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "{c05}アイテムボックスに空きがありません。\n\n{k01}閉じる",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "{c05}何らかの異常で受取りできませんでした。\n\n{k01}閉じる",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "{/c}カプリンクの特典受け取りを行います。",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "{/c}特典は、受け取りに来た\nキャラクターの所持する\nアイテムボックスへ送られます。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "{c05}受取可能な特典はありません。\n\n\n{k01}閉じる",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "{c05}受取可能なアイテムはありません。",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "{/c}条件達成により特典を\n受け取ることができます。\n\n受け取りますか？",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "{c05}受取期限が過ぎています。",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "{c05}これ以上受け取れません。",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "{c05}注意！\n特典を受取るための空きがないので\n特典は{c02}一時的に保管{/c}されます。\n\n{c05}特典アイテムの場合\n{c02}アイテムボックスに空きを作ってから\n再度、受取りをおこなってください。\n{c05}特典ポイントの場合\n{c02}特典ポイント数を受取れる状態にして\n再度、受取りをおこなってください。\n\nアイテム・ポイント保管期間は{c02}受領期間内{/c}です。\n",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "{c05}特典を正常に受け取りました。",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "{c05} Reward receipt confirmation.\n<Items, weapons and armors>\nwill be sent to the {c02} Item Box {/c}.\n\n<Points> and <Box expansions>\nwill be given to the hunter.\n\n{c05} <Premium Gacha Coins> {/c}\n{c05} <Trial Gacha Coins> {/c}\n{c05} <Frontier Points> {/c}\nwill be granted to your account.\n\nFor {c02} items and armor,\nwhen the item box is full,\nthe reward will not be received. {/c}\nDo you want to receive the reward?",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "{/c}カプトモ登録を完了しました。",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "{/c}本当に無視していいですか？",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "{/c}無視しました。",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "{/c}毎日特典を獲得しますか？ \n\n{c05}利用権の更新が行われていない場合、\n{c05}正しく特典が獲得できない場合があります。\n",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "{/c}公式サイト上に設置されている、\n{/c}対象情報を表示します。\n{c05}(ブラウザを起動します)",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "{c05}お知らせ\n一時保管アイテムが有ります。\n＜アイテムや武器・防具＞は\n{c02}アイテムボックス{/c}に送られます。\n\n＜ポイント＞はキャラクターに付与されます。\n\n{c05}＜きんぴか小判Ｇ＞{/c}\n{c05}＜おためし小判Ｇ＞{/c}\n{c05}＜フロンティアポイント＞{/c}\nはアカウントに付与されます。\n\n{c02}アイテムや武具の場合\nアイテムボックスがいっぱいだと\nアイテムが送信されませんのでご注意下さい。{/c}",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "{c02}条件を満たしていないため\n報酬をもらう権限がありません。\n{/c}詳細を確認します。",
+      "target": ""
+    },
+    {
+      "index": 423,
+      "source": "{/c}この会話から退室しますか？",
+      "target": ""
+    },
+    {
+      "index": 424,
+      "source": "{/c}退室しました。",
+      "target": ""
+    },
+    {
+      "index": 425,
+      "source": "{/c}11桁のカプトモパスを指定してください。",
+      "target": ""
+    },
+    {
+      "index": 426,
+      "source": "{/c}すでに対象を無視設定しているので実行できません。",
+      "target": ""
+    },
+    {
+      "index": 427,
+      "source": "{/c}対象の情報が取得できないため実行できません。",
+      "target": ""
+    },
+    {
+      "index": 428,
+      "source": "{/c}文字数が上限を超えました。",
+      "target": ""
+    },
+    {
+      "index": 429,
+      "source": "{/c}無効なカプトモ申請です。",
+      "target": ""
+    },
+    {
+      "index": 430,
+      "source": "{c05}交換可能なアイテムはありません。",
+      "target": ""
+    },
+    {
+      "index": 431,
+      "source": "{c05}交換可能な利用権はありません。",
+      "target": ""
+    },
+    {
+      "index": 432,
+      "source": "{/c}",
+      "target": ""
+    },
+    {
+      "index": 433,
+      "source": "{/c}",
+      "target": ""
+    },
+    {
+      "index": 434,
+      "source": "{/c}",
+      "target": ""
+    },
+    {
+      "index": 435,
+      "source": "{/c}",
+      "target": ""
+    },
+    {
+      "index": 436,
+      "source": "{c05}課金条件が一致しません。",
+      "target": ""
+    },
+    {
+      "index": 437,
+      "source": "{c05}HRが一致しません。",
+      "target": ""
+    },
+    {
+      "index": 438,
+      "source": "{c05}SRが一致しません。",
+      "target": ""
+    },
+    {
+      "index": 439,
+      "source": "{c05}GRが一致しません。",
+      "target": ""
+    },
+    {
+      "index": 440,
+      "source": "{c05}受取条件が一致しません。",
+      "target": ""
+    },
+    {
+      "index": 441,
+      "source": "{c05}受取条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 442,
+      "source": "{/c}この目標を設定します。",
+      "target": ""
+    },
+    {
+      "index": 443,
+      "source": "{/c}既に猟団目標が設定されています。\n新たに設定するためには目標を達成するか、\n設定中の目標を取り消してください。",
+      "target": ""
+    },
+    {
+      "index": 444,
+      "source": "{/c}猟団目標の設定は\n{c05}猟団長{/c}もしくは{c05}副猟団長{/c}しかできません。",
+      "target": ""
+    },
+    {
+      "index": 445,
+      "source": "{/c}{c05}猟団目標とは？{/c}\n\n猟団メンバー全員が協力して\nひとつの目標達成を目指します。\n目標を達成することで、ギルドから\n猟団支援効果を受け取ることができます。\n\n達成後すぐに次の目標を始めることができるので、\n精力的に挑戦しましょう！",
+      "target": ""
+    },
+    {
+      "index": 446,
+      "source": "{/c}開催されていません。",
+      "target": ""
+    },
+    {
+      "index": 447,
+      "source": "{/c}利用権購入ページを表示します。\n{c05}（ブラウザを起動します）\n{/c}\n{c02}※ここからは武具などの詳細性能を\n確認することができません。\n性能につきましては、ゲーム外のブラウザ\nまたは武具工房などでご確認ください。{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 448,
+      "source": "{/c}{c05}ご注意！{/c}\n購入したコースの適用や\n武具の受取を行うためには、\n「{c02}利用権情報の更新{/c}」を行う必要があります。\n{c05}※通信状況により、更新を行っても\n反映されない場合があります。\nその際は時間をおいて、再度お試しください。{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 449,
+      "source": "{/c}{c05}猟団支援効果とは？{/c}\n\n猟団支援効果は猟団部屋から出発した\nクエストで発揮されます。\n最大で10件まで受け取ることができますが、\n同一効果はレベル10が上限です。\n\n支援効果を貯めて、猟団の結束力を高めましょう！",
+      "target": ""
+    },
+    {
+      "index": 450,
+      "source": "{/c}報酬を受け取りました。",
+      "target": ""
+    },
+    {
+      "index": 451,
+      "source": "{/c}報酬を受け取れませんでした。",
+      "target": ""
+    },
+    {
+      "index": 452,
+      "source": "{/c}猟団トレジャー\nメニューに戻りますか？",
+      "target": ""
+    },
+    {
+      "index": 453,
+      "source": "{/c}お宝発見報告\nメニューに戻りますか？",
+      "target": ""
+    },
+    {
+      "index": 454,
+      "source": "{/c}このお宝を探しに行くのを\n止めますか？",
+      "target": ""
+    },
+    {
+      "index": 455,
+      "source": "{/c}探しに行くお宝を\nこれに変更しますか？",
+      "target": ""
+    },
+    {
+      "index": 456,
+      "source": "{/c}猟団トレジャー隊出発します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 457,
+      "source": "{c05}アイテム≪%s≫を%d個使用して\n戻り時間をスキップします！！\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 458,
+      "source": "{c02}戻り時間をスキップするためには\nアイテム≪%s≫が%d個必要です。",
+      "target": ""
+    },
+    {
+      "index": 459,
+      "source": "{/c}Hire this Felyne?",
+      "target": ""
+    },
+    {
+      "index": 460,
+      "source": "{/c}Confirm Name?",
+      "target": ""
+    },
+    {
+      "index": 461,
+      "source": "{c02}サーバーとの通信に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 462,
+      "source": "{c05}！！疲労度の高いパートニャーがいます！！\n\n{/c}猟団ポイントを消費して\nパートニャーの疲労度を回復しましょう。\n{/c}\n{c05}消費ポイント　　　%d(%dx%d匹)\n{/c}\n{c06}所持猟団ポイント　　　%d\n{/c}\n猟団ポイントを消費して出発しますか？",
+      "target": ""
+    },
+    {
+      "index": 463,
+      "source": "{/c}ハード制限により選択した\nワールドへの移動はできません。",
+      "target": ""
+    },
+    {
+      "index": 464,
+      "source": "{/c}指定した猟団ポイントを使用して\nアクティブカウントを補填します。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 465,
+      "source": "{/c}アクティブカウントの補填が完了しました。",
+      "target": ""
+    },
+    {
+      "index": 466,
+      "source": "{/c}アクティブカウントの補填に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 467,
+      "source": "{c02}不正な処理が検出されました。\n\nお問い合わせください。",
+      "target": ""
+    },
+    {
+      "index": 468,
+      "source": "{/c}ランドへ移動(別の広場)\n\nワールドへ移動(別の区画)\n\nクエストボードへ移動\n\n求人板へ移動\n\nマイハウスへ移動\n\n武具工房へ移動\n\n{c05}くじを引きに行く{/c}\n\n猟団部屋へ移動\n\n {/c}{k00} 決定    {k01} 戻る\n",
+      "target": ""
+    },
+    {
+      "index": 469,
+      "source": "{/c}ランドへ移動(別の広場)\n\nワールドへ移動(別の区画)\n\nクエストボードへ移動\n\n求人板へ移動\n\nマイハウスへ移動\n\n武具工房へ移動\n\n{c05}くじを引きに行く{/c}\n\n {/c}{k00} 決定    {k01} 戻る\n",
+      "target": ""
+    },
+    {
+      "index": 470,
+      "source": "{/c}ゲーム招待は１日に１回しか送信できません",
+      "target": ""
+    },
+    {
+      "index": 471,
+      "source": "{/c}カプトークの最大参加人数を超えています",
+      "target": ""
+    },
+    {
+      "index": 472,
+      "source": "{/c}復帰区利用期限がきれました。\n復帰区以外のメゼポルタ広場をご利用ください。",
+      "target": ""
+    },
+    {
+      "index": 473,
+      "source": "{c05}復帰区に移動しますか？\n\n{/c}復帰区では、\n{c04}・復帰されたハンターの方々\n{c04}・新米ハンターの方々\n{/c}向けのコンテンツをご用意しています。\n",
+      "target": ""
+    },
+    {
+      "index": 474,
+      "source": "{/c}復帰区を利用する権限がありません",
+      "target": ""
+    },
+    {
+      "index": 475,
+      "source": "{/c}復帰区でクエストを受注する権限がありません",
+      "target": ""
+    },
+    {
+      "index": 476,
+      "source": "{/c}このワールドではＧ級昇格試験を受注できません。\nＧ級クエストが受注できるワールドに移動して、\n再度Ｇ級受付嬢に話しかけてください。",
+      "target": ""
+    },
+    {
+      "index": 477,
+      "source": "{c05}アイテム受取確認{/c}\n{/c}＜アイテム＞は{/c}\n{c02}アイテムボックス{/c}に送られます。\n\n＜ポイント＞はキャラクターに付与されます。\n\n{c05}＜きんぴか小判Ｇ＞{/c}\n{c05}＜おためし小判Ｇ＞{/c}\n{c05}＜フロンティアポイント＞{/c}\nはアカウントに付与されます。\n\n{c02}アイテムの場合\nアイテムボックスがいっぱいだと\nアイテムが送信されませんのでご注意下さい。{/c}\n受け取りますか？",
+      "target": ""
+    },
+    {
+      "index": 478,
+      "source": "{/c}きんぴか小判Ｇが不足していますので、\nこのサービスのご利用はできません。\n\nきんぴか小判Ｇを別途ご購入いただく事で\nサービスを利用する事ができます。\n\n購入する{c05}（ブラウザ起動）{/c}\nWebで詳細{c05}（ブラウザ起動）{/c}\n閉じる\n\n{c05}きんぴか小判Ｇをご購入された場合は、\nハリセンネコもおしくは広場入口のガイドから\n「利用権情報の更新」を選び\nきんぴか小判Ｇを受け取ってください。{/c}",
+      "target": ""
+    },
+    {
+      "index": 479,
+      "source": "{c05}Ｇ遷悠クエスト{/c}の報酬１０枠確定ブーストが終了しました。\nこれより、クエスト報酬は３枠⇒２枠⇒１枠となります。 \nブースト回数は{c05}『毎日特典』{/c}の獲得でチャージされます。\n\n{c05}先行狩猟チケット{/c}を消費するクエストや、\n{c05}狩人応援コース{/c}利用時は、１０枠確定で報酬が受け取れます。",
+      "target": ""
+    },
+    {
+      "index": 480,
+      "source": "{c05}遷悠クエスト{/c}の報酬１０枠確定ブーストが終了しました。\nこれより、クエスト報酬は３枠⇒２枠⇒１枠となります。 \nブースト回数は{c05}『毎日特典』{/c}の獲得でチャージされます。\n\n{c05}先行狩猟チケット{/c}を消費するクエストや、\n{c05}狩人応援コース{/c}利用時は、１０枠確定で報酬が受け取れます。",
+      "target": ""
+    },
+    {
+      "index": 481,
+      "source": "{c05}受取可能な利用権はありません。",
+      "target": ""
+    },
+    {
+      "index": 482,
+      "source": "{c05}レジェンドラスタ２人と契約が可能です。{/c}\n\nアシストコース、または狩人応援コースの\n有効期間中は、\nレジェンドラスタ２人と契約することができます。",
+      "target": ""
+    },
+    {
+      "index": 483,
+      "source": "{/c}契約順番により、\nメインＬラスタ、サブＬラスタで分けられ、\nメインＬラスタで登録されているレジェンドラスタが\n優先して同行します。",
+      "target": ""
+    },
+    {
+      "index": 484,
+      "source": "{c05}契約順は、レジェンドラスタメニューの\n「契約順を変更する」から変更できます。\n\nレジェンドラスタの解約は、\nレジェンドラスタ受付、または\nレジェンドラスタメニューより行えます。",
+      "target": ""
+    },
+    {
+      "index": 485,
+      "source": "{c05}ご注意！\n\n{/c}受け取ったコースの適用を行うため、\n「{c02}利用権情報の更新{/c}」を行います。\n\n{c05}※通信状況により、更新を行っても\n反映されない場合があります。\nその際は時間をおいて、再度お試しください。",
+      "target": ""
+    },
+    {
+      "index": 486,
+      "source": "{c05}受取確認\n\n{/c}この効果は＜アカウント＞に付与されます。\n\n\n{c05}%s\n\n\n{/c}受け取りますか？",
+      "target": ""
+    },
+    {
+      "index": 487,
+      "source": "{c05}内容の確認\n\n{/c}下記を受け取りました。\n\n{c05}%s\n{/c}%s\n\n{/c}有効期限は「個人ステータス＞課金情報」\nまたは「個人ステータス＞その他」でも\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 488,
+      "source": "{c05}ご注意！\n\n{/c}下記のコースが有効です。\n\n{c05}%s\n{/c}%s\n\n{/c}上記の有効期限が切れてから\nもう一度お受け取り下さい。",
+      "target": ""
+    },
+    {
+      "index": 489,
+      "source": "{c05}ご注意！\n\n{/c}受け取った猟団ポイントは、\n再ログイン後に反映されます。",
+      "target": ""
+    },
+    {
+      "index": 490,
+      "source": "{c05}ご注意！\n\n{/c}公認ネットカフェから接続しているので、\n受け取ることが出来ません。\n\n公認ネットカフェ以外から接続して\nもう一度お受け取り下さい。\n",
+      "target": ""
+    },
+    {
+      "index": 491,
+      "source": "{c05}受取確認\n\n{/c}この効果は＜キャラクター＞に付与されます。\nまた、この効果は{c02}受け取った後すぐに{/c}発動します。\n{c02}※「後で発動」は出来ません！\n\n{c05}%s\n\n{/c}受け取りますか？",
+      "target": ""
+    },
+    {
+      "index": 492,
+      "source": "{c05}内容の確認\n\n{/c}下記を受け取りました。\n\n{c05}%s\n{/c}%s\n\n{/c}有効期限は「個人ステータス＞ポイント等」で\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 493,
+      "source": "{c05}お知らせ\n\n{/c}一時保管されている利用権が有るので受け取ります。\n受け取ったコースの適用を行うため、\n「{c02}利用権情報の更新{/c}」を行います。\n\n{c05}※通信状況により、更新を行っても\n反映されない場合があります。\nその際は時間をおいて、再度お試しください。\n\n{c02}※利用権が重複している場合には、効果が延長されません。\n十分にご注意ください。",
+      "target": ""
+    },
+    {
+      "index": 494,
+      "source": "{c05}ご注意！\n\n{/c}下記の効果が有効です。\n\n{c05}%s\n{/c}%s\n\n{/c}上記の有効期限が切れてから\nもう一度お受け取り下さい。",
+      "target": ""
+    },
+    {
+      "index": 495,
+      "source": "{/c}調査依頼書を達成していません。\n\n{c05}※新しい依頼書は現在の依頼書を完了\nしないと入手することはできません。",
+      "target": ""
+    },
+    {
+      "index": 496,
+      "source": "{/c}指定した猟団ポイントを寄付します。\n\n{c05}※上限に達していた場合は差額が返却されます。\n\n※期間中に依頼書を入手できなかった場合、\n寄付された猟団ポイントは返却されます。\n\n{/c}よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 497,
+      "source": "{/c}新規・復帰ハンターの皆さまへ\n\nこちらのメニューより\n＜新規チュートリアル＞をご覧になりたい場合は、\n{c05}＜復帰区＞へ移動して{/c}\n{c05}＜復帰区チュートリアル＞を終えてから{/c}\nもう一度選んでください。\n",
+      "target": ""
+    },
+    {
+      "index": 498,
+      "source": "{c05}猟団狩人ブーストを発動させますか？\n{/c}発動させると６０分間、\n猟団員全員の猟団狩人珠\n獲得量が上昇します。",
+      "target": ""
+    },
+    {
+      "index": 499,
+      "source": "{c05}猟団狩人ブーストを\n発動させることができません。\n{/c}「猟団狩人珠の情報」から発動可能に\nなるまでの時間を確認できます。",
+      "target": ""
+    },
+    {
+      "index": 500,
+      "source": "{c05}現在、猟団狩人ブーストは発動中です。\n{/c}「猟団狩人珠の情報」から\n残り時間を確認できます。",
+      "target": ""
+    },
+    {
+      "index": 501,
+      "source": "{c05}猟団狩人ブーストを\n発動させることができません。\n{/c}猟団狩人ブーストを発動できるのは\n猟団長か副猟団長だけです。",
+      "target": ""
+    },
+    {
+      "index": 502,
+      "source": "{/c}調査依頼書を全て達成しました。",
+      "target": ""
+    },
+    {
+      "index": 503,
+      "source": "{c05}アイテムボックスがいっぱいです。\n整理してから、再度報酬を受け取ってください。",
+      "target": ""
+    },
+    {
+      "index": 504,
+      "source": "{/c}異なるポータルのカプトモパスは入力できません。",
+      "target": ""
+    },
+    {
+      "index": 505,
+      "source": "{/c}この猟団への加入を承諾しますか？",
+      "target": ""
+    },
+    {
+      "index": 506,
+      "source": "\n\n\n{/c}上記のハンターを猟団に勧誘します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 507,
+      "source": "{/c}猟団への加入を承諾しますか？",
+      "target": ""
+    },
+    {
+      "index": 508,
+      "source": "\n\n\n\n\n{/c}このハンターに対する勧誘を取り消します。\nよろしいですか？\n\n{c05}※取り消しの際、相手に通知のメールが送られます。",
+      "target": ""
+    },
+    {
+      "index": 509,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※自分が猟団に加入していません。",
+      "target": ""
+    },
+    {
+      "index": 510,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※「猟団に勧誘」を行う権限がありません。",
+      "target": ""
+    },
+    {
+      "index": 511,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※このハンターはすでに猟団に加入しています。",
+      "target": ""
+    },
+    {
+      "index": 512,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※このハンターは現在猟団に勧誘中です。",
+      "target": ""
+    },
+    {
+      "index": 513,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※勧誘できるハンターが最大数に達しています。",
+      "target": ""
+    },
+    {
+      "index": 514,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※相手にメールが送れない状態にあります。",
+      "target": ""
+    },
+    {
+      "index": 515,
+      "source": "{/c}猟団への勧誘に失敗しました。\n\n{c05}※通信状況を確認し、もう一度行ってください。",
+      "target": ""
+    },
+    {
+      "index": 516,
+      "source": "{/c}勧誘への返答に失敗しました。\n\n{c05}※この勧誘は無効になっています。",
+      "target": ""
+    },
+    {
+      "index": 517,
+      "source": "{/c}猟団への加入に失敗しました。\n\n{c05}※既に猟団に加入しています。",
+      "target": ""
+    },
+    {
+      "index": 518,
+      "source": "{/c}猟団への加入に失敗しました。\n\n{c05}※猟団側に確認を行ってください。",
+      "target": ""
+    },
+    {
+      "index": 519,
+      "source": "{/c}勧誘への返答に失敗しました。\n\n{c05}※通信状況を確認し、もう一度行ってください。",
+      "target": ""
+    },
+    {
+      "index": 520,
+      "source": "{/c}猟団への加入に失敗しました。\n\n{c05}※現在、猟団に加入することができません。",
+      "target": ""
+    },
+    {
+      "index": 521,
+      "source": "{/c}勧誘の取り消しができませんでした。\n\n{c05}※既に返答が行われている可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 522,
+      "source": "{/c}勧誘の取り消しができませんでした。\n\n{c05}※勧誘取り消しの権限がありません。",
+      "target": ""
+    },
+    {
+      "index": 523,
+      "source": "{/c}勧誘の取り消しができませんでした。\n\n{c05}※勧誘取り消しの権限がありません。",
+      "target": ""
+    },
+    {
+      "index": 524,
+      "source": "{/c}勧誘の取り消しができませんでした。\n\n{c05}※通信状況を確認し、もう一度行ってください。",
+      "target": ""
+    },
+    {
+      "index": 525,
+      "source": "{/c}権限の変更に失敗しました。\n\n{c05}※猟団長でなければ変更ができません。",
+      "target": ""
+    },
+    {
+      "index": 526,
+      "source": "{/c}権限の変更に失敗しました。\n\n{c05}※対象者はすでに猟団員ではない可能性があります。",
+      "target": ""
+    },
+    {
+      "index": 527,
+      "source": "{/c}猟団に勧誘しました。",
+      "target": ""
+    },
+    {
+      "index": 528,
+      "source": "{/c}猟団への加入を承諾しました！",
+      "target": ""
+    },
+    {
+      "index": 529,
+      "source": "{/c}猟団への加入を辞退しました。",
+      "target": ""
+    },
+    {
+      "index": 530,
+      "source": "{/c}猟団への勧誘を取り消しました。",
+      "target": ""
+    },
+    {
+      "index": 531,
+      "source": "{/c}景品は「一時保管庫」に保管されています。\n今すぐ景品をアイテムボックスに送りますか？\n\n{c05}※景品はいつでも「一時保管庫」メニューから受け取れます。{/c}",
+      "target": ""
+    },
+    {
+      "index": 532,
+      "source": "{/c}変更を反映しますか？",
+      "target": ""
+    },
+    {
+      "index": 533,
+      "source": "{c05}復帰猟団（入団と構成）\n{/c}\n・{c05}復帰ハンターのみ{/c}で構成される猟団です。　　　　　　　\n・団長・副団長はなく、{c05}全員が団員{/c}の気軽な猟団です。　　\n・ハンターのランクに合わせて{c05}ＨＲ{/c}か{c05}Ｇ級{/c}に分かれます。　\n・猟団員は{c05}３０名{/c}です。　　　　　　　　　　　　　　　　\n・退団・再加入は{c05}自由{/c}にできます。　　　　　　　　　　　\n・退団のペナルティーはありません。　　　　　　　　　　\n・団員に空きができても、新たな団員が補充されます。　　\n・復帰ハンターの条件が切れれば{c05}自動退団{/c}です。　　　　　\n",
+      "target": ""
+    },
+    {
+      "index": 534,
+      "source": "{c05}復帰猟団（特典）\n{/c}\n・最初から{c05}猟団部屋（Lv.3）ランク14相当{/c}の機能が使えます。 　　 \n・通常の猟団ポイント(ＲＰ)に加え、{c05}10分で1ＲＰ{/c}たまります。 　　\n・専用の{c05}復帰猟団チャット{/c}が利用できます。　　　　　　　　　　　\n・ヘルプ設定した仲間のクエストに{c05}@hereでジャンプ{/c}できます。 　　\n・{c05}コミュニケーションログ{/c}で仲間の動向がわかります。　　　　　　\n・復帰区でも猟団部屋の作成ができ、そのまま{c05}入室{/c}ができます。　　\n\n※復帰猟団部屋では、{c05}利用制限{/c}されている機能があります。　　　\n※一部のクエストでは、ログ表示、@here表示は出ません。　　　 \n",
+      "target": ""
+    },
+    {
+      "index": 535,
+      "source": "{c05}復帰猟団{/c}に入団しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 536,
+      "source": "{c05}注意！\n{/c}\nすでに通常猟団に入団しています！\n\n今入団している{c05}通常猟団を退団{/c}して\n復帰猟団へ入団しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 537,
+      "source": "{/c}入団中の猟団で{c05}猟団長{/c}だと{c05}団長交代{/c}になります。\nまた、退団した際に団員が残らない場合は、\nその猟団は{c05}強制解散{/c}になります。\n\n本当に今の{c05}通常猟団を退団{/c}して\n復帰猟団へ入団しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 538,
+      "source": "{c05}入団おめでとうございます！\n{/c}【まずは使ってみよう！】\n{/c}\n{c05}★復帰猟団チャット★{/c}\n猟団チャットで挨拶してみましょう！\n他にもチャットには{c05}仲間の行動情報{/c}が流れたり、\nクエストの{c05}ヘルプ募集{/c}もできるからとても便利！\n\n{c05}★復帰猟団部屋★{/c}\n部屋へは猟団受付の＜{c05}猟団部屋に入る{/c}＞か、\n広場にある通路から行きます。\n\n＜メニュー＞の＜猟団＞もチェック！\n",
+      "target": ""
+    },
+    {
+      "index": 539,
+      "source": "{/c}今回、復帰猟団に入団をしなくても\n下記の手段で再度、{c05}復帰猟団へ入団{/c}ができます！\n\n広場の猟団受付のメニューの\n＜{c05}猟団に入団する{/c}＞を選択することで、\nここと同じ入団の説明を聞くことができます。\n\nまた、復帰ハンター中は{c05}ワールド・ランド移動{/c}の際に\n一定回数同じ説明が表示されます。\n",
+      "target": ""
+    },
+    {
+      "index": 540,
+      "source": "{c05}復帰ハンター{/c}のみなさん\n\n同じ{c05}復帰ハンター仲間で集まる{/c}事ができて、\nしかも専用の{c05}特典が満載{/c}な復帰猟団へは、\nこのメッセージを進めることで入団ができます。\n\nもし復帰猟団への興味や入団の希望があるならば、\nこのチャンスに是非{c05}入団{/c}しましょう！\n\n※この表示は復帰ハンター中、1ログインで3回表示されます。\n※＜今は入団しない＞で、そのログイン中は非表示にします。\n",
+      "target": ""
+    },
+    {
+      "index": 541,
+      "source": "{/c}復帰猟団入団の条件が\n満たされているため、\nはじめに{c05}復帰猟団の説明{/c}を行います。\n\n復帰猟団に入団しない場合は、\n通常猟団の{c05}猟団を探す{/c}に移ります。\n",
+      "target": ""
+    },
+    {
+      "index": 542,
+      "source": "{/c}復帰猟団入団の条件が\n満たされているため、\n{c05}復帰猟団の説明{/c}を行います。\n",
+      "target": ""
+    },
+    {
+      "index": 543,
+      "source": "{/c}かんたん操作未対応の武器種が\n指定されたクエストは受けられません。\n",
+      "target": ""
+    },
+    {
+      "index": 544,
+      "source": "{c05}復帰猟団の猟団成果に関して\n\n{/c}復帰猟団の特性上、＜猟団長の権限が必要＞\n＜報酬期間が決まっている＞＜RPの消費がある＞\nなどの要素への参加を制限しています。\n\n\n{c05}天廊遠征録　猟団調査依頼は受けられません。\n{/c}調査依頼が発生しないため、支援効果や報酬が発生しません。\n\n{c05}猟団征伐戦への参加はできません。\n{/c}実績ポイントの獲得ができないため、マッチングが行われません。\n\n{c05}航路クエスト受付　取扱いクエストの受注ができません。\n{/c}受付のクエストの受注、猟団狩人珠の利用ができません。\n\n{c05}公式狩猟大会~C0は{c05}巨大魚杯{/c}のみ参加できます。\n",
+      "target": ""
+    },
+    {
+      "index": 545,
+      "source": "{c05}【%s】{/c}に祈りを込めます。\n変更は一日に一回までです。\nよろしいですか？\n\nまた、選択後、歌玉を{c05}1個以上獲得しないと{/c}\n戦歌の章で祈歌効果を得ることはできませんので\nご注意ください",
+      "target": ""
+    },
+    {
+      "index": 546,
+      "source": "{/c}祈りを捧げる祈珠を\n{c05}【%s】{/c}に変更します。\n変更は一日に一回までです。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 547,
+      "source": "{/c}歌の恩恵効果を使いますか？\n{c02}※一度発動したら変更できません{/c}",
+      "target": ""
+    },
+    {
+      "index": 548,
+      "source": "{/c}効果を発動しました。",
+      "target": ""
+    },
+    {
+      "index": 549,
+      "source": "{/c}効果を発動できませんでした。",
+      "target": ""
+    },
+    {
+      "index": 550,
+      "source": "{c05}色の変更に失敗しました。\n本日はすでに色を変更しています。{/c}",
+      "target": ""
+    },
+    {
+      "index": 551,
+      "source": "{/c}祈珠のレベルが最大のため、選択できません。",
+      "target": ""
+    },
+    {
+      "index": 552,
+      "source": "{/c}この章では祈珠を決定することができません。",
+      "target": ""
+    },
+    {
+      "index": 553,
+      "source": "{/c}この祈珠はすでに選択されています。",
+      "target": ""
+    },
+    {
+      "index": 554,
+      "source": "{/c}現在、祈珠情報の集計中です。\n完了するまでの間、祈珠選択ができません。\n少し間をおいてから再度操作を行ってください。",
+      "target": ""
+    },
+    {
+      "index": 555,
+      "source": "{c05}ＰＳ４で『モンハンＦ』みんなでテスト{/c}\nご参加ありがとうございます。\nみんなでテストでは、初回プレイ時にキャラクターの\nハンターランクを変更することが可能です。\n\nＨＲ１でプレイを開始\n{c05}※製品版と同じプレイを希望する方向け。{/c}\nＧＲ１でプレイを開始\n{c05}※すぐに高難易度のクエストをプレイしたい方向け。{/c}\n{c05}※Ｇ級クエストは、入門区では受注できません。{/c}\n\n{c05}ハンターランクの変更は、\n{c05}確定するとその後変更することはできません。",
+      "target": ""
+    },
+    {
+      "index": 556,
+      "source": "Moving to {c05}Special Guild Hall{/c}.",
+      "target": ""
+    },
+    {
+      "index": 557,
+      "source": "{c05}レジェンドラスタ３人と契約が可能です。{/c}\n\nＮブーストコースと、アシストコース\nまたは狩人応援コースの有効期間中、\nもしくはＬラスタ同行券の所持で、\nレジェンドラスタ３人と契約することができます。",
+      "target": ""
+    },
+    {
+      "index": 558,
+      "source": "{/c}契約順番により、\nメインＬラスタ、サブＬラスタで分けられ、\nメインＬラスタで登録されているレジェンドラスタが\n優先して同行します。",
+      "target": ""
+    },
+    {
+      "index": 559,
+      "source": "{c05}契約順は、レジェンドラスタメニューの\n「契約順を変更する」から変更できます。\n\nレジェンドラスタの解約は、\nレジェンドラスタ受付、または\nレジェンドラスタメニューより行えます。",
+      "target": ""
+    },
+    {
+      "index": 560,
+      "source": "{/c}ログを取得しています。\nしばらくお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 561,
+      "source": "{/c}{c05}注意{/c}\n\n外装の使い回しはできません。\n{c05}装着済の外装を外したり、\n上書きすると元の外装は破棄されます。\n\n{/c}よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 562,
+      "source": "この狩衛士を同行しますか？",
+      "target": ""
+    },
+    {
+      "index": 563,
+      "source": "ギルド貢献ポイントが不足しているため\n狩衛士の同行ができません。",
+      "target": ""
+    },
+    {
+      "index": 564,
+      "source": "ＨＲ帯のハンターは\n狩衛士を同行させることはできません。\n\nＧＲハンターのみ同行可能です。",
+      "target": ""
+    },
+    {
+      "index": 565,
+      "source": "現在、狩衛士を同行中です。\n\n同行期間\n%04d/%d/%d　%02d:%02dまで\n\n{c05}期間終了後、\n{c05}狩衛士は自動で解散します。",
+      "target": ""
+    },
+    {
+      "index": 566,
+      "source": "決定後、再設定はできません。\n再設定が可能になるのは同行期間終了後です。\n\n同行期間\n%04d/%d/%d　%02d:%02dまで",
+      "target": ""
+    },
+    {
+      "index": 567,
+      "source": "{/c}マップ情報を取得しています。\nしばらくお待ちください。",
+      "target": ""
+    },
+    {
+      "index": 568,
+      "source": "{/c}マップ情報の取得に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 569,
+      "source": "{/c}ログの取得に失敗しました。",
+      "target": ""
+    },
+    {
+      "index": 570,
+      "source": "{/c}ＨＲ帯の迎撃戦クエストには\n狩衛士を同行させることはできません。\n受注しますか？",
+      "target": ""
+    },
+    {
+      "index": 571,
+      "source": "{/c}該当条件のパーティーが見つかりませんでした。\nしばらくしてからお試しください。",
+      "target": ""
+    },
+    {
+      "index": 572,
+      "source": "{/c}クイックパーティー用のワールドが満員です。\nしばらくしてからもう一度試して下さい。",
+      "target": ""
+    },
+    {
+      "index": 573,
+      "source": "{/c}検索に失敗しました。\nもう一度試して下さい。",
+      "target": ""
+    },
+    {
+      "index": 574,
+      "source": "{c05}ご注意！\nボックス内の武具に装着されている、\n全ての装飾品を外します。\n\n{c02}ハンター、ラスタが装備中の武具は\n一括回収の対象外となります。{/c}\n\nアイテムボックスが一杯の場合、\n装飾品が外れない事があります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 575,
+      "source": "このキャラクターではこれ以上ページを拡張できません。",
+      "target": ""
+    },
+    {
+      "index": 576,
+      "source": "戦績情報を取得中・・・",
+      "target": ""
+    },
+    {
+      "index": 577,
+      "source": "装備情報を取得中・・・",
+      "target": ""
+    },
+    {
+      "index": 578,
+      "source": "戦績情報の取得に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 579,
+      "source": "装備情報の取得に失敗しました",
+      "target": ""
+    },
+    {
+      "index": 580,
+      "source": "{/c}会話イベントをスキップしますか？",
+      "target": ""
+    },
+    {
+      "index": 581,
+      "source": "{c05}ご注意！\n{/c}部屋を出ますと\n現在の新しい性別を保存します。\n{c04}イメチェンPが消費されます{/c}\n\n{c02}保存するとやり直しが出来ません。{/c}\n\n※{c05}髪型{/c}は性別変更後に美容室に入り直し、\n「髪型を変更する」で変えて下さい。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 582,
+      "source": "{c05}最終確認！\n{c02}イメチェンを確定して、保存します。\n\n{/c}本当によろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 583,
+      "source": "{/c}{c05}Warning{/c}\nRastas cannot join the quest.\nPartnyas cannot join the quest.\nHalk cannot join the quest.\n\"Soul Revival\" (or equivalent) effects will be disabled.\n\"Halk Pot\" effects will be disabled.",
+      "target": ""
+    },
+    {
+      "index": 584,
+      "source": "{c05}≪先に進みます≫{/c}\n\n「はい」を選択後、約１０秒後に移動します。\n\n{c02}注意！{/c}\n移動はハンター全員で行われます。\n操作途中のハンターがいた場合、\n強制で取り消し操作となるので、\n全員で相談してから確定させましょう。\n\nよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 585,
+      "source": "{c05}注意！{/c}\nおすそわけアイテムを受け取る権利は\nアカウントに付与されます。\n\n複数のキャラクターを所有している場合は、\n１体のみがアイテムを受け取ることができます。\n\n受け取りの権利が更新されるまで、\n他のキャラクターは、アイテムを受け取ることができません。\n\n受け取りの権利は毎日０時と１２時に更新されます。",
+      "target": ""
+    },
+    {
+      "index": 586,
+      "source": "{/c}アイテムが登録されていません。",
+      "target": ""
+    },
+    {
+      "index": 587,
+      "source": "{c05}%dP{c08}(所持功猟ポイント:%dP)\n\n\n{/c}を消費して、くじを１回引きます。\n{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 588,
+      "source": "{c05}\"%s\"{/c}\nをすべて\"%s\"と交換します。\nよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 589,
+      "source": "{/c}COG IDを確認できない、またはフレンド申請に失敗しています。",
+      "target": ""
+    },
+    {
+      "index": 590,
+      "source": "{c05}≪先に進みます≫{/c}\n\n「はい」を選択後、約１０秒後に移動します。\n\n{c02}注意！{/c}\n選択後、取り消しをすることはできません。\n選択後もアイテム購入等できますが、\n移動時間に達した時点で\n強制取り消し操作となります。\n\nよろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 591,
+      "source": "{c05}交換条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 592,
+      "source": "{c05}必要アイテムが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 593,
+      "source": "{c05}ご注意！\nボックス内の武器に焼き付けられている、\n全てのシジルを外します。\n\n{c02}ハンターが装備中の武器は\n一括回収の対象外となります。{/c}\n\nシジルボックスが一杯の場合、\nシジルが外れない事があります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 594,
+      "source": "{c05}これ以上交換できません。",
+      "target": ""
+    },
+    {
+      "index": 595,
+      "source": "{c05}アイテム交換確認\n＜アイテムや武器・防具＞は\n{c02}アイテムボックス{/c}に送られます。\n\n＜ポイント＞や＜ボックス拡張サービス＞は\nキャラクターに付与されます。\n\n{c05}＜きんぴか小判Ｇ＞{/c}\n{c05}＜おためし小判Ｇ＞{/c}\n{c05}＜フロンティアポイント＞{/c}\nはアカウントに付与されます。\n\n{c02}アイテムや武具の場合\nアイテムボックスがいっぱいだと\nアイテムが送信されませんのでご注意下さい。{/c}\nアイテムを消費して交換しますか？",
+      "target": ""
+    },
+    {
+      "index": 596,
+      "source": "{c05}交換確認\n\n{/c}この効果は＜アカウント＞に付与されます。\n\n\n{c05}%s\n\n\n{/c}アイテムを消費して交換しますか？",
+      "target": ""
+    },
+    {
+      "index": 597,
+      "source": "{c05}注意！\n特典を受取るための空きがないので\n特典は{c02}一時的に保管{/c}されます。\n\n{c05}特典アイテムの場合\n{c02}アイテムボックスに空きを作ってから\n再度、受取りをおこなってください。\n{c05}特典ポイントの場合\n{c02}特典ポイント数を受取れる状態にして\n再度、受取りをおこなってください。\n",
+      "target": ""
+    },
+    {
+      "index": 598,
+      "source": "{c05}ご注意！\n\n{/c}下記のコースが有効です。\n\n{c05}%s\n{/c}%s\n\n{/c}上記の有効期限が切れてから\nもう一度交換して下さい。",
+      "target": ""
+    },
+    {
+      "index": 599,
+      "source": "{/c}現在大変混み合っています。\nしばらくしてからもう一度試して下さい。",
+      "target": ""
+    },
+    {
+      "index": 600,
+      "source": "{/c}部屋の作成に失敗しました。\nしばらくしてからもう一度試して下さい。",
+      "target": ""
+    },
+    {
+      "index": 601,
+      "source": "{/c}制限時間が0になっても人数がそろわなかったので、\nメゼポルタフェスタ広場へ戻ります。",
+      "target": ""
+    },
+    {
+      "index": 602,
+      "source": "{/c}メゼポルタフェスタ広場へ移動中です。",
+      "target": ""
+    },
+    {
+      "index": 603,
+      "source": "{/c}メゼポルタフェスタ広場への入室手続き中です。",
+      "target": ""
+    },
+    {
+      "index": 604,
+      "source": "{/c}現在いるメゼポルタフェスタ広場には、移動できません。",
+      "target": ""
+    },
+    {
+      "index": 605,
+      "source": "{/c}満室になってしまったため、再検索いたします。",
+      "target": ""
+    },
+    {
+      "index": 606,
+      "source": "{/c}通信待機中です・・・",
+      "target": ""
+    }
+  ]
+}

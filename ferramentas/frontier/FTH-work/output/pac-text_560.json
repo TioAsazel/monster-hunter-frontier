@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_560",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Warm :Day",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Warm :Night",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Cold :Day",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Cold :Night",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Breed:Day",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Breed:Night",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dd8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "装備可能スキル+1",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "装備可能スキル+2",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "スキルコスト増加+1",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "スキルコスト増加+2",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "スキルコスト増加+3",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "スキルコスト増加+4",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "【片手剣】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "【片手剣】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "【片手剣】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "【片手剣】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "【片手剣】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "【片手剣】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "【片手剣】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【片手剣】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "【双剣】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "【双剣】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "【双剣】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "【双剣】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "【双剣】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "【双剣】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "【双剣】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "【双剣】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "【大剣】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "【大剣】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "【大剣】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "【大剣】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "【大剣】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "【大剣】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "【大剣】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "【大剣】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "【太刀】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "【太刀】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "【太刀】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "【太刀】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "【太刀】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "【太刀】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "【太刀】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "【太刀】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "【鎚】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "【鎚】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "【鎚】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "【鎚】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "【鎚】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "【鎚】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "【鎚】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "【鎚】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "【狩猟笛】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "【狩猟笛】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "【狩猟笛】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "【狩猟笛】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "【狩猟笛】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "【狩猟笛】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "【狩猟笛】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "【狩猟笛】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "【槍】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "【槍】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "【槍】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "【槍】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "【槍】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "【槍】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "【槍】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "【槍】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "【銃槍】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "【銃槍】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "【銃槍】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "【銃槍】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "【銃槍】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "【銃槍】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "【銃槍】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "【銃槍】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "【穿龍棍】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "【穿龍棍】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "【穿龍棍】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "【穿龍棍】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "【穿龍棍】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "【穿龍棍】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "【穿龍棍】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "【穿龍棍】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "【軽銃】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "【軽銃】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "【軽銃】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "【軽銃】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "【軽銃】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "【軽銃】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "【軽銃】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "【軽銃】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "【重銃】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "【重銃】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "【重銃】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "【重銃】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "【重銃】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "【重銃】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "【重銃】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "【重銃】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "【弓】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "【弓】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "【弓】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "【弓】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "【弓】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "【弓】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "【弓】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "【弓】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "スキルコスト増加+5",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "スキルコスト増加+6",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "スキルコスト増加+7",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "スキルコスト増加+8",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "【剣斧】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "【剣斧】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "【剣斧】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "【剣斧】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "【剣斧】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "【剣斧】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "【剣斧】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "【剣斧】攻撃上限+8",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "スキルコスト増加+9",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "スキルコスト増加+10",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "スキルコスト増加+11",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "スキルコスト増加+12",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "【磁斬槌】攻撃上限+1",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "【磁斬槌】攻撃上限+2",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "【磁斬槌】攻撃上限+3",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "【磁斬槌】攻撃上限+4",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "【磁斬槌】攻撃上限+5",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "【磁斬槌】攻撃上限+6",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "【磁斬槌】攻撃上限+7",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "【磁斬槌】攻撃上限+8",
+      "target": ""
+    }
+  ]
+}

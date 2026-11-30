@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8d8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Delivery Menu",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Main ：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Sub A：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Sub B：",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Complete",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Not a Delivery",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "　{c05}≪アイテム納品順の注意≫{/c}\n\n メインターゲット指定となる\n アイテムを最初に納品すると\n マストオーダー制以外のクエ\n ストはクリアとなります。\n サブターゲットに指定された\n アイテムは納品できません。",
+      "target": ""
+    }
+  ]
+}

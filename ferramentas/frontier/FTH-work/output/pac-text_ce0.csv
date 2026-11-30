@@ -1,0 +1,11 @@
+index,source,target
+0,Story Quest Info,
+1,Main Story,
+2,Side Story,
+3,Not Received,
+4,Ch %s Ep %s,
+5,"新規のストーリーが
+選択されました。
+進行中のストーリーは
+破棄されます。
+よろしいですか？",

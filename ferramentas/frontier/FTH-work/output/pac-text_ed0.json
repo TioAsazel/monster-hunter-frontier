@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ed0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k209}　Mid Thrust",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k224}　High Thrust",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k180}　Sky Thrust",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k157}　Guard",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k357}　Strong Guard",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k361}　Area Guard",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k70}　Dodge",
+      "target": ""
+    }
+  ]
+}

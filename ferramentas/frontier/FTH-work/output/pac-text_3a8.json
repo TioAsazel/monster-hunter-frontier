@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3a8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Recommended",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Summer Favorites",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Winter Favorites",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Spring Favorites",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Fest items only available during Fests.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Recommended",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Hunter Bento",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}About the Hunter Bento!{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "・Bento will be served to all the participants",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "　of the quest you took!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "・Leave this area, and you'll lose your",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "　Bento, and have to start all over again.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "・Effect lost when joining others' Quests!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "・If you have already eaten at your Hunter",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "　House, that effect will take precedence.",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "・Eat up, and enjoy nature's bounty!",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "      Bento　　　 My Lunch　　　  Stop",
+      "target": ""
+    }
+  ]
+}

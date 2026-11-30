@@ -1,0 +1,486 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_334",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "%s{/c} is the result.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Will be taken for free.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}{k03}Skill Info",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}{k03}Back",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}{k00}Ok  　{k01}Cancel",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k03}Back",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Select %s to register",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "◆",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Color List {/c}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "  %-20.20s    {/c}%2d/10",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c05}：~C%02d%s",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Registration",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【Status】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c10}【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c10}【Status】",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{k03}Change Details",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "~C%02d【%s】selected{/c}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "No Equipment",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c02}Equipment Unvailable",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%3d/%d",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "FILE",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "DATA",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "－コスト%d－",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "コスト  %d/%d",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "◆",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "≪　　%d/%d　　≫",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Cannot use Yet",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{c04}Mystic Book Activated",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "<<Item Search>>",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "String search",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Icon Type",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Rarity",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Search Start",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Switch to Icon Control",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "All",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "<<Equipment Search>>",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Normal Attribute",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Status Type",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Skill System A",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Skill System B",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Zenith System",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Equipped Decoration",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Equipped Decoration B",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Enter yourself",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "－－",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Above",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Below",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "<<Icon Type>>",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Select",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Weapon Search",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Armor Search",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Skill/Decoration Search",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Sigil Search",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "<<%s>>",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Weapon Type",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Defense",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "※Half Width",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Additional Item Box is not available",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "This Quest only",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Edit Complete",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "SR100未満の秘伝書は装備できません",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "SR100未満の秘伝書装備中の為選択不可",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "SR100未満の秘伝書装備中の為マイセット選択不可",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "装備条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "特殊効果系統Ａ",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "特殊効果系統Ｂ",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "GR",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "%s個{c05}%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "\n\nになります。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "\nになります。よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "パートニャーランクが不足しています",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "{c02}装着できない装飾品がありました",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "{c02}マイセットにラスタ装備が含まれています",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "{c02}シジルが装着されている為、武器に装飾品を装着できません",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "遷悠武器の装飾品情報はマイセットに記憶されません",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "{c02}スキルカフを装着できませんでした",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "{c02}スキルカフをすべて回収できませんでした",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "{c02}装着できないスキルカフがありました",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{c02}装着できないスキルカフがありました\n(ダイアログバージョン)",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{c02}アイテムがいっぱいでスキルカフが装着できません",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "{i135}",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "防具の着色設定",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "通常時の猟団部屋をまだ取得していないため、\n利用することができません",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "かんたん操作設定が解除されました。",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "辿異武器の装飾品情報はマイセットに記憶されません",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "性別が異なるものは、装備できませんでした",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "辿異進化武器の装飾品情報はマイセットに記憶されません",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "【Sigil】",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "{c10}【Sigil】",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "{c02}焼き付けできないシジルがありました",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{/c}アイテムボックス内の装飾品の状態で武具を装備しました。\nマイセットの発動スキルと異なる場合があります。",
+      "target": ""
+    }
+  ]
+}

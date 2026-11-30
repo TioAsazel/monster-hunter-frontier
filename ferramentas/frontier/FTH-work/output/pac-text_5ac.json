@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5ac",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Triggered skills are disabled!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Poogie Thrift Activated",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Poogie Discount Activated",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Poogie Taijutsu Activated",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Poogie Status Attack Activated",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Poogie Reward Technique Activated",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Poogie Defense Activated",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Poogie Escape Technique Activated",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Poogie Transporation Activated",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Poogie Trap Mastery Activated",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Poogie Patience Activated",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Poogie GS Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Poogie LS Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Poogie Lance Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Poogie Gunlance Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Poogie SnS Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Poogie DS Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Poogie Bow Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Poogie LBG Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Poogie Hammer Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Poogie HH Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Poogie HBG Tech Activated",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Poogie Gluttony Activated",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Poogie Courage Activated",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Poogie Trap Mastery Activated",
+      "target": ""
+    }
+  ]
+}

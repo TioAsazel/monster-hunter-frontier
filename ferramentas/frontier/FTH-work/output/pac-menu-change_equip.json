@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/menu/change_equip",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Change Equipment",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Edit Set",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Equip Set",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Register Set",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Town Set Toggle",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Color",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Caravan Skills",
+      "target": ""
+    }
+  ]
+}

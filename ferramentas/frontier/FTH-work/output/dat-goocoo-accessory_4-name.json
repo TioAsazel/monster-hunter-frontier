@@ -1,0 +1,416 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/accessory_4/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "はずす",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ギザギザかばん・黄",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ギザギザかばん・桃",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ギザギザかばん・水",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ギザギザかばん・白",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ブルーポシェット",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "オレンジポシェット",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "レッドポシェット",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "グリーンポシェット",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "レッド・スカーフ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ブラック・スカーフ",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ホワイト・スカーフ",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ブルー・スカーフ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "もえるドラム",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "せいけつドラム",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "さわやかドラム",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "キリッとドラム",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "蝶ネクタイ・赤",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "蝶ネクタイ・黄",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "蝶ネクタイ・青",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "蝶ネクタイ・桃",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "うみの笛",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "そらの笛",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "つきの笛",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "たいようの笛",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "リンゴの鞄",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "モモの鞄",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "青リンゴの鞄",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "洋ナシの鞄",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ラフランスの鞄",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "ビワの鞄",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "オレンジの鞄",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "レモンの鞄",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "ライムの鞄",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ブドウの鞄",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ブルーベリーの鞄",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "マスカットの鞄",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "グーハンナイフＢ",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "グーハンナイフＲ",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "グーハンナイフＷ",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "グーハンナイフＰ",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "紳士のネクタイ・赤",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "紳士のネクタイ・白",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "紳士のネクタイ・青",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "紳士のネクタイ・黒",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "橙色の手袋",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "青色の手袋",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "桃色の手袋",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "赤色の手袋",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "キホンなコックタイ",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ホットなコックタイ",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "クールなコックタイ",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "カレイなコックタイ",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "高貴なスカーフ・赤",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "高貴なスカーフ・緑",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "高貴なスカーフ・黄",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "高貴なスカーフ・白",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "ひよっこかばん・桃",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ひよっこかばん・紺",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ひよっこかばん・紫",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "ひよっこかばん・茶",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "白のネッカチーフ",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "赤のネッカチーフ",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "青のネッカチーフ",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "黄色のネッカチーフ",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "オレンジの虫かご",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "グリーンの虫かご",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "グレーの虫かご",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "イエローの虫かご",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "金の思い出宝箱",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "赤の思い出宝箱",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "黒の思い出宝箱",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "銀の思い出宝箱",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "お祭り金魚・赤",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "お祭り水風船・桃",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "お祭り金魚・青",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "お祭り水風船・緑",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "小鬼乃化粧廻し・黒",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "小鬼乃化粧廻し・青",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "小鬼乃化粧廻し・赤",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "小鬼乃化粧廻し・白",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/accessory_series",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ギザギザシリーズ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "水玉シリーズ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ガンマンシリーズ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "兵隊シリーズ",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "パーティシリーズ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "水着シリーズ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "フルーツ鞄シリーズ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ハンターシリーズ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "タキシードシリーズ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "モフモフシリーズ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "コックシリーズ",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "貴族シリーズ",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ひよっこシリーズ",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ライダーシリーズ",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "わんぱくシリーズ",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "メモリアルシリーズ",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "お祭りシリーズ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "まぼろシリーズ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "鬼神シリーズ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "変身!イャンクック",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "変身!イャンクック亜種",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "変身!ヒプノック",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "変身!ヒプノック繁殖期",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "変身!ヒプノック希少種",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "変身!ゲリョス",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "変身!ゲリョス亜種",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "変身!イャンガルルガ",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "変身!ドスランポス",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "変身!ドスゲネポス",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "変身!ドスイーオス",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "変身!つよギアノス",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "ちりちりアフロ",
+      "target": ""
+    }
+  ]
+}

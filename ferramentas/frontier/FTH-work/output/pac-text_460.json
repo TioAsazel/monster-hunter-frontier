@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_460",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Date: %02d/%02d/%02d %02d:%02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Name: %s\n",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ID: %s\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Subject: %s\n",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Main Body: %s\n",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Your Item Bag is full.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Obtained %d x %s",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Failed to obtain item(s).",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_944",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "[Extra]",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "【Active Skill】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

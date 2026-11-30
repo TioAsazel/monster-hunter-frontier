@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e48",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "猟団征伐戦とは？\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "猟団実績ptとは？\n",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "個人実績ptとは？\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "総合実績ptとは？\n",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "累計実績ptとは？\n",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "支援条件とは？\n",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ノルマ達成ボーナスとは？\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "報酬の受取について\n",
+      "target": ""
+    }
+  ]
+}

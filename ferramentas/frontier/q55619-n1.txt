@@ -1,0 +1,12 @@
+[title] [G６ Evento] Abata o Fatalis
+[main] Abata o Fatalis
+[subA] Nenhum
+[subB] Nenhum
+[success] Cumpra o objetivo principal
+[fail] Caia 3 vezes / Tempo esgotado
+[contractor] Guilda dos Cacadores
+[desc] Guilda dos Cacadores.
+Alvo: Fatalis. Abata o Fatalis.
+Local: Castelo Schrade.
+Recompensa: 2600z.
+Boa cacada!

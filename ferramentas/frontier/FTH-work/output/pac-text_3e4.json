@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c02}【Yes】{/c}　　No",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}　Yes　　{c02}【No】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Each furniture has a {c20}place where it\ncan be placed{c17} (floor, wall, ceiling).\n\nTherefore, it is not possible to place\nceiling furniture on the floor.\n\n※Some can be placed on any floors,\n　walls, and ceilings.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "There is a maximum total of\n{c20}50 furnitures{c17} that can be placed\nin My Gallery, including floor,\nwalls and ceiling.\n\nThe Gallery Warehouse can store\nup to {c20}100 furnitures{c17} in total.\n\n※Not 100 types, it's {c05}[{c20}100 furnitures{c05}]{c05}{c17}!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "If you place an Armor Stand in the\nGallery, you can {c20}decorate it{c17} with the\nequipment you have.\n\nAfter placing the Armor Stand in the\nGallery, move the cursor over it,\npress {K000} and select {c20}\"Change Clothes\"{c17}\nfrom the submenu.\n\nThen it will be displayed the {c20}armors\nyou have{c17}, so you can select it and\nequip it in the Armor Stand.\n\n※Armor Stand with weapon type's\n　name can only be equipped with that\n　weapon's type.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "If you select {c20}\"Rotation\"{c17} from the submenu,\nyou can see the display status of the\nArmor Stand.\n\n　{c20}Auto Rotate/Stationary{c17}\n\nYou can choose one of them.\n※The rotation's direction cannot be\n　selected.\n\nBe aware that you can place {c20}up\nto 5 Armor Stand in the Gallery\nat the same time{c17}, regardless of\nthe amount you have.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "If you switch to Camera Control Mode,\nyou can see the Gallery from a {c20}free\nperspective{c17} that is different from the\nusual hunter's perspective.\n\nYou can move the perspective to any\nposition, so if you have some close\nfriend hunters, it might be fun to pose\nin front of your collection.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "This mode allows you to view the\nGallery from the same perspective\nas during the quest.\n\nOnce you've created your favorite\nlayout, roam the laid-out space and\nadmire your precious collection.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c20}Buy{c17} furnitures to decorate My Gallery.\n\nFurnitures can be bought form the\n\"{c20}General Store{c17}\" in Mezeporta Square,\npress {K000} in front of the {c20}Gallery\nWarehouse{c17} to the left of My Gallery's\nentrance and take it out from the\n\"{c20}Remove Furniture{c17}\" option.\n\nUse the Operation Mode on the upper right\nof the screen to switch to \"{c20}Furniture\nControl{c17}\", the character will be gone,\ntry {c20}moving the furniture{c17} using the\n{c20}Operation Guide{c17} at the bottom left\nof the screen.\n　　　　　　　　{c05}…However (Next Page){c17}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "If other Hunter besides you enter the\nGallery while you are placing the\nfurniture, an {c20}exit advisory message{c17} will\nbe displayed.\n\nTo continue placing the furniture, the\nother Hunter needs to {c20}leave{c17}. Also, notice\nthat you will be required to leave {c20}any\nWarehouse menu{c17}.\n\nWhile you are in this state, other Hunters\nwon't be able to enter until you press {K259}\nto switch the Operation Mode.\n\n　　　　　　　　　　{c05}（Next Page）{c17}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "If you are not carrying any furniture,\nas soons as you switch to \"{c20}Furniture\nControl{c17}\" with {K259}, a {c20}cursor{c17} will be\ndisplayed.\n\nIf you want to move the furniture in the\nGallery, align the pointer with the\nfurniture and press {K261} {c20}to hold and\nmove the furniture{c17}.\n\nIf you {c20}position{c17} the pointer in a furniture\nand press {K262}, the Submenu will\nbe displayed.\n\nIf you press {K262} in an empty space,\nthe Warehouse menu will be displayed.",
+      "target": ""
+    }
+  ]
+}

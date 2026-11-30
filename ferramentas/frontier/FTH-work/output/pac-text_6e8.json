@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6e8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}ご注意！{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "・変更後は{c05}ラスタの性別{/c}も変わります。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "・{c05}一部の防具{/c}は使用できなくなります。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "（※装備ボックスから消えることはありません。）",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "・それらを装備していた場合は、",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "自動的に装備が外れ装備ボックスへ戻ります。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "・{c05}髪型{/c}はここでは変わりません。性別変更後に、",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "美容室の「髪型を変更する」から変えて下さい。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "性別を変更して、よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Yes 　　              No",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k003} View Genderlocked Gear",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}{k003} View {c05}Genderlocked Gear{/c}",
+      "target": ""
+    }
+  ]
+}

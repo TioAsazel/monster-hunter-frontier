@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_234",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Event Code Authentication",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "別のイベントへ行く",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "賞品を受け取る",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "別のイベントへ行く",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Personal Status",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Equipment Status",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c10}Guild Status{/c}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Edit Comment",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Online mark",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Check List",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Friend Invites",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c10}Guild Invites{/c}",
+      "target": ""
+    }
+  ]
+}

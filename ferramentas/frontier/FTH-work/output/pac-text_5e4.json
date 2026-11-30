@@ -1,0 +1,491 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "入るランドを選んでください。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "使用するIDを選択して下さい。\n※IDに登録されている名前はキャラクター名で上書きされます。\n※「ID：未登録」を選択すると新しいIDを取得できます。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "街のリストを開き、任意の街へ移動します。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "現在のエリアから、別のエリアへ移動します。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ランド選択画面に戻ります。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "フレンドリストを開きます。\nフレンドリストには、最大で５０人までの友達が登録できます。\n友達の接続状態は、定期的に更新されます。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ショートメールの受信ボックスを開きます。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "プレイヤーを検索します。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "同じエリア内で受注されているクエストを検索します。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Check your Personal Status\ninformation.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ステータスに表示される自己紹介文を編集します。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "現在の状態を設定します。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "定型文の編集を行います。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "チャットの発言履歴を確認します。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ハンターズサイトへ移動します。\n各種インフォメーションや、利用規約の確認、\n及びユーザー情報の登録／変更を行うことができます。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ネットワークを切断し、ゲームメニューへ戻ります。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "チャットやメールの受信制限を行います。",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "イベントクエストの配信情報を確認します。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "移動先を選択してください。\n{k03}で街の中にいるプレイヤーや、クエストを一覧表示します。",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "移動先を選択してください。",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{k00}で「ステータス」を開くと、全ランドを対象にその友達の\n検索が行われ、現在地などの情報を確認できます。\n同じランド内にいた場合は、その友達の元へジャンプもできます。",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "受信したショートメールを確認します。\n{k07}を押すと、ショートメールの新規作成や返信ができます。\n本文表示からは、メールの受信拒否登録を行うことができます。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{k00}で「ステータス」を開くと、現在地などの情報を\n確認できます。\n同じランド内にいた場合は、その相手の元へジャンプもできます。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{k00}で「詳細情報」を開くと、クエスト内容の詳細や\nクエストメンバーを確認できます。\nクエストが受注されている街へジャンプすることもできます。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "現在地や自己紹介文、装備一覧を確認します。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "自己紹介文を編集します。\n編集内容を入力してください。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "編集する例文を選んでください。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "方向キーの上下で、チャットログウィンドウを\n上下にスクロールすることができます。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "チャット発言を非表示にしたいプレイヤーを指定してください。\n最大で８人までのプレイヤーを指定できます。\n{k03}を押すと、指定者一覧を確認できます。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "受信したショートメールの本文から「受信拒否」を選ぶと、\nこのブラックリストに登録されます。\n最大８人まで登録でき、登録者からのメールの受信を拒否します。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "同じエリア内にいるプレイヤーを全て検索します。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "同じエリア内にいるプレイヤーを条件指定して検索します。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "全ランドを対象にプレイヤーを検索します。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "同じエリア内にいるプレイヤーを検索します。\n「名前」または「ＩＤ」による条件検索では、\n全ランドを対象に検索することができます。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "名前検索は完全一致方式なので、例えば「ＭＨＧ」という人を\n見つける為には、「ＭＨＧ」と入力して検索する必要があります。\n同名の別人が見つかる場合もありますので、ご注意ください。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "名前検索は前方一致方式なので、例えば「Ｍ」と入力して\n検索すると、「Ｍ」という人だけでなく「ＭＨ」や「ＭＨＧ」\nという人も見つかります。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "同じエリア内で受注されているクエストを全て検索します。",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "同じエリア内で受注されているクエストを\n条件指定して検索します。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "発言者一覧を開き、チャットの受信制限者を指定します。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "メールの受信を拒否したプレイヤーが登録される、\nブラックリストを開きます。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "設定した状態を解除して、未設定の状態に戻します。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "クエストメンバーを募集したい、\nまたは参加したい場合に設定します。",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "他のプレイヤーとアイテムの受渡しをしたい場合に設定します。",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "チャットの返事を素早くできない場合などに設定します。",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "１人で遊びたい場合に設定します。",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "長時間操作しない場合などに設定します。",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ログイン状態を隠したい場合に設定します。\n設定すると、各種検索に引っ掛からなくなりますが、\nメールの受信もできなくなりますので、ご注意ください。",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ハンターランク(HR)制限がゆるい\n誰とでも出会える自由な区画です。\n（HR２以上の狩人のみ入室可能）",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "VS.クエストやユーザーイベント \nなど、ハンターが交流する区画。\n（HR１以上の狩人のみ入室可能）",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "まだまだ狩りに慣れていない\n初心者ハンター専用の区画です。\n（HR２以下の狩人のみ入室可能）",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "狩りの同行者を求める者達が集う、\n求人専用区です。\n（HR２以上の狩人のみ入室可能）",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "復帰および新米ハンター達が集う、\n専用区です。\n（HR２以上の狩人のみ入室可能）",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "A free Land for hunters at\nHR2 and above.",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "A Land of the Cities for those\nthat enjoy User Events.",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "An introductory Land for novice\nand intermediate hunters.",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "A Land of the Tavern for hunters\nseeking to recruit companions.",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "復帰区のランドになります。\n復帰および新米ハンターが集う\n≪メゼポルタ広場≫へ行きます。",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ﾒｾﾞﾌｪｽのランドになります。\n≪メゼポルタフェスタ広場≫へ\n行きます。",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Jump to Hunters from your Friend List or Guild.\nAcquainted Players in the selected World will be colored.\n　　{k00}Jump　　　　{k03}Swap List　　　{k01}Back",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "ゲームを楽しく遊ぶための\nさまざまな知識が身に付きます。",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "「基本を覚えよう」で覚えたことを\n実践で練習しながら体得します。",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "このゲームの基本を学ぶ事ができる\nクエストです。",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "剣や槍といった近接戦闘用の武器の\n使い方を学べるクエストです。",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "ボウガンや弓といった遠隔戦闘用の\n武器の使い方を学べるクエストです。",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "小型のモンスターの名前や、動きなどの\n特徴を、戦いながら学ぶクエストです。",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "大型のモンスターの名前や、動きなどの\n特徴を、戦いながら学ぶクエストです。",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "運搬が必要なアイテムを、指定の箱に\n納品する時の方法を学べるクエストです。",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "主に期間限定から定番化した、獲得Ｚや\n獲得ＨＲＰが標準的なクエストです。",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "報酬となるＺが少ない代わりにＨＲＰが\n多めに獲得できるクエストです。",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "報酬となるＨＲＰが少ない代わりにＺが\n多めに獲得できるクエストです。",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "エクストラコース専用のクエストです。",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "A World where nearly all Quests\ncan be taken. Some restrictions.\n",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "初心者ハンターにオススメです。\n★２までのクエストが受注可能。\n",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "中級ハンターにオススメです。\n★４までのクエストが受注可能。\n",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ダミー\n",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "変種モンスターや剛種クエストなど\nＨＲでの全クエストが受注可能。\n",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Ｇ級クエストのみ受注可能。Ｇ級\n以外のクエストは受注できません。\n",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "ミニゲームが遊べるワールドです。\nクエスト受注場所はありません。\n",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{c05}【Any Platform】{/c}",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{c05}【PC/PS3(R) Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "{c05}【PS Vita Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "A section accessible by HR2 and\nabove for meeting others.\nAvailable Quests differ by World.",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "VS. Quests, User Events, etc.\nHR2 and above may enter.",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Recommended section for novices.\nAnyone may enter but certain\nfeatures are restricted.",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "A section for hunters seeking to\nrecruit companions.\nHR2 and above may enter.",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "A dedicated section for\nreturnees and beginners.\nHR2 and above may enter.",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "A special section open on weekends where\nyou can enjoy various mini-games.\nHR2 and above may enter.",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "{c05}【PC/PS3(R)/PS4(R) Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "{c05}【PS3(R)/PS4(R) Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "{c05}【PC Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "{c05}【Xbox360 Only】{/c}",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "{c05}【Wii U Only】{/c}",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "The Meowka Pot is empty.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nHmmm. Has it changed..?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nA change is comin'...",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nThings are a-changin'...",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nA good time to grab it!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nToo much time has passed.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nThe miraculous moment...",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "The Meowka Pot contains\n{c02}%s{c01}.\nThings are looking up...",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c18}Cannot Use",
+      "target": ""
+    }
+  ]
+}

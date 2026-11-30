@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_580",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Red & White",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Naked Emperor",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Soporific White",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Black Green Clash",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Silent Suit",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Bewitching Pink",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Nostalgic Stripe",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Soothing Sky",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Gentle Green",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Restless Brown",
+      "target": ""
+    }
+  ]
+}

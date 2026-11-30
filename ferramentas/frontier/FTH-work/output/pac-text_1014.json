@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1014",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Basic Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Road Skills",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}【Road Rank】{/c}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}RdP ：{/c}  %d",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}Rd RP：{/c}  %d",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "          (Next:%d)",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c05}【Road Progress】{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}Total Stages：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c05}Max Stages  ：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%s Stages",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "---------",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "：",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c05}【Survey History】{/c}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c05}①{/c}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c05}②{/c}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c05}③{/c}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}④{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c05}⑤{/c}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c05}【Special Monster Log】{/c}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c05}？？？？？？{/c}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c05}Duremudira{/c}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c05}Duremudira (Second District){/c}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c05}White Fatalis{/c}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{c05}Encounters：{/c}%s回",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{c05}Slain     ：{/c}%s回",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c05}【Road Progress・Solo】{/c}",
+      "target": ""
+    }
+  ]
+}

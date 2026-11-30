@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e04",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "猟団調査依頼とは？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "依頼書の入手について",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "支援効果について",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "報酬の受取について",
+      "target": ""
+    }
+  ]
+}

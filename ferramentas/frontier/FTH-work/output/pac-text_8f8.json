@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8f8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Monster List",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%4d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}Name：{/c}%s",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%6.1fcm",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "- - -",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "  大闘技会用エサ情報",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "No books have been purchased.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Unable to breed",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Name：\nType：\nHunted：",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Maximum：\nMinimum：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k03}：大闘技会用エサ情報",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k03}：Monster List",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "名称：\n【投与可能なエサ】\nNo.1：\nNo.2：\nNo.3：\nNo.4：\nNo.5：",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%d/%d",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%5s",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Name：\nType：",
+      "target": ""
+    }
+  ]
+}

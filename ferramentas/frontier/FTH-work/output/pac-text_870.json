@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_870",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}メインターゲット達成状況：\nサブターゲットＡ達成状況：\nサブターゲットＢ達成状況：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c05}マストオーダー達成状況：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}メインターゲット達成状況：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Complete Main Target",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hunt Main Target",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Slay Main target",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Capture Main Target",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}Goal Status：",
+      "target": ""
+    }
+  ]
+}

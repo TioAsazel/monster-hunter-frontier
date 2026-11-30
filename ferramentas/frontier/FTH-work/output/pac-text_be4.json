@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_be4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "片手剣で狩猟",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "大剣で狩猟",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ハンマーで狩猟",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ランスで狩猟",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ライトボウガンで狩猟",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "剣士で剛種クエスト",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ガンナーで剛種クエスト",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "武器コレクター",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "一人はみんなのために",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "マイトレ通い",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "双剣で狩猟",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "太刀で狩猟",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "狩猟笛で狩猟",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ガンランスで狩猟",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ヘビィボウガンで狩猟",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "弓で狩猟",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Ｇ級片手剣使い",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Ｇ級双剣使い",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Ｇ級大剣使い",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Ｇ級太刀使い",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Ｇ級ハンマー使い",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Ｇ級狩猟笛使い",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Ｇ級ランス使い",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Ｇ級ガンランス使い",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Ｇ級ライトボウガン使い",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Ｇ級ヘビィボウガン使い",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Ｇ級弓使い",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "果てない向上心",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "精錬マスター",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Sigil Collector",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Ｇ級穿龍棍使い",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Ｇ級スラッシュアックスＦ使い",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Ｇ級マグネットスパイク使い",
+      "target": ""
+    }
+  ]
+}

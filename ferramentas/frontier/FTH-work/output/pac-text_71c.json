@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_71c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Friend List",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Short Mail",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Official Site",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Member Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Member Search",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Friend Invites",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Guild Invites",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Blacklist",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Edit Shoutouts",
+      "target": ""
+    }
+  ]
+}

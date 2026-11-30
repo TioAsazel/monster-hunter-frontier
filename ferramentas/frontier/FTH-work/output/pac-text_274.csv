@@ -1,0 +1,47 @@
+index,source,target
+0,Select what you want to check.,
+1,"Select the type of item you want
+to check.",
+2,"Select the type of title you want
+to check.",
+3,"Select the title you wish to use.
+
+                        {k03}: Info",
+4,Is this the title you want to use?,
+5,"Select the type of weapon you
+want to check.",
+6,"Select the type of armor you
+want to check.",
+7,No corresponding weapons.,
+8,No corresponding armor.,
+9,"Select the nickname you wish to use.
+
+                        {k03}: Info",
+10,その通り名称号でいいですか？,
+11,"通り名称号の詳細を確認して
+ください。
+                        {k03}：戻る",
+12,"通り名称号を確認してください。
+
+                        {k03}：詳細",
+13,"通り名称号の詳細を確認して
+ください。
+                        {k03}：戻る",
+14,"Maintenance conditions not met.
+Cannot use.",
+15,"Use Guild Contribution Points (GCP)
+to renovate the interior of your
+Hunter House.",
+16,Switch purchased themes.,
+17,"Replace individual parts of themes
+you have purchased.",
+18,Select theme you wish to purchase.,
+19,Select theme you wish to use.,
+20,Select parts you wish to change.,
+21,"確認したいお知らせを
+選択してください。",
+22,"%sの操作方法や
+教官からのアドバイスなどを
+確認します。",
+23,"%s、%s
+の極意を確認します。",

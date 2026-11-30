@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1b0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "おうおう！　そろそろ最後の仕上げといくか！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ひと狩りぶちかますぜ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HAHAHAHA!　ミーがイチバン乗りデース！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "今日のために防具を新調したんだから。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "見とれて攻撃がおろそかにならないようにね。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ちょっと、皆ちゃんとやりなさいよ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "それにしても腹減ったぞい。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "誰かオッタマケーキ持ってないのか？",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ブログの女王も飛竜番長も、プリティーねー。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "このあとミーとティーでもDOデスかー？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "アンタたち、どっちも暑苦しいからヤダー。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "どこかにイケメンはいないのかしら？",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "いいかげん、ちゃんとやりなさい！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "散弾ぶちまけるわよっ！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "おう！　わかってらぁ！　んじゃ、いくぞ！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "怒っ素ぇぇぇいッ",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "シャル ウィ ランス？",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "アン・ドゥ・トロワッ！",
+      "target": ""
+    }
+  ]
+}

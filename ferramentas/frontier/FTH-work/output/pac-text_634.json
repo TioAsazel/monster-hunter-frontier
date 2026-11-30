@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_634",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Change various operational settings.\nThese settings can be adjusted in game.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "キー入力の設定を行います。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Set Mouse input On/Off.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lock the Mouse Cursor inside the game window.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Set the Audio Output method.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Set the Music volume.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Set the Special Effects volume.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Adjust the Screen Brightness.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Reset Settings to Default.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Return to Game Menu.",
+      "target": ""
+    }
+  ]
+}

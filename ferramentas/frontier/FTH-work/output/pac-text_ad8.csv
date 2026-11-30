@@ -1,0 +1,172 @@
+index,source,target
+0,Upgrade Caravan Gem,
+1,Change Gem Color,
+2,{c05}Upgrade with Gacha Coins{/c},
+3,About Special Smith,
+4,,
+5,,
+6,Daily,
+7,Carefully,
+8,Smith's Maintenance,
+9,Artisan's Matineance,
+10,,
+11,Upgrade Level %d,
+12,,
+13,,
+14,,
+15,,
+16,,
+17,,
+18,,
+19,Random,
+20,Random Color,
+21,Changed to Rainbow!,
+22,Change to Rainbow,
+23,Change to Pink,
+24,Change to Brown,
+25,Change to Yellow,
+26,Change to Green,
+27,Change to White,
+28,Change to Blue,
+29,Change to Cyan,
+30,"
+　１度おていれをすると、おていれ
+　有効期限が１週間になります。",
+31,"
+　１度おていれをすると、おていれ
+　有効期限が２週間になります。",
+32,"
+　１度おていれをすると、おていれ
+　有効期限が３週間になります。",
+33,"
+　１度おていれをすると、おていれ
+　有効期限が３０日になります。",
+34,,
+35,"[Upgrade Conditions]
+Increase fame to Up-and-coming
+Hunter and collect 259 Rainbow
+Points.",
+36,"[Upgrade Conditions]
+Improve Caravan Gem to
+Level Two and collect 962
+Rainbow Points.",
+37,"[Upgrade Conditions]
+Improve Caravan Gem to
+Level Three and collect 1739
+Rainbow Points.",
+38,"[Upgrade Conditions]
+Improve Caravan Gem to
+Level Four and collect 2516
+Rainbow Points.",
+39,"[Upgrade Conditions]
+Improve Caravan Gem to
+Level Five and collect 3330
+Rainbow Points.",
+40,"[Upgrade Conditions]
+Improve Caravan Gem to
+Level Six and collect 4181
+Rainbow Points.",
+41,"[Upgrade Conditions]Only after GR700.
+Improve Caravan Gem to
+Level Seven and collect 5296
+Rainbow Points.",
+42,"[Upgrade Conditions]Only after GR800.
+Improve Caravan Gem to
+Level Seven and collect 7047
+Rainbow Points.",
+43,,
+44,,
+45,,
+46,,
+47,,
+48,,
+49,,
+50,,
+51,,
+52,,
+53,,
+54,"If you’re desperate
+for a change of hue,
+leave it to me--
+I know what to do!",
+55,"If you’re desperate
+for a change of hue,
+leave it to me--
+I know what to do!",
+56,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+57,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+58,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+59,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+60,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+61,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+62,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+63,"
+{c05}  If Premium Course is Active
+  Changing Gem Color is Free!{/c}",
+64,"おていれの方法を選んで下さい。
+{c05}強化段階によってＣＰ値が変化します。{/c}",
+65,Select the level to upgrade.,
+66,"狩人珠の色を変更する方法を
+選んで下さい。",
+67,"I’ll need $ of your CP.
+Does that sound reasonable?",
+68,"現在の有効期限より短い場合でも
+上書きされるけどイイかい？",
+69,●桃を強化 +%d,
+70,●茶を強化 +%d,
+71,●黄を強化 +%d,
+72,●緑を強化 +%d,
+73,●白を強化 +%d,
+74,●紫を強化 +%d,
+75,●水を強化 +%d,
+76,"【強化内容】
+きんぴか小判Ｇ1個につき
+%sの値を+%dする
+現在の値:%d/%d",
+77,"Choose the color to change
+using Gacha Coins.",
+78,"{/c}きんぴか小判Ｇ(%d)個で%s≪●%s≫{/c}を強化します。
+よろしいですか？
+
+%s●%s{/c}：%d→%d/%d
+{c05}(上限を超える値にはなりません){/c}",
+79,"{/c}きんぴか小判Ｇを(%d)個消費します。
+本当によろしいですか？
+
+きんぴか小判Ｇ：%d→%d",
+80,狩人珠の色を強化しました,
+81,"強化量を決めてください
+
+　{k00}強化する",
+82,桃,
+83,茶,
+84,黄,
+85,緑,
+86,白,
+87,紫,
+88,Water,
+89,{c75},
+90,{c76},
+91,{c77},
+92,{c78},
+93,{c79},
+94,{c80},
+95,{c81},
+96,"Change it now for free!
+Sounds good?",
+97,"Choose the color you want to
+change to.",

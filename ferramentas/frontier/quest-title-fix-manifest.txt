@@ -1,0 +1,6 @@
+﻿ENXUTOS (prefixo removido, JPK-OK): 279 arquivos
+RESTAURADOS (titulo longo original, JPK quebraria se editado): 111 arquivos
+IDS RESTAURADOS: 51025 51053 51129 53253 53318 53320 53321 55195 55692 55695 55698 55949 56125 56135 56144 56151 56155 61053 61070
+VALIDACAO FINAL: 1734/1734 OK, 0 FALHAS
+BACKUP ORIGINAIS: ferramentas\frontier\bin-quests-backup-prefix-20261126
+VALORADOR: ferramentas\frontier\Validar-Quests-JPK.py

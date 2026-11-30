@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_258",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Elder Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Leave",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Mezeporta Info",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Daily Event",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Claim Benefits",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Claim Items",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Update Subscriptions",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Claim Items",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Claim Subscriptions",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Caplink",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Daily Event Info",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Daily Event Quests",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Repeat Sub Benefits",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Long Play Benefits",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Caplink Benefits",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Point Exchange",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+index,source,target
+0,Great Slaying Support,
+1,Revival Support,
+2,Sedation Support,
+3,Poison Support,
+4,Destruct Support,
+5,【Required】,
+6,【Delivered】,
+7,Delivered Number,
+8,Contribution P,
+9,"Deliver amount
+
+　{k00}Deliver",
+10,"No required items
+
+　{k00}Back",
+11,"Delivers %s of %s.
+Confirm？",
+12,%s of %s were delivered.,
+13,{c05}%s{/c} activated.,
+14,Another Hunter is Supporting,
+15,Support Cat gave up of the help,
+16,Support Time %d,
+17,Currently unavailable.,

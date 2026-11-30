@@ -1,0 +1,361 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b48",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}Material",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c05}Held",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c05}Amount",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}Result",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Extract",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "X%d",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Auto extract",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}Extract g Results {/c}%10dg",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c05}%4dg",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Select Quantity.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Do you want to Extract?",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "【Upgrade Evolution Weaps】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Select the number of items.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Extract the selected items.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Auto select items for Extract.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Item missing",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}【Level Up】：\nWeapon levels will increase and\nslightly increase overall power.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{/c}Requires a fee of $g.\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Can only upgrade Evolution Weaps",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Evolution Weaps cant be upgraded",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Not enough g",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "HR Not Sufficient",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Only G Rank Weaps can be leveled",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Cant upgrade this G Rank weapon",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Not enough Gzenny",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Not enough Materials",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "[Upgrade Weapon]",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{c04}Ready to Craft!{c01}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{c04}こんなの朝飯前だぜい！{/c}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{c04}ばっちり仕上げてやるぜい！{/c}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{c04}ばっちり仕上げてやるぜい！{/c}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{c04}まあ、何とかなるだろ！{/c}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{c04}まあ、何とかなるだろ！{/c}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{c04}やれるだけのことはするぜい！{/c}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{c04}やれるだけのことはするぜい！{/c}",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{c04}失敗しても恨んでくれるなよ！{/c}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{c04}のるかそるか、一か八かだな！{/c}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{c04}本当にやる気なんでぃ？{/c}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Cannot be further Upgraded.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "これ以上の強化は武具工房の\n親方の腕では出来ません。",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "もう少し鍛えあげたＧ級武器\nでなければ伝説の職人に強化を\n依頼することは出来ません。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{/c}Requires a fee of $Gz.\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{c04}目をつむっていてもできるわい。{/c}",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{c04}これしき楽勝だわい。{/c}",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{c04}安心して見ておれ。{/c}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{c04}安心して見ておれ。{/c}",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{c04}ううむ…何とかなるじゃろう。{/c}",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{c04}ううむ…何とかなるじゃろう。{/c}",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{c04}善処はするが、保証はできんの。{/c}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{c04}善処はするが、保証はできんの。{/c}",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "{c04}こりゃあ、なかなか難儀だわい。{/c}",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{c04}…さあて、運試しといくかね？{/c}",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{c04}…どうなっても知らんぞ？{/c}",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Ｇ級武器強化では強化出来ません",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "天廊武器以外は強化出来ません",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "天廊武器以外は変更出来ません",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "この天廊武器は変更出来ません",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "これ以上強化できません",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "天廊武器は強化できません",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Ｇ級武器強化では強化出来ません",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "{c05}Extract Gg Results {/c}%10dg",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{c05}%4dGg",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Not enough Gg",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "{/c}Requires a fee of $Gg.\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Cannot Extract because of\nresulting excessive possession limit.",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "{k01}Back",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "{c05}Extract g Total   {/c}%10dg",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "{c05}Extract Gg Total{/c}%10dGg",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "{c05}Extract g Total   {c02}%10dg{/c}",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "{c05}Extract Gg Total {c02}%10dGg{/c}",
+      "target": ""
+    }
+  ]
+}

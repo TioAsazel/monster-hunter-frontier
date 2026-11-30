@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_370",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Open your Item Pouch to see\nthe items you are carrying.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Combine items.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "View the details of the\ncurrently accepted quest.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "View and set various\npersonal information.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Options related to other players.\n(Friend List, Mail, etc.)",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Options related to guilds.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Assign items and crafting\nto function keys.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Displays the Hunter Navi to\nassist game progression.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Change various game settings.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "ゲーム外とコミュニケーションできる\nアプリ『カプリンク』と連携する\n機能が利用できます。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Check and activate the\nLog In Boost effects.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Find a hunter with a similar\ngoal and quickly form a party.\n※Some quests not applicable",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Exit the game.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Stop the Quest and return to town.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Cancel the\npending quest.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Signal the Guild to be rescued.\nStop the Quest and return to town.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Select a player.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Select a member.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Not signed on a quest.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Cancel current settings and\nreturn to default settings.",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "クエストメンバーを募集したい、\nまたは参加したい場合に設定します。",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Select this when you want to\nexchange items with\nother players.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Select this when you cannot\nrespond to messages as swiftly\nas you would like to.",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "１人で遊びたい場合に設定します。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Select this when you aren't\ngoing to be controlling your\ncharacter for a while.",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Select this when you wish to\nconceal whether or not you\nare logged in.",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "ゲームを一時停止します。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Open your Friend List. You can\nregister up to 50 friends in your\nFriend List.",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Search for players in the area.\nCan list up to 99 players that\nare detected in the area.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Search by name, listing results\nfrom all lands.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Search by ID, listing results\nfrom all lands.",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Open your Inbox.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Write a new message.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "The contents of the last message\nyou sent have been saved.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Messages from players on this\nlist will be rejected. You can\nregister up to 8 players here.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "End the game and return to the\ngame menu.",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "End the game and return\nto Town (Mode) Selection\nscreen.",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "A list of players whose Area\nChat messages are blocked.",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Remove restriction on this\nplayer's Area Chat.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Do you want to change outfits?",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Take out furniture.",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Discard furniture.",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Save the current layout info.",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Switch to a saved layout.",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Delete layouts you have\nsaved previously.",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Place all the displayed items\ntogether into the Item Box.",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Return to the town individually after the result screen.",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Respond to invitations from hunting parties.",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Send a reply to this message.",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "フレンド登録します。",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "迷惑登録します。",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Lock this mail to ensure\nthat it can't be deleted.",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Accept item.",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Delete this message.",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Select an item to send.",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Select number.",
+      "target": ""
+    }
+  ]
+}

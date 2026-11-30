@@ -1,0 +1,90 @@
+index,source,target
+0,あと %02d 種,
+1,ギルド忠誠度%d,
+2,ギルド信頼度%d,
+3,Incomplete,
+4,Complete,
+5,受注中,
+6,未解放,
+7,解放済,
+8,"受注したい項目を選択してください。
+{c05}（ログイン中の狩猟のみ対象）",
+9,"解放して行くことで
+ラスタの攻撃力や属性攻撃力を
+引きだす事が出来ます。",
+10,"解放して行くことで
+ラスタの防御力やスキルの発動数を
+引きだす事が出来ます。",
+11,"受注をキャンセルします。
+よろしいですか？",
+12,"受注します。
+よろしいですか？",
+13,"受注を変更します。
+よろしいですか？",
+14,"条件を満たしていないので
+解放できません。",
+15,"ギルド貢献Ｐ不足のため
+解放できません。",
+16,この項目を解放しますか？,
+17,%8dP,
+18,すでに解放済です。,
+19,"条件を満たしていないので
+解放できません。",
+20,「ギルド忠誠度%d」を解放しました！,
+21,「ギルド信頼度%d」を解放しました！,
+22,「%s」を解放しました！,
+23,Great Sword,Espadao
+24,Bow,Arco
+25,Dual Swords,Espadas Duplas
+26,Long Sword,Espada Longa
+27,Hammer,Martelo
+28,Hunting Horn,Trompa
+29,Lance,Lanca
+30,Gunlance,Lanca-Arma
+31,Heavy Bowgun,Besta Pesada
+32,Light Bowgun,Besta Leve
+33,Weapon,
+34,Armor,
+35,ＬＶ%d,
+36,Sword & Shield,Espada e Escudo
+37,Dual Swords,Espadas Duplas
+38,Great Sword,Espadao
+39,Long Sword,Espada Longa
+40,Hammer,Martelo
+41,Hunting Horn,Trompa
+42,Lance,Lanca
+43,Gunlance,Lanca-Arma
+44,Light Bowgun,Besta Leve
+45,Heavy Bowgun,Besta Pesada
+46,Bow,Arco
+47,頭,
+48,Body,
+49,Arm,
+50,Waist,Cintura
+51,脚,
+52,Rasta Board,
+53,%d Pages,
+54,{c09}■{/c}＝未解放(所有検索非対応)　　　{c01}■{/c}＝解放済　　　{c04}■{/c}＝所有済,
+55,>>>>,
+56,▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲,
+57,{c01}■{/c}＝解放済,
+58,{c09}■{/c}＝未解放,
+59,ラスタ未契約のため使用できません,
+60,貸出中,
+61,(%d週間),
+62,"貸出すアイテムを選択してください。
+
+                       {k03}詳細切替",
+63,－－－－－－－－－－－－－－－－－－,
+64,"アイテムを選択してください。
+
+                       {k03}詳細切替",
+65,"このアイテムセットで
+よろしいですか？",
+66,"このアイテムセットに変更します
+よろしいですか？",
+67,Use Items,
+68,貸出中のアイテムはありません,
+69,貸出期限,
+70,"解放したい武器種を
+選択してください。",

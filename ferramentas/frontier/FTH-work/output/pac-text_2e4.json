@@ -1,0 +1,1741 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}Select the decoration you\nwish to craft.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "How many do you wish to\ncraft?\n{k00}:Craft",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "This will be $ｚ.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Can´t be Upgraded",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Can´t be Upgraded",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Choose an weapon to Upgrade\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Choose the upgrade to craft\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Choose an armor to Upgrade\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Requires Materials & $ｚ \nConfirm ?",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}Equip it now ？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c05}Changing weapons can cause\narmor to be removed. {/c}Proceed?",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{/c}Requires Materials & $z          \n{/c}Confirm ？",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "【Upgradable Weapon】",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "【Bowgun Upgrade】",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "－－－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "【Required Mats】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "【Consumed Mats】",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "【Armor Upgrade】",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "No materials required",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Level Up",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Mount Silencer",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Remove Silence",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Mount Long Barrel",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Remove Long Barrel",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Attach Variable Scope",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Attach Fixed Scope",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Attach Shield",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Remove Shield",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Attach Power Barrel",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Remove Power Barrel",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{/c}[Level-Up]\nAttack power will increase, and\ninitial bullet velocity and accuracy\nwill be slightly boosted.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{/c}[Attach Silencer]\nRentable from the shop, it muffles\nyour shots, meaning you'll be less\nlikely than your allies to attract\nmonsters' attention. Cannot attach\nat same time as a Long Barrel.",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{/c}[Remove Silencer]\nRemove the Silencer to return\nthe weapon to its original state.\nThe Silencer will be returned to\nthe shop.",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{/c}[Attach Long Barrel]\nAn accessory you can rent from the\nshop. Greatly boosts accuracy as\nwell as increasing initial bullet\nvelocity slightly. Cannot attach\nat the same time as a Silencer.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{/c}[Remove Long Barrel]\nRemove the Long Barrel to return\nthe weapon to its original state.\nThe Long Barrel will be returned\nto the shop.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{/c}[Attach Variable Scope]\nAn accessory you can rent from the\nshop. Use {k233} and {k242} to zoom\nin and out.",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{/c}[Fixed-range Scope]\nReturn to original fixed scope.\nThe Variable Scope will be\nreturned to the shop.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{/c}[Attach Shield]\nAn accessory you can rent from the\nshop. Allows you to activate Auto-\nGuard. Cannot attach at same time\nas the Power Barrel.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{/c}[Remove Shield]\nRemove the Shield and return it\nto the shop.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{/c}[Attach Power Barrel]\nAn accessory you can rent from the\nshop. Greatly boosts accuracy as\nwell as increasing attack power\nslightly. Cannot attach at same time\nas the Shield.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{/c}[Remove Power Barrel]\nRemove the Power Barrel and\nreturn it to the shop.",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\nIs that OK?",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "You'll need to pay a modification\nfee of {/c}$z. Is this OK?\n{c05}The Silencer will be removed.",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\nIs that OK?\n{c05}The Long Barrel will be\nremoved.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\nIs that OK?\n{c05}The Shield will be removed.",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\nIs that OK?\n{c05}The Power Barrel will be\nremoved.",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{/c}Select the weapon to craft.\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{/c}Select the armor to craft.\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{/c}Insert to which Equipment？\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "{/c}Insert to which Equipment？\n{c05}Free Slots：$\n                       {/c}{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "{/c}Insert to which Equipment？\n{c02}There are no Free Slots in\nthis Equipment           {/c}{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{c02}Decoration cannot be inserted\nin this Equipment.",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{c02}There are not enough Slots\nto insert Decoration.",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{c02}Not enough zenny to\ninsert Decoration.",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{/c}Choose the Decoration.",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{/c}Decoration and $ｚ are required\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "{c04}No Decoration found",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "{/c}Select Equipment to remove Deco\n\n{k11}Remove all Deco   {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "{/c}Select Equipment to remove Deco\n{c02}No Deco to remove                     {/c}\n{k11}Remove all Deco   {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "{/c}Select Decoration to Discard.\n{c02}The Decoration will be gone.",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "That will be {/c}$z.\n{c05}The discarded decoration\nwill be lost.",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Press {c04}{k11} to\ndisplay decorations.",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "{/c}Select the one(s) to Craft.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Craft how many?\n\n　{k00}Craft",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "No decorations can be made",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "There is no preview",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "{/c}Which do you want to equip?",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "{/c}Remove which Decoration?",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "{c02}アイテムボックスがいっぱいです。",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "{/c}$ｚ is the price.",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Can't upgrade a Rasta's equipment",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Mount Heat Beam",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Remove Heat Beam",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "{/c}[Attach Exhaust Injector]\nAn accessory that can be rented\nfrom the shop. Enables an attack\nutilizing the Bowgun's internal\nheat. Cannot be attached at the\nsame time as a Heavy Barrel.",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "{/c}[Remove Exhaust Injector]\nRemove the Exhaust Injector\nand return it to the shop.",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "{/c}[Attach Heavy Barrel]\nAn accessory that can be rented\nfrom the shop. Greatly boosts\naccuracy and attack power. Cannot\nbe attached at the same time as\nan Exhaust Injector.",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\n{c05}The Exhaust Injector will be\nremoved.\nIs that OK?",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Attach Heavy Barrel",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Remove Heavy Barrel",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "{/c}[Remove Heavy Barrel]\nRemove the Heavy Barrel\nand return it to the shop.",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "You'll need to pay a modification\nfee of {/c}$z.\n{c05}The Heavy Barrel will be\nremoved.\nIs that OK?",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "{/c}decorations will be needed.\nIs that OK?",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "{/c}Remove Skill Cuff?",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{/c}Choose Skill Cuffs to Equip",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "{/c}Choose Skill Cuffs to Remove",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "{/c}Cannot equip anymore Skill Cuffs\nto this Poogie's costume.",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "{/c}Select Skill Cuff to equip.\n{c02}Cannot be equipped to this costume.",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "{/c}Select Skill Cuff to equip.\n{c02}No slots empty for this costume.",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "{/c}Select Skill Cuff to equip.\n{c05}Free Slots：１",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "{/c}Select Skill Cuff to equip.\n{c05}Free Slots：２",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "{c04}You dont have any Skill Cuffs",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Checking refinement details.\n{c05}Cannot craft while checking.{/c}\n           {k03}:Info",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Cannot craft using materials.",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Checking refinement details.\n{c05}Cannot refine while checking.{/c}\n           {k03}:Info",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Can't refine while in use by Rasta",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Only some G armor can be refined",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Max Level required for refining",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "【Refined Decorations】",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Cannot be refined while equipped",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Confirm refining?",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "{/c}Armor piece will be consumed.\n{/c}Do you want to continue?",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Select the Armor to Refine.\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Do you want to Refine it?\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "アイテムボックスがいっぱいです",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "{/c}どの装備に焼き付けますか？\n\n                       {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "{/c}どの装備に焼き付けますか？\n{c05}空きスロット：$\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}この装備は空きスロットが無いため、\n上から焼き直しします。 {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "{c02}選択済みの装備に焼き付けできない\nシジルです。",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "{c02}スロット数が足りないので\n焼き付けできません。",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "{c02}所持金が足りないので\n焼き付けできません。",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}この装備はＧ級武器では\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "{/c}どのシジルを焼き付けますか？\n\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "{/c}このシジルを焼き付けます。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "{c04}シジルを所持していません。",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "{/c}どの装備から回収しますか？\n\n{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "{/c}どの装備から回収しますか？\n{c02}シジルが焼き付いていません。\n{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "{/c}どのシジルを破棄しますか？\n{c02}破棄したシジルは無くなります。",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "{/c}$ｚになります。\n{c05}破棄したシジルは無くなります。",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "{/c}どの装備から回収しますか？\n{c02}武器のLVが足りません。\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "{/c}上記内容でシジルを回収しますか？",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "{/c}どの装備から回収しますか？\n{c02}この装備はＧ級武器ではありません。\n{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "{/c}どの装備から回収しますか？\n{c02}装備中です\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Recipe 1",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Recipe 2",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Recipe 3",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "{c05}Craft{/c} Weapons by using\nHunting & Gathering Materials.",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "{c05}Upgrade{/c} Crafted Weapons\nalso contains some\n{c05}≪G Rank Weapon Upgrades≫{/c}",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Craft Gou Weapons\nneeds {c05}Gou{/c} Monster Materials",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Craft {c05}Ｇ Rank Supremacy{/c} Weapons\nneeds {c05}≪Gz≫{/c} Currency.",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Craft {c05}Ｇ Rank{/c} Weapons\nneeds {c05}≪Gz≫{/c} Currency",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Increase {c05}Ｇ Rank{/c} Weapon Level\nneeds {c05}≪Gz≫{/c} Currency",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Craft Exotic Weapons\nneeds {c05}Exotic{/c} Monster Materials.",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "{c05}Evolution{/c} Weapon Upgrades\nand {c05}≪g≫{/c} Extraction",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Craft {c05}Premium{/c} Weapons etc...",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Craft Zenith Weapons\nneeds {c05}Zenith{/c} Monster Materials.",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Craft Basic armors and Try On\nsome needs Hunting and Gathering\nMaterials to craft these.",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "{c05}Upgrade{/c} Crafted Armors needs\nHunting & Gathering Materials",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Change the {c05}Apparence{/c} of your Armor",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Craft {c05}Gou{/c} Rank Armor\nneeds {c05}Gou{/c}  Monster Materials",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Craft {c05}Ｇ Rank{/c} Armor\nneeds {c05}≪Gz≫{/c} Currency.",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Refine fully upgraded{c05} Ｇ Rank{/c}\nArmors into Decorations.",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Craft Exotic Armors\nneeds {c05}Exotic{/c} Monster Materials.",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Craft Zenith Armors\nneeds {c05}Zenith{/c} Monster Materials.",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Craft {c05}Guild, Event{/c}\n{c05}SP & Hiden Armors{/c}",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Craft {c05}Premium{/c} Armors etc...",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "{/c}どの装備に装着しますか？\n{c02}Ｇ級武器には装着\nできません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Requires Materials & $Gz \nConfirm ?",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "{/c}Requires Materials & $Gz \n{/c}Confirm  ？",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "{/c}Requires Materials & $Gg \n{/c}Confirm  ？",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "This armor cant be refined",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "{/c}どの装備に焼き付けますか？",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "{k03}Change Details",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Recipe %s",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "{/c}どの装備から回収しますか？\n\n{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "{/c}どの装備から回収しますか？\n\n{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "どの強化レシピで\n{c05}≪特別強化≫{/c}を行いますか？\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "{/c}Ｇ級プーギーを解放していないため\n生産できません。\n{c05}（マイトレで解放が可能です）",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "{/c}どの装備から回収しますか？\n{c02}シジルが焼き付いていません。\n{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}Ｇ級覇種武器には、シジルを\n焼き付けられません。   {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}烈種武器には、シジルを\n焼き付けられません。   {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "{/c}Requires a fee of $Gz.\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}サイレンサーは\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}ロングバレルは\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}シールドは\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}パワーバレルは\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}排熱噴射機構は\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "{/c}$Gzの改造費が必要です。\nよろしいですか？　{c05}ヘビィバレルは\n外されます。",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "{/c}Insert Decorations.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "{/c}Remove Decorations.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "{/c}Insert to which Equipment？\n{c05}Free Slots：$\n                       {/c}{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は空きスロットが無いため、\n上書き装着します。     {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は天廊武器では\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "{/c}どの装備から回収しますか？\n\n                       {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "{/c}どの装備から回収しますか？\n{c02}天廊石が装着されていません。\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "{/c}どの天廊石を回収しますか？",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "{/c}天廊石を回収します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "{/c}どの装備から回収しますか？\n{c02}この装備は天廊武器では\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "{/c}天廊石を装着します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "{c05}注意{/c}\n\n一度装着した天廊石を取り外すには、\n専用のアイテムが必要になります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "{c05}注意{/c}\n\n一度装着した天廊石を取り外すには、\n専用のアイテムが必要になります。\n\nまた、上書きして装着する場合、\n古い天廊石は無くなり、\n二度と使用できなくなります。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "{/c}生産する天封印を選択して下さい。",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "{/c}天封印を装着します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "{/c}天封印を回収します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "[Upgrade Items]",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Cost",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "%3d/%3d",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "{/c}必要素材及び$コストが必要です。\n{/c}強化しますか？",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "[Setting Items]",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "{/c}どの天封印を装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "{c02}選択済みの装備に装着できない\n天封印です。",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "{c02}There are not enough Slots\nto insert Decoration.",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "{/c}どの天廊石を装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "{c02}選択済みの装備に装着できない\n天廊石です。",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "{/c}どの天廊石を上書き\n装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "どの武器のタイプを変更しますか？\n\n                       {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "{/c}素材が必要です。\n{/c}変更しますか？",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "どのタイプの変更を行ないますか？\n\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "{c05}注意{/c}\n\nこの天封印を上書きした場合、\n既に強化を行った属性値がリセットされ、\n属性の強化に使用したコストが減算されます。\n\n上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "{c05}注意{/c}\n\nこの天封印を上書きした場合、\n既に強化を行った状態異常値がリセットされ、\n状態異常の強化に使用したコストが減算されます。\n\n上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "{c05}注意{/c}\n\n天封印を上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "{c05}注意{/c}\n\nこの天封印を上書きした場合、\n既に強化を行った会心率がリセットされ、\n会心率の強化に使用したコストが減算されます。\n\n上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "同じ天封印は装着できません！",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "ここには装着できません！",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "{c04}天廊石を所持していません。",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "{c04}天封印を所持していません。",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "{/c}どの天廊石を装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "{/c}どの天封印を装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "現在の武器種には装着できません！",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "{/c}どの天封印に上書きしますか？",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備には装着できません。\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は空きスロットが無いため、\n上書き装着します。     {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "設定が変更されていません！",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "変更してよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "No change",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Required materials",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "%dx",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "Yes 　　             No",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "素材が不足しています！",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "Owned",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "どの強化を行ないますか？\n{c02}コストが不足しています{/c}\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "どの強化を行ないますか？\n{c02}これ以上強化できません{/c}\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "どの強化を行ないますか？\n{c02}素材が不足しています{/c}\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "{/c}どの天廊石に上書きしますか？",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備には天廊石を  \n装着できません。       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備には天封印を  \n装着できません。       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "{/c}どの天廊石を上書き\n装着しますか？\n{c02}同じ天廊石を装着しています。{/c}",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は天廊防具では\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備には天刻印を  \n装着できません。       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は空きスロットが無いため、\n印を消去して下さい。   {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "{/c}どの天刻印に上書きしますか？",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "{c05}注意{/c}\n\nこの天刻印を上書きした場合、\n古い天刻印は無くなり、\n二度と使用できなくなります。\n\n上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "同じ天刻印は装着できません！",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "空きスロットが不足しています！",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "この防具には装着できません！",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "{/c}どの天刻印を装着しますか？",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "{c02}選択済みの装備に装着できない\n天刻印です。",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "【Selected Sigil】",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "{/c}選択した印に\n上書きしてよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "天刻印を消去しました！",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "{/c}天刻印を消す装備を選択して下さい。\n\n                       {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "{/c}天刻印を消す装備を選択して下さい。\n{c02}天刻印が装着されていません。\n                       {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "{/c}どの装備から消去しますか？\n{c02}この装備は天廊防具では\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "{/c}どの天刻印を消去しますか？",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "{/c}天刻印を消去します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "空きスロットが無いので装着できません！",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "天刻印が装着されていません！",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "{c05}注意{/c}\n\nこの天刻印を消去した場合、\n天刻印は無くなり、\n二度と使用できなくなります。\n\n消去してよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "{/c}生産する天刻印を選択して下さい。",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "{/c}どの装備に装着しますか？\n{c02}この装備は天封印スロットが、\nありません             {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "{/c}天刻印を装着します。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "{c04}天刻印を所持していません。",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "スロットが無いので装着できません！",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "{c02}There are not enough Slots\nto insert Decoration.",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "{/c}どの装備から消去しますか？\n\n                       {k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}始種武器には、シジルを\n焼き付けられません。   {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "Craft {c05}Premium{/c}, {c05}Beginner{/c},\n{c05}Memorial{/c}, {c05}Anniversary{/c} Weapons",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Craft {c05}Kit{/c} Weapons\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "Craft {c05}Gacha{/c} Weapons\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "Craft {c05}NetCafe{/c} Weapons\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "Craft {c05}ＨＬ・ＥＸ Course{/c} &\na variety of Long-Play Weapons",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "Craft {c05}Promotional{/c} Weapons",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "Craft {c05}Exotic{/c} Weapons\nneeds {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Craft {c05}Guild{/c} & {c05}Festival{/c} armors\n",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Craft {c05}Event{/c} armors here",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Craft {c05}SP{/c} armors here",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Craft {c05}Hiden{/c} armors here",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "Craft {c05}Premium{/c}, {c05}Beginner{/c},\n{c05}Memorial{/c}, {c05}Anniversary{/c} Armors",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Craft {c05}Kit{/c} Armors\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "Craft {c05}Gacha{/c} Armors\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Craft {c05}NetCafe{/c} Armors\nRequires {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "Craft {c05}ＨＬ・ＥＸ Course{/c} &\na variety of Long-Play Armors",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "Craft {c05}Guild Contribution Points{/c}\nArmors",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "Craft {c05}Promotional{/c} Armors",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Craft {c05}Exotic{/c} Armors\nneeds {c05}Special{/c} Materials",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Craft ＳＡ Skill Cuffs",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Craft ＳＢ Skill Cuffs",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "Craft ＳＣ Skill Cuffs",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Craft ＰＡ Skill Cuffs\nNeeds {c05}ＰＡ Cuff Tickets{/c}",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "Craft ＰＢ Skill Cuffs\nNeeds {c05}ＰＢ Cuff Tickets{/c}",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "Craft ＰＣ Skill Cuffs\nNeeds {c05}ＰＣ Cuff Tickets{/c}",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "Make {c05}Evolution{/c} Weapon Upgrades\nneeds {c05}≪g≫, ≪Gg≫{/c} Currency",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "Extract {c05}≪g≫{/c} Currency.",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "Extract {c05}≪Gg≫{/c} Currency.",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "{/c}どの装備に焼き付けますか？\n{c02}この装備は空きスロットが\nありません。           {/c}{k03}詳細表示",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "その武器種は{c05}かんたん操作{/c}には\n対応していません。変更しますか？",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "{/c}Remove Try On Armor ?",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "{/c}Craft Try On Armor ？",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "必要素材及び%dzと\n%dGzが必要です。\n生産しますか？",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "{/c}Which Armor do you want removed\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "Crafting Try On",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "Try On Armor",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "{/c}Which Armor do you want removed",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "{/c}Craft all equipped try on Armor",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "{/c}Craft all listed Try On´s\n{c02}Not enough Materials{/c}\n       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "{/c}Craft all listed Try On´s\n{c02}Not enough Materials{/c}",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "{c05}To Close the Menu       \nTry On Armor needs to be removed\n{/c}Take it off ?",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "{/c}生産する防具を選択してください。\n{c02}※アイテムボックスがいっぱいです。{/c}",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "{/c}Equip it now ?\n{c05}※Try On armor will be removed",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "Craft ＳＺ Skill Cuffs",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "Craft ＰＺ Skill Cuffs\nNeeds {c05}ＰＺ Cuff Tickets{/c}",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "Choose an Armor to Change\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "Change Apparence\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "Remove Transmog\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "Choose which one to remove\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "Change or Unlock Transmogs",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "Unlock Transmog armors",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "Remove applied Transmogs",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "Standart Transmogs",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "Event Transmogs",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "Premium and other Transmogs",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "Your unlocked Transmogs",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "Transmog cant be used with Try On\nRemove Try On？ \n",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "{/c}Select a Transmog\n{c05}Lock icon Transmog need\nto be unlocked first{/c}",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "{/c}外装を選択してください。\n{c05}ハンタータイプが異なるため\n変更できません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "解放済の外装はありません",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "外装を取り外しました。",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "Transmog Unlocked",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "Change Apparence\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "[Free Material]",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "{c02}Released",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "Standart Transmog",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "Event Transmog",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "Premium and other Transmogs",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "{/c}Choose a Transmog to Unlock",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "{/c}どの防具の外装を変更しますか？\n{c05}ラスタ装備中は変更できません。{/c}\n                       {k03}詳細切替",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "Unlock needs Materials\nConfirm？",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "{/c}Choose a Transmog",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "{/c}Choose a Transmog\n{c05}Already Unlocked{/c}",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "[Buying Options]",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "Zenny or Gzenny Exchange",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "GCP Exchange",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "N Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "Road Points Exchange",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "{k01}Back　{k00}Ok",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "交換条件を満たしていません。",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "{c05}Yellow materials can be\nbought directly from stores.",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "Getting Shop list…",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "{/c}Insert how many?\n\n　{k00}Insert",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "防具の{c05}生産{/c}を行います。\n生産には狩猟や採集で手に入る\n素材が必要です。",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "プレミアムパッケージ特典や\nプレミアムキットなど、各種\n{c05}特典防具{/c}の生産を行います。",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "{/c}Select Equipment to remove Deco\n\n                       {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "{/c}Select Equipment to remove Deco\n{c02}No Deco attached\n                       {/c}{k03}Info",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "Craft Hiden Skill Cuffs.",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "Upgrade Hiden Skill Cuffs.\n{c05}Basic Skill Cuffs{/c} are required\nfor this.",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "Upgrade to True Skill Cuffs.\nCorresponding {c05}Hiden Jewel{/c} is\nrequired for this.",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "{/c}Select Skill Cuff to equip.\n{c02}Only 1 Hiden Cuff can be equipped.",
+      "target": ""
+    }
+  ]
+}

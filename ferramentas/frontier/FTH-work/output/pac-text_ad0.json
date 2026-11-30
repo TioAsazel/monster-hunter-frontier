@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ad0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c05}Glad you could join us!{/c}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c05}Welcome to the world of the Hunter.{/c}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "From this day forth, you will begin the",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "life of a Hunter.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "You must perfect your skills, and set your",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "sights on the biggest beasts around.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "But you’re still a greenhorn, and a rookie",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Hunter’s primary duty is to study hard.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Now, {c02}<Hunter Camp>{/c} is THE place",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "to learn the hunting ropes.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": " Yes",
+      "target": ""
+    }
+  ]
+}

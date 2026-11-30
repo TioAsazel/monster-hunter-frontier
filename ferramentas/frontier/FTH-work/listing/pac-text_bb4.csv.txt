@@ -1,0 +1,12 @@
+index | source
+0 | Read Descriptions
+1 | Search
+2 | About My Series
+3 | About Destination
+4 | Invitation Options
+5 | Name
+6 | ID
+7 | Friend List
+8 | Guild List
+9 | Visitor List
+10 | Move to...

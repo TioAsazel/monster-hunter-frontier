@@ -1,0 +1,13 @@
+index,source,target
+0,Combo List              {/c}%2d/%2d,
+1,{c03}No.,
+2,{c03}%03d~C%02u       %s,
+3,？？？？？？？？,
+4,{c03}Recipe %d：,
+5,{c03}Recipe %d：{c02}Unknown,
+6,{k03}Swap Recipe,
+7,{k00}Combine,
+8,{c03}Recipe %d：{c02}Not Ready{/c},
+9,{c09}%s{/c},
+10,{c05}Requirements,
+11,{k11}Bind F Key,

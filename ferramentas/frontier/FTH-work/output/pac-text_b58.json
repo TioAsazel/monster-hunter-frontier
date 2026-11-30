@@ -1,0 +1,1221 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b58",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Sword & Shield",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Dual Swords",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Long Sword",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hunting Horn",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Gunlance",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Switch Axe F",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Tonfa",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Magnet Spike",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Light Bowgun",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Heavy Bowgun",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Bow",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "【%s SR】Unlocked.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "【%s SR】Enhanced.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Not Unlocked.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "SR Status",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Type  ：",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "HR    ：",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "SRP   ：",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "　　　　　",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "HC Rarity Req　　　 ：",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Attack      ：",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Equipped    ：",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Style　　　 ：",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "SR Skill    ：",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Twin Hiden  ：",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Reduced Damage  ：",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Attack Ceiling  ：",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Partial HP      ：",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Status Recovery ：",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "(Next%d)",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "%d%",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Equip",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Unequipped",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Earth",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Heaven",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Storm",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Extreme",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Nothing",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Def+10",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Fire Res+5",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Water Res+5",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Thunder Res+5",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Ice Res +5",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Dragon Res+5",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "All Res+2",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Sharpen UP",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "HP+5",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Affinity+5%",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Equip SR",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Style",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "SR Skill",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Twin Hiden",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Obtain SR",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "About SR",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "武器種別に存在する秘伝書から、\nどれか１冊を入手します。",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "秘伝書の入手・装備についての\n説明を読むことができます。",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "試練の受注・確認",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "試練の取り消し",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "新スタイル「嵐ノ型」を取得するため\nの試練を受注、受注中の場合は確認を\n行うことができます。",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "現在試練を受注している場合、その\n試練の取り消しを行います。\n{c05}※取り消し後の復帰はできません。{/c}",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "新スタイル「嵐ノ型」の取得方法や\n試練についての説明が確認できます。",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "SR is required",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "ＨＣチケット不足のため参加できません",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Not enough items",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Consumed items",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "CP Cost ：%dCP",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "%4d(%3d)/%2d個",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "　【%s】を入手します。",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "　はい　　　いいえ",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "秘伝書入手できません",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "秘伝書強化できません",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "入手する秘伝書を選択してください。",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "強化する秘伝書を選択してください。",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "SnS SR",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "DS SR",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "GS SR",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "LS SR",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Hammer SR",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "HH SR",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Lance SR",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "GL SR",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "SAF SR",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Tonfa SR",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Magspike SR",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "LBG SR",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "HBG SR",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Bow SR",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Unlock SR",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "SR Settings",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "【%s】がSR200になるまで、\n他の武器種の秘伝書は入手できません。\n\n　　　　　　よろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "【%s】を強化します。",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "詳しくは「秘伝書とは？」をご覧ください。\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "{c02}＜秘伝書入手前に必ずご確認ください！＞{c01}\n一度入手した秘伝書の破棄や、\n別の秘伝書への交換はできません。\nまた、２冊目の秘伝書を入手するには、\n【秘伝書のＳＲが２００以上】になっている\n必要があります。\n※３冊目以降も同様で、【所持している全て\nの秘伝書がＳＲ２００以上】になっていない\nと、新規の秘伝書を入手できません。\n※ＳＲ２００までには、ＨＲ２００までに\n要したのとほぼ同等のクエスト達成数が\n必要になります。\n詳しくは「秘伝書とは？」をご覧ください。\n\n　　　　　　　　　はい",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "「嵐ノ型」の取得方法",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "試練について",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "その他注意事項",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "試練を受けていません",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "「嵐ノ型」を入手したい武器種を\n選択してください。",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "片手剣用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "双剣用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "大剣用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "太刀用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "ハンマー用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "狩猟笛用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "ランス用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "ガンランス用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "スラッシュアックスＦ用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "穿龍棍用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "マグネットスパイク用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "ライトボウガン用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "ヘビィボウガン用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "弓用「嵐ノ型」",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "取得項目",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "取得条件",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "制限事項",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "△▽",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "試練をキャンセルするか、ゲームを終了するまでに\n対象モンスターの討伐数を「%d」にすること",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "討伐「%s」",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "目標討伐数「%d」",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "現在の達成数　%d",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "「秘伝書を装備した状態(スタイル問わず)」",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "「ハードコアモードのクエスト限定」",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "「参加したハンター全員が制限事項対象」",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "「試練受注者は対象武器種を装備すること」",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "この試練を受けます。\n本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "この試練を取り消します。\n本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "{k00}Ok",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "秘伝書用試練を受注しています。頑張りましょう。",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "秘伝書用試練対象外のため、カウントされません。",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "試練達成まであと「%d」",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "試練達成",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "秘伝書用試練を達成しました",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "早速ギルドマスターに報告してください",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "試練の受注・確認",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "%s用「%s」を習得しました",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Nothing",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Def+%d",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Fire Res+%d",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Water Res+%d",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Tndr Res+%d",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Ice Res+%d",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Drag Res+%d",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "All Res+%d",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Sharpen UP",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Health+%d",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Affinity+%d%",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Sharpening Up",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Max Sharpen",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Twin Hiden equip failed.",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Select GSR to obtain.",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Select GSR to obtain.",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Has GSR.",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "SnS GSR",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "DS GSR",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "GS GSR",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "LS GSR",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "Hammer GSR",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "HH GSR",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "Lance GSR",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "GL GSR",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "SAF GSR",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "Tonfa GSR",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "Magspike GSR",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "LBG GSR",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "HBG GSR",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Bow GSR",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Obtained[%s GSR].",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Get GSR",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "GSR　：",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "GSRP：",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Type  ：",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "GSR   ：",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "GSRP  ：",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Attack      ：",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Equipped    ：",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Style　　　 ：",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "SR Skill    ：",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Twin Hiden  ：",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Reduced Damage  ：",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Attack Ceiling  ：",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Partial HP      ：",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Status Recovery ：",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Equip SR",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Style",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "SR Skill 1",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "SR Skill 2",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Twin Hiden",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "Conq Def+%d",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Conq Atk+%d",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Passive Master",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Soul Revival",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "GSR is required",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Equip SR",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "{c10}Style{/c}",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "SR Skill",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "Twin Hiden",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Equip SR",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "{c10}Style{/c}",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "SR Skill 1",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "SR Skill 2",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Twin Hiden",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Secret Tech",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Progress",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Mission %d",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "SR Selection",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "ミッション達成証を使用する\n武器種を選択して下さい。",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "ミッション達成証を使用する\n武器種を選択して下さい。\n{c05}秘伝書を持っていません。",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "ミッション達成証を使用する\n武器種を選択して下さい。\n{c05}ＨＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "ミッション達成証を使用する\n武器種を選択して下さい。\n{c05}これ以上育成できません。",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "ミッション達成証を使用する\n武器種を選択して下さい。\n{c05}ＧＳＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "ミッション達成証が不足しています。",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "※穿龍棍の天ノ型が使用可能になります！",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "「Ｇ級ハードコアモードのクエスト限定」",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "きんぴか小判Ｇが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "きんぴか小判Ｇを使用する\n武器種を選択して下さい。",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "きんぴか小判Ｇを使用する\n武器種を選択して下さい。\n{c05}秘伝書を持っていません。",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "きんぴか小判Ｇを使用する\n武器種を選択して下さい。\n{c05}ＨＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "きんぴか小判Ｇを使用する\n武器種を選択して下さい。\n{c05}これ以上育成できません。",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "きんぴか小判Ｇを使用する\n武器種を選択して下さい。\n{c05}ＧＳＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "※スラッシュアックスＦの天ノ型が\n　　使用可能になります！",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Unlocked 11 SRs!",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "SR My Missions",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "{c05}秘伝書を持っていません。",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "{c05}ＨＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "{c05}これ以上育成できません。",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "{c05}ＧＳＲが不足しています。",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "Unlocked all GSRs!",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "Unlocked [Heaven] and [Storm] Styles!",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Unlocked [Storm] Style!",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Unlocked [Extreme] Style!",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "UL Mode is not unlocked",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_494",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Have your Hunter Lounge judged,\nand check out your score on the\nnotice board.\n{c18}You can't change current furniture.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Enter the Decor Derby, where your\nfurniture arrangement will be\njudged, and prizes can be won.\n{c18}All placed items will be submitted.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Participate in a Decor Derby for\nHunters of Rank 3 and over.\n{c18}All placed items will be submitted.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Water your plants with a Lucky\nWatering Can, and the type of\nitems you receive will go up\na level.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Water your plants with a Lucky\nWatering Can, and the type of items\nyou receive will hit the max level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Sweep up with a Lucky Broom, and\nthe type of items you receive\nwill go up a level.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Sweep up with a Lucky Broom, and\nthe type of items you receive\nwill hit the max level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Tend to bugs with a Lucky Bugnet,\nand the type of items you receive\nwill go up a level.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Tend to bugs with a Lucky Bugnet,\nand the type of items you receive\nwill hit the max level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "BBQ using a Lucky BBQ Spit, and\nthe type of items you receive will\ngo up a level.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "BBQ using a Lucky BBQ Spit, and\nthe type of items you receive will\nhit the max level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Mine with a Lucky Pickaxe, and\nthe type of items you receive will\ngo up a level.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Mine with a Lucky Pickaxe, and\nthe type of items you receive will\nhit the max level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Use a Lucky Meowka Pot, and the\nnumber of pots you can use will\nincrease to 4.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Use a Lucky Meowka Pot, and the\nnumber of pots you can use will\nhit the maximum of 6.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "The range of items available at the\nfurniture shop will go up a level.\n{c18}Only available if HR is 2 or over.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "The range of items available at the\nfurniture shop will go up a level.\n{c18}Only available if HR is 2 or over.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "The range of items available at the\nfurniture shop will go up a level.\n{c18}Only available if HR is 2 or over.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "The range of items available at the\nfurniture shop will go up a level.\n{c18}Only available if HR is 3 or over.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "The range of items available at\nthe furniture shop will hit the\nmax level.\n{c18}Only available if HR is 4 or over.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "This ticket will perform all the\ntasks in your Hunter Garden for you\nin one fell swoop. Can only be used\nonce, but you'll get good items.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c18}You already have this.",
+      "target": ""
+    }
+  ]
+}

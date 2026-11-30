@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3d0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ランドへ移動(別の広場)",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ワールドへ移動(別の区画)",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "クエストボードへ移動",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "求人板へ移動",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "猟団部屋へ移動",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "マイハウスへ移動",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "武具工房へ移動",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "くじを引きに行く",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_748",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Hunter Name",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Character Name",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Cap Name",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Captomo Path",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Message",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Category",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Comment",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "オフライン",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "選択",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Date",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Last Modified",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "-Unknown-",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ST",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "P",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Updated",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Host",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Content",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "：",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "-Unknown-",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "[MHF-GROUPTALK]",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "MHF-Ｚからカプトモ申請です",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "あなたもMHF-Ｚをプレイしてみませんか！",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "…",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "＜Processing＞",
+      "target": ""
+    }
+  ]
+}

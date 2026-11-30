@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e84",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{i158}　Unsheathe/Attack",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i161}　Dash",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k275}　Kick",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{i162}　Guard",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "　{i160}　特殊攻撃",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k140}　Item Bar",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k101}　Examine/Talk",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{i159}　Crouch/Dodge",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "　{i163}　カメラ上下",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "　{i164}　カメラ左右",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k184}　Zoom Map In/Out",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k61}　Chat",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{k10}　Menu",
+      "target": ""
+    }
+  ]
+}

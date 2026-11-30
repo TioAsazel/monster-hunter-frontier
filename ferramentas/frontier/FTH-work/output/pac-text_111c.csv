@@ -1,0 +1,34 @@
+index,source,target
+0,Start Game{j}What is %s?{j}Join Game{j}Point Exchange{j}Random Start{j}Try Game{j}Change Command Display{j}Festival Ticket Conversion,
+1,"{c04}コマンド表示設定　現在：%-12s{/c}
+
+「ニャれんどう」のゲーム中に登場する、
+入力コマンドの表示形式を選択できます。{j}Gamepad{j}Keyboard",
+2,MezFes Solo Ticket{j}MezFes Group Ticket{j}Festival Points{j}%-16s： {/c}%s{j}-------{j}%5d枚{j}%7d{j}【Mezeporta Festival】,
+3,"{/c}%sof
+You can use the following to convert tickets.
+Choose the number of Tickets to convert.
+
+%s(+%d)× %2d
+
+Confirm{j}{/c}Convert to Festival Points
+Is that Ok ?
+
+Festival Points    +%4d{j}{/c}Festival Points exceed the limit.
+cannot receive the amount.
+(Limit：%d)
+Is that Ok ?
+
+Festival Points    +%4d{j}{/c}Converted to Festival Points
+
+Festival Points    +%4d",
+4,Mezeporta Festival was held{j}Mezeporta Festival is over. The world will be closed.{j}（You will be forced to move to another World）{j}Please move to another World before the time ends.{j}The Mezeporta Festival will end in 5 minutes and the world will be closed.{j}The Mezeporta Festival will end in 10 minutes and the world will be closed.{j}The Mezeporta Festival will end in 20 minutes and the world will be closed.{j}The Mezeporta Festival will end in 30 minutes and the world will be closed.,
+5,Matching{j}＝＝＝＝＝＝＝＝＝＝＝{j}Member selection{j}Looking for members{j}Wait time：%3d {k01}Exit,
+6,"{/c}Festival tickets have been given out.
+（Check them on the personal status screen）{j}{/c}Usage period ended
+Festival ticket was destroyed.{j}{/c}Usage period ended
+Festival ticket was destroyed.",
+7,"The number of players is no longer four{j}Game interrupted, return to the Town.{j}(Tickets won't be consumed){j}Exit{j}Time Remaining：%2d",
+8,"Mezeporta Festival was held!{j}Mezeporta Festival was held. Choose the world ""MezFes"" and enjoy the mini-games.",
+9,"Connection has timed out.{j}Game interrupted, return to the Town.{j}(Tickets won't be consumed)",
+10,Waiting for connection.,

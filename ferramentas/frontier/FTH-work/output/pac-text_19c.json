@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_19c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "なんという巨大さ…、これは一筋縄ではいかん！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "我々の日々の鍛錬を試すには丁度良い相手！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "若様、何なりとご命令を！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "なんと頼もしき従者よ…。期待しておるぞ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "はっ！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "放て！もっと矢を放つのじゃ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "若様、焦ってはなりませぬ。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "こういうときこそ冷静に対処なさいませ。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "うむ、ワシとしたことが…よき助言であった！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "若様、矢は足りておりますか？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "おぉ、ちょうどきれかかっておったわ。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "こちらをお使いくださいまし。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "うむ、大義であった！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "コヤツめ！まだくたばらぬか！？",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "中々のつわものでございます。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ですが、我らならばきっと勝てまする。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "うむ、皆の者、信じておるぞ。",
+      "target": ""
+    }
+  ]
+}

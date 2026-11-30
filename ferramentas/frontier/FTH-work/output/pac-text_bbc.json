@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bbc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "SR Menu",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Transcend Menu",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Trial Menu",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Guuku Menu",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "GSR Menu",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Hunting Menu",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Use My Missions Tickets",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Complete with Gacha Coins",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "秘伝書に関して、\n説明の確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "超越秘儀に関して、\n説明の確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "新スタイル≪嵐ノ型≫を取得するため\nの試練受注や確認のほか、試練の取り\n消しが行えます。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "現在、受注可能な≪グーク≫関連の\nクエストを表示します。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "秘伝書を、Ｇ級秘伝書にします。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "功猟報酬の受け取りや確認、\n功猟ポイントの交換や\n各種説明の確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ミッション達成証を使用して\nミッションを達成できます。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "きんぴか小判Ｇを使用して\nミッションを達成できます。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

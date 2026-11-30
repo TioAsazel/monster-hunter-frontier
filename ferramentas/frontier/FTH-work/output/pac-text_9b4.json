@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9b4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{i48}Wave",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i49}Bow",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{i50}Greet",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{i51}Call Over",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{i52}Dance",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{i53}Joy",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{i54}Nod",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{i55}Clap",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{i56}Taunt",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{i57}Regret",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{i58}Shake Head",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{i59}Lament",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{i48}Appeal",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{i49}Bow 2",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{i50}Salute",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{i51}Cross Legs",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{i52}Sleep",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{i53}Laugh",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{i54}Exercise",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{i55}Combat Ready",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{i56}Taunt 2",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{i57}Tantrum",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{i58}Squat",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{i59}Blow Kiss",
+      "target": ""
+    }
+  ]
+}

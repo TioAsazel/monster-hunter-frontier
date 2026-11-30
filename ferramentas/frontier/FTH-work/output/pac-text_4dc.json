@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4dc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Bulk Combine",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Please",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Daily GCP Combo",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Daily CP Combo",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Special Combining",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Talisman Exchange",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Talisman Exchange",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Return Talisman",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Talismans",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Premium Tickets",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "HL Hiden Exchange",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Hiden Cuff Exchange",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_22c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "クエストの受注期限",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "%d.%02d.%02d - %02d:%02d:%02d",
+      "target": ""
+    }
+  ]
+}

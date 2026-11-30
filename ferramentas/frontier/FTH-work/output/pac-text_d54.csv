@@ -1,0 +1,26 @@
+index,source,target
+0,Tower Info,
+1,General Info,
+2,Party Investigation Status,
+3,%s,
+4,Sighted Monsters,
+5,Discovered Material,
+6,－－－－,
+7,%s%4d/%4d,
+8,Sky Corridor expedition has started,
+9,"
+ギルドは天廊内の調査のため、
+未知なる脅威に立ち向かう勇気
+あるハンターを募集中です。
+
+あなたの活躍で天廊の謎を
+解き明かしましょう！",
+10,"%sの調査が進み安全が確保
+されました！",
+11,"%sでカジュアルモードが
+選択可能になりました",
+12,"ギルドの征伐隊により、一時的
+に%sの安全が確保されてい
+ます！",
+13,"%sでカジュアルモードが
+選択可能になりました",

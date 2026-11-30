@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f94",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Check Prayer Gem",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Confirm Rewards",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Receive Rewards",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "GCP Exchange",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Total Ranking",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Total Ranking (All)",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Confirm Personal Rewards",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Confirm Daily Rewards",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Confirm Personal Rewards",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Confirm Guild Rewards",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Personal Rewards",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Daily Rewards",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Personal Rank Rewards",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Guild Rank Rewards",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "GCP Rewards",
+      "target": ""
+    }
+  ]
+}

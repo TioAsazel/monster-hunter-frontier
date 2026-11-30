@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_109c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Chief「Time for a Great Slaying!」{j}Chief「Do your best Hunters!」{j}Chief「Hunters in the Caravan do the Support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Chief「It's getting late on Solitude Island!」{j}Chief「It's still early, pace yourselves!」{j}Chief「Great Slaying progress is on the quest board」{j}Chief「Take a look at the clock!」{j}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Chief「It's night on Solitude Island!」{j}Chief「There's a lot left, don't give up!」{j}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Chief「Raviente has moved!」{j}Chief「Check with Oriol in quest,」{j}Chief「He has a variety of supply items!」{j}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Chief「It's getting late on Solitude Island!」{j}Chief「There's geysers, try not to be blasted!」{j}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Chief「It's night on Solitude Island!」{j}Chief「Did you forget about requesting support?」{j}Chief「Be sure to coordinate together properly!」{j}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Chief「Raviente moved again!」{j}Chief「Raviente's movement is intense」{j}Chief「Be sure to use supply items wisely!」{j}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Chief「It seems to be getting late on the Island!」{j}Chief「Keep advancing! Don't stop!」{j}Chief「Raviente looks injured!」{j}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Chief「It's gotten dark on the Island!」{j}Chief「It's the third night. It's a long hunt...」{j}Chief「Try not to lose focus!」{j}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Chief「It's time for a Hunters' Party!」{j}Chief「Talk to me about the rewards!」{j}Chief「Thank you, everyone!」{j}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Chief「<<Revival Support>> was deployed!」{j}Chief「Succeeding increases the number of Revivals」{j}Chief「Perform support at the cat near the changing room」{j}Chief「Talk to the town members for support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Chief「<<Poison Support>> was deployed!」{j}Chief「Succeeding will poison Raviente!」{j}Chief「Poison causes damage over time!」{j}Chief「Perform support at the cat near the changing room」{j}Chief「Talk to the town members for support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Chief「<<Sedation Support>> was deployed!」{j}Chief「Succeeding will stop Raviente's raging」{j}Chief「Raviente is more dangerous when enraged!」{j}Chief「Perform support at the cat near the changing room」{j}Chief「Talk to the town members for support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Chief「<<Destruction Support>> was deployed!」{j}Chief「Succeeding will break parts of Raviente!」{j}Chief「Don't miss out on these breaks!」{j}Chief「Perform support at the cat near the changing room」{j}Chief「Talk to the town members for support!」{j}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Chief「You've damaged Raviente a lot」{j}Chief「Keep up the good work!」{j}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Chief「Raviente looks to be weakening!」{j}Chief「The Balloon is cheering for you!」{j}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Chief「I was contacted by the Balloon!」{j}Chief「Raviente is severely weakened! Good luck!」{j}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Chief「Raviente might be gargantuan, but...」{j}Chief「It's still a monster!」{j}Chief「Observe carefully and remember the basics!」{j}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Chief「Raviente will build up resistance over time」{j}Chief「He'll adapt to used weapon types and elements」{j}Chief「Check in with Oriol to get a status report!」{j}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Chief「There are multiple unique islands here!」{j}Chief「There's craters, and special terrain like geysers」{j}Chief「Keep an eye on the ground around you!」{j}Chief「Don't be caught off guard」{j}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Chief「You won't fail if you faint three times,」{j}Chief「So don't worry and keep trying your best!」{j}Chief「But if there are zero revivals left, you will fail!」{j}Chief「Don't forget about Support to reset revivals!」{j}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Chief「Raviente is far stronger when enraged!」{j}Chief「It will become extremely strong」{j}Chief「Keep up support to avoid his wrath!」{j}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Chief「Poison Weapons enables the Poison Support」{j}Chief「You can damage Raviente with Poison」{j}Chief「You can always use a Poison weapon!」{j}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Chief「About Oriol's Supply Items」{j}Chief「Various Items should be added now...」{j}Chief「However, when the quest ends」{j}Chief「The Supply Items will be collected back」{j}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Chief「Oriol's Supply Items」{j}Chief「It will be recovered if you run out!」{j}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Chief「Even if Oriol's Supply Items cannot be used」{j}Chief「Raviente will be slain」{j}Chief「Don't overdo it if you don't have CP」{j}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Chief「Use an EZ Sonic Bomb when it's underground」{j}Chief「But be careful with the timing!」{j}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Chief「Cat Ballista and Cat Balloon Flute are strong」{j}Chief「But also easily breaks」{j}Chief「Make a good use of them」{j}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Chief「Use Signal Flare in cooperation with others」{j}Chief「If you all use it together」{j}Chief「Raviente can be easily stunned」{j}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Chief「When Raviente inhales the Power Ball」{j}Chief「I hope it's useful」{j}Chief「Is there a good timing for it?」{j}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Chief「Power Needle benefits everyone in the area」{j}Chief「But use it in coordination」{j}",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Chief「If you throw an Attribute Knife」{j}Chief「Damage can be dealt while far away」{j}Chief「But it's weak, it's just for assistance」{j}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Chief「Watch out for explosive rocks!」{j}Chief「It will explode if you hit it hard!」{j}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Chief「Make sure to bring Lifepowders enough」{j}Chief「It's important to cooperate to survive」{j}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Chief「If the attack is inevitable」{j}Chief「Use a Farcaster to be safe, don't risk it!」{j}",
+      "target": ""
+    }
+  ]
+}

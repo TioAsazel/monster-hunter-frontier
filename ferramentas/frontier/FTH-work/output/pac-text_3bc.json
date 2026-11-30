@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3bc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Time: %i",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Won drinking cntst!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Won arm wrestle!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Sorry. You lost…",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "It's a tie!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Try drinking contest",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Drinking contests",
+      "target": ""
+    }
+  ]
+}

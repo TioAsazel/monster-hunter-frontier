@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfsqd.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "sqd/header_labels",
+    "fingerprint": "e2b8fb3441639c66"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "１２３４５６７８９０１２",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "加算ポイント抑制",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "加算ポイント　リセット",
+      "target": ""
+    }
+  ]
+}

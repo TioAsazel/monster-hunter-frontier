@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b10",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "About Instructor",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Mezeporta Guide【North】",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Mezeporta Guide【East】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Quest Orders",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Join Quests",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Armor Workshop Guide",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,7421 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c08",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "よーし、ガッツリ行こう！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "クエスト開始！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "さぁさぁ、行くよ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "クエスト開始！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "よろしくね！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "さ、始めようか！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "腕が鳴るぅー！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "常に緊張感もって行こう！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "どんどん行っちゃおう！",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "さ、行こうか！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "倒されないでよー！",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ホラ、始まったよ！",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "始まったーっ！",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "ワタシの動き",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "勉強になるから見ておいてね！",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "はい、お疲れっ！",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "戻るまでがクエストね！",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "はぁーっ、疲れた！",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ふうっ",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "戻ってひと休みー",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "またスグ行くでしょ？",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "準備よろしくね！",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "どう？ワタシの動き",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "勉強になった？",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "まぁまぁね",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "あれ？これで終わり？",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "こんな感じね",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "戻ったらちゃんと",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "報告に来てよね！",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "ワタシの腕前、どう？",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "ふうっ",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "やっぱり気合いよね！",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "情けない！",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ワタシはまだまだ大丈夫！",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "ハッハッハッ",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "その体力…大丈夫？",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "まだ大丈夫！",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "それが命取りになるから",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "出来る時に回復だよ！",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "もし回復薬がきれたなら",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "ベースキャンプで回復ね！",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "そろそろ回復しないと",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "危ないんじゃない？",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "そんなに自分を追い立てて",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "狩りをしなくても",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "いいんじゃないかな？",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ミッション達成には",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "クエスト達成が条件",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "体力に気を付けてね！",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "火事場？",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "火事場…だよね？",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "体力注意だよ！",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "何が出るかな…",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "何が出るかな…",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "こ、これは！？",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "い、いや…何でもないよ",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "ふふふふ",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "剥ぎ取りしようっと",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "狩猟して",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "剥ぎ取る行為は",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "マナーである！",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "（…たぶん）",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "うーん…",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ま、文句は言えないね",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "ありがたく剥ぎ取りさせて",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "いただきます！",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "うまく…",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "剥ぎ取れ…",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "ましたぁ！",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "剥ぎ取り開始！",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "うわっ",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "解毒、解毒！",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "急いで！",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "なんか紫だけど…",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "大丈夫だよね？",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "寝るなっ",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "寝たらぁぁぁっ！",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "あーあ",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "やっぱりそこで",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "寝ちゃいますか",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "そうやって",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "遊んでいる暇はないよ！",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "つめたそう…",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "風邪ひかないでよね！",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "おっと？麻痺？",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "次は注意だよ！",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "やっぱりなー",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "危ないと思ったんだよね",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "くさっ！",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "あ、ゴメンゴメン",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "一部のアイテムが使えないから",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "注意してね！",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "テンションキープ！",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "テンションキープね！",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "おーーい！",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "あっ！",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "あーーーーーっ！",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "挫けるな！",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "ここで挫けたら",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "負けだからね！",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "どうしてやられたか",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "それが分かれば",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "次は大丈夫！",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "どんまい！",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "これでこそクエスト！",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "さ、クエスト続行！",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "うーん",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "まだまだ！",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "さすがはモンスター",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "なかなかの体力！",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "さぁさぁ",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "クエストは始まったばかり！",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "まだまだ行くよ！",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "ＧｏＧｏ！",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "ＧｏＧｏＧｏ！",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "まだまだぁ！",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "攻めキープ！",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "どんどん行くよー！",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "このクエストも",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "ガッツリ頂こうね！",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "ふーっ",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "ちょっと深呼吸",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "なかなかどうして！",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "いい感じだよ！",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "さすがのモンスターも",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "ワタシ達相手じゃあね",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "この調子で",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "もっと行くよー！",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "うん、想定通り",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "さぁ、もっと攻めて！",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "そろそろ",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "相手が悪かったことに",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "気付いたようね",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "いい感じ",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "テンションキープ！",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "クエストも",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "中盤の盛り上がり",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "そんな感じね",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "まだまだ！",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "手を休めるには早いよ！",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "アイツも",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "そろそろ自分の限界に",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "気付いた頃ね",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "もう体力も",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "限界のようね",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "あと少し！",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "勝利はもう目の前！",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "気を緩めずに！",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "もうそろそろ",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "クエスト状況の確認してね",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "狩猟？捕獲？討伐？",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "ゴールが近いから",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "油断は禁物ね！",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "よぉし",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "そろそろじゃない？",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "さ、クエストは",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "もう終盤",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "クライマックスだね！",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "やった！",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "あと少しだよ！",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "よしっ",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "引っかかった！",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "やったぁっ！",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "さぁ、チャンスタイム！",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "攻撃力３倍…",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "攻撃力３倍…",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "爆弾とか持ってる？",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "今が使いどころだよ！",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "さ、今のうちに",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "ダメージを叩き込もう！",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "麻痺った！",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "チャーンス！",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "ナイス！",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "チャーンス！",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "攻撃、攻撃ー！",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "さてと",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "うーん",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "…うーん",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "５分…かな",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "ま、まさか",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "瞑想中？",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "１０分くらい…かな",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "このクエスト…",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "達成できるのかな",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "おーい",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "おーーい",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "おーーーい！",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "グビッとね",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "シャキーン！",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "ワタシには？",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "…あ、気にしないで",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "美味しそうに食べるね",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "お腹",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "減ってない？",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "走るにも回避にも",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "スタミナは必要！",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "暑くても何でも",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "そこにモンスターがいるなら",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "狩猟するのみ！",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "こんな暑い場所で",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "生活する生き物とは",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "仲良くなれないなぁ",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "寒くても何でも",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "そこにモンスターがいるなら",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "狩猟するのみ！",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "こんな寒い場所で",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "生活する生き物とは",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "仲良くなれないなぁ",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "狩猟技昇段試合をやって",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "目指せ１０段！",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "メゼポルタ広場の",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "教官見習ネコから",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "試合会場に行けるよ",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "飲むとダメージを",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "大幅軽減する",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "元気のみなもとは",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "１日１回",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "マイサポートで",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "拾うことができるよ",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "他のハンターの",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "マイトレに行って",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "アイルー広場の",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "飲み屋で働くネコと話せば",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "アイテムがもらえるかも！",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "マイガーデンに行くと",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "たまに落し物ネコが",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "落し物を探して欲しいと",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "困っているから",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "会ったら協力してあげようね",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "マイサポートにいる",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "Halk Instructor",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "うちの所にいる教官に",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "よく似てるよね",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "親戚かなぁ？",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "マイギャラリーでは",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "ギャラリー大会が目立つけれど",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "家具を並べて楽しんで",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "みんなに自慢するのも",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "遊び方のひとつだよ",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "秘伝書は武器種別にあって",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "成長も武器種別だけど",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "こうしてマイミッション使えば",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "ワタシがいるから成長も",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "意外と早く進むかも？",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "どう？そんな気する？",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "Daily Event",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "There are some difficult conditions",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "達成したら称号が付けられるから",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "挑戦してみるといいよ",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "開拓遊びは",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "自分でマップを開拓して",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "新しい素材を手に入れる",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "ことができるんだよ",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "他ハンターの",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "開拓マップにも行けるから",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "交流のきっかけにもいいね",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "ホルクは",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "見た目は同じでも",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "装着する学びの書で",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "ガラリと行動が変わるから",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "何を装着させるか",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "迷うよね",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "秘伝書を持っていても",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "ハードコアモードの",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "モンスターを難なく",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "相手に出来なきゃ",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "まだまだね",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "秘伝書を持つということは",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "それなりの経験を積んだ",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "ハンターになったということ",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "その経験を生かして",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "新米ハンター達を",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "引っ張り上げるのよ",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "マイトレに行くと",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "１日１回",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "ポイントがもらえるよね",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "それと同じように",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "総合ショップでは",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "１日１回",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "Ｎポイントが",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "もらえるんだよ",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "マイトレで飼える",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "マイトレプーギーは",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "最大３匹まで飼えるけど",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "何を着せておこうか",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "毎回悩むのよね",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "猟団に入れば",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "猟団部屋が使えたり",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "狩人祭に",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "参加することが",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "できるから",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "入団して損はないよ",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "マイハウスは",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "ギルド貢献ポイントを",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "使えば改装できるよ",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "Hiden Armor",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "これを揃えることは",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "ひとつの目標",
+      "target": ""
+    },
+    {
+      "index": 423,
+      "source": "道のりは",
+      "target": ""
+    },
+    {
+      "index": 424,
+      "source": "長いかも知れないけど",
+      "target": ""
+    },
+    {
+      "index": 425,
+      "source": "頑張って！",
+      "target": ""
+    },
+    {
+      "index": 426,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 427,
+      "source": "Official Hunting Contest",
+      "target": ""
+    },
+    {
+      "index": 428,
+      "source": "Raising the threshold..",
+      "target": ""
+    },
+    {
+      "index": 429,
+      "source": "Can probably feel it but..",
+      "target": ""
+    },
+    {
+      "index": 430,
+      "source": "Huge Fish Cup",
+      "target": ""
+    },
+    {
+      "index": 431,
+      "source": "The size of your fish",
+      "target": ""
+    },
+    {
+      "index": 432,
+      "source": "Because it's a contest",
+      "target": ""
+    },
+    {
+      "index": 433,
+      "source": "What if you challenge this time",
+      "target": ""
+    },
+    {
+      "index": 434,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 435,
+      "source": "Combiner's",
+      "target": ""
+    },
+    {
+      "index": 436,
+      "source": "Today's Combo is",
+      "target": ""
+    },
+    {
+      "index": 437,
+      "source": "毎日扱う品が違うほか",
+      "target": ""
+    },
+    {
+      "index": 438,
+      "source": "特定の時間でないと",
+      "target": ""
+    },
+    {
+      "index": 439,
+      "source": "扱わない品もあるみたい",
+      "target": ""
+    },
+    {
+      "index": 440,
+      "source": "毎日要チェックだね",
+      "target": ""
+    },
+    {
+      "index": 441,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 442,
+      "source": "属性を意識して！",
+      "target": ""
+    },
+    {
+      "index": 443,
+      "source": "弱点を見極めるんだよ！",
+      "target": ""
+    },
+    {
+      "index": 444,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 445,
+      "source": "さぁ、連携して",
+      "target": ""
+    },
+    {
+      "index": 446,
+      "source": "モンスターを攻撃しよう！",
+      "target": ""
+    },
+    {
+      "index": 447,
+      "source": "じゃあ、対面に回って！",
+      "target": ""
+    },
+    {
+      "index": 448,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 449,
+      "source": "アイツの攻撃の予兆…",
+      "target": ""
+    },
+    {
+      "index": 450,
+      "source": "見逃さないぞ！",
+      "target": ""
+    },
+    {
+      "index": 451,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 452,
+      "source": "てやぁぁぁぁっ！",
+      "target": ""
+    },
+    {
+      "index": 453,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 454,
+      "source": "目を離さないで！",
+      "target": ""
+    },
+    {
+      "index": 455,
+      "source": "今この一瞬が",
+      "target": ""
+    },
+    {
+      "index": 456,
+      "source": "勝利のカギになることも",
+      "target": ""
+    },
+    {
+      "index": 457,
+      "source": "あるんだよ！",
+      "target": ""
+    },
+    {
+      "index": 458,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 459,
+      "source": "勝つ！",
+      "target": ""
+    },
+    {
+      "index": 460,
+      "source": "有言実行ーっ",
+      "target": ""
+    },
+    {
+      "index": 461,
+      "source": "勝ぁぁぁぁつ！",
+      "target": ""
+    },
+    {
+      "index": 462,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 463,
+      "source": "この類のモンスター",
+      "target": ""
+    },
+    {
+      "index": 464,
+      "source": "攻撃…動作…",
+      "target": ""
+    },
+    {
+      "index": 465,
+      "source": "すでにお見通しだっ！",
+      "target": ""
+    },
+    {
+      "index": 466,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 467,
+      "source": "アイテムを使うことは",
+      "target": ""
+    },
+    {
+      "index": 468,
+      "source": "負けではない",
+      "target": ""
+    },
+    {
+      "index": 469,
+      "source": "状況に応じて使いこなす",
+      "target": ""
+    },
+    {
+      "index": 470,
+      "source": "これこそがプロ！",
+      "target": ""
+    },
+    {
+      "index": 471,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 472,
+      "source": "冷静にね！",
+      "target": ""
+    },
+    {
+      "index": 473,
+      "source": "焦ったところで",
+      "target": ""
+    },
+    {
+      "index": 474,
+      "source": "怪我するだけだよ！",
+      "target": ""
+    },
+    {
+      "index": 475,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 476,
+      "source": "テンション上げて行こう！",
+      "target": ""
+    },
+    {
+      "index": 477,
+      "source": "気合い！",
+      "target": ""
+    },
+    {
+      "index": 478,
+      "source": "気合いだぁぁっ！",
+      "target": ""
+    },
+    {
+      "index": 479,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 480,
+      "source": "モンスターを前にしても",
+      "target": ""
+    },
+    {
+      "index": 481,
+      "source": "仲間の状態を気にするように！",
+      "target": ""
+    },
+    {
+      "index": 482,
+      "source": "いざという時は",
+      "target": ""
+    },
+    {
+      "index": 483,
+      "source": "助けに入ってこそ",
+      "target": ""
+    },
+    {
+      "index": 484,
+      "source": "パーティープレイ！",
+      "target": ""
+    },
+    {
+      "index": 485,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 486,
+      "source": "ワタシ達の力で",
+      "target": ""
+    },
+    {
+      "index": 487,
+      "source": "このクエストを達成させるぞー！",
+      "target": ""
+    },
+    {
+      "index": 488,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 489,
+      "source": "よっしゃあ！",
+      "target": ""
+    },
+    {
+      "index": 490,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 491,
+      "source": "さぁ、攻め込むよ！",
+      "target": ""
+    },
+    {
+      "index": 492,
+      "source": "続け続けぇーっ！",
+      "target": ""
+    },
+    {
+      "index": 493,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 494,
+      "source": "さぁ、お互い協力して",
+      "target": ""
+    },
+    {
+      "index": 495,
+      "source": "このクエストを達成させよう！",
+      "target": ""
+    },
+    {
+      "index": 496,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 497,
+      "source": "連携だ！",
+      "target": ""
+    },
+    {
+      "index": 498,
+      "source": "連携して攻撃するよ！",
+      "target": ""
+    },
+    {
+      "index": 499,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 500,
+      "source": "このただならぬ気…",
+      "target": ""
+    },
+    {
+      "index": 501,
+      "source": "しかし！",
+      "target": ""
+    },
+    {
+      "index": 502,
+      "source": "負けない",
+      "target": ""
+    },
+    {
+      "index": 503,
+      "source": "負けないぞー！",
+      "target": ""
+    },
+    {
+      "index": 504,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 505,
+      "source": "テンションキープ！",
+      "target": ""
+    },
+    {
+      "index": 506,
+      "source": "テンションキープ！",
+      "target": ""
+    },
+    {
+      "index": 507,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 508,
+      "source": "さぁ、行くよ！",
+      "target": ""
+    },
+    {
+      "index": 509,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 510,
+      "source": "モンスター発見！",
+      "target": ""
+    },
+    {
+      "index": 511,
+      "source": "臆することなく",
+      "target": ""
+    },
+    {
+      "index": 512,
+      "source": "立ち向かうのみ！",
+      "target": ""
+    },
+    {
+      "index": 513,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 514,
+      "source": "さぁて！",
+      "target": ""
+    },
+    {
+      "index": 515,
+      "source": "どこを攻撃",
+      "target": ""
+    },
+    {
+      "index": 516,
+      "source": "しましょうか！",
+      "target": ""
+    },
+    {
+      "index": 517,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 518,
+      "source": "準備は大丈夫？",
+      "target": ""
+    },
+    {
+      "index": 519,
+      "source": "行くよーっ！",
+      "target": ""
+    },
+    {
+      "index": 520,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 521,
+      "source": "さぁ！",
+      "target": ""
+    },
+    {
+      "index": 522,
+      "source": "ここからが本当の",
+      "target": ""
+    },
+    {
+      "index": 523,
+      "source": "ミッションスタート！",
+      "target": ""
+    },
+    {
+      "index": 524,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 525,
+      "source": "モンスターの",
+      "target": ""
+    },
+    {
+      "index": 526,
+      "source": "動きを良く見て！",
+      "target": ""
+    },
+    {
+      "index": 527,
+      "source": "冷静に行動して！",
+      "target": ""
+    },
+    {
+      "index": 528,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 529,
+      "source": "モンスター…仲間…",
+      "target": ""
+    },
+    {
+      "index": 530,
+      "source": "攻撃…ダメージ…",
+      "target": ""
+    },
+    {
+      "index": 531,
+      "source": "常に状況は変化するから",
+      "target": ""
+    },
+    {
+      "index": 532,
+      "source": "意識して！",
+      "target": ""
+    },
+    {
+      "index": 533,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 534,
+      "source": "仲間を信じる",
+      "target": ""
+    },
+    {
+      "index": 535,
+      "source": "これは狩りを行う上で",
+      "target": ""
+    },
+    {
+      "index": 536,
+      "source": "とても大事なこと",
+      "target": ""
+    },
+    {
+      "index": 537,
+      "source": "忘れないで！",
+      "target": ""
+    },
+    {
+      "index": 538,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 539,
+      "source": "大きさなんて関係ない！",
+      "target": ""
+    },
+    {
+      "index": 540,
+      "source": "必ず勝ってみせる！",
+      "target": ""
+    },
+    {
+      "index": 541,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 542,
+      "source": "このクエスト…",
+      "target": ""
+    },
+    {
+      "index": 543,
+      "source": "もらったね",
+      "target": ""
+    },
+    {
+      "index": 544,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 545,
+      "source": "どんなに強い攻撃でも",
+      "target": ""
+    },
+    {
+      "index": 546,
+      "source": "どこかに一瞬の隙があるハズ！",
+      "target": ""
+    },
+    {
+      "index": 547,
+      "source": "そこを見つけて",
+      "target": ""
+    },
+    {
+      "index": 548,
+      "source": "攻撃！攻撃！",
+      "target": ""
+    },
+    {
+      "index": 549,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 550,
+      "source": "まずは気合い！",
+      "target": ""
+    },
+    {
+      "index": 551,
+      "source": "勝てる！勝てる！",
+      "target": ""
+    },
+    {
+      "index": 552,
+      "source": "勝っちゃうぞー！",
+      "target": ""
+    },
+    {
+      "index": 553,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 554,
+      "source": "ここまで来て",
+      "target": ""
+    },
+    {
+      "index": 555,
+      "source": "迷うことはない！",
+      "target": ""
+    },
+    {
+      "index": 556,
+      "source": "今はクエスト中",
+      "target": ""
+    },
+    {
+      "index": 557,
+      "source": "達成するのみ！",
+      "target": ""
+    },
+    {
+      "index": 558,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 559,
+      "source": "勘違いは禁物！",
+      "target": ""
+    },
+    {
+      "index": 560,
+      "source": "このアイルーは",
+      "target": ""
+    },
+    {
+      "index": 561,
+      "source": "メゼポルタにいる",
+      "target": ""
+    },
+    {
+      "index": 562,
+      "source": "アイルー達",
+      "target": ""
+    },
+    {
+      "index": 563,
+      "source": "…ではない！",
+      "target": ""
+    },
+    {
+      "index": 564,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 565,
+      "source": "可愛い姿のアイルー",
+      "target": ""
+    },
+    {
+      "index": 566,
+      "source": "だけど爆弾を担いで",
+      "target": ""
+    },
+    {
+      "index": 567,
+      "source": "追って来るから",
+      "target": ""
+    },
+    {
+      "index": 568,
+      "source": "油断できないよ！",
+      "target": ""
+    },
+    {
+      "index": 569,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 570,
+      "source": "Apceros",
+      "target": ""
+    },
+    {
+      "index": 571,
+      "source": "おっとりしてるけど",
+      "target": ""
+    },
+    {
+      "index": 572,
+      "source": "忍び寄る",
+      "target": ""
+    },
+    {
+      "index": 573,
+      "source": "不意打ちのような",
+      "target": ""
+    },
+    {
+      "index": 574,
+      "source": "攻撃には注意",
+      "target": ""
+    },
+    {
+      "index": 575,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 576,
+      "source": "倒さなくても…",
+      "target": ""
+    },
+    {
+      "index": 577,
+      "source": "と思うけれど",
+      "target": ""
+    },
+    {
+      "index": 578,
+      "source": "ここは狩り場",
+      "target": ""
+    },
+    {
+      "index": 579,
+      "source": "より確実なクエストを",
+      "target": ""
+    },
+    {
+      "index": 580,
+      "source": "行うために倒す！",
+      "target": ""
+    },
+    {
+      "index": 581,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 582,
+      "source": "Aptonoth",
+      "target": ""
+    },
+    {
+      "index": 583,
+      "source": "こいつを…",
+      "target": ""
+    },
+    {
+      "index": 584,
+      "source": "狩る！",
+      "target": ""
+    },
+    {
+      "index": 585,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 586,
+      "source": "実に大人しい",
+      "target": ""
+    },
+    {
+      "index": 587,
+      "source": "けれど",
+      "target": ""
+    },
+    {
+      "index": 588,
+      "source": "危険を察知すると",
+      "target": ""
+    },
+    {
+      "index": 589,
+      "source": "素早く移動するのが",
+      "target": ""
+    },
+    {
+      "index": 590,
+      "source": "Aptonoth",
+      "target": ""
+    },
+    {
+      "index": 591,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 592,
+      "source": "イーオスか…",
+      "target": ""
+    },
+    {
+      "index": 593,
+      "source": "毒液攻撃には",
+      "target": ""
+    },
+    {
+      "index": 594,
+      "source": "注意して！",
+      "target": ""
+    },
+    {
+      "index": 595,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 596,
+      "source": "イーオスの",
+      "target": ""
+    },
+    {
+      "index": 597,
+      "source": "正面は危険！",
+      "target": ""
+    },
+    {
+      "index": 598,
+      "source": "側面から攻撃を！",
+      "target": ""
+    },
+    {
+      "index": 599,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 600,
+      "source": "ガウシカは",
+      "target": ""
+    },
+    {
+      "index": 601,
+      "source": "あの立派な角が",
+      "target": ""
+    },
+    {
+      "index": 602,
+      "source": "素晴らしいよね",
+      "target": ""
+    },
+    {
+      "index": 603,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 604,
+      "source": "特別危険では",
+      "target": ""
+    },
+    {
+      "index": 605,
+      "source": "ないけれど",
+      "target": ""
+    },
+    {
+      "index": 606,
+      "source": "ここは狩り場",
+      "target": ""
+    },
+    {
+      "index": 607,
+      "source": "より確実にクエストを",
+      "target": ""
+    },
+    {
+      "index": 608,
+      "source": "行うために倒す！",
+      "target": ""
+    },
+    {
+      "index": 609,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 610,
+      "source": "ガブラスか…",
+      "target": ""
+    },
+    {
+      "index": 611,
+      "source": "音爆弾があれば",
+      "target": ""
+    },
+    {
+      "index": 612,
+      "source": "落とせたんだけど",
+      "target": ""
+    },
+    {
+      "index": 613,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 614,
+      "source": "ホル…",
+      "target": ""
+    },
+    {
+      "index": 615,
+      "source": "ガブラスの",
+      "target": ""
+    },
+    {
+      "index": 616,
+      "source": "空中からの",
+      "target": ""
+    },
+    {
+      "index": 617,
+      "source": "毒液攻撃に",
+      "target": ""
+    },
+    {
+      "index": 618,
+      "source": "注意して！",
+      "target": ""
+    },
+    {
+      "index": 619,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 620,
+      "source": "ガレオスか…",
+      "target": ""
+    },
+    {
+      "index": 621,
+      "source": "音爆弾があれば",
+      "target": ""
+    },
+    {
+      "index": 622,
+      "source": "地上に出せたんだけど",
+      "target": ""
+    },
+    {
+      "index": 623,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 624,
+      "source": "砂中であんなに素早く",
+      "target": ""
+    },
+    {
+      "index": 625,
+      "source": "移動するから",
+      "target": ""
+    },
+    {
+      "index": 626,
+      "source": "当てにくい…",
+      "target": ""
+    },
+    {
+      "index": 627,
+      "source": "とは言わない",
+      "target": ""
+    },
+    {
+      "index": 628,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 629,
+      "source": "Hornetaur",
+      "target": ""
+    },
+    {
+      "index": 630,
+      "source": "剥ぎ取りたくても",
+      "target": ""
+    },
+    {
+      "index": 631,
+      "source": "気が付くと",
+      "target": ""
+    },
+    {
+      "index": 632,
+      "source": "バラバラに…",
+      "target": ""
+    },
+    {
+      "index": 633,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 634,
+      "source": "カンタロスか…",
+      "target": ""
+    },
+    {
+      "index": 635,
+      "source": "毒けむり玉があれば",
+      "target": ""
+    },
+    {
+      "index": 636,
+      "source": "剥ぎ取りしやすいんだけど",
+      "target": ""
+    },
+    {
+      "index": 637,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 638,
+      "source": "ギアノスだ！",
+      "target": ""
+    },
+    {
+      "index": 639,
+      "source": "不用意に近づくと",
+      "target": ""
+    },
+    {
+      "index": 640,
+      "source": "雪だるまになるから",
+      "target": ""
+    },
+    {
+      "index": 641,
+      "source": "Warning!",
+      "target": ""
+    },
+    {
+      "index": 642,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 643,
+      "source": "ギアノスか…",
+      "target": ""
+    },
+    {
+      "index": 644,
+      "source": "氷液攻撃には",
+      "target": ""
+    },
+    {
+      "index": 645,
+      "source": "注意して！",
+      "target": ""
+    },
+    {
+      "index": 646,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 647,
+      "source": "ゲネポスね",
+      "target": ""
+    },
+    {
+      "index": 648,
+      "source": "攻撃を受けると",
+      "target": ""
+    },
+    {
+      "index": 649,
+      "source": "麻痺することが",
+      "target": ""
+    },
+    {
+      "index": 650,
+      "source": "あるから注意して！",
+      "target": ""
+    },
+    {
+      "index": 651,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 652,
+      "source": "ゲネポスなんて",
+      "target": ""
+    },
+    {
+      "index": 653,
+      "source": "ワタシが簡単に",
+      "target": ""
+    },
+    {
+      "index": 654,
+      "source": "倒して…",
+      "target": ""
+    },
+    {
+      "index": 655,
+      "source": "みせる！",
+      "target": ""
+    },
+    {
+      "index": 656,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 657,
+      "source": "ケルビね",
+      "target": ""
+    },
+    {
+      "index": 658,
+      "source": "頭の角を見て",
+      "target": ""
+    },
+    {
+      "index": 659,
+      "source": "雄か雌かを",
+      "target": ""
+    },
+    {
+      "index": 660,
+      "source": "見分けられるのよね",
+      "target": ""
+    },
+    {
+      "index": 661,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 662,
+      "source": "ケルビか…",
+      "target": ""
+    },
+    {
+      "index": 663,
+      "source": "たまにジグザグステップで",
+      "target": ""
+    },
+    {
+      "index": 664,
+      "source": "攻撃が外れると",
+      "target": ""
+    },
+    {
+      "index": 665,
+      "source": "恥ずかしいわね",
+      "target": ""
+    },
+    {
+      "index": 666,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 667,
+      "source": "Conga",
+      "target": ""
+    },
+    {
+      "index": 668,
+      "source": "甘く見ていると",
+      "target": ""
+    },
+    {
+      "index": 669,
+      "source": "混戦の時わりと",
+      "target": ""
+    },
+    {
+      "index": 670,
+      "source": "邪魔な存在なのよね",
+      "target": ""
+    },
+    {
+      "index": 671,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 672,
+      "source": "コンガなんて",
+      "target": ""
+    },
+    {
+      "index": 673,
+      "source": "ワタシが簡単に",
+      "target": ""
+    },
+    {
+      "index": 674,
+      "source": "倒して…",
+      "target": ""
+    },
+    {
+      "index": 675,
+      "source": "みせる！",
+      "target": ""
+    },
+    {
+      "index": 676,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 677,
+      "source": "ブランゴは",
+      "target": ""
+    },
+    {
+      "index": 678,
+      "source": "放置していても",
+      "target": ""
+    },
+    {
+      "index": 679,
+      "source": "邪魔なので狩る！",
+      "target": ""
+    },
+    {
+      "index": 680,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 681,
+      "source": "ブランゴは",
+      "target": ""
+    },
+    {
+      "index": 682,
+      "source": "可能であれば",
+      "target": ""
+    },
+    {
+      "index": 683,
+      "source": "肉質の柔らかい",
+      "target": ""
+    },
+    {
+      "index": 684,
+      "source": "頭部を狙うのよ！",
+      "target": ""
+    },
+    {
+      "index": 685,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 686,
+      "source": "遠くにいると思えば",
+      "target": ""
+    },
+    {
+      "index": 687,
+      "source": "突進して急接近",
+      "target": ""
+    },
+    {
+      "index": 688,
+      "source": "ブルファンゴは",
+      "target": ""
+    },
+    {
+      "index": 689,
+      "source": "…倒す！",
+      "target": ""
+    },
+    {
+      "index": 690,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 691,
+      "source": "Bullfango",
+      "target": ""
+    },
+    {
+      "index": 692,
+      "source": "複数いる場合は",
+      "target": ""
+    },
+    {
+      "index": 693,
+      "source": "注意して！",
+      "target": ""
+    },
+    {
+      "index": 694,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 695,
+      "source": "ポポね",
+      "target": ""
+    },
+    {
+      "index": 696,
+      "source": "特別危険ではないけれど",
+      "target": ""
+    },
+    {
+      "index": 697,
+      "source": "ここは狩り場",
+      "target": ""
+    },
+    {
+      "index": 698,
+      "source": "より確実にクエストを",
+      "target": ""
+    },
+    {
+      "index": 699,
+      "source": "行うために倒す！",
+      "target": ""
+    },
+    {
+      "index": 700,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 701,
+      "source": "ポポ…",
+      "target": ""
+    },
+    {
+      "index": 702,
+      "source": "ポッポポポー",
+      "target": ""
+    },
+    {
+      "index": 703,
+      "source": "…あ、気にしないで",
+      "target": ""
+    },
+    {
+      "index": 704,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 705,
+      "source": "メラルー！",
+      "target": ""
+    },
+    {
+      "index": 706,
+      "source": "アイテムを盗まれる前に",
+      "target": ""
+    },
+    {
+      "index": 707,
+      "source": "倒さないと！",
+      "target": ""
+    },
+    {
+      "index": 708,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 709,
+      "source": "メラルーに",
+      "target": ""
+    },
+    {
+      "index": 710,
+      "source": "もしアイテムを盗まれたら",
+      "target": ""
+    },
+    {
+      "index": 711,
+      "source": "逃げる前に…",
+      "target": ""
+    },
+    {
+      "index": 712,
+      "source": "倒す！",
+      "target": ""
+    },
+    {
+      "index": 713,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 714,
+      "source": "モスね",
+      "target": ""
+    },
+    {
+      "index": 715,
+      "source": "モスの苔皮欲しさに",
+      "target": ""
+    },
+    {
+      "index": 716,
+      "source": "狩り続けた",
+      "target": ""
+    },
+    {
+      "index": 717,
+      "source": "あの日々を思い出すわ",
+      "target": ""
+    },
+    {
+      "index": 718,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 719,
+      "source": "モスがいる所には",
+      "target": ""
+    },
+    {
+      "index": 720,
+      "source": "その近くに",
+      "target": ""
+    },
+    {
+      "index": 721,
+      "source": "特産キノコも",
+      "target": ""
+    },
+    {
+      "index": 722,
+      "source": "あるらしいのよね",
+      "target": ""
+    },
+    {
+      "index": 723,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 724,
+      "source": "ヤオザミは",
+      "target": ""
+    },
+    {
+      "index": 725,
+      "source": "放っておくと",
+      "target": ""
+    },
+    {
+      "index": 726,
+      "source": "良い事ないので",
+      "target": ""
+    },
+    {
+      "index": 727,
+      "source": "倒す！",
+      "target": ""
+    },
+    {
+      "index": 728,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 729,
+      "source": "Hermitaur",
+      "target": ""
+    },
+    {
+      "index": 730,
+      "source": "あの執拗に追い回す",
+      "target": ""
+    },
+    {
+      "index": 731,
+      "source": "移動能力は",
+      "target": ""
+    },
+    {
+      "index": 732,
+      "source": "学びたいものね",
+      "target": ""
+    },
+    {
+      "index": 733,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 734,
+      "source": "Vespoid",
+      "target": ""
+    },
+    {
+      "index": 735,
+      "source": "剥ぎ取りたくても",
+      "target": ""
+    },
+    {
+      "index": 736,
+      "source": "気が付くと",
+      "target": ""
+    },
+    {
+      "index": 737,
+      "source": "バラバラに…",
+      "target": ""
+    },
+    {
+      "index": 738,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 739,
+      "source": "ランゴスタか…",
+      "target": ""
+    },
+    {
+      "index": 740,
+      "source": "毒けむり玉があれば",
+      "target": ""
+    },
+    {
+      "index": 741,
+      "source": "剥ぎ取りやすいんだけど",
+      "target": ""
+    },
+    {
+      "index": 742,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 743,
+      "source": "ランポスね",
+      "target": ""
+    },
+    {
+      "index": 744,
+      "source": "なるべく背面に",
+      "target": ""
+    },
+    {
+      "index": 745,
+      "source": "位置して狩るのよ！",
+      "target": ""
+    },
+    {
+      "index": 746,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 747,
+      "source": "ランポス相手に",
+      "target": ""
+    },
+    {
+      "index": 748,
+      "source": "焦ってもダメ",
+      "target": ""
+    },
+    {
+      "index": 749,
+      "source": "着地地点を狙って攻撃！",
+      "target": ""
+    },
+    {
+      "index": 750,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 751,
+      "source": "Iodrome",
+      "target": ""
+    },
+    {
+      "index": 752,
+      "source": "毒液攻撃には",
+      "target": ""
+    },
+    {
+      "index": 753,
+      "source": "要注意！",
+      "target": ""
+    },
+    {
+      "index": 754,
+      "source": "でもそこがチャンス！",
+      "target": ""
+    },
+    {
+      "index": 755,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 756,
+      "source": "ドスイーオスと",
+      "target": ""
+    },
+    {
+      "index": 757,
+      "source": "イーオスの違い？",
+      "target": ""
+    },
+    {
+      "index": 758,
+      "source": "大きさと頭のトサカの違いよ",
+      "target": ""
+    },
+    {
+      "index": 759,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 760,
+      "source": "Gendrome",
+      "target": ""
+    },
+    {
+      "index": 761,
+      "source": "飛びかかりに",
+      "target": ""
+    },
+    {
+      "index": 762,
+      "source": "要注意よ！",
+      "target": ""
+    },
+    {
+      "index": 763,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 764,
+      "source": "ドスゲネポスと",
+      "target": ""
+    },
+    {
+      "index": 765,
+      "source": "ゲネポスの違い？",
+      "target": ""
+    },
+    {
+      "index": 766,
+      "source": "大きさと頭のトサカの違いよ",
+      "target": ""
+    },
+    {
+      "index": 767,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 768,
+      "source": "ドスファンゴね",
+      "target": ""
+    },
+    {
+      "index": 769,
+      "source": "突進攻撃に",
+      "target": ""
+    },
+    {
+      "index": 770,
+      "source": "要注意！",
+      "target": ""
+    },
+    {
+      "index": 771,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 772,
+      "source": "ドスファンゴ！",
+      "target": ""
+    },
+    {
+      "index": 773,
+      "source": "近接の場合",
+      "target": ""
+    },
+    {
+      "index": 774,
+      "source": "回転牙攻撃にも",
+      "target": ""
+    },
+    {
+      "index": 775,
+      "source": "注意よ！",
+      "target": ""
+    },
+    {
+      "index": 776,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 777,
+      "source": "Velocidrome",
+      "target": ""
+    },
+    {
+      "index": 778,
+      "source": "飛びかかりに",
+      "target": ""
+    },
+    {
+      "index": 779,
+      "source": "要注意ね！",
+      "target": ""
+    },
+    {
+      "index": 780,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 781,
+      "source": "ドスランポスと",
+      "target": ""
+    },
+    {
+      "index": 782,
+      "source": "ランポスの違い？",
+      "target": ""
+    },
+    {
+      "index": 783,
+      "source": "大きさと頭のトサカでしょ？",
+      "target": ""
+    },
+    {
+      "index": 784,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 785,
+      "source": "イャンクック！",
+      "target": ""
+    },
+    {
+      "index": 786,
+      "source": "音爆弾があれば",
+      "target": ""
+    },
+    {
+      "index": 787,
+      "source": "使えたんだけどね",
+      "target": ""
+    },
+    {
+      "index": 788,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 789,
+      "source": "Yian Kut-Ku",
+      "target": ""
+    },
+    {
+      "index": 790,
+      "source": "安全な立ち位置…",
+      "target": ""
+    },
+    {
+      "index": 791,
+      "source": "それは左脚付近！",
+      "target": ""
+    },
+    {
+      "index": 792,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 793,
+      "source": "イャンクックの…",
+      "target": ""
+    },
+    {
+      "index": 794,
+      "source": "亜種！",
+      "target": ""
+    },
+    {
+      "index": 795,
+      "source": "体力もあるから",
+      "target": ""
+    },
+    {
+      "index": 796,
+      "source": "油断できないよ！",
+      "target": ""
+    },
+    {
+      "index": 797,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 798,
+      "source": "イャンクック亜種！",
+      "target": ""
+    },
+    {
+      "index": 799,
+      "source": "頭部を狙って",
+      "target": ""
+    },
+    {
+      "index": 800,
+      "source": "部位破壊を狙って！",
+      "target": ""
+    },
+    {
+      "index": 801,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 802,
+      "source": "ゲリョス！",
+      "target": ""
+    },
+    {
+      "index": 803,
+      "source": "毒液と閃光に要注意！",
+      "target": ""
+    },
+    {
+      "index": 804,
+      "source": "まずは頭部の！",
+      "target": ""
+    },
+    {
+      "index": 805,
+      "source": "トサカを狙って！",
+      "target": ""
+    },
+    {
+      "index": 806,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 807,
+      "source": "ゲリョスか・・",
+      "target": ""
+    },
+    {
+      "index": 808,
+      "source": "あの尻尾",
+      "target": ""
+    },
+    {
+      "index": 809,
+      "source": "さすがゴム質",
+      "target": ""
+    },
+    {
+      "index": 810,
+      "source": "よく伸びるのよね",
+      "target": ""
+    },
+    {
+      "index": 811,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 812,
+      "source": "ゲリョスの…",
+      "target": ""
+    },
+    {
+      "index": 813,
+      "source": "亜種！",
+      "target": ""
+    },
+    {
+      "index": 814,
+      "source": "毒液と閃光に要注意！",
+      "target": ""
+    },
+    {
+      "index": 815,
+      "source": "まずは頭部の",
+      "target": ""
+    },
+    {
+      "index": 816,
+      "source": "トサカを狙って！",
+      "target": ""
+    },
+    {
+      "index": 817,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 818,
+      "source": "ゲリョスと言えば",
+      "target": ""
+    },
+    {
+      "index": 819,
+      "source": "しにまね",
+      "target": ""
+    },
+    {
+      "index": 820,
+      "source": "騙されないように注意して！",
+      "target": ""
+    },
+    {
+      "index": 821,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 822,
+      "source": "ダイミョウザザミね",
+      "target": ""
+    },
+    {
+      "index": 823,
+      "source": "脚を集中的に攻撃ー！",
+      "target": ""
+    },
+    {
+      "index": 824,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 825,
+      "source": "ダイミョウザザミよ",
+      "target": ""
+    },
+    {
+      "index": 826,
+      "source": "落ち着いていけば大丈夫！",
+      "target": ""
+    },
+    {
+      "index": 827,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 828,
+      "source": "ドスガレオスか…",
+      "target": ""
+    },
+    {
+      "index": 829,
+      "source": "ちょっと厄介ね",
+      "target": ""
+    },
+    {
+      "index": 830,
+      "source": "地上に引きずり出すわよ！",
+      "target": ""
+    },
+    {
+      "index": 831,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 832,
+      "source": "音爆弾よ！",
+      "target": ""
+    },
+    {
+      "index": 833,
+      "source": "ドスガレオスには",
+      "target": ""
+    },
+    {
+      "index": 834,
+      "source": "ズバリ音爆弾！",
+      "target": ""
+    },
+    {
+      "index": 835,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 836,
+      "source": "ババコンガよ！",
+      "target": ""
+    },
+    {
+      "index": 837,
+      "source": "動作を冷静に",
+      "target": ""
+    },
+    {
+      "index": 838,
+      "source": "見極めて攻撃よ！",
+      "target": ""
+    },
+    {
+      "index": 839,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 840,
+      "source": "ババコンガね…",
+      "target": ""
+    },
+    {
+      "index": 841,
+      "source": "消臭玉は持っている？",
+      "target": ""
+    },
+    {
+      "index": 842,
+      "source": "まぁ、受けなければ",
+      "target": ""
+    },
+    {
+      "index": 843,
+      "source": "持っていなくてもいいんだけどね",
+      "target": ""
+    },
+    {
+      "index": 844,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 845,
+      "source": "リオレイアよ！",
+      "target": ""
+    },
+    {
+      "index": 846,
+      "source": "さぁ、始めましょう！",
+      "target": ""
+    },
+    {
+      "index": 847,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 848,
+      "source": "リオレイアね！",
+      "target": ""
+    },
+    {
+      "index": 849,
+      "source": "尻尾攻撃の毒にも",
+      "target": ""
+    },
+    {
+      "index": 850,
+      "source": "気を付けるのよ！",
+      "target": ""
+    },
+    {
+      "index": 851,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 852,
+      "source": "リオレイア亜種…",
+      "target": ""
+    },
+    {
+      "index": 853,
+      "source": "火球に気をつけて！",
+      "target": ""
+    },
+    {
+      "index": 854,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 855,
+      "source": "リオレイア亜種！",
+      "target": ""
+    },
+    {
+      "index": 856,
+      "source": "相手にとって不足はないわ",
+      "target": ""
+    },
+    {
+      "index": 857,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 858,
+      "source": "ドドブランゴね",
+      "target": ""
+    },
+    {
+      "index": 859,
+      "source": "冷凍ブレスには",
+      "target": ""
+    },
+    {
+      "index": 860,
+      "source": "要注意よ！",
+      "target": ""
+    },
+    {
+      "index": 861,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 862,
+      "source": "ドドブランゴ！",
+      "target": ""
+    },
+    {
+      "index": 863,
+      "source": "動きに翻弄されないで",
+      "target": ""
+    },
+    {
+      "index": 864,
+      "source": "落ち着いて相手を見るのよ！",
+      "target": ""
+    },
+    {
+      "index": 865,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 866,
+      "source": "フルフルね…",
+      "target": ""
+    },
+    {
+      "index": 867,
+      "source": "冷静に",
+      "target": ""
+    },
+    {
+      "index": 868,
+      "source": "冷静に動きを読んで！",
+      "target": ""
+    },
+    {
+      "index": 869,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 870,
+      "source": "体内発電には注意よ！",
+      "target": ""
+    },
+    {
+      "index": 871,
+      "source": "動作をよく見てね！",
+      "target": ""
+    },
+    {
+      "index": 872,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 873,
+      "source": "フルフル亜種が",
+      "target": ""
+    },
+    {
+      "index": 874,
+      "source": "怒った時は危険よ！",
+      "target": ""
+    },
+    {
+      "index": 875,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 876,
+      "source": "赤くてもフルフル！",
+      "target": ""
+    },
+    {
+      "index": 877,
+      "source": "冷静に行動を見て",
+      "target": ""
+    },
+    {
+      "index": 878,
+      "source": "攻撃あるのみよ！",
+      "target": ""
+    },
+    {
+      "index": 879,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 880,
+      "source": "ヒプノック！",
+      "target": ""
+    },
+    {
+      "index": 881,
+      "source": "脚クセ悪いから注意して！",
+      "target": ""
+    },
+    {
+      "index": 882,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 883,
+      "source": "ヒプノックと言えば",
+      "target": ""
+    },
+    {
+      "index": 884,
+      "source": "睡眠！",
+      "target": ""
+    },
+    {
+      "index": 885,
+      "source": "気を付けて！",
+      "target": ""
+    },
+    {
+      "index": 886,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 887,
+      "source": "ヒプノック繁殖期！",
+      "target": ""
+    },
+    {
+      "index": 888,
+      "source": "脚クセ悪いから注意して！",
+      "target": ""
+    },
+    {
+      "index": 889,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 890,
+      "source": "ヒプノック繁殖期ね",
+      "target": ""
+    },
+    {
+      "index": 891,
+      "source": "今回は寝ずに終わらせるわよ！",
+      "target": ""
+    },
+    {
+      "index": 892,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 893,
+      "source": "ガノトトスね",
+      "target": ""
+    },
+    {
+      "index": 894,
+      "source": "見ているしかできない",
+      "target": ""
+    },
+    {
+      "index": 895,
+      "source": "もどかしさ！",
+      "target": ""
+    },
+    {
+      "index": 896,
+      "source": "陸に上がったらおしおきよ！",
+      "target": ""
+    },
+    {
+      "index": 897,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 898,
+      "source": "ガノトトス！",
+      "target": ""
+    },
+    {
+      "index": 899,
+      "source": "音爆弾があれば",
+      "target": ""
+    },
+    {
+      "index": 900,
+      "source": "勝利までの時間は短いわね",
+      "target": ""
+    },
+    {
+      "index": 901,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 902,
+      "source": "イャンガルルガ！",
+      "target": ""
+    },
+    {
+      "index": 903,
+      "source": "硬くてうるさい相手だけれど",
+      "target": ""
+    },
+    {
+      "index": 904,
+      "source": "今のワタシ達にしてみれば",
+      "target": ""
+    },
+    {
+      "index": 905,
+      "source": "かわいいものよ！",
+      "target": ""
+    },
+    {
+      "index": 906,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 907,
+      "source": "イャンガルルガ！",
+      "target": ""
+    },
+    {
+      "index": 908,
+      "source": "毒の攻撃に気を付けて！",
+      "target": ""
+    },
+    {
+      "index": 909,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 910,
+      "source": "ヒプノック希少種！",
+      "target": ""
+    },
+    {
+      "index": 911,
+      "source": "飛び立った後が危険よ",
+      "target": ""
+    },
+    {
+      "index": 912,
+      "source": "地震に注意して",
+      "target": ""
+    },
+    {
+      "index": 913,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 914,
+      "source": "ヒプノック希少種は",
+      "target": ""
+    },
+    {
+      "index": 915,
+      "source": "とにかく足癖が悪いから",
+      "target": ""
+    },
+    {
+      "index": 916,
+      "source": "十分注意して！",
+      "target": ""
+    },
+    {
+      "index": 917,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 918,
+      "source": "Gold Rathian",
+      "target": ""
+    },
+    {
+      "index": 919,
+      "source": "本当に珍しいモンスターね",
+      "target": ""
+    },
+    {
+      "index": 920,
+      "source": "さ、狩りましょう！",
+      "target": ""
+    },
+    {
+      "index": 921,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 922,
+      "source": "リオレイア希少種！",
+      "target": ""
+    },
+    {
+      "index": 923,
+      "source": "突進には注意して！",
+      "target": ""
+    },
+    {
+      "index": 924,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 925,
+      "source": "Silver Rathalos",
+      "target": ""
+    },
+    {
+      "index": 926,
+      "source": "銀色の鱗…珍しいわね",
+      "target": ""
+    },
+    {
+      "index": 927,
+      "source": "さ、狩りましょう！",
+      "target": ""
+    },
+    {
+      "index": 928,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 929,
+      "source": "Silver Rathalos",
+      "target": ""
+    },
+    {
+      "index": 930,
+      "source": "火球と毒攻撃には注意！",
+      "target": ""
+    },
+    {
+      "index": 931,
+      "source": "絶対に食らわないように！",
+      "target": ""
+    },
+    {
+      "index": 932,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 933,
+      "source": "バサルモスか…",
+      "target": ""
+    },
+    {
+      "index": 934,
+      "source": "隠れていても",
+      "target": ""
+    },
+    {
+      "index": 935,
+      "source": "もうバレバレよね",
+      "target": ""
+    },
+    {
+      "index": 936,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 937,
+      "source": "Basarios",
+      "target": ""
+    },
+    {
+      "index": 938,
+      "source": "お腹を狙いましょう！",
+      "target": ""
+    },
+    {
+      "index": 939,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 940,
+      "source": "グラビモスよ！",
+      "target": ""
+    },
+    {
+      "index": 941,
+      "source": "高熱ブレスに気をつけて！",
+      "target": ""
+    },
+    {
+      "index": 942,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 943,
+      "source": "倒される前に",
+      "target": ""
+    },
+    {
+      "index": 944,
+      "source": "…倒す！",
+      "target": ""
+    },
+    {
+      "index": 945,
+      "source": "お腹を狙って！",
+      "target": ""
+    },
+    {
+      "index": 946,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 947,
+      "source": "体からの高熱ガスに注意よ",
+      "target": ""
+    },
+    {
+      "index": 948,
+      "source": "焦る気持ちを抑えて",
+      "target": ""
+    },
+    {
+      "index": 949,
+      "source": "テンションキープよ！",
+      "target": ""
+    },
+    {
+      "index": 950,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 951,
+      "source": "グラビモス亜種ね",
+      "target": ""
+    },
+    {
+      "index": 952,
+      "source": "弱点は分かるわよね？",
+      "target": ""
+    },
+    {
+      "index": 953,
+      "source": "そこを狙って行きましょう！",
+      "target": ""
+    },
+    {
+      "index": 954,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 955,
+      "source": "ディアブロス！",
+      "target": ""
+    },
+    {
+      "index": 956,
+      "source": "地中に潜った時は",
+      "target": ""
+    },
+    {
+      "index": 957,
+      "source": "特に要注意よ",
+      "target": ""
+    },
+    {
+      "index": 958,
+      "source": "気を引き締めて行きましょう！",
+      "target": ""
+    },
+    {
+      "index": 959,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 960,
+      "source": "ディアブロスね！",
+      "target": ""
+    },
+    {
+      "index": 961,
+      "source": "咆哮に気をつけて",
+      "target": ""
+    },
+    {
+      "index": 962,
+      "source": "非常に攻撃的なモンスターよ！",
+      "target": ""
+    },
+    {
+      "index": 963,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 964,
+      "source": "ディアブロス亜種ね",
+      "target": ""
+    },
+    {
+      "index": 965,
+      "source": "基本はディアブロスと同じ",
+      "target": ""
+    },
+    {
+      "index": 966,
+      "source": "さぁ、攻めましょう！",
+      "target": ""
+    },
+    {
+      "index": 967,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 968,
+      "source": "ディアブロス亜種！",
+      "target": ""
+    },
+    {
+      "index": 969,
+      "source": "地中からの攻撃には",
+      "target": ""
+    },
+    {
+      "index": 970,
+      "source": "特に気をつけて！",
+      "target": ""
+    },
+    {
+      "index": 971,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 972,
+      "source": "アカムトルムよ",
+      "target": ""
+    },
+    {
+      "index": 973,
+      "source": "あの大きさに",
+      "target": ""
+    },
+    {
+      "index": 974,
+      "source": "怯んではいられない！",
+      "target": ""
+    },
+    {
+      "index": 975,
+      "source": "さぁ、始めましょう！",
+      "target": ""
+    },
+    {
+      "index": 976,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 977,
+      "source": "アカムトルム！",
+      "target": ""
+    },
+    {
+      "index": 978,
+      "source": "ワタシ達が挑めば",
+      "target": ""
+    },
+    {
+      "index": 979,
+      "source": "怖いものなんかない！",
+      "target": ""
+    },
+    {
+      "index": 980,
+      "source": "てやぁぁぁぁっ！",
+      "target": ""
+    },
+    {
+      "index": 981,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 982,
+      "source": "咆哮に気をつけて！",
+      "target": ""
+    },
+    {
+      "index": 983,
+      "source": "ティガレックスの強烈な咆哮は",
+      "target": ""
+    },
+    {
+      "index": 984,
+      "source": "受けると吹き飛ばされるよ！",
+      "target": ""
+    },
+    {
+      "index": 985,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 986,
+      "source": "ティガレックス！！",
+      "target": ""
+    },
+    {
+      "index": 987,
+      "source": "連続の突進に注意ね",
+      "target": ""
+    },
+    {
+      "index": 988,
+      "source": "ここは冷静に",
+      "target": ""
+    },
+    {
+      "index": 989,
+      "source": "焦りは禁物よ！",
+      "target": ""
+    },
+    {
+      "index": 990,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 991,
+      "source": "エスピナスよ",
+      "target": ""
+    },
+    {
+      "index": 992,
+      "source": "寝ているからって安心は禁物",
+      "target": ""
+    },
+    {
+      "index": 993,
+      "source": "目覚めて本領発揮したアイツは",
+      "target": ""
+    },
+    {
+      "index": 994,
+      "source": "危険な存在よ！",
+      "target": ""
+    },
+    {
+      "index": 995,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 996,
+      "source": "エスピナス！",
+      "target": ""
+    },
+    {
+      "index": 997,
+      "source": "アイテムがあれば",
+      "target": ""
+    },
+    {
+      "index": 998,
+      "source": "上手に活用して挑みましょう！",
+      "target": ""
+    },
+    {
+      "index": 999,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1000,
+      "source": "危険な相手…",
+      "target": ""
+    },
+    {
+      "index": 1001,
+      "source": "エスピナス亜種！",
+      "target": ""
+    },
+    {
+      "index": 1002,
+      "source": "一撃が致命傷となるので",
+      "target": ""
+    },
+    {
+      "index": 1003,
+      "source": "注意しましょう！",
+      "target": ""
+    },
+    {
+      "index": 1004,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1005,
+      "source": "エスピナス亜種よ！",
+      "target": ""
+    },
+    {
+      "index": 1006,
+      "source": "何かを溜める動作をした時",
+      "target": ""
+    },
+    {
+      "index": 1007,
+      "source": "その時は迷わずに",
+      "target": ""
+    },
+    {
+      "index": 1008,
+      "source": "一旦引きましょう！",
+      "target": ""
+    },
+    {
+      "index": 1009,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1010,
+      "source": "この熱気…！",
+      "target": ""
+    },
+    {
+      "index": 1011,
+      "source": "エスピナス希少種ね",
+      "target": ""
+    },
+    {
+      "index": 1012,
+      "source": "あの炎…ただの炎ではないわ",
+      "target": ""
+    },
+    {
+      "index": 1013,
+      "source": "恐ろしいモンスターよ",
+      "target": ""
+    },
+    {
+      "index": 1014,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1015,
+      "source": "White Espinas",
+      "target": ""
+    },
+    {
+      "index": 1016,
+      "source": "炎！とにかく炎！",
+      "target": ""
+    },
+    {
+      "index": 1017,
+      "source": "しかし",
+      "target": ""
+    },
+    {
+      "index": 1018,
+      "source": "その炎を越えた先に",
+      "target": ""
+    },
+    {
+      "index": 1019,
+      "source": "チャンスがあるのよ！",
+      "target": ""
+    },
+    {
+      "index": 1020,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1021,
+      "source": "Berukyurosu",
+      "target": ""
+    },
+    {
+      "index": 1022,
+      "source": "雷を纏った",
+      "target": ""
+    },
+    {
+      "index": 1023,
+      "source": "あのモンスターを",
+      "target": ""
+    },
+    {
+      "index": 1024,
+      "source": "共に倒しましょう！",
+      "target": ""
+    },
+    {
+      "index": 1025,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1026,
+      "source": "ベルキュロスね",
+      "target": ""
+    },
+    {
+      "index": 1027,
+      "source": "非常に痛い一撃を持っているから",
+      "target": ""
+    },
+    {
+      "index": 1028,
+      "source": "上空に上がったら",
+      "target": ""
+    },
+    {
+      "index": 1029,
+      "source": "行動確認を忘れないで！",
+      "target": ""
+    },
+    {
+      "index": 1030,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1031,
+      "source": "ドラギュロス！",
+      "target": ""
+    },
+    {
+      "index": 1032,
+      "source": "冥雷と呼ばれるモンスターね",
+      "target": ""
+    },
+    {
+      "index": 1033,
+      "source": "雷から発生する麻痺",
+      "target": ""
+    },
+    {
+      "index": 1034,
+      "source": "…回避するのよ！",
+      "target": ""
+    },
+    {
+      "index": 1035,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1036,
+      "source": "ドラギュロスを相手に…！？",
+      "target": ""
+    },
+    {
+      "index": 1037,
+      "source": "非常に危険な相手だけど",
+      "target": ""
+    },
+    {
+      "index": 1038,
+      "source": "攻撃後に発生する隙",
+      "target": ""
+    },
+    {
+      "index": 1039,
+      "source": "そこに全てを賭けるのよ！",
+      "target": ""
+    },
+    {
+      "index": 1040,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1041,
+      "source": "Pariapuria",
+      "target": ""
+    },
+    {
+      "index": 1042,
+      "source": "何でも食らうモンスター",
+      "target": ""
+    },
+    {
+      "index": 1043,
+      "source": "生肉置いても、自分が…",
+      "target": ""
+    },
+    {
+      "index": 1044,
+      "source": "それはないわね",
+      "target": ""
+    },
+    {
+      "index": 1045,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1046,
+      "source": "パリアプリアよ",
+      "target": ""
+    },
+    {
+      "index": 1047,
+      "source": "空腹時に肉を置くと良いけど",
+      "target": ""
+    },
+    {
+      "index": 1048,
+      "source": "きちんと好みを見極められるかしら？",
+      "target": ""
+    },
+    {
+      "index": 1049,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1050,
+      "source": "氷狐竜デュラガウア！",
+      "target": ""
+    },
+    {
+      "index": 1051,
+      "source": "スタミナに影響があるので",
+      "target": ""
+    },
+    {
+      "index": 1052,
+      "source": "氷の攻撃には注意よ",
+      "target": ""
+    },
+    {
+      "index": 1053,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1054,
+      "source": "デュラガウアよ！",
+      "target": ""
+    },
+    {
+      "index": 1055,
+      "source": "凍傷状態になったら",
+      "target": ""
+    },
+    {
+      "index": 1056,
+      "source": "とにかく回復して！",
+      "target": ""
+    },
+    {
+      "index": 1057,
+      "source": "ホットドリンクは",
+      "target": ""
+    },
+    {
+      "index": 1058,
+      "source": "持って来ている？",
+      "target": ""
+    },
+    {
+      "index": 1059,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1060,
+      "source": "グレンゼブル！",
+      "target": ""
+    },
+    {
+      "index": 1061,
+      "source": "悪天候になった場合は",
+      "target": ""
+    },
+    {
+      "index": 1062,
+      "source": "本性が現れるので危険！",
+      "target": ""
+    },
+    {
+      "index": 1063,
+      "source": "その前に終わらせましょう！",
+      "target": ""
+    },
+    {
+      "index": 1064,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1065,
+      "source": "気性の荒いモンスター",
+      "target": ""
+    },
+    {
+      "index": 1066,
+      "source": "蛮竜！",
+      "target": ""
+    },
+    {
+      "index": 1067,
+      "source": "悪天候になっても",
+      "target": ""
+    },
+    {
+      "index": 1068,
+      "source": "テンションキープ！",
+      "target": ""
+    },
+    {
+      "index": 1069,
+      "source": "むしろそこからよ！",
+      "target": ""
+    },
+    {
+      "index": 1070,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1071,
+      "source": "ラージャン！",
+      "target": ""
+    },
+    {
+      "index": 1072,
+      "source": "攻撃性が異常に高い相手よ",
+      "target": ""
+    },
+    {
+      "index": 1073,
+      "source": "中途半端な気持ちでは挑めない！",
+      "target": ""
+    },
+    {
+      "index": 1074,
+      "source": "いっけぇぇぇぇ！",
+      "target": ""
+    },
+    {
+      "index": 1075,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1076,
+      "source": "気を付けて！",
+      "target": ""
+    },
+    {
+      "index": 1077,
+      "source": "ラージャン相手には",
+      "target": ""
+    },
+    {
+      "index": 1078,
+      "source": "立ち回りがとても必要よ",
+      "target": ""
+    },
+    {
+      "index": 1079,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1080,
+      "source": "オルガロンね",
+      "target": ""
+    },
+    {
+      "index": 1081,
+      "source": "鋭い噛みつきに注意して！",
+      "target": ""
+    },
+    {
+      "index": 1082,
+      "source": "相手が怒った時…",
+      "target": ""
+    },
+    {
+      "index": 1083,
+      "source": "そこでランダムボールよ！",
+      "target": ""
+    },
+    {
+      "index": 1084,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1085,
+      "source": "オルガロン！",
+      "target": ""
+    },
+    {
+      "index": 1086,
+      "source": "咆哮の時はチャンスではなく",
+      "target": ""
+    },
+    {
+      "index": 1087,
+      "source": "危険なタイミングよ！",
+      "target": ""
+    },
+    {
+      "index": 1088,
+      "source": "気を付けて",
+      "target": ""
+    },
+    {
+      "index": 1089,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1090,
+      "source": "ゴゴモア！",
+      "target": ""
+    },
+    {
+      "index": 1091,
+      "source": "縦横無尽に動く相手だけど",
+      "target": ""
+    },
+    {
+      "index": 1092,
+      "source": "動きを見極めて攻撃よ！",
+      "target": ""
+    },
+    {
+      "index": 1093,
+      "source": "成功すれば",
+      "target": ""
+    },
+    {
+      "index": 1094,
+      "source": "強大なダメージを",
+      "target": ""
+    },
+    {
+      "index": 1095,
+      "source": "与えられるわ！",
+      "target": ""
+    },
+    {
+      "index": 1096,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1097,
+      "source": "ゴゴモアを良く見て！",
+      "target": ""
+    },
+    {
+      "index": 1098,
+      "source": "ゴゴモアとココモア…",
+      "target": ""
+    },
+    {
+      "index": 1099,
+      "source": "攻撃チャンスを見つけるのよ！",
+      "target": ""
+    },
+    {
+      "index": 1100,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1101,
+      "source": "ショウグンギザミ！",
+      "target": ""
+    },
+    {
+      "index": 1102,
+      "source": "あの鋭利な鋏に注意して",
+      "target": ""
+    },
+    {
+      "index": 1103,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1104,
+      "source": "ショウグンギザミ！",
+      "target": ""
+    },
+    {
+      "index": 1105,
+      "source": "ヤド破壊も魅力的よね",
+      "target": ""
+    },
+    {
+      "index": 1106,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1107,
+      "source": "シェンガオレンが相手か…",
+      "target": ""
+    },
+    {
+      "index": 1108,
+      "source": "大きさに驚いていないで",
+      "target": ""
+    },
+    {
+      "index": 1109,
+      "source": "脚を狙って！",
+      "target": ""
+    },
+    {
+      "index": 1110,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1111,
+      "source": "シェンガオレンよ！",
+      "target": ""
+    },
+    {
+      "index": 1112,
+      "source": "脚の部位破壊は",
+      "target": ""
+    },
+    {
+      "index": 1113,
+      "source": "２段階あるわ！",
+      "target": ""
+    },
+    {
+      "index": 1114,
+      "source": "狙いましょう！",
+      "target": ""
+    },
+    {
+      "index": 1115,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1116,
+      "source": "アクラ・ヴァシム！",
+      "target": ""
+    },
+    {
+      "index": 1117,
+      "source": "結晶化液を食らうと",
+      "target": ""
+    },
+    {
+      "index": 1118,
+      "source": "スタミナが切れるので",
+      "target": ""
+    },
+    {
+      "index": 1119,
+      "source": "十分注意して！",
+      "target": ""
+    },
+    {
+      "index": 1120,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1121,
+      "source": "アクラ・ヴァシムね",
+      "target": ""
+    },
+    {
+      "index": 1122,
+      "source": "結晶化してしまった場合",
+      "target": ""
+    },
+    {
+      "index": 1123,
+      "source": "落ちついて結晶をはがすのよ",
+      "target": ""
+    },
+    {
+      "index": 1124,
+      "source": "間に合わない場合は…",
+      "target": ""
+    },
+    {
+      "index": 1125,
+      "source": "大爆発！",
+      "target": ""
+    },
+    {
+      "index": 1126,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1127,
+      "source": "アクラ・ジェビアね",
+      "target": ""
+    },
+    {
+      "index": 1128,
+      "source": "結晶化液に気を付けて！",
+      "target": ""
+    },
+    {
+      "index": 1129,
+      "source": "予備動作などを確認よ！",
+      "target": ""
+    },
+    {
+      "index": 1130,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1131,
+      "source": "アクラ・ジェビアね",
+      "target": ""
+    },
+    {
+      "index": 1132,
+      "source": "出来れば尻尾切断を",
+      "target": ""
+    },
+    {
+      "index": 1133,
+      "source": "狙いたいところね！",
+      "target": ""
+    },
+    {
+      "index": 1134,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1135,
+      "source": "ガノトトスの亜種ね",
+      "target": ""
+    },
+    {
+      "index": 1136,
+      "source": "攻撃自体は強力だけど",
+      "target": ""
+    },
+    {
+      "index": 1137,
+      "source": "所詮はガノトトス",
+      "target": ""
+    },
+    {
+      "index": 1138,
+      "source": "ワタシ達が相手なら問題なし！",
+      "target": ""
+    },
+    {
+      "index": 1139,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1140,
+      "source": "Green Plesioth",
+      "target": ""
+    },
+    {
+      "index": 1141,
+      "source": "音爆弾はヨロシク！",
+      "target": ""
+    },
+    {
+      "index": 1142,
+      "source": "攻撃は任せて！",
+      "target": ""
+    },
+    {
+      "index": 1143,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1144,
+      "source": "見た目はかわいいのに…",
+      "target": ""
+    },
+    {
+      "index": 1145,
+      "source": "恐るべきパワーを持った",
+      "target": ""
+    },
+    {
+      "index": 1146,
+      "source": "魚竜種！",
+      "target": ""
+    },
+    {
+      "index": 1147,
+      "source": "慎重に行きましょう！",
+      "target": ""
+    },
+    {
+      "index": 1148,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1149,
+      "source": "ヴォルガノスは",
+      "target": ""
+    },
+    {
+      "index": 1150,
+      "source": "とても体力の高い相手",
+      "target": ""
+    },
+    {
+      "index": 1151,
+      "source": "急がず焦らず！",
+      "target": ""
+    },
+    {
+      "index": 1152,
+      "source": "手堅く行きましょう",
+      "target": ""
+    },
+    {
+      "index": 1153,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1154,
+      "source": "暴風の支配者…",
+      "target": ""
+    },
+    {
+      "index": 1155,
+      "source": "クシャルダオラ！",
+      "target": ""
+    },
+    {
+      "index": 1156,
+      "source": "あの風ガードをなんとか",
+      "target": ""
+    },
+    {
+      "index": 1157,
+      "source": "出来れば…",
+      "target": ""
+    },
+    {
+      "index": 1158,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1159,
+      "source": "クシャルダオラ！",
+      "target": ""
+    },
+    {
+      "index": 1160,
+      "source": "閃光玉は持ってきた？",
+      "target": ""
+    },
+    {
+      "index": 1161,
+      "source": "あとはタイミング次第ね…",
+      "target": ""
+    },
+    {
+      "index": 1162,
+      "source": "さ、始めましょう！",
+      "target": ""
+    },
+    {
+      "index": 1163,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1164,
+      "source": "見えない…けどいる！",
+      "target": ""
+    },
+    {
+      "index": 1165,
+      "source": "オオナズチね",
+      "target": ""
+    },
+    {
+      "index": 1166,
+      "source": "時折見せる姿を",
+      "target": ""
+    },
+    {
+      "index": 1167,
+      "source": "見つけて狙いましょう！",
+      "target": ""
+    },
+    {
+      "index": 1168,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1169,
+      "source": "オオナズチの気配！",
+      "target": ""
+    },
+    {
+      "index": 1170,
+      "source": "古龍種なのに",
+      "target": ""
+    },
+    {
+      "index": 1171,
+      "source": "アイテムを盗むなんて…",
+      "target": ""
+    },
+    {
+      "index": 1172,
+      "source": "倒しましょう！",
+      "target": ""
+    },
+    {
+      "index": 1173,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1174,
+      "source": "テオ・テスカトル！",
+      "target": ""
+    },
+    {
+      "index": 1175,
+      "source": "攻撃力も高いし",
+      "target": ""
+    },
+    {
+      "index": 1176,
+      "source": "隙も少ない…",
+      "target": ""
+    },
+    {
+      "index": 1177,
+      "source": "炎ガード付きの完全装備",
+      "target": ""
+    },
+    {
+      "index": 1178,
+      "source": "…負けられないわね！",
+      "target": ""
+    },
+    {
+      "index": 1179,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1180,
+      "source": "やっかいな相手ね",
+      "target": ""
+    },
+    {
+      "index": 1181,
+      "source": "…テオ・テスカトル",
+      "target": ""
+    },
+    {
+      "index": 1182,
+      "source": "毒を与えれば",
+      "target": ""
+    },
+    {
+      "index": 1183,
+      "source": "一時的でもあの炎ガードが",
+      "target": ""
+    },
+    {
+      "index": 1184,
+      "source": "無効になるんだけど！",
+      "target": ""
+    },
+    {
+      "index": 1185,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1186,
+      "source": "Lao-Shan Lung",
+      "target": ""
+    },
+    {
+      "index": 1187,
+      "source": "あんなにも大きな生き物が…",
+      "target": ""
+    },
+    {
+      "index": 1188,
+      "source": "おっと、いけない！",
+      "target": ""
+    },
+    {
+      "index": 1189,
+      "source": "気持ちで負けるところだった",
+      "target": ""
+    },
+    {
+      "index": 1190,
+      "source": "さぁ！決戦よ！",
+      "target": ""
+    },
+    {
+      "index": 1191,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1192,
+      "source": "何度見ても大きいわね！",
+      "target": ""
+    },
+    {
+      "index": 1193,
+      "source": "さ、ラオシャンロン",
+      "target": ""
+    },
+    {
+      "index": 1194,
+      "source": "倒しましょう！",
+      "target": ""
+    },
+    {
+      "index": 1195,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1196,
+      "source": "Yama Tsukami",
+      "target": ""
+    },
+    {
+      "index": 1197,
+      "source": "空に浮かぶ山のようね",
+      "target": ""
+    },
+    {
+      "index": 1198,
+      "source": "詩人になる気はないから",
+      "target": ""
+    },
+    {
+      "index": 1199,
+      "source": "さっさと倒しましょう！",
+      "target": ""
+    },
+    {
+      "index": 1200,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1201,
+      "source": "ヤマツカミね",
+      "target": ""
+    },
+    {
+      "index": 1202,
+      "source": "浮いている奴は…",
+      "target": ""
+    },
+    {
+      "index": 1203,
+      "source": "落とす！もしくは",
+      "target": ""
+    },
+    {
+      "index": 1204,
+      "source": "落ちたところを狙う！",
+      "target": ""
+    },
+    {
+      "index": 1205,
+      "source": "さ、始めましょう！",
+      "target": ""
+    },
+    {
+      "index": 1206,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1207,
+      "source": "Rukodiora",
+      "target": ""
+    },
+    {
+      "index": 1208,
+      "source": "見た目も能力も",
+      "target": ""
+    },
+    {
+      "index": 1209,
+      "source": "さすが古龍種よね",
+      "target": ""
+    },
+    {
+      "index": 1210,
+      "source": "しかし！",
+      "target": ""
+    },
+    {
+      "index": 1211,
+      "source": "ワタシ達は勝つ！",
+      "target": ""
+    },
+    {
+      "index": 1212,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1213,
+      "source": "Rukodiora",
+      "target": ""
+    },
+    {
+      "index": 1214,
+      "source": "攻撃と防御…",
+      "target": ""
+    },
+    {
+      "index": 1215,
+      "source": "どちらも優れた相手よね",
+      "target": ""
+    },
+    {
+      "index": 1216,
+      "source": "しかし！",
+      "target": ""
+    },
+    {
+      "index": 1217,
+      "source": "勝つのはどっち？",
+      "target": ""
+    },
+    {
+      "index": 1218,
+      "source": "そう！ワタシ達！",
+      "target": ""
+    },
+    {
+      "index": 1219,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1220,
+      "source": "伝説の存在",
+      "target": ""
+    },
+    {
+      "index": 1221,
+      "source": "Fatalis",
+      "target": ""
+    },
+    {
+      "index": 1222,
+      "source": "しかしそれも過去の話",
+      "target": ""
+    },
+    {
+      "index": 1223,
+      "source": "今ではワタシ達が伝説ね！",
+      "target": ""
+    },
+    {
+      "index": 1224,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1225,
+      "source": "ミラボレアスがなんだ！",
+      "target": ""
+    },
+    {
+      "index": 1226,
+      "source": "ワタシ達が積み重ねてきた",
+      "target": ""
+    },
+    {
+      "index": 1227,
+      "source": "これまでの経験の前では",
+      "target": ""
+    },
+    {
+      "index": 1228,
+      "source": "もはや伝説でも何でもない",
+      "target": ""
+    },
+    {
+      "index": 1229,
+      "source": "ただのモンスターよ！",
+      "target": ""
+    },
+    {
+      "index": 1230,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1231,
+      "source": "エルペね",
+      "target": ""
+    },
+    {
+      "index": 1232,
+      "source": "好奇心旺盛な生き物と聞くけど…",
+      "target": ""
+    },
+    {
+      "index": 1233,
+      "source": "鉱石を誤飲するのはよくないわ！",
+      "target": ""
+    },
+    {
+      "index": 1234,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1235,
+      "source": "エルペよ！",
+      "target": ""
+    },
+    {
+      "index": 1236,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1237,
+      "source": "ブルックね",
+      "target": ""
+    },
+    {
+      "index": 1238,
+      "source": "猪突猛進なモンスターよ",
+      "target": ""
+    },
+    {
+      "index": 1239,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1240,
+      "source": "ブルック！",
+      "target": ""
+    },
+    {
+      "index": 1241,
+      "source": "正面から挑むのは",
+      "target": ""
+    },
+    {
+      "index": 1242,
+      "source": "避けた方が無難ね",
+      "target": ""
+    },
+    {
+      "index": 1243,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1244,
+      "source": "うわっ…",
+      "target": ""
+    },
+    {
+      "index": 1245,
+      "source": "弾かれた！",
+      "target": ""
+    },
+    {
+      "index": 1246,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1247,
+      "source": "硬っ！",
+      "target": ""
+    },
+    {
+      "index": 1248,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1249,
+      "source": "うわーい！",
+      "target": ""
+    },
+    {
+      "index": 1250,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1251,
+      "source": "あっ",
+      "target": ""
+    },
+    {
+      "index": 1252,
+      "source": "やったなー！",
+      "target": ""
+    },
+    {
+      "index": 1253,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1254,
+      "source": "キーーンって！",
+      "target": ""
+    },
+    {
+      "index": 1255,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1256,
+      "source": "こ、この程度で…",
+      "target": ""
+    },
+    {
+      "index": 1257,
+      "source": "負けられません！",
+      "target": ""
+    },
+    {
+      "index": 1258,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1259,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 1260,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1261,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 1262,
+      "source": "---",
+      "target": ""
+    },
+    {
+      "index": 1263,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1264,
+      "source": "ビ、ビリ、ビ…",
+      "target": ""
+    },
+    {
+      "index": 1265,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1266,
+      "source": "ママ、マ、マヒ…",
+      "target": ""
+    },
+    {
+      "index": 1267,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1268,
+      "source": "手を振るほどの",
+      "target": ""
+    },
+    {
+      "index": 1269,
+      "source": "余裕があるとは…",
+      "target": ""
+    },
+    {
+      "index": 1270,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1271,
+      "source": "あー、はいはい",
+      "target": ""
+    },
+    {
+      "index": 1272,
+      "source": "どうもー",
+      "target": ""
+    },
+    {
+      "index": 1273,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1274,
+      "source": "これはこれは",
+      "target": ""
+    },
+    {
+      "index": 1275,
+      "source": "クエスト中に",
+      "target": ""
+    },
+    {
+      "index": 1276,
+      "source": "どうも",
+      "target": ""
+    },
+    {
+      "index": 1277,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1278,
+      "source": "おじぎなんかして",
+      "target": ""
+    },
+    {
+      "index": 1279,
+      "source": "どうしたの？",
+      "target": ""
+    },
+    {
+      "index": 1280,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1281,
+      "source": "どうもー",
+      "target": ""
+    },
+    {
+      "index": 1282,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1283,
+      "source": "あいさつね",
+      "target": ""
+    },
+    {
+      "index": 1284,
+      "source": "はいどうも",
+      "target": ""
+    },
+    {
+      "index": 1285,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1286,
+      "source": "何？",
+      "target": ""
+    },
+    {
+      "index": 1287,
+      "source": "何かあったの？",
+      "target": ""
+    },
+    {
+      "index": 1288,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1289,
+      "source": "え？",
+      "target": ""
+    },
+    {
+      "index": 1290,
+      "source": "そっち？",
+      "target": ""
+    },
+    {
+      "index": 1291,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1292,
+      "source": "だいぶ楽しそうね",
+      "target": ""
+    },
+    {
+      "index": 1293,
+      "source": "いいことあった？",
+      "target": ""
+    },
+    {
+      "index": 1294,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1295,
+      "source": "だ、大丈夫？",
+      "target": ""
+    },
+    {
+      "index": 1296,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1297,
+      "source": "良かったね",
+      "target": ""
+    },
+    {
+      "index": 1298,
+      "source": "はいはい",
+      "target": ""
+    },
+    {
+      "index": 1299,
+      "source": "良かったねー",
+      "target": ""
+    },
+    {
+      "index": 1300,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1301,
+      "source": "マイミッションに戻ったら",
+      "target": ""
+    },
+    {
+      "index": 1302,
+      "source": "一緒に喜ぼうか",
+      "target": ""
+    },
+    {
+      "index": 1303,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1304,
+      "source": "誰かと…",
+      "target": ""
+    },
+    {
+      "index": 1305,
+      "source": "話しているのかな？",
+      "target": ""
+    },
+    {
+      "index": 1306,
+      "source": "おーい？",
+      "target": ""
+    },
+    {
+      "index": 1307,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1308,
+      "source": "あれ？",
+      "target": ""
+    },
+    {
+      "index": 1309,
+      "source": "何か考え事？",
+      "target": ""
+    },
+    {
+      "index": 1310,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1311,
+      "source": "どうも！",
+      "target": ""
+    },
+    {
+      "index": 1312,
+      "source": "って、何かした？",
+      "target": ""
+    },
+    {
+      "index": 1313,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1314,
+      "source": "あーはいはい",
+      "target": ""
+    },
+    {
+      "index": 1315,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1316,
+      "source": "あれ…",
+      "target": ""
+    },
+    {
+      "index": 1317,
+      "source": "それって",
+      "target": ""
+    },
+    {
+      "index": 1318,
+      "source": "挑発？",
+      "target": ""
+    },
+    {
+      "index": 1319,
+      "source": "ワタシに？",
+      "target": ""
+    },
+    {
+      "index": 1320,
+      "source": "…ふーん",
+      "target": ""
+    },
+    {
+      "index": 1321,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1322,
+      "source": "まぁ、それもいいけど",
+      "target": ""
+    },
+    {
+      "index": 1323,
+      "source": "後でね",
+      "target": ""
+    },
+    {
+      "index": 1324,
+      "source": "…覚えておきなさい！",
+      "target": ""
+    },
+    {
+      "index": 1325,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1326,
+      "source": "悔しい気持ちは",
+      "target": ""
+    },
+    {
+      "index": 1327,
+      "source": "分かったけど",
+      "target": ""
+    },
+    {
+      "index": 1328,
+      "source": "少し落ち着こう",
+      "target": ""
+    },
+    {
+      "index": 1329,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1330,
+      "source": "あーはいはい",
+      "target": ""
+    },
+    {
+      "index": 1331,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1332,
+      "source": "いやいや…",
+      "target": ""
+    },
+    {
+      "index": 1333,
+      "source": "ワタシの方が",
+      "target": ""
+    },
+    {
+      "index": 1334,
+      "source": "首を振りたいよ",
+      "target": ""
+    },
+    {
+      "index": 1335,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1336,
+      "source": "あーはいはい",
+      "target": ""
+    },
+    {
+      "index": 1337,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1338,
+      "source": "何がそこまで",
+      "target": ""
+    },
+    {
+      "index": 1339,
+      "source": "落ち込ませたのか…",
+      "target": ""
+    },
+    {
+      "index": 1340,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1341,
+      "source": "とりあえず",
+      "target": ""
+    },
+    {
+      "index": 1342,
+      "source": "落ち着こう",
+      "target": ""
+    },
+    {
+      "index": 1343,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1344,
+      "source": "まさか…",
+      "target": ""
+    },
+    {
+      "index": 1345,
+      "source": "ここで…",
+      "target": ""
+    },
+    {
+      "index": 1346,
+      "source": "何に対して？",
+      "target": ""
+    },
+    {
+      "index": 1347,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1348,
+      "source": "もーいいから",
+      "target": ""
+    },
+    {
+      "index": 1349,
+      "source": "ね？",
+      "target": ""
+    },
+    {
+      "index": 1350,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1351,
+      "source": "はいどうも",
+      "target": ""
+    },
+    {
+      "index": 1352,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1353,
+      "source": "どうもご丁寧に",
+      "target": ""
+    },
+    {
+      "index": 1354,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1355,
+      "source": "そんなに敬意を",
+      "target": ""
+    },
+    {
+      "index": 1356,
+      "source": "表してくれるのは",
+      "target": ""
+    },
+    {
+      "index": 1357,
+      "source": "有難いんだけど…",
+      "target": ""
+    },
+    {
+      "index": 1358,
+      "source": "今ここで？",
+      "target": ""
+    },
+    {
+      "index": 1359,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1360,
+      "source": "はいどうもー",
+      "target": ""
+    },
+    {
+      "index": 1361,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1362,
+      "source": "まさか…",
+      "target": ""
+    },
+    {
+      "index": 1363,
+      "source": "疲れた？",
+      "target": ""
+    },
+    {
+      "index": 1364,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1365,
+      "source": "はい、立ち上がる！",
+      "target": ""
+    },
+    {
+      "index": 1366,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1367,
+      "source": "寝るのは良いけど…",
+      "target": ""
+    },
+    {
+      "index": 1368,
+      "source": "クエスト中だよ！",
+      "target": ""
+    },
+    {
+      "index": 1369,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1370,
+      "source": "ほら！",
+      "target": ""
+    },
+    {
+      "index": 1371,
+      "source": "寝るなら",
+      "target": ""
+    },
+    {
+      "index": 1372,
+      "source": "ベースキャンプの",
+      "target": ""
+    },
+    {
+      "index": 1373,
+      "source": "ベッドで寝なさい！",
+      "target": ""
+    },
+    {
+      "index": 1374,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1375,
+      "source": "何？",
+      "target": ""
+    },
+    {
+      "index": 1376,
+      "source": "何か面白かったの？",
+      "target": ""
+    },
+    {
+      "index": 1377,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1378,
+      "source": "え？",
+      "target": ""
+    },
+    {
+      "index": 1379,
+      "source": "笑いを独り占め？",
+      "target": ""
+    },
+    {
+      "index": 1380,
+      "source": "ちょっと…",
+      "target": ""
+    },
+    {
+      "index": 1381,
+      "source": "教えてー！",
+      "target": ""
+    },
+    {
+      "index": 1382,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1383,
+      "source": "その運動…",
+      "target": ""
+    },
+    {
+      "index": 1384,
+      "source": "クエスト前に",
+      "target": ""
+    },
+    {
+      "index": 1385,
+      "source": "やると良かったのに",
+      "target": ""
+    },
+    {
+      "index": 1386,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1387,
+      "source": "今はクエスト中だから",
+      "target": ""
+    },
+    {
+      "index": 1388,
+      "source": "狩り自体が運動！",
+      "target": ""
+    },
+    {
+      "index": 1389,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1390,
+      "source": "ちょっと…",
+      "target": ""
+    },
+    {
+      "index": 1391,
+      "source": "何に対して？",
+      "target": ""
+    },
+    {
+      "index": 1392,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1393,
+      "source": "その意気込みは",
+      "target": ""
+    },
+    {
+      "index": 1394,
+      "source": "分かるけど",
+      "target": ""
+    },
+    {
+      "index": 1395,
+      "source": "その辺にしようね",
+      "target": ""
+    },
+    {
+      "index": 1396,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1397,
+      "source": "…やっちゃった",
+      "target": ""
+    },
+    {
+      "index": 1398,
+      "source": "あーあ",
+      "target": ""
+    },
+    {
+      "index": 1399,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1400,
+      "source": "…",
+      "target": ""
+    },
+    {
+      "index": 1401,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1402,
+      "source": "…あ！",
+      "target": ""
+    },
+    {
+      "index": 1403,
+      "source": "一瞬その姿",
+      "target": ""
+    },
+    {
+      "index": 1404,
+      "source": "新種のモンスターかと",
+      "target": ""
+    },
+    {
+      "index": 1405,
+      "source": "思ったよ！",
+      "target": ""
+    },
+    {
+      "index": 1406,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1407,
+      "source": "ほら",
+      "target": ""
+    },
+    {
+      "index": 1408,
+      "source": "はいはい立ちまーす",
+      "target": ""
+    },
+    {
+      "index": 1409,
+      "source": "クエスト中だから",
+      "target": ""
+    },
+    {
+      "index": 1410,
+      "source": "ね？",
+      "target": ""
+    },
+    {
+      "index": 1411,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1412,
+      "source": "体力作り",
+      "target": ""
+    },
+    {
+      "index": 1413,
+      "source": "とても重要よね",
+      "target": ""
+    },
+    {
+      "index": 1414,
+      "source": "でもね",
+      "target": ""
+    },
+    {
+      "index": 1415,
+      "source": "今やることでは",
+      "target": ""
+    },
+    {
+      "index": 1416,
+      "source": "ないんじゃないかな？",
+      "target": ""
+    },
+    {
+      "index": 1417,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1418,
+      "source": "知らないよ",
+      "target": ""
+    },
+    {
+      "index": 1419,
+      "source": "脚がプルプル…",
+      "target": ""
+    },
+    {
+      "index": 1420,
+      "source": "知らないよー",
+      "target": ""
+    },
+    {
+      "index": 1421,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1422,
+      "source": "無理！",
+      "target": ""
+    },
+    {
+      "index": 1423,
+      "source": "とりあえず無理！",
+      "target": ""
+    },
+    {
+      "index": 1424,
+      "source": "答えは早い方が",
+      "target": ""
+    },
+    {
+      "index": 1425,
+      "source": "いいでしょ？",
+      "target": ""
+    },
+    {
+      "index": 1426,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1427,
+      "source": "残念！",
+      "target": ""
+    },
+    {
+      "index": 1428,
+      "source": "とりあえず",
+      "target": ""
+    },
+    {
+      "index": 1429,
+      "source": "答えは早い方が",
+      "target": ""
+    },
+    {
+      "index": 1430,
+      "source": "いいでしょ？",
+      "target": ""
+    },
+    {
+      "index": 1431,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1432,
+      "source": "キリンね",
+      "target": ""
+    },
+    {
+      "index": 1433,
+      "source": "動きが速いし",
+      "target": ""
+    },
+    {
+      "index": 1434,
+      "source": "なめてかかると手痛いわよ！",
+      "target": ""
+    },
+    {
+      "index": 1435,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1436,
+      "source": "キリン発見！",
+      "target": ""
+    },
+    {
+      "index": 1437,
+      "source": "迂闊に近寄ると",
+      "target": ""
+    },
+    {
+      "index": 1438,
+      "source": "雷撃を受けるから注意よ！",
+      "target": ""
+    },
+    {
+      "index": 1439,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1440,
+      "source": "リオレウスね",
+      "target": ""
+    },
+    {
+      "index": 1441,
+      "source": "空の王者とか言われているけど",
+      "target": ""
+    },
+    {
+      "index": 1442,
+      "source": "どうかしらね！",
+      "target": ""
+    },
+    {
+      "index": 1443,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1444,
+      "source": "リオレウス！",
+      "target": ""
+    },
+    {
+      "index": 1445,
+      "source": "火球に気を付けて！",
+      "target": ""
+    },
+    {
+      "index": 1446,
+      "source": "あと尻尾にも！",
+      "target": ""
+    },
+    {
+      "index": 1447,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1448,
+      "source": "どう見てもアビオルグよね",
+      "target": ""
+    },
+    {
+      "index": 1449,
+      "source": "獰猛とか危険とか言われているけど",
+      "target": ""
+    },
+    {
+      "index": 1450,
+      "source": "ちょっと燃えちゃうわね！",
+      "target": ""
+    },
+    {
+      "index": 1451,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1452,
+      "source": "アビオルグよ！",
+      "target": ""
+    },
+    {
+      "index": 1453,
+      "source": "さぁ、一緒に狩りましょう！",
+      "target": ""
+    },
+    {
+      "index": 1454,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1455,
+      "source": "タイクンザムザね！",
+      "target": ""
+    },
+    {
+      "index": 1456,
+      "source": "手っ取り早く",
+      "target": ""
+    },
+    {
+      "index": 1457,
+      "source": "甲殻を落としましょう！",
+      "target": ""
+    },
+    {
+      "index": 1458,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1459,
+      "source": "タイクンザムザがいたわ！",
+      "target": ""
+    },
+    {
+      "index": 1460,
+      "source": "動きは鈍いけれど",
+      "target": ""
+    },
+    {
+      "index": 1461,
+      "source": "あの腕！槌の攻撃に",
+      "target": ""
+    },
+    {
+      "index": 1462,
+      "source": "要注意よ！",
+      "target": ""
+    },
+    {
+      "index": 1463,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1464,
+      "source": "クアルセプス！",
+      "target": ""
+    },
+    {
+      "index": 1465,
+      "source": "表面の石が光ったら注意よ！",
+      "target": ""
+    },
+    {
+      "index": 1466,
+      "source": "上手く回避できないと",
+      "target": ""
+    },
+    {
+      "index": 1467,
+      "source": "痛いどころじゃないわ！",
+      "target": ""
+    },
+    {
+      "index": 1468,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1469,
+      "source": "クアルセプスよ！",
+      "target": ""
+    },
+    {
+      "index": 1470,
+      "source": "ばら撒かれた鉱石は危険よ！",
+      "target": ""
+    },
+    {
+      "index": 1471,
+      "source": "回避できないなら破壊して！",
+      "target": ""
+    },
+    {
+      "index": 1472,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1473,
+      "source": "あれ？あそこに山…あったっけ？",
+      "target": ""
+    },
+    {
+      "index": 1474,
+      "source": "うーん",
+      "target": ""
+    },
+    {
+      "index": 1475,
+      "source": "とりあえず慎重に行ってみよう！",
+      "target": ""
+    },
+    {
+      "index": 1476,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1477,
+      "source": "砂漠にまつわる言い伝えって知ってる？",
+      "target": ""
+    },
+    {
+      "index": 1478,
+      "source": "”災いを呼ぶ山を目撃した周辺は”",
+      "target": ""
+    },
+    {
+      "index": 1479,
+      "source": "”生物が全て消え去る”とか何とか…",
+      "target": ""
+    },
+    {
+      "index": 1480,
+      "source": "で、あれって…山だよね？",
+      "target": ""
+    },
+    {
+      "index": 1481,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

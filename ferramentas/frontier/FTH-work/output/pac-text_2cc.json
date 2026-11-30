@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2cc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}Select a weapon to buy.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}Select an armor to buy.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}This will be $z.\nAre you sure?",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}Equip it now ？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}Sent to the Item Box.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}{c05}Armor might be removed\ndue to the weapon type. {/c}Confirm?",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c05}Equipping this changes your current\nHunter Type Confirm ?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}Select the equipment to sell.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{/c}Select and amor to buy.\n\n                 {k03}Skill Info",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}Select item of gear to sell.\n{c05}This item is part of your\npersonal gear.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}Which do you want to equip?",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{/c}Select where to equip.\n{c05}This may cause armor to\nbe removed.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{/c}This will be $Gz.\nAre you sure?",
+      "target": ""
+    }
+  ]
+}

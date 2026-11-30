@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_20c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ググググ、グッジョッブ！！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "やったねっ！　おつかれさまでした('∇'*)⌒☆",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "みんなの勇姿、確認しました。おつかれさま＾＾",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "それでは、またここで会いましょう！",
+      "target": ""
+    }
+  ]
+}

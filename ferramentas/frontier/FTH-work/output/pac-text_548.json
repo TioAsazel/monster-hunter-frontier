@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_548",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{i132} Move to Hunter House",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i133} Move to Hunter Lounge",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{i135} Move to Hunter Haven",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{i137} Go to My Mission",
+      "target": ""
+    }
+  ]
+}

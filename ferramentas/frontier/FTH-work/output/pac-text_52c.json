@@ -1,0 +1,471 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_52c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Move to %s%s",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sit Down",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Fishing",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Check Quest Board",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{i131} Return to Mezeporta Square",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Sleep in bed",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Open Item Box",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Enter house",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Pull out sword",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Order food",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Sit Down",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Library",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Price Info Board",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Cuteness Point",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Arm Wrestling",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Info Board",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{i138} Move to Public Bar",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Depart on Quest",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{i131} Back to Square",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{i141} Move to Bar",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{i132} Move to Guest House",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Another Village",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Tunnel",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{i131} Swap Servers",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Moving",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "My House Menu",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "View Bookshelf",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{i131} Move Menu",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{i131} Move to Square",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Open Gallery Warehouse",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Open Extra Box",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Open Parcel Box",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Open Bulletin Board",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Ranking Board",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Bounty Board",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{i138} Special Event House",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Confirm Garden Info",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Guild Box",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Open Small EX Box",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Eat a Meal",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Play Game",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Open Additional Item Box",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Extra Fishing",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "See Special Events",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "See Special Events",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "View Guild Board",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Dundorma Sign",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "HR Trial Board",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "look for",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Rent Changing Room",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Open Novice Box",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Open Smith Box",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{i138} Suspicious Cat Hideout",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Poogie Board",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Find Poogie Treasure",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "{i140} Move to Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Online Manual",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Route CP Info",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Rasta Board",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Open Item Box",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Guuku Care Board",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Give Food",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Call %s",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Pick up %s's lost item",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Pick up lost item",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Open Hunting Skill Box",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Quest Departure",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "G Rank Monster Bounties",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Test",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Sleep in Bed Together",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Wake Up",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Guild Priority Requests",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Guild Food",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Adventure Cat",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Adventure Cat Rewards",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Partnya Board",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "My Series Information",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Reward Basket",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Open Partnya Bag",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Open Partnya Bag",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Play Rock Paper Scissors",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Cross",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Caravan Gem Board",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "CP Bounty Board",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Guild Message",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Guild Priority Requests (UL)",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Change BGM",
+      "target": ""
+    }
+  ]
+}

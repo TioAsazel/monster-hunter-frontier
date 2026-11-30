@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_25c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "The Phantom Beast\nAll About Elder Dragons",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Things You Should Know\nBasic Hunting Skills",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Let's start with the basics!\n　　Mezeporta Basic Info",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Challenge Yourself!\n        Daily Event Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "▲▼",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "△▽",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "HL Monthly Gift",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "EX Monthly Gift",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "About Repeat Courses",
+      "target": ""
+    }
+  ]
+}

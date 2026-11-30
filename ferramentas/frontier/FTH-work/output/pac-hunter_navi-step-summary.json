@@ -1,0 +1,831 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/hunter_navi/step/summary",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "-",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Enjoy MHF-Z even more with the Hunter Navi!\nFirst,  [check the details of the task]!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Have the Halk accompany you on a hunt!\nLet's feed it first!",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Learn a recipe and get a better item!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Let's register a Rasta when HR2 or above!\nYou can be accompanied during a hunt!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Let's contract a Partner when HR2 or above!\nYou can be accompanied during a hunt!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Get the Caravan Gem when HR2 or higher!\nYou can make use of its unique skills!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "You can go to My Tore if HR4 or higher; you will \nreceive benefits from the Manager and the Felyne!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Let's get a Poogie!\nLearn how the Poogie's Skill Cuffs work!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Let's get the Hunter Rank to Lv5!\nWhat is a Transcendent Piercing?",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Let's make and equip one SP armor piece!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Attach an SP decoration to your SP armor\nand activate a skill immediately!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Complete one HR5 or above quest\nor a Goushu quest!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Let's make 1 Gou weapon \nor 1  Gou armor!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Let's get the Hunter Rank to Lv200!\nProduce the Transcendent Piercing Ⅱ!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Let's get the Hunter Rank to Lv6!",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Let's get the Hunter Rank to Lv7!\nProduce the Transcendent Piercing Ⅹ!",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "First, let's learn how the Hunter Navi works!\n[Check the details of the task] Let's give it a try!",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Changing your attack style with the Book of Secrets!?\nLearn about the 「Earth Style」 and 「Heaven Style」!",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "How does SRP contribute to your attack!?\nLearn how it works to raise your attack!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Complete Daily quests and get lots of rewards!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Complete the HC quest and get the HC material!\n",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Obtain tickets through combinations and clearing quests!",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Equipping the right weapon nets you 4x the SRP!\nTry to level up quickly by getting 4x SRP!",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Collect SRP to reach SR100!\nA new Book of Secrets Style will be unlocked at SR100!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "「嵐ノ型」を解放しよう！\n新しい攻撃スタイルを体験してみよう！",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Collect SRP to reach SR300!\nOnce you reach SR300, you can create Hiden Armor!",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "What is a Hiden armor?\nLet's get the production material \"Weapon Soul\"!",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Hunt specific monsters and get many weapon souls!\nCheck the Price Info Board!",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Collect SRP to reach SR500!\nSR500 opens the doors to Book of Secrets training missions!",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "There are 4 types of expected bonuses!\nLet's enhance the bonuses by doing My Missions!",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Collect SRP to reach SR700!\nLet's get this over the finishing line!",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "G rank is almost in sight!\nNow's your time to become a G rank hunter!",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "First, let's learn how the Hunter Navi works!\n[Check the details of the task] Let's give it a try!",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Make an armor for the Hunter Navi \nand equip it to prepare yourself!",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "If you upgrade the armor for Hunter Navi, \nyou will be ready to hunt the G Rank Gurenzeburu!",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Learn the characteristics of G Rank \ndecorations and get the Gurenzeburu BM GF!",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Defeat the powerful G Rank Gurenzeburu \nand make the Guren G armor!",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Make the Gure G [chest piece] to \nreceive the upgrade materials!",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "If you upgrade the Guren G armor [chest piece], \nyou will be ready to refine it to get a decoration!",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Let's refine the Guren G armor [chest piece] \nand get the Gurenzeburu BM GF decoration!",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Wearing the Gurenzeburu BM GF decoration\nwill let you activate some powerful skills!",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Upgrade your G Rank weapon \nand strengthen your equipment!",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Ask the Blacksmith to further \nupgrade your weapon!",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Make a sigil and learn to strengthen \nyour G Rank weapons!",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "We've finished with the basics!\nLet's move on to the next [GR 2] Tasks!",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "What are Tech Boost and Tech Change?\nCheck out how the technique works!",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "What is Length Up?\nCheck out how it works",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "The addition of the Heat Cannon or the Super Rapid Fire \ncan be obtained as sigil effects on G Rank!",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Let's produce a sigil with the [Velocidrome ★] \nrecipe to see the effect of Elemental!",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Let's produce a sigil with the [Iodrome ★] \nrecipe to see the effect of Status Attack!",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Let's produce a sigil with the [Bulldrome ★] \nrecipe to see the effect of Affinity!",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Let's produce a sigil with the [Gendrome ★] \nrecipe to see the effect of Stun Value!",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Achieve all these tasks and upgrade your armor!\n[Check the details of the goal] and let's do this!\n",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Complete Shantien's Conquest Quest!",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Clear the Disufiroa Conquest Quest and get \nthe Navi rewards to upgrade your G Rank weapons!\n",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Clear the Fatalis Conquest Quest and get \nthe Navi rewards to upgrade your G Rank weapons!\n",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Clear the Crimson Fatalis Conquest Quest and get \nthe Navi rewards to upgrade the G Rank GX armors!\n",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Clear a Lv200 Conquest Quest and get the Navi \nrewards you need to upgrade your G Rank weapons!\n",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Clear a Lv1000 Conquest Quest and get the Navi \nrewards to upgrade your G Rank weapons/GX armors!\n",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Clear the Lv9999 Shantien Conquest Quest \nand get the materials to unlock a transmog!\n",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Clear the Lv9999 Disufiroa Conquest Quest \nand get the materials to unlock a transmog!\n",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Clear the Lv9999 Fatalis Conquest Quest \nand get the materials to unlock a transmog!\n",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Clear the Lv9999 Crimson Fatalis Conquest Quest \nand get the materials to unlock a transmog!\n",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Proceeding with the Diva Story, starting at the \nPrayer Fountain, you will receive various benefits!",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Clearing the first chapter of the Diva Story \nwill let you be able to produce a Diva armor!",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Clearing the third chapter of the Diva Story will let you \nlisten to the Diva Song! (You need to be promoted to GR)",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Forge the Diva weapons and feel their power!",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Let's raise the liking of the Diva towards you \nand buff the effects of the Song!",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Clear the eighth chapter of the \nDiva Story and try the Tonfas!",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Clear Chapter 10 of the main story \nand raise your ability with the Tonfas!",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Let's bring the specific stats of your Halk \nto the maximum and unleash its strength!",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Let's bring the Weapon Skill Level, excluding that \nof [Tonfa, Switch Axe F, Magnet Spike], to MASTER!",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Let's upgrade the Caravan Gem \nto lv7 and unleash its power!",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Let's obtain the title of [Legendary Hunter] \nby doing the HR Urgent Quest!",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Complete missions S and R of My Mission\n(Medal Series) to win all medals!",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Acquire the SR for each weapon type and decorate \nMy Mission (Medal Series) with Hiden armors!",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Upgrade all pieces of your \nHiden armor to GX Lv7!",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Let's complete the SR Training Missions \nup to the 170th one!",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Let's Upgrade 1\nG Rank weapon to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Let's Upgrade 5\nG Rank weapons to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Let's Upgrade 10\nG Rank weapons to Lv50!",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Let's bring the GSR of one weapon type \nto 999 so that you can use the Secret Tech!",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Let's bring the GSR of eleven weapon types \nto 999 so that you can use the Soul Revival!",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Let's clear a Conquest quest of Lv9999!",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Clear the Upper Shiten quest of Disufiroa!",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Clear the Upper Shiten quest of the Unknown!",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Know the characteristics of monsters and the equipment\nthat can be produced, and complete other HR quests!",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Introducing the monsters that first appear in HR4 and \nthe weapons that can be produced from their materials!",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Defeat the [Akura Vashimu]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Defeat the [Orange Espinas]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Introducing the monsters that first appear in HR4 and \nthe weapons that can be produced from their materials!",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Defeat the [Kamu Orugaron]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Defeat the [White Espinas]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Introducing the monsters that first appear in HR4 and \nthe weapons that can be produced from their materials!",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Defeat the [Kuarusepusu]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Defeat the [Akura Jebia]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Defeat the [Silver Hypnocatrice]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Introducing the monsters that first appear in HR4 and \nthe weapons that can be produced from their materials!",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Defeat the [Berukyurosu]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Introducing the monsters that first appear in HR4 and \nthe weapons that can be produced from their materials!",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Defeat the [Doragyurosu]!\nYou can make special weapons from materials and rewards!",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Let's check the [Event Icon] displayed in the square!\nSelect the icon and move to the respective reception!",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "First of all, let's understand the [Great Slaying] \nby knowing the whole mechanism!",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Join the Great Slaying from \nthe [Chief] at the Pallone Caravan!",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Let's start with the Great Slaying Quest \nand point to the [Temporary Return]!",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Does filling up the gauge make you stronger?\nLet's maximize the [Heat-up Gauge]!",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "If you deliver the requested items and do [Support], \nyou can give support during the Great Slaying Quest!",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Get information and [Exchange Items] from \nOriol, on the Balloon Ship, and make use of them!",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "Are failure conditions different from the norm?\nLet's get to know those!",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Once the slay is completed, the Hunters' Party will begin!\nLet's carve from Raviente with the [Carving Quest]!",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "You can produce special Evolution weapons \nby using Raviente's materials!",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Let's upgrade an evolution weapon to Lv50 by using \nthe [Geki] obtained from the Hunters' Party!",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Let's upgrade the Evolution weapon \nto Lv100 and [evolve] it!",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "You can face [Violent Raviente] if you're HR5 or above!\nLet's do our best and succeed in the slaying!",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "You can face [Berserk Raviente] if you're GR1 or above!\nLet's do our best and succeed in the slaying!",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "After evolving an Evolution weapon, you can \nupgrade it to a [G Rank Evolution weapon]!",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "First, let's learn how the Hunter Navi works!\n[Check the details of the task] Let's give it a try!",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "The Weapon Style changes with the Book of Secrets!?\nLearn [Earth Style], [Heaven Style] and [Storm Style]!",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Complete Daily quests and get lots of rewards!",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Complete the HC quest and get the HC material!\n",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Equip the right weapons and get lots of GCP!\nLet's aim for a further level up!",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "「嵐ノ型」を解放しよう！\n新しい攻撃スタイルを体験してみよう！",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "What is a Hiden armor?\nLet's get the production material \"Weapon Soul\"!",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Hunt specific monsters and get many weapon souls!\nCheck the Price Info Board!",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "There are 4 types of expected bonuses!\nLet's enhance the bonuses by doing My Missions!",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Learn about G Rank quests again!\n[Check the details of the task] Give it a try!",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Forge powerful G Rank weapons \nand get ready for your opponents!",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Complete the dedicated quest and \nattach G Rank decorations to your armor!",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Complete the dedicated quest and \nproduce 1 piece of the Furogada G armor!",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Complete the dedicated quest and \nupgrade your Furogada G armor!",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Complete the dedicated quest and upgrade \nto the maximum your Furogada G armor!",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Upgrade your Furogada G armor \nto the maximum and equip all pieces!",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Hunt a [Hyujikiki] and get the \nproduction materials for the Lars G armor!",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Hunt a [Midogaron] and get the \nupgrade materials for the Lars G armor!",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Hunt a [Giaorugu] and get the \nupgrade materials for the Lars GF armor!",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Hunt a G Rank [Rajang] and get the \nupgrade materials for the Lars GF armor!",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Hunt a G Rank [Gold Rathian] and get the \nupgrade materials for the Lars GX armor!",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Equip all parts of Lars GX armor \nto prepare for even stronger monsters!",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Now you're ready!\nTake on more powerful G Rank monsters!",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Learn about special G Rank monsters!\n[Confirm the details of the goal] and give it a try!",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "First of all, let's learn about Burst and Origin Quest!\n[Confirm the details of the goal] and give it a try!",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Let's defeat the Burst Species [Zerureusu] and\nacquire reinforcement materials for the Torid GF!",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Let's make the [leg part] of the Toridcless armor \nand upgrade it to GF Lv1!",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Obtain a Burst weapon and prepare \nfor the creation of an Origin weapon!",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Let's defeat the Origin Species [Voljang] and\nacquire upgrade materials for the Torid GF!",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Let's upgrade the [leg part] of the Torid GF and obtain \nthe materials for the Origin weapon!",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Get the Origin weapon and prepare \nfor even more powerful enemies!",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Get to GR100 \nand face the Exotic species!",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Let's hunt the G Rank [Zinogre] \nand make the Exotic armor!",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Make the Zino G armor and prepare for \nthe creation of an Exotic weapon!",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Make an Exotic weapon (GR) and equip it\n",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "When your efforts have paid off! \nAnd the hunt awaits ahead!",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "This time has finally come!\nTo the endless hunting path!",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Complete Unlimited (UL) mode quests \nthat make monsters even more powerful!",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "First, let's learn how the Hunter Navi works!\n[Check the details of the task] Let's give it a try!",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Select the action type that suits you!",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Learn about My House, the base of a hunter's life!",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Let's use the hunter's ally, supply/delivery box!",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Beds can be used for more than just recovering!",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "Acquiring materials from the monsters \nis an important part of hunters' lives!",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "Armor, a reliable companion who protects the hunter.\nLet's make one!",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "You can get great gifts every day!\nDon't forget to collect them!",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "By joining a Guild you can get various benefits!\nJoin a Guild and enhance your hunter life!",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_92c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "何かが動いた音がする・・・！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "何かが動いた音がする・・・！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "何かが動いた音がする・・・！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "何かが動いた音がする・・・！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "支給品が関係している気がする・・・！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "岩の配置が変わったようだ・・・！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "何かが動いた音がする・・・！",
+      "target": ""
+    }
+  ]
+}

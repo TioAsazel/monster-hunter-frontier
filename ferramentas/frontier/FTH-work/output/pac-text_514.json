@@ -1,0 +1,481 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_514",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "NO DATA",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ab0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "<LF=6><BODY><CENTER>グループに参加することが出来ませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "<LF=6><BODY><CENTER>契約しているクエストが解除されました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "<LF=6><BODY><CENTER>契約しているクエストが開始されましたが、<BR><BODY><CENTER>参加できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "<LF=6><BODY><CENTER>クエスト情報の取得に失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "<LF=6><BODY><CENTER>パスワードは半角英数文字で入力してください。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "<LF=6><BODY><CENTER>パスワードが違います。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "<LF=6><BODY><CENTER>クエストの作成に失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "<LF=6><BODY><CENTER>参加人数が定員に達したため、<BR><BODY><CENTER>クエストに参加できません。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "<LF=6><BODY><CENTER>既に選択されています。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "<LF=6><BODY><CENTER>ジャンプ先が満員です。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "<LF=6><BODY><CENTER>ジャンプに失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "<LF=6><BODY><CENTER>ハンターランクがエリアとマッチしていません。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "<LF=6><BODY><CENTER>ユーザーが見つかりませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "<LF=6><BODY><CENTER>家主が作業を行っている為、<BR><BODY><CENTER>入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "<LF=6><BODY><CENTER>家主がマイギャラリーの模様替えを行っている為、<BR><BODY><CENTER>入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "<LF=6><BODY><CENTER>マイトレに入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "<LF=6><BODY><CENTER>パスワードが間違っている為、<BR><BODY><CENTER>入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "<LF=6><BODY><CENTER>入室条件が合わない為、<BR><BODY><CENTER>入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "<LF=6><BODY><CENTER>データの取得に失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "<LF=6><BODY><CENTER>部屋が満室です。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "<LF=6><BODY><CENTER>アイテムボックスは使用中です。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "<LF=6><BODY><CENTER>猟団員ではありません。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "<LF=6><BODY><CENTER>猟団部屋が存在するランドが<BR><BODY><CENTER>みつかりませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "<LF=6><BODY><CENTER>別のランドに猟団部屋が作成された為<BR><BODY><CENTER>入室できませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "<LF=6><BODY><CENTER>猟団部屋の通信に失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "<LF=6><BODY><CENTER>メールの送信に失敗しました。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "<LF=6><BODY><CENTER>クエストが受注できませんでした。<BR>指定ネットカフェからのみ受注できます。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "<LF=6><BODY><CENTER>このクエストの作成に失敗しました。<BR>対戦相手ではありませんでした。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "<LF=6><BODY><CENTER>ハード制限により選択した<BR><BODY><CENTER>ワールドへの移動はできません。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "<LF=6><BODY>ハードの入室制限がかかっているワールドでは<BR><BODY>猟団部屋を作成することができません。<BR><BODY>入室制限がかかっていないワールドに移動し、<BR><BODY>改めて猟団部屋を作成して下さい。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "<LF=6><BODY><CENTER>制限により選択した<BR><BODY><CENTER>ワールドへの移動はできません。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "<LF=6><BODY>入室制限がかかっているワールドでは<BR><BODY>猟団部屋を作成することができません。<BR><BODY>入室制限がかかっていないワールドに移動し、<BR><BODY>改めて猟団部屋を作成して下さい。<BR><END>",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "<LF=6><BODY><CENTER><COLOR=3>猟団部屋を作成できません。<BR><BODY><CENTER><COLOR=7>ランド内のハンター数が多いため<BR><BODY><CENTER><COLOR=7>猟団部屋を作成することができません。<BR><BODY><CENTER><COLOR=7>ハンター数が<COLOR=3>【%d】以下<COLOR=7>のランドに<BR><BODY><CENTER><COLOR=7>移動して、猟団部屋を作成してください。<BR><END>",
+      "target": ""
+    }
+  ]
+}

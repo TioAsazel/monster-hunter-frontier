@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_abc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ライアン",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ハンス",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "フリッツ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ホプキン",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ニッコリーノ",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "エンリケッタ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ペトローニオ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ベッペ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "オーバン",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ドミニク",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "クリステル",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "レリア",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "アンセル",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ロイ",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ルーカス",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Judy",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "ロイク",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "フレデリック",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "グラシアーヌ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ナタリー",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "アルフォンソ",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "バルトロメオ",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ブリツィオ",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "チッチョ",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "セシナ",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ベリンスキー",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "アレンスキー",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "グシンスキー",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "シャルルー",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ダリルー",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "マリルー",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "ココルー",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "パトリック",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "ロナルド",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "カサンドラ",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ジェシカ",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "マウリツィオ",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "ジェニー",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "リンダ",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "パメラ",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "神保丸",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "桐絵",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "悠里",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "彩音",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "グリゼルナ",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "エメリナ",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "メルヴィナ",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ルアンナ",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ネクタリオス",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "クセノフォン",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ファエドラ",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "ステファナ",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ズビャギン",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "フセヴォロド",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "エヴゲーニャ",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "リュドミラ",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "グッチオ",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "ヤコポ",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ドメニコ",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ガスパロ",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "デューク",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "ベアトリス",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ガルト",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "シェリル",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "エドモンド",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "ジェイル",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "カースティ",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "ローレンシア",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "サイラス",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Dewey",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "ブラッドリー",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "キャロル",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "古龍番長",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ステップ番長",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "ブログの女王",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "飛竜番長",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "封龍師(伊達男)",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "ゴージャス片手",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "セクシーソルジャー",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "超獣合身セット",
+      "target": ""
+    }
+  ]
+}

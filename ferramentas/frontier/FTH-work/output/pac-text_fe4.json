@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fe4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "次のエリアへの道が開いた！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "岩を壊す順番が違うようだ…",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "次のクイズにチャレンジ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "さあ、クイズに答えよう！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "残念…　不正解…",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "考え直し！みんなで心を１つにしよう！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "回答バラバラ！やり直し！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "おめでとう！５問正解！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "アフロアイルーを倒そう！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "アフロを倒してクイズに答えろ！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "<%d/%d問目>",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "%d人",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "全ての支給品を回収しました！おめでとう！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "<act51>で使用可能なアクションを入手した！(ロビーのみ)",
+      "target": ""
+    }
+  ]
+}

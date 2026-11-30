@@ -1,0 +1,21 @@
+{
+  "Host": "127.0.0.1",
+  "Database": {
+    "Host": "localhost",
+    "Port": 5432,
+    "User": "postgres",
+    "Password": "erupe-local",
+    "Database": "erupe"
+  },
+  "ClientMode": "ZZ",
+  "AutoCreateAccount": true,
+  "Language": "en",
+  "HideLoginNotice": false,
+  "LoginNotices": [
+    "<BODY><CENTER><SIZE_3><C_4>Bem-vindo ao Frontier local!<BR><BODY><LEFT><SIZE_2><C_7>Servidor privado Erupe 9.4.1 em portugues (piloto).<BR>Quests de treino PT no quadro de eventos: procure Treino de Caca e Treino de Entrega.<BR>Reporte erros jogando que a gente corrige."
+  ],
+  "DebugOptions": {
+    "DisableTokenCheck": true
+  },
+  "BinPath": "E:\\Hydrajogos\\monster-hunter-xx\\ferramentas\\frontier\\Monster-Hunter-Frontier-1-click-setup-main\\bin"
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_730",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Captomo",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Captalk List",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "New Captalk",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "招待一覧",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "フレンド一括申請",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "User Search",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Caplink Settings",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Caplink Benefits",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Point Exchange",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "About Caplink",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_8e4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Combo List              {/c}%2d/%2d",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c03}No.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c03}%03d~C%02u       %s",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "？？？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c03}Recipe %d：",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c03}Recipe %d：{c02}Unknown",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k03}Swap Recipe",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k00}Combine",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c03}Recipe %d：{c02}Not Ready{/c}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c09}%s{/c}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c05}Requirements",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k11}Bind F Key",
+      "target": ""
+    }
+  ]
+}

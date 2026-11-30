@@ -1,0 +1,32 @@
+index,source,target
+0,Hunting Road Quests,
+1,District,
+2,Contract：,
+3,　,
+4,Conditions,
+5,Restrictions,
+6,Hunting Road Quests,
+7,Requirements,
+8,"GR1+
+No items in inventory",
+9,Fail Cond.　：,
+10,1st Dist,
+11,2nd Dist,
+12,3rd Dist,
+13,4th Dist,
+14,"GR1+
+No Items Allowed",
+15,Completed Stage　%s　or more,
+16,%d Min,
+17,Arrival at exit,
+18,Time zero,
+19,Required Stage %s or more,
+20,Mystery Stage,
+21,－－,
+22,Delegate　　：,
+23,調査予定ハンター表,
+24,Area,
+25,"GR1+
+No Items Allowed",
+26,"GSR1+
+No Items Allowed",

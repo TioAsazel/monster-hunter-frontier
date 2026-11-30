@@ -1,0 +1,471 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_34",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Normal{j}Reverse 1{j}Reverse 2{j}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Normal{j}Reverse 1{j}Reverse 2{j}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Small{j}Medium{j}Large{j}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Name{j}ID{j}RP{j}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Low{j}Medium{j}High{j}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Minimum{j}Variable{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Off{j}Off{j}Anytime{j}Regular",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Off{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Off{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Large{j}Medium{j}Smaller{j}Auto",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Variable{j}Fixed{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Context{j}Icons{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Keyboard{j}Pad{j}Key/Pad{j}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Normal{j}Reverse 1{j}Reverse 2{j}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Off{j}Everyone{j}Others{j}Yourself",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Off{j}Type 1{j}Type 2{j}Type 3",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Name{j}Player ID{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Off{j}Type 1{j}Type 2{j}",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Off{j}Type 1{j}Type 2{j}",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "{c05}Off{/c}{j}{c05}On{/c}{j}Off{j}On",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Step Based{j}Smooth 1{j}Smooth 2{j}",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "{j}{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "On{j}Off{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Off{j}On{j}{j}",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Type 1{j}Type 2{j}Type 3{j}",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Type 1{j}Type 2{j}{j}",
+      "target": ""
+    }
+  ]
+}

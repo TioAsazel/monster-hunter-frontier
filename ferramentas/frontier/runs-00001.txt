@@ -1,0 +1,15 @@
+decoded bytes: 12557
+12103 | ≪クエスト確認≫
+12256 | [Base do Cacador] O basico do basico
+12293 | Entregue 2 Carne crua
+12315 | Nenhum
+12322 | Nenhum
+12329 | Cumpra o objetivo principal
+12357 | Recompensa zero / Tempo esgotado
+12390 | Instrutor
+12400 | Sou eu, o Instrutor!
+12421 | Muito bem por abrir a tela da quest!
+12458 | Toda quest mostra aqui as dicas
+12490 | essenciais para concluir.
+12516 | Leia sempre antes de partir!
+12545 | Boa cacada!

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_554",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Novices Welcome:\nEasy-to-follow instruction.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Eager Hunter:\nFocus on Quest strategy.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Ranking is All:\nAim to rise up the ranks.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Veterans Only:\nFor those with MH experience.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Fully Equipped:\nFor the gear collector.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Feeling Chatty:\nShoot the breeze while you play.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Morning Hunter:\nFor the early birds out there.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hunter by Day:\nThe focus is on daylight hunting.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunter by Night\nThe focus is on nighttime hunting.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Accepting newcomers!\nLooking for new members.",
+      "target": ""
+    }
+  ]
+}

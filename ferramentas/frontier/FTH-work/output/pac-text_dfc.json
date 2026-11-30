@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_dfc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "発動している支援効果",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Tower Skill%s%s",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "効果ＵＰ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Lv.%02d/%02d",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}<スキル未装備>{/c}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "【攻撃力】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "【防御力】",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "【砲撃手】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "【気つけ術】",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "【破壊王】",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "保護系",
+      "target": ""
+    }
+  ]
+}

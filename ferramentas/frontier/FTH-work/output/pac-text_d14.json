@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d14",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ミルキー",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ショコラ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ディーノ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "イワシ",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "タビー",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ポロロ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "マリアーノ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "モカ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "カフィー",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ティアナ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "猫左衛門",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "うずまき",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "はる",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "お七",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "助六",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "やまと",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "もみじ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "アンナ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "のんのん",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "もなか",
+      "target": ""
+    }
+  ]
+}

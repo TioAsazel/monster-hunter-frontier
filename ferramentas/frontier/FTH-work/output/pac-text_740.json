@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_740",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "カプネーム検索",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "カプトモパス検索",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunter Name Search",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hunter ID Search",
+      "target": ""
+    }
+  ]
+}

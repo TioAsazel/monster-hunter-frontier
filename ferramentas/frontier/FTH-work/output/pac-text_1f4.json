@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "皆の者、勝ちどきをあげよ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "若様、凛々しゅうございました！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ただ、まだ中盤戦のようじゃな。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "まぁ、今は祝宴じゃ！",
+      "target": ""
+    }
+  ]
+}

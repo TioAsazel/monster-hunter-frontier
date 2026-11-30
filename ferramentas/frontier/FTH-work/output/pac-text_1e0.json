@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "この様子じゃ、ちょっと厳しいかな……。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "こんな日もあるよ。華麗に撤退しましょ。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ボロボロになるまで狩りたかったけど、仕方ないね。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "……やっぱり採取用の装備はまずかったか！",
+      "target": ""
+    }
+  ]
+}

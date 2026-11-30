@@ -1,0 +1,63 @@
+index,source,target
+0,"New story series chosen
+Progress on others will be lost.
+
+Continue?",
+1,"Do you wish to complete
+this quest again?",
+2,{k00} Close,
+3,Not Received,
+4,In Progress,
+5,Beginners,
+6,Veteran,
+7,that,
+8,現在は配信されておりません,
+9,@CHACLEARKEYを@CHACLEARNUM個渡した。,
+10,@CHACLEARKEYｚを渡した。,
+11,@CHACLEARKEYＧｚを渡した。,
+12,@CHAPRIZEを@CHAPRIZENUM個受け取った。,
+13,@CHAPRIZEを@CHAPRIZENUM個アイテムボックスに送りました。,
+14,Some items have been sent to your box.,
+15,シリーズクエストを受注しました。,
+16,{c02}Yes{/c},
+17, Yes,
+18,{c02}No{/c},
+19,  No,
+20,{k00} Next,
+21,"はじめたばかりのハンターでも
+受けることができるクエストです。",
+22,"熟練したハンターに向けた
+手ごたえのあるクエストです。",
+23,ヘルプ・チュートリアル,
+24,アイテムの交換を行います。,
+25,シリーズクエスト取得中・・・,
+26,NOW LOADING...,
+27,"申し訳ないですが、
+この依頼を{c05}お願い出来るＳＲに
+達していない{/c}みたいです。
+{c05}ＳＲが{c02}@CHAHR{c05}を超えたら{/c}
+再度声をかけてください。",
+28,"申し訳ないですが、
+この依頼を{c05}お願い出来るＧＲに
+達していない{/c}みたいです。
+{c05}ＧＲが{c02}@CHAGR{c05}を超えたら{/c}
+再度声をかけてください。",
+29,"何セット交換しますか？
+
+　{k00}交換する",
+30,"{c05}%s%s{/c}と
+{c05}%s%s個{/c}を交換できます。
+いかがですか？",
+31,"{c05}%s%s個{/c}と
+{c05}%s%s個{/c}を交換できます。
+いかがですか？",
+32,"うーん、%sが足りないみたいですね。
+%sが貯まったら、
+また来てくださいね。",
+33,"ごめんなさい。
+{c05}%s{/c}が足りないみたいです。
+交換に必要な数を手に入れたら、
+また来てくださいね。",
+34,万,
+35,ｚ,
+36,Gz,

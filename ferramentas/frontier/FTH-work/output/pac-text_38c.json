@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_38c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Expiration : -----------",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Expiration : %d.%d.%d-%02d:%02d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Free Membership",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "No COG ID",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Premium Gacha Coin",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Trial Gacha Coin",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Frontier Points",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%dP",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Legendary Tickets",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "%d",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Item Box Expansion",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Equipment Box Expansion",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "%d/%d Pages",
+      "target": ""
+    }
+  ]
+}

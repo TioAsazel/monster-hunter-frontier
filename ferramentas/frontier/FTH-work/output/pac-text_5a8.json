@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5a8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Nothing Activated",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Poogie Thrift",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Poogie Discount",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Poogie Taijutsu",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Poogie Status Attack",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Poogie Reward Technique",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Poogie Defense",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Poogie Escape Technique",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Poogie Transporation",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Poogie Trap Mastery",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Poogie Patience",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Poogie GS Tech",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Poogie LS Tech",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Poogie Lance Tech",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Poogie Gunlance Tech",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Poogie SnS Tech",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Poogie DS Tech",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Poogie Bow Tech",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Poogie LBG Tech",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Poogie Hammer Tech",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Poogie HH Tech",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Poogie HBG Tech",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Poogie Gluttony",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Poogie Courage",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Poogie Trap Mastery",
+      "target": ""
+    }
+  ]
+}

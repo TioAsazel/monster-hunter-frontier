@@ -1,0 +1,93 @@
+index,source,target
+0,Small Increases Attack Power.,
+1,Increases Attack Power.,
+2,Medium Increases Attack Power.,
+3,Large Increases Attack Power.,
+4,Very Large Increases Attack Power.,
+5,Increases Defense by 30.,
+6,Increases Defense by 50.,
+7,Increases Defense by 80.,
+8,Increases Defense by 110.,
+9,Increases Defense by 150.,
+10,Increases Recovery Speed of HP's Red part.,
+11,Hi-increases Recovery Speed of HP's Red part.,
+12,Increases Fire Resistance by 10.,
+13,Increases Fire Resistance by 15.,
+14,Increases Fire Resistance by 25.,
+15,Increases Water Resistance by 10.,
+16,Increases Water Resistance by 15.,
+17,Increases Water Resistance by 25.,
+18,Increases Ice Resistance by 10.,
+19,Increases Ice Resistance by 15.,
+20,Increases Ice Resistance by 25.,
+21,Increases Thunder Resistance by 10.,
+22,Increases Thunder Resistance by 15.,
+23,Increases Thunder Resistance by 25.,
+24,Increases Dragon Resistance by 10.,
+25,Increases Dragon Resistance by 15.,
+26,Increases Dragon Resistance by 25.,
+27,Increases All Resistance by 5.,
+28,Increases All Resistance by 10.,
+29,Increases All Resistance by 15.,
+30,Increases the Starting Gm Amount.,
+31,Large Increases the Starting Gm Amount.,
+32,Large Increases the Starting Gm Amount.,
+33,Small Increases Earned Rd P Amount.,
+34,Increases Earned Rd P Amount.,
+35,Large Increases Earned Rd P Amount.,
+36,"Small Increases the Chances of Bonus Encounters.
+※Stacks if multiple Hunters have it.",
+37,"Increases the Chances of Bonus Encounters.
+※Stacks if multiple Hunters have it.",
+38,"Revival Counts Increases by 1.
+※Does not work with Last Stand.",
+39,Small Increases Attack while Progressing.,
+40,Increases Attack while Progressing.,
+41,Large Increases Attack while Progressing.,
+42,"Increases Attack and Affinity but the
+Hunter will have only 1 Revival.",
+43,"Large Increases Attack and Affinity but the
+Hunter will have only 1 Revival.",
+44,"Small Increases Revival Speed and HP Amount.
+※For Guardian Only",
+45,"Increases Revival Speed and HP Amount.
+※For Guardian Only",
+46,"Large Increases Revival Speed and HP Amount.
+※For Guardian Only",
+47,"Increases Revival Items by 1.
+※For Guardian Only",
+48,"Increases Revival Items by 2.
+※For Guardian Only",
+49,"Increases Revival Items by 4.
+※For Guardian Only",
+50,"Increases Deadly Poison Resistance.
+※For Guardian Only",
+51,"Medium Increases Deadly Poison Resistance.
+※For Guardian Only",
+52,"Large Increases Deadly Poison Resistance.
+※For Guardian Only",
+53,"Increases Powerful Frost Resistance.
+※For Guardian Only",
+54,"Medium Increases Powerful Frost Resistance.
+※For Guardian Only",
+55,"Large Increases Powerful Frost Resistance.
+※For Guardian Only",
+56,Increases Attack Against the Guardian.,
+57,"Medium Increases Attack Against
+the Guardian.",
+58,"Large Increases Attack Against
+the Guardian.",
+59,"Very Large Increases Attack Against
+the Guardian.",
+60,"Maximum Increases Attack Against
+the Guardian.",
+61,Increases Defense Against the Guardian.,
+62,"Medium Increases Defense Against
+the Guardian.",
+63,"Large Increases Defense Against
+the Guardian.",
+64,"Very Large Increases Defense Against
+the Guardian.",
+65,"Maximum Increases Defense Against
+the Guardian.",
+66,Increases Earned Guild Medal Amount.,

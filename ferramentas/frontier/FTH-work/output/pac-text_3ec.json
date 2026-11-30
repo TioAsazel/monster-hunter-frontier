@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3ec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Greeting",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Lucky Placement",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Evaluation History",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Competition Prizes",
+      "target": ""
+    }
+  ]
+}

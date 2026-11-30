@@ -1,0 +1,8 @@
+index | source
+0 | Create Weapon
+1 | Upgrade Weapon
+2 | Change Type
+3 | Tower Decos
+4 | Tower Sigil
+5 | Create Armor
+6 | Tower Sigil

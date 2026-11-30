@@ -1,0 +1,17 @@
+34 | Buscar
+35 | Friend List
+36 | Player Search
+37 | Quest Search
+239 | {k01}Voltar
+240 | Blacklist
+530 | {k15}{k16}{k17}{k18}Mover
+    {k21}{k22}Zoom
+      {k10}Prev
+531 | {k17}{k18}Rotate Player
+      {k10}Preview
+532 | Alternar Vista      {k10}
+Tirar Prova       {k04}
+Criar Prov
+533 | ギルド貢献ポイントを消費して、
+様々なアイテムと交換できます。
+{c05}※総合ショップと同じアイテム陳列{/c}

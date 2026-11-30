@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_27c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Hunter Rank",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Lifestyle",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Monster",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Equipment",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Quest",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Total Owned: %3d%",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "？？？？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "No title available",
+      "target": ""
+    }
+  ]
+}

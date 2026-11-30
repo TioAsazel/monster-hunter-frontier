@@ -1,0 +1,5 @@
+index,source,target
+0,Status,
+1,Status　　　　　　　　{/c}%d/%d{c05},
+2,Status    {c02}Quest Gear {/c}%d/%d{c05},
+3,Status    {c04}Town Gear  {/c}%d/%d{c05},

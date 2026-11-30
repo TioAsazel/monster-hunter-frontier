@@ -1,0 +1,1111 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/tips/tutorial/title",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "よし、さっそく始めるぞ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "支給品ボックスを活用しろ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "地図は心の道しるべだ！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "納品ボックスにアイテムを放りこめ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "寝る子は育つ、それがハンターの真理！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "標的確認、攻撃開始！　…の前に",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ザッツ剥ぎ取りタイム！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "斬れ味を大切に",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "メニューで復習だ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ヌハハハ、よくやった！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "今回のクエストは…？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "支給品専用のアイテムもあるぞ！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "スタミナの限りひた走れ！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "料理とはタイミングなり",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "引き際の決断",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "腹が減っては狩りはできぬのだ！",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "拾ったものは俺のもの",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "虫あみとピッケルはアイテム集めの友！",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "壁のヒビに注目するのだ！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "昆虫採集は大人のたしなみ",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "下を向いて歩こう",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "現地調達をしてこそのハンターだ！",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "魅惑の調合ワールドへようこそ！",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "太陽の草、それが太陽草！",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "調合でアイテム長者を目指せ！",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ハンター、世界を釣る！",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "釣りポイントを見極めろ！",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "まだ見ぬ魚が貴様を待っている！",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "片手剣の特長",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "危ないときには即ガード！",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "大剣の特長",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "巨大な刀身でガードだ！",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "力をためて一撃必殺！",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "ハンマーの特長",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ため攻撃は通常攻撃より強し！",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ランスの特長",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "鉄壁のガードをモノにしろ！",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "双剣の特長",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "鬼人化で己を解き放て！",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "太刀の特長",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "流れるような連続技！",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "狩猟笛の特長",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ミュージックスタート！",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "ガンランスの特長",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "撃て！　ガンランス",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "竜撃砲、充填開始！",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ライトボウガンの特長",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "サイレンサーとロングバレル",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ヘビィボウガンの特長",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "シールドとパワーバレル",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "弓の特長",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "弓引けい！",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ビンの切り替えも重要だ！",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "運び屋の美学！",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "巣を探し、卵をゲットせよ！",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "割れ物注意！",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "本番はもっと難しいぞ！",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "大型モンスターとの戦い",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "狩りを彩るアイテムの数々",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ペイントボール",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "閃光玉",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "シビレ罠",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "小タル爆弾",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "大タル爆弾",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "けむり玉",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "どうしても勝てない…",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "上手に狩れました！",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "上手に狩れました！",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "近接武器共通の基本",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "ボウガンでの射撃",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "キミの腕を見せてもらうぜ！",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "緊急事態だ！",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "古龍クシャルダオラを撃退せよ！",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "決戦！ 古龍クシャルダオラ",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "炎の古龍を追跡せよ！",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "古塔　最後の戦い",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "巨大龍の侵攻！",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "片手剣【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "大剣【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "ハンマー【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "ランス【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "双剣【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "太刀【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "狩猟笛【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "ガンランス【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "ライトボウガン【天ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "ヘビィボウガン【天ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "弓【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "片手剣【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "大剣【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "ハンマー【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "ランス【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "双剣【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "太刀【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "狩猟笛【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "ガンランス【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "ライトボウガン【嵐ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "ヘビィボウガン【嵐ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "弓【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "鬼人化で己を解き放て！",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "力をためて一撃必殺！",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ため攻撃は通常攻撃より強し！",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "ため攻撃は通常攻撃より強し！",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "ヒートブレード発動！",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "ヒートブレード発動！",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "弓引けい！",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "ミュージックスタート！",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "流れるような連続技！",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "鉄壁のガードをモノにしろ！",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "操作タイプを決めよう！",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "触れるなキケン",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "魚影を見たら釣りエサの確認！",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "戦闘開始！自分の体力を知れ！",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "勝利までもうすぐ？",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "感謝の気持ちで剥ぎ取れ！",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "斬れ味重要、砥石重要！",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "マナー良く活用しよう",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "素晴らしき地図の存在！",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "納品するなら、赤だ！",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "寝ることが一番の薬！",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "狙え、部位破壊！",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "操作タイプ確認、いざ！",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "これぞ採取！",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "これぞ狩猟！剥ぎ取りだ！",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "砥石の重要性…だが！",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "支給品ボックスに向かえ！青だ！",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "納品ボックスへ向かえ！赤だ！",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "サブターゲット達成！でも終わらない！",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "これが捕獲だ！",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "ミュージックスタート！",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "ライトボウガンでの射撃",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "ヘビィボウガンでの射撃",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "穿龍棍の特長",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "穿て！龍気穿撃",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "２つのリーチを使いこなせ！",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "コンボを極めろ！",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "穿龍棍【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "新たな力の根源！ＥＸゲージ！",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "コンボで稼げ！",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "華麗に決めろ！ＥＸ回避！",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "穿龍棍【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "新たな力の根源！ＥＸゲージ！",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "使い分けろ！溜め突きと穿極拳舞！",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "スラッシュアックスＦの特長",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "近接武器共通の基本",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "斧モード：機動力とリーチを活かせ！",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "剣モード：ビンの効果で有利に立ち回れ！",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "鮮やかに決めろ！変形攻撃！",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "スラッシュアックスＦ【天ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "近接武器共通の基本",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "回避を決めて華麗に攻撃！",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "溜めて溜めて…無限乱斬！",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "スラッシュアックスＦ【嵐ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "近接武器共通の基本",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "ガードで溜めろ！スラッシュゲージ！",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "光剣モード発動！",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "片手剣【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "双剣【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "極鬼人解放…これぞまさに鬼…！",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "大剣【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "ジャストガード！そして放て、輝烈剣…！",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "力をためて一撃必殺！",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "太刀【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "解き放て！解放連撃！",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "いなし…達人の技…",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "ハンマー【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "ため攻撃は通常攻撃より強し！",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "狩猟笛【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "ミュージックスタート！",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "ランス【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "ガードでたまる！ガードストック！",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "ガンランス【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "全てを焼き尽くす、極竜滅砲！",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "スラッシュアックスＦ【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "溜めて溜めて…無限乱斬！",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "ガードで溜めろ！スラッシュゲージ！",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "光剣モード発動！",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "穿龍棍【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "力の根源！コンボゲージとＥＸゲージ！",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "華麗に決めろ！ＥＸ回避！",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "使い分けろ！溜め突きと穿極拳舞！",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "ライトボウガン【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "ライトボウガン【極ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "回避撃ちとフィニッシュ撃ち",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "ヘビィボウガン【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "ヘビィボウガン【極ノ型】での射撃",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "緊急回避！爆風に乗って…",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "砲熱照射…ロックオン！",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "弓【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "追撃の矢！溜め連射！",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "天を貫け！昇天煌弓！",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "新たな力！属性ブレード！",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "マグネットスパイク【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "斬モード：機動力と手数の多さで圧倒しろ！",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "打モード：重い一撃とガードで果敢に攻めろ！",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "モード強化状態の理解を深めろ！",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "磁力を用いた特殊アクション！",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "急速接近に急速離脱！",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "マグネットスパイク【極ノ型】の特長",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "受け身と抜刀ダッシュで快適だ！",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "斬モード：機動力と手数の多さで圧倒しろ！",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "打モード：重い一撃とガードで果敢に攻めろ！",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "モード強化状態の理解を深めろ！",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "磁力を用いた特殊アクション！",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "急速接近に急速離脱！",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "磁力を用いた特殊アクション！",
+      "target": ""
+    }
+  ]
+}

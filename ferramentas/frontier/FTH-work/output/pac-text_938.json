@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_938",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "名前　：\nお金　：\n称号　：\n武器　：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "名前　：\nＩＤ　：\nお金　：\n称号　：\n武器　：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "名前　：\n演習ポイント：\n称号　：\n武器　：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "名前　：\nＩＤ　：\n演習ポイント：\n称号　：\n武器　：",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Color ：",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "HR　：",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "大闘技会： 　　戦　　　勝　　　敗\n　　（総戦闘時間：　　時間　　分）",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "マーク：\nフレンド登録制限：",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%4d  %4d  %4d",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%4d    %4d",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ＳＲ　：　　　スタイル：\nＳＲＰ：",
+      "target": ""
+    }
+  ]
+}

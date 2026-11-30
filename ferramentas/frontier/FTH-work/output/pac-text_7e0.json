@@ -1,0 +1,531 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "猟団一覧",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "前データへ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "次データへ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "加入申請する",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "同盟一覧",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Mail to G.Master",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Mail to A.Leader",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "猟団名称{c02}(赤は募集拒否中){c05}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "猟団長",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "  Rank",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "団員数",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "設立日",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "モットー",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "副猟団長",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "メインモットー",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "サブモットー",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Comment",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Donate Points to Guild",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Guild Name　　：",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Guild Leader　：",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Rank　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Members　　　 ：",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Guild Hall　　：",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Created 　　　：",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Main Motto:",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Sub-Motto　　 ：",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Comment　　　 ：",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "ＩＤ：",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Apply",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Cancel Application",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Guild Details",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Alliance Details",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Reject Recruitment",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Full",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "◎",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "×",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Guild Search Processing・・・",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Dissolving Guild・・・",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Loading Guild・・・",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Guild Not Found",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Applying to Join・・・",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Applying Application Settings・・・",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Updating Guild Info・・・",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Guild Leader is Resigning・・・",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Creating Guild・・・",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Donating Points・・・",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Removing Guild Member・・・",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Cancelling Application・・・",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Leaving Guild・・・",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "同盟除名処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "同盟加入申請取消中・・・",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "同盟退団処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "アクティブカウント補填処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "同盟名称{c02}(赤は募集拒否中){c05}",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "同盟主",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "盟友数",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "同盟員数",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "同盟名称　　：",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "設立日　　　：",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "総同盟員数　：",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "同盟主猟団　：",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "同盟主　　　：",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Guild 1:",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Guild 2:",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "同盟データが見つかりませんでした。",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "同盟データ取得中・・・",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "同盟検索処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "同盟解散処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "同盟加入申請中・・・",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "盟友除名処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "同盟脱退処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "同盟作成中・・・",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "猟団マーク保存処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "調査依頼書の入手",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "勧誘処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "勧誘承諾処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "勧誘辞退処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "勧誘取り消し処理中・・・",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "加入申請管理権の付与中・・・",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "加入申請管理権の解除中・・・",
+      "target": ""
+    }
+  ]
+}

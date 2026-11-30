@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a8c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "モンスター討伐合計　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "モンスターの部位破壊　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "回復アイテム使用×%d回",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "演習失敗回数×%d回",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "鳥竜種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "飛竜種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "牙獣種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "魚竜種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "甲殻種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "古龍種を討伐した　　　　　　　：",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "全ターゲットクリアボーナス　　：",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "山菜ジジィにお守りを貰った　　：",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ラッキーモンスター({c50}Ａ{c49})　　　　：合計×２",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ラッキー赤ペン({c52}Ｂ{c49})　　　　　　：合計×1.5",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "釣りをした回数×%d回",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "採掘をした回数×%d回",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "虫捕りをした回数×%d回",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "({c50}Ａ{c49})",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "({c52}Ｂ{c49})",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c50}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c52}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c49}",
+      "target": ""
+    }
+  ]
+}

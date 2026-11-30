@@ -1,0 +1,36 @@
+79 | {/c}[Remove Heavy Barrel]
+Remove the Heavy Barrel
+and return it to the shop.
+80 | You'll need to pay a modification
+fee of {/c}$z.
+{c05}The Heavy Barrel will be
+removed.
+Is that OK?
+81 | {/c}decorations will be needed.
+Is that OK?
+82 | {/c}Remove Skill Cuff?
+83 | {/c}Choose Skill Cuffs to Equip
+84 | {/c}Choose Skill Cuffs to Remove
+85 | {/c}Cannot equip anymore Skill Cuffs
+to this Poogie's costume.
+86 | {/c}Select Skill Cuff to equip.
+{c02}Cannot be equipped to this costume.
+87 | {/c}Select Skill Cuff to equip.
+{c02}No slots empty for this costume.
+88 | {/c}Select Skill Cuff to equip.
+{c05}Free Slots：１
+89 | {/c}Select Skill Cuff to equip.
+{c05}Free Slots：２
+90 | {c04}You dont have any Skill Cuffs
+91 | Checking refinement details.
+{c05}Cannot craft while checking.{/c}
+           {k03}:Info
+92 | Cannot craft using materials.
+93 | Checking refinement details.
+{c05}Cannot refine while checking.{/c}
+           {k03}:Info
+94 | Can't refine while in use by Rasta
+95 | Only some G armor can be refined
+96 | Max Level required for refining
+97 | 【Refined Decorations】
+98 | Cannot be refined while equipped

@@ -1,0 +1,546 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/skills/effect_z",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Skill Slots Up",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "C. Conversion Up",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "S. Assault Up",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Dissolver Up",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Thunder Clad Up",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ice Age Up",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Earplugs Up",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Wind Res Up",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Quake Res Up",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Poison Res Up",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Para Res Up",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Sleep Res Up",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Vampirism Up",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Drug Knowledge Up",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Assistance Up",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Bullet Saver Up",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Guard Up",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Adaptation Up",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Encourage Up",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Reflect Up",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Stylish Up",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Vigorous Up",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Obscurity Up",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Soul Up",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Ceaseless Up",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Rush Up",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Skill Slots Up",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "C. Conversion Up",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "S. Assault Up",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Dissolver Up",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Thunder Clad Up",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Ice Age Up",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Earplugs Up",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Wind Res Up",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Quake Res Up",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Poison Res Up",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Para Res Up",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Sleep Res Up",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Vampirism Up",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Drug Knowledge Up",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Assistance Up",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Bullet Saver Up",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Guard Up",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Adaptation Up",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Encourage Up",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Reflect Up",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Stylish Up",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Vigorous Up",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Obscurity Up",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Soul Up",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Ceaseless Up",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Rush Up",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Dummy",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Skill Slots Up+1",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Skill Slots Up+2",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Skill Slots Up+3",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Skill Slots Up+4",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Skill Slots Up+5",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Skill Slots Up+6",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Skill Slots Up+7",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "C. Conversion Up+1",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "C. Conversion Up+2",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "S. Assault Up+1",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "S. Assault Up+2",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Dissolver Up",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Thunder Clad Up+1",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Thunder Clad Up+2",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Ice Age Up",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Ice Age Up",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Earplugs Up+1",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Earplugs Up+2",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Earplugs Up+3",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Wind Res Up+1",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Wind Res Up+2",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Wind Res Up+3",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Wind Res Up+4",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Quake Res Up+1",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Quake Res Up+2",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Poison Res Up+1",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Poison Res Up+2",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Para Res Up+1",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Para Res Up+2",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Sleep Res Up+1",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Sleep Res Up+2",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Vampirism Up+1",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Vampirism Up+2",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Drug Knowledge Up",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Assistance Up",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Bullet Saver Up+1",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Bullet Saver Up+2",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Guard Up+1",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Guard Up+2",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Adaptation Up+1",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Adaptation Up+2",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Encourage Up+1",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Encourage Up+2",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Reflect Up+1",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Reflect Up+2",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Reflect Up+3",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Stylish Up",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Vigorous Up",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Obscurity Up",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Soul Up",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Ceaseless Up",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Rush Up",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_18c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "それにしてもデッカイやっちゃなー。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "想定以上…。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "どうしたの？男どもは腰でもぬかした？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "そんなことはない！とりあえずやってみるさ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "そうそう、その意気！やってやろうじゃない！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "やっぱり中々思うようにいかないもんだな。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "だが…、やりがいは…ある。わくわく…する。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "あら、ロイが感情を出すなんて珍しい～。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "そんだけコイツがやばいってことかもな！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "にしても、コイツはタフなやっちゃなー。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "いくら砥石があっても足りないって感じね。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "みんな…、集中力切れてる…。あぶない。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "こういうときが一番危険だ！各自集中！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "まだか！まだ終わらないのか？！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "さすがにこっちも厳しくなってきたわね。",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "…強い。",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "くぅ、早く倒して一杯やりたいぜ！",
+      "target": ""
+    }
+  ]
+}

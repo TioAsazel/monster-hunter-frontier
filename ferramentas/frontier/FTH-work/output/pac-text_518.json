@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_518",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "World Select",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "World Name　　　　　　　　　　　Capacity　　Acquainted",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "World Name　　　　　　　　　Capacity　Acquainted　Platform",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Cities",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Novice",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Tavern",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "MezFes",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Land Select",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Land Name　　　　　　　　　　 　 Capacity　　Acquainted",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Land %2d                       ~C%02d",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{k03}Acquainted",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Name         ID     World             Land",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%-13s%-8s%-18sLand %d",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Land %d",
+      "target": ""
+    }
+  ]
+}

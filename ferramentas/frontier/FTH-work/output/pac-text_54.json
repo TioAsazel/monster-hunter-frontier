@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_54",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None{j}　",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "歩行{j}押下中は前方に\n歩行",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ダッシュ{j}押下中は前方に\nダッシュ",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "回避{j}方向カーソルの向\nいている方へ回避",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Camera Reset{j}カメラを前方へ\nリセット",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "カメラ・反時計{j}カメラの角度が\n反時計回りに回転",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "カメラ・時計{j}カメラの角度が\n時計回りに回転",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "　{j}　",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "　{j}　",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "カメラ・上昇{j}カメラの角度が\n上昇",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "カメラ・下降{j}カメラの角度が\n下降",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "弾の選択・上送り{j}クエスト中に\n弾を選択",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "弾の選択・下送り{j}クエスト中に\n弾を選択",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "前方向設定攻撃{j}ゲームパッドの右\nスティック前と同じ",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "後方向設定攻撃{j}ゲームパッドの右\nスティック後ろと同じ",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "右方向設定攻撃{j}ゲームパッドの右\nスティック右と同じ",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "左方向設定攻撃{j}ゲームパッドの右\nスティック左と同じ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "特殊攻撃１{j}ゲームパッドの\nＲ１ボタンと同じ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "特殊攻撃２{j}ゲームパッドの\nＲ３ボタンと同じ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "全方向設定{j}向きを決定",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "全方向設定攻撃{j}ゲームパッドの右\nスティックと同じ",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "カメラ左右設定{j}カメラを時計回り・\n反時計回りに回転",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Use Item{j}アイテムを使用する",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Attack{j}攻撃に使用",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "カメラ{j}カメラ移動",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "コンボパレット再生{j}セット番号を順次再生",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "アイテムの選択・右{j}回転で選択（右送り)",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "アイテムの選択・左{j}回転で選択（左送り)",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "コンボの選択・昇順{j}コンボパレットの選択\n（昇順)",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "コンボの選択・降順{j}コンボパレットの選択\n（降順)",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "カメラの上下左右設定{j}カメラの移動\nエイミングの操作",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "オブジェクトアクセス{j}採取や剥ぎ取り動作",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "アイテム選択{j}テーブルを左右に回転",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "コンボパレット再生{j}セット番号を順次再生",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ダッシュ{j}押下中はダッシュ",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "回避行動{j}進行方法へ回避\n停止時はしゃがむ",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "特殊行動{j}武器毎に特殊行動",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "弾丸ビン剣晶選択{j}テーブルを上下へ回転",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "カメラ左右移動{j}スコープモードや照準\n移動時は上下移動可",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Guard{j}防御態勢を取る",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Reload Speed{j}弾丸の装填",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Charge{j}強い打撃技を放つ",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Guard{j}防御態勢を取る",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Guard{j}防御態勢を取る",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Reload Speed{j}弾丸の装填",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Demon Mode{j}一時攻撃力を増す",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Spirit Blade{j}ゲージ消費斬撃",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "演奏開始{j}狩猟補助の旋律を演奏",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Guard{j}防御態勢を取る",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Take Aim{j}矢の軌道目安を表示",
+      "target": ""
+    }
+  ]
+}

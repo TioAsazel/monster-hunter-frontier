@@ -1,0 +1,11 @@
+index,source,target
+0,Speaker List,
+1,Speaker List{/c}    %d/%d,
+2,Name    ID,
+3,Chat Status,
+4,No speakers.,
+5,Chat Restriction List,
+6,Chat Restriction List{/c} %d/%d,
+7,No restricted speakers.,
+8,:Chat Restriction List,
+9,Players on List:,

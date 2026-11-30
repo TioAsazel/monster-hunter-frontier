@@ -1,0 +1,516 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b34",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Please select a Pioneer Map",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c18}※Only 1 MAP may be developed at a time",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "To swap maps you will need to migrate or",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "restart in a new locale. Migration keeps",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "levels while restartting does not.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Worker Cat Settings",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c13}Daily wages{c01}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "【Employee's Rep's Comments】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%8d CP",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Are you sure?\n{c02}This will be locked for 24 hours!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Are you sure?",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c02}Can't be changed while cats are working!\n（Unable to change for 24 hours）",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Quest Delivery Settings",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Quest Reward Settings",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c13}Monster Setting{c01}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c13}Monster Difficulty{c01}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c13}Publish MAP{c01}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c13}Comment setting",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c13}Confirm{c01}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "%3d x",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Weak",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Normal",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Strong",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Strongest",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Publish",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Don't Publish",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Set which item?",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "You can set the monster type.\nTypes available depend on\nyour ranks.",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "There are 4 levels of monster\ndifficulty. This setting affects the\namount of rewards from the quest.",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "In addition to being listed on\nthe Pioneer List, you will also be\neligble for public rewards.",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Set a comment.\n40 Characters Maximum.\n※ It resets every time.",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Decide.",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Area",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Aria",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Total Bases",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Base A",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Base B",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Level　　 ：",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Status 　 ：",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Progress　：",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Jungle",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Desert",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Snowy Mountains",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Volcano",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Gather",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Mining",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Insect",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Relics",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Defense",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "－－－",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Working",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Waiting",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "LV%d",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Not Yet",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Somewhat",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "そろそろ",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Soon",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Complete",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Some bases are in danger of deterioration!",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Some bases have deteriorated!",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Avoided deterioration.",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "The degradation level was not reached.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Select Area",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Select Location (Up/Down)",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Please select contents.",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Consumed items",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "CP Cost ：%dCP",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "%4d(%3d)/%2d個",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Establish Base",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Yes 　　             No",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "状態が「仕事中」の拠点がある場合は、仕事中の\n情報が反映されず、設定前に戻ります。\n（設定に消費したCPやアイテムは戻りません）\n\n状態が「待機中」の拠点を操作する場合は、その\n拠点のこれまでの情報が初期化されます。\n\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Unused",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Not enough items",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Insufficient CP",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Work Started",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Deleted Location",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Area is not Published",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "No public rewards",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Hiring requires more points",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "EX Course caused complete avoidance!",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "%4d(%3d)/{c05}%2d{/c}x",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Req. CP ：{c05}%d{/c}CP",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Received %d CP",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Could not take everything, limits reached!",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "同じMAPは選択できません！",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Not enough CP!",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "数・種サービス",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "数・種(乱)サービス",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "数・種・レベルサービス",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "数・種(乱)・レベルサービス",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "設置数そのまま。レベルは全て１。\n拠点の種類は元ＭＡＰのまま。\n仕事中の拠点は完成とみなす。",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "設置数そのまま。レベルは全て１。\n拠点の種類はランダムで変更される。\n仕事中の拠点は完成とみなす。",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "設置数、種類、レベルが元ＭＡＰの\nまま。\n仕事中の拠点は完成とみなす。",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "設置数、レベルは元ＭＡＰのまま。\n拠点の種類はランダムで変更される。\n仕事中の拠点は完成とみなす。",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "査定の結果",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "%7d CP",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "になりました。",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Is this OK?",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "プレミアムコース中のため完全に回避成功！",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Revival Support",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/tips/guide/chapter",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{c17}□ハンターの心得　　\n　　　　　　～初級編～　",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c17}◆ハンターの心得　　　\n　　　　～アイテム編～",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c17}□ハンターの心得　　　\n　　　　　　～応用編～",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c17}◆ハンターの心得　　\n　　　　　　～武器編～",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_890",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "\nPlease Select%6.6s.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Combine Item：\n\nSuccess %：\nResults：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Unformulated",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%d%",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "???％",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c03}Selected",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "調合成功：\n\n調合結果：\n所持数　：",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "調合失敗：\n\n調合結果：\n所持数　：",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "素材がありません",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "このアイテムは\nこれ以上持てません",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "アイテムボックスがいっぱいです",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "スキル「錬金術」、もしくは「調合書Ｇ・錬金編」を\n得ていないと調合できません。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "クエスト中、かつ「スローイングナイフ」の\nスキルがないと調合できません。",
+      "target": ""
+    }
+  ]
+}

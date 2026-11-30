@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b00",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "片手剣の解放",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "双剣の解放",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "大剣の解放",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "太刀の解放",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ハンマーの解放",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "狩猟笛の解放",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ランスの解放",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ガンランスの解放",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ライトボウガンの解放",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ヘビィボウガンの解放",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "弓の解放",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

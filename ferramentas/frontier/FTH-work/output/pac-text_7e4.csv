@@ -1,0 +1,236 @@
+index,source,target
+0,Status,
+1,Manage,
+2,Members,
+3,Alliance,
+4,---,
+5,Manage Alliance,
+6,Member Menu,
+7,Admin Menu,
+8,Member Management,
+9,Please enter %s name,
+10,%s name,
+11,Founded:,
+12,Rank:,
+13,Leader:,
+14,Members:,
+15,Renewal:,
+16,Alliance Notification,
+17,Applicant Notification,
+18,Applicant Name,
+19,ID,
+20,Name,
+21,Weapon,
+22,  Rank,
+23,Status,
+24,Leader Refused,
+25,Current Guild Rank,
+26,Guild Total RP,
+27,RP Held,
+28,RP,
+29,Comment,
+30,Undecided,
+31,Permission,
+32,Refusal,
+33,Sub application is coming,
+34,Hunter Count,
+35,Decide,
+36,Apply,
+37,Recruitment Refused,
+38,Currently Suspended,
+39,RP donated to Guild,
+40,寄付する猟団ポイント（ＲＰ）を指定してください。,
+41,当猟団の総合獲得ＲＰが上限に達しました。,
+42,寄付できる猟団ポイント（ＲＰ）がありません。,
+43,Donate,
+44,Main Motto:,
+45,Sub Motto:,
+46,Leader Name,
+47,%02dH %02dM,
+48,%dD ago,
+49,----------,
+50,2 Months Ago,
+51,1 Month Ago,
+52,Condition,
+53,Condition②,
+54,Result,
+55,Achievement,
+56,Incomplete,
+57,A few more,
+58,ＯＫ,
+59,ＮＧ,
+60,"{c05}＜猟団維持条件の確認＞
+{/c}猟団を維持するためには、次の条件がそろっていないと、
+維持することができません。",
+61,"{c06}条件{/c}：{c04}過去１ヶ月に１回以上ログイン{/c}している
+　　　キャラクターが、{c04}１人以上{/c}いる。",
+62,"※トライアルコースのキャラクターも
+　条件の判定人数に含まれます。",
+63,今月の維持条件が未達成の場合でも、猟団は存続可能です。,
+64,今月の維持条件が未達成の場合に、猟団は解散となります。,
+65,作成から１ヶ月以内なので、条件に関係なく存続可能です。,
+66,---,
+67,---,
+68,---,
+69,今ある猟団名、同盟名と同じ名前は使用できません。,
+70,Guild,
+71,Alliance,
+72,今ある猟団名と同じ名前は使用できません。,
+73,Total Allies:,
+74,Parent Guild:,
+75,Parent Guild Owner:,
+76,Guild 1:,
+77,Guild 1 Owner:,
+78,Guild 2:,
+79,Guild 2 Owner:,
+80,Guild  Members:,
+81,Applying to join Alliance,
+82,No Alliance,
+83,Select Alliance to remove,
+84,Reject Alliance,
+85,None,
+86,G. Name:,
+87,G. Leader:,
+88,Number of Guilds,
+89,Applicant Guild,
+90,蒼竜組,
+91,紅竜組,
+92,------------,
+93,"ようこそ復帰猟団へ！
+復帰猟団部屋ではランク１４相当の
+便利な機能が初めから使えます。",
+94,"もう新人猟団には慣れましたか？
+今後も狩人キャンプなどの施設を
+どんどん利用してくださいね。",
+95,"広場には≪はじめてのクエスト≫
+以外にもクエスト受付があります。
+いろいろ覗いてみてはいかが？",
+96,"複数の人とクエストに行く場合は、
+≪マナー≫に気をつけましょう。
+挨拶は最低限の礼儀ですよ。",
+97,"ハンターランクが５になりました！
+目標は公式狩猟試験の突破です。
+目指せハンターランク１０！",
+98,"手強いモンスターには、無理をせず
+積極的にクエスト同行者の募集を
+しましょう！協力は力なりです。",
+99,"アイテムは持っていくだけじゃなく
+≪現場調達≫できるものがないか
+考えてみましょう！",
+100,"広場にはクエスト受付以外の施設も
+あります。≪美容室≫や≪釣堀≫等
+たまには気分を変えてみては？",
+101,"ハンターランクが９になりました！
+公式狩猟試験が受けられるまで
+あと１ランクです！がんばれ！",
+102,"ハンターランク１０になりました！
+公式狩猟試験が受けられますよ。
+仲間を募集してぜひ受けましょう！",
+103,"公式狩猟試験も無事突破しました。
+狩人キャンプの新人お手伝いから
+≪卒業証書≫をもらいましょう！",
+104,RP donated to changing room,
+105,Item Icons,
+106,Monster Icons,
+107,Do you want to delete it?,
+108,Is this OK?,
+109,"{K091}{K092}　　：Move Cursor
+{K000}      ：Select Item
+{K001}　　　：End
+{K003}　　　：Change Order
+{K011}　　　：Edit Color※
+※：{c02}Item Icon Only",
+110,"{K091}{K092}{K093}{K094}：Move Cursor
+{K000}    　：Select Item
+{K001}　　　：Cancel Item
+{K004}・{K007}　：Change Page",
+111,Please choose a color,
+112,"{K091}{K092}{K093}{K094}：Move Position
+{K000}    　：Confirm
+{k001}　　　：Cancel
+{K004}・{K007}　：Enlarge・Reduce
+{k003}　　　：Rotate 90 Degrees",
+113,"{K091}{K092}　　：Move Cursor
+{K093}{K094}　　：Adjust Color
+　　　　　Select Sample
+{k000}    　：Confirm Item
+{k001}　　　：Cancel Item",
+114,Select Item,
+115,Edit Item,
+116,Delete Item,
+117,"{K091}{K092}　　：Move Cursor
+{K000}    　：Confirm Item
+{K001}　　　：Cancel Item",
+118,"{K093}{K094}　　：Move Cursor
+{K000}    　：Confirm Item
+{K001}　　　：Cancel Item",
+119,Material,
+120,RP available for event support,
+121,Guild Goal,
+122,Current Goal,
+123,Goal Progress,
+124,%3d／%3d,
+125,Guild Support Effects,
+126,ギルドからの依頼【%s】,
+127,Hunt,
+128,Deliver,
+129,Slay,
+130,Capture,
+131,Target Number: %d,
+132,Target Number: %d,
+133,No goal for the time being,
+134,No effect activated,
+135,Attack Up,
+136,Defense Up,
+137,会心アップ,
+138,取引価格アップ,
+139,報酬アップ,
+140,調合アップ,
+141,Remaining %2d:%02d,
+142,Effect for achievement,
+143,【G Rank】,
+144,Time Remaining [%2d:%2d],
+145,Bonus,
+146,Bonus Status,
+147,Next Bonus Activation,
+148,Last active hunters,
+149,Current active hunters,
+150,%3d/%3d,
+151,%3d      /%3d,
+152,Effect%d:%s,
+153,Make with RP,
+154,Confirm Appoint.,
+155,Return,
+156,(+%3d),
+157,RP available for event support,
+158,RP Requirement,
+159,Active Requirement,
+160,Confirm,
+161,・足りないアクティブカウントはRPで補填できます。,
+162,・現在のボーナス発動状況に対して効果があります。,
+163,パートニャー攻撃力アップ,
+164,パートニャー防御力アップ,
+165,パートニャー体力アップ,
+166,パートニャー度胸アップ,
+167,パートニャー反射神経アップ,
+168,パートニャー運アップ,
+169,猟団トレジャー成功率アップ,
+170,これ以上は補填できません,
+171,Guild Rank 10 Required,
+172,依頼書入手に寄付するＲＰ,
+173,現在寄付されているＲＰ,
+174,依頼書入手に必要なＲＰ,
+175,%d/%d,
+176,勧誘中のハンター一覧,
+177,%s %d/%d,
+178,Name,
+179,ID,
+180,  Rank,
+181,勧誘日,
+182,GR%d,
+183,HR%d,
+184,%04d/%02d/%02d,
+185,勧誘人数,
+186,勧誘管理メニュー,
+187,HR%d,
+188,GR%d,

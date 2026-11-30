@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_984",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Fire",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Water",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Thunder",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Dragon",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Ice",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Blaze",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Light",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "L. Rod",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Tensho",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Okiko",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "B. Flame",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Music",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Dark",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "C. Demon",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Wind",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Sound",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "B. Zero",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "E. Roar",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Poison",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Paralysis",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Sleep",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Blast",
+      "target": ""
+    }
+  ]
+}

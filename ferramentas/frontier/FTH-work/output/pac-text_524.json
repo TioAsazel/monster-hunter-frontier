@@ -1,0 +1,846 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_524",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Item is for bowguns only",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Quest Contract",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Password not entered",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "No message has been entered",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Monster list added!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Mastered the technique to utilize the item box!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Mastered the power to pack in the item box!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "My house has been upgraded!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "My house has reached the highest grade!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Participation for this quest has ended",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "The maximum number of participants has been reached",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "アイテムボックスがいっぱいです",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Not enough money",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "This item is exclusive to Blademasters",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "This item is exclusive to Gunners",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Sent to Item Box",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Hunter registration not completed",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Hunter Registration is complete.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Unable to return to that area.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Warning! You don't have any ammo you can use!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "You've obtained the Gale Piercing.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "No room for any more items.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "You need to get out there and earn some money.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Equipped",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Food type chosen.",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "The food you've chosen has run out.",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Some participants have not finished their preparations.",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "The session at the Great Arena is now over.",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Cannot equip, as there are no empty slots.",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "This gear has no accessories equipped.",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Equipped",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Destroyed",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "新しい称号を手に入れました",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "You can now go to a new Quest area: The Woodland.",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Currently under Great Arena contract.",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "New gear obtained!",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "You had to leave because your host started Dream Training.",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "You had to leave because your Host started redecorating.",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "You had to leave due to a Hunter Lounge arrangement update.",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Unable to refine with your current Hunter Type.",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "They seem to be fast asleep...",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "You got some payment for taking care of the food!",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Request could not be made.",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Removed.",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Left Hunter Haven.",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Left Hunter Haven.",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "You're not qualified to fight in the Great Arena.",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Please take your Extra Quest reward.",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "It seems something's being added...",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "You've obtained new Poogie clothes.",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "The Great Poogie looks very angry!",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "The Woolie looks very angry!",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "$ got angry with you!",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "You made the Poogie angry!",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "The Great Poogie looks very happy!",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "The Woolie looks very happy!",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "$ seems to love it!",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "It seems pretty happy.",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "It seems a little cheerful.",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "They seem very comfortable...",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Mezeporta is facing an Elder Dragon assault.",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "The fortress is facing an Elder Dragon assault.",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "The Elder Dragon assault on Mezeporta has been repelled.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "The Elder Dragon assault on the fortress has been repelled.",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "このクエストへの対戦受け付けは終了しました",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "You can no longer apply for this Caravan Quest.",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "The Caravan Quest application process is complete.",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Caravan Quest initiated.",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Applying for Caravan Quest...",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Failed to initiate Caravan Quest.",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "The Quest Leader has pulled out of the Caravan Quest.",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Timed out...",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "通信エラーが発生しました。",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Initializing Caravan Quest...",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Preparing...",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "The Public Bar can only be used in the Tavern.",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "My Series cannot be accessed from Tavern.",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Maintenance complete.",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Hunter Jewel refined!",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Color changed!",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "You can't go to Mezeporta till your HR is at least 3.",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Hunter Jewel is about to expire.",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "You don't have any Hunter Jewels.",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Can only move around Novice Zone in Hunter Camp.",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Rastas cannot participate in this quest",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Only the Guild Leader can exchange it!",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "猟団に所属していません",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "復帰猟団では使用できません",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "加入申請中のため使用できません",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "狩人珠の有効期限が切れました。",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "狩人珠スキルが利用できません。",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Skill Cuffs are not active in this quest",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Poogie is cheering!",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "交流区ではメゼポルタ広場からマイシリーズは使用できません",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "N Course is Currently Active",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "ハンターライフコースの期限があと{c02}%d日{/c}となりました。",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "エクストラコースの期限があと{c02}%d日{/c}となりました。",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "このクエストでは、クリア後のレジェンドラスタ、\nパートナー、パートニャー報酬はありません",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "≪大闘技会≫の参加資格がないので買えません。",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "毎日特典を付与しました。ＮＰはこれ以上付与できません",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Claimed Daily Bonus",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Today's reward has already been granted",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "アイテムポーチに回収しました",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "追加アイテムボックスに送りました",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Rastas cannot participate in this quest",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Halks cannot participate in this quest",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "秘伝書の特殊効果は、このクエストでは無効です",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "フィーチャー ウェポンは、このクエストでは無効です",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "秘伝食事効果は、このクエストでは無効です",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "秘伝食事の効果が無かった",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "シジルが焼き付いていない装備です",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "シジルボックスがいっぱいで回収できません",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Sent to sigil box",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "武器が壊れました",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "武器のLVが不足してます",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "シジルを生産できるようになった！",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Ｇ級武器とＧ級防具を生産できるようになった！",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "焼き付けました",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "空きスロットが無いので焼き付けできません",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Gzが足りない…",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "回収レシピがありません。",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "極限征伐戦開催中！",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Ｇ緊急クエストが発生しました！",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "適正Ｇ級防具補正は適用されません",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "歌を聴くためのアイテムを所持していません",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "家主がパートナー作成を始めた為、退出しました。",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "武器種が解放されていません",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "パートナー専用ボックスに送りました",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "猟団支援効果は無効になります",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "パローネ大航祭開催中！",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "現在この航路は開催されていません",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "You don't have a Partnya!",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "Sent to Partnya's Item Box.",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Partnyas cannot participate in this quest.",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Partnya Item Box is full.",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "No treasure found on this quest.",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "公認ネットカフェから接続しています。",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "天廊石が装着されていない装備です",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "All reward skills disabled.",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Cannot join the Return World.",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Transcendence cannot be used in this quest.",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "You need the Hunter's Life Course to bring Rasta.",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Not available under Quest contract.",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "このクエストは「猟団プーギー」のスキルが発動しません",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "入門区では利用できません。",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "かんたん操作中は利用できません。",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Removed Try On",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "既に装備しています",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Armor for a different Hunter Type",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Trying On Armor",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "このクエストでは祈歌効果が無効です。",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "パーティーが見つからなかったため、\n自分がリーダーとなりました。\nメンバーが見つかるまでしばらくお待ち下さい。",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "同行者「あり」で入場しました。\n同行メンバーにチャットで「@here」と送信するか、\nフレンドリストからジャンプしてもらって下さい。",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "クイックパーティーは\nＨＲ２から利用できます。",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "ストーリー進行中は利用できません。",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "アイテムボックスにさらに詰め込む力を会得した！",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "一部の装飾品が外せませんでした",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "装飾品が外せませんでした",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "装飾品を外せる武具がありません",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "１人で出発した場合、Ｌラスタ同行券を消費します",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "一部のシジルが外せませんでした",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "シジルが外せませんでした",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "シジルを外せる武器がありません",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "このクエストではシジルは無効です。",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "磁筒ビンを手に入れた。",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "アイテムボックスを整頓する幻の技を習得した！",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "辿異シジルを生産できるようになった！",
+      "target": ""
+    }
+  ]
+}

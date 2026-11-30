@@ -1,0 +1,991 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a18",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "HR5 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "HR5 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "HR7 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "HR1 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "HR1-2 Required",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "HR1-2 Required",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "HR1-2 Required",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "HR1-2 Required",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "HR1-3 Required",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "HR1-3 Required",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Limited to those who posses\nthe \"UnexploredRegionSet\"",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Limited to those who posses\nthe \"Wht Dragon Book\" and\nhas HR4 or Higher",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Limited to those who posses\nthe \"Song of Origin\" and\nKnow the Song",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Limited to those who posses\nthe \"Centenarian Dagger\" Weapon",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Have All Symbol Colors",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Red Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "HR3 or Higher\nRed Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "White Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "HR3 or Higher\nWhite Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Green Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "HR3 or Higher\nGreen Symbol Color Unlocked",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Male Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Female Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Great Sword Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Lance Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Hammer Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Sword & Shield Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Dual Swords Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Light Bowgun Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Heavy Bowgun Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Long Sword Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Hunting Horn Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Bow Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Gunlance Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Sword & Shield & Dual Swords\nLimited Quest",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Great Sword & Long Sword\nLimited Quest",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Lance & Gunlance\nLimited Quest",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Hammer & Hunting Horn\nLimited Quest",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Bowgun Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Bowgun & Bow\nLimited Quest",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Only Ammo and Bottles Allowed",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "No Items Allowed",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "No Armor Required",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Hunter Knife Required",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "100z or Less Required\nYou Poor Hunter!",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Netcafe or N Course",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "HR2 or Higher\nNetcafe or N Course",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "HR2 or Higher\nNetcafe or N Course",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "HR6 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Ice Res -15 or Less Required",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Dragon Res 15 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Dragon Res -15 or Less Required",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "50000z or Higher Required\nYou Rich Hunter!",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "100000z or Higher Required\nYou Rich Hunter!",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "200000z or Higher Required\nYou Rich Hunter!",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "HR4 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "HR3 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Capture Items Prohibited",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Event Code Authentication",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "HR2 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "Hunter Festival Winners Team Only",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Hunter Festival Winners Only\nConsumes 1 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Hunter Festival Winners Only\nConsumes 2 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Hunter Festival Winners Only\nConsumes 3 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "Consumes 1 Capture Proof",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Consumes 2 Capture Proof",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Consumes 3 Capture Proof",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Consumes 1 Part Dstrction Proof",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Consumes 2 Part Dstrction Proof",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Consumes 3 Part Dstrction Proof",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "SP Weapon Required",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Hunter Festival Winners Only\nConsumes 4 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Hunter Festival Winners Only\nConsumes 5 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Hunter Festival Winners Only\nConsumes 10 Festi Tkt",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Consumes 1 Event Assist Tkt",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Consumes 2 Event Assist Tkt",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Consumes 3 Event Assist Tkt",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Progress and Timer",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Progress, Timer and Ammo\nOnly Bottles Items Allowed",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Rasta and Legendary Rasta\nNot Allowed",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Goushu Weapon Required",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "HC Weapon Required",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Evolution Weapons Required",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "RNGoushu Weapon Required",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Master's Weapon Required",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Required 1 or More Goushu Armour Parts",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Required 5 Goushu Armour Parts",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "G Rank Hunters Limited",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "G Weapons Prohibited",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "HC Weapons Prohibited",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Evolution Weapons Prohibited",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Evolution・HC Weapons Prohibited",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Evolution・HC・G Weapons Prohibited",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Tenshou Weapon Limited",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Supremacy Weapon Limited",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Bottle, Ammo and\nSword Crystal Allowed",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Blademaster Limited",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Gunner Limited",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "No Hiden Armour",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Full Hiden Armour Limited",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Full Hiden FX Armour Limited",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Have two Hiden FX Armour",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Tenshou Armour Limited",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Supremacy Armour Limited",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "GR Guild Request\nGR1 Higher Required",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "GR2 Guild Request\nRequired ＧＲ1+",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "GR3 Guild Request\nRequired ＧＲ2+",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "GR4 Guild Request\nRequired ＧＲ3+",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "GR5 Guild Request\nRequired ＧＲ4+",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "GR6 Guild Request\nRequired ＧＲ5+",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "GR7 Guild Request\nRequired ＧＲ6+",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "GR8 Guild Request\nRequired ＧＲ7+",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Hunter Festival Winners Only\nConsumes 1 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "Hunter Festival Winners Only\nConsumes 2 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "Hunter Festival Winners Only\nConsumes 3 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "Hunter Festival Winners Only\nConsumes 4 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Hunter Festival Winners Only\nConsumes 5 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "Hunter Festival Winners Only\nConsumes 10 Festi Gem",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "No Support Hunters\nNo Items Allowed",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "No Support Hunters\nBlademaster Only",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Tonfa Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "No G Weapons\nBlademaster Only",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "G Lv50 Weapon Possessed",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "Must go with Rasta",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Must go with Legendary Rasta",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "Must go with Partner",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "Must go with Partnya",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Must go with Partnya \nBlademaster Only",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "Consumes 1 Preparation Tkt",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "GR500 or Higher Required",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "No NPCs",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Male Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Female Limited Quest",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Mixed Gender Party Limited",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Once per Character",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Departure Limit",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Success Limit",
+      "target": ""
+    }
+  ]
+}

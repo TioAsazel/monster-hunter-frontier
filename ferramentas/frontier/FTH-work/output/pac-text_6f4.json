@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Pelagus",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Lynian",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Herbivore",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Neopteron",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Brute Wyvern",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Leviathan",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Fanged Wyvern",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Exotic Species",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "？？？",
+      "target": ""
+    }
+  ]
+}

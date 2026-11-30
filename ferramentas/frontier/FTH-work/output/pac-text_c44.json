@@ -1,0 +1,1446 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c44",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "No Skills",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Elemental",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Status Attack",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Affinity",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Defense",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Stun Value",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Flying Wyvern",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Bird Wyvern",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Carapaceon",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Piscine",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Fanged Beast",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Brute Wyvern",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Leviathan",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Elder Dragon",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Minion",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Hot",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Cold",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Morning",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Night",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Breeding Season",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Warm Season",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Cold Season",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Monday",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Tuesday",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Wednesday",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Thursday",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Friday",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Saturday",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Sunday",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Manager",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Balloon",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Dowsing",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Hunter Soul",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Soul Collection",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Guuku's Friend",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Halk's Friend",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Money Expert",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Exp Expert",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Omnivore",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Carving Division",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Sleeping",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Decoy",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Spoilt",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Unity",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Aid",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Rapid Fire Add",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Ult.R Fire Add",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Disable Rapid",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Heat Cannon Add",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Ballista Saver",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Raw Bow Boost",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Raw SnS Boost",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Sonic Bomb Range",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "T.Boost (SnS)",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "T.Boost (DS)",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "T.Boost (GS)",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "T.Boost (LS)",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "T.Boost (Lance)",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "T.Boost (GL)",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "T.Boost (Hammer)",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "T.Boost (HH)",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "T.Change (SnS)",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "T.Change (DS)",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "T.Change (GS)",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "T.Change (LS)",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "T.Change (Lance)",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "T.Change (GL)",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "T.Change (Ham)",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "T.Change (HH)",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "T.Change (LBG)",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "T.Change (HBG)",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "T.Change (Bow)",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Length Up",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Shelling Change",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Note Change 1",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "Note Change 2",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Note Change 3",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Arc Shot Change",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Rarity Change",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Shelling Change",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "T.Boost (Bow)",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Cat Breeder",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Shot Change",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Unsheath (GS)",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Unsheath (Hammer)",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Unsheath (Lance)",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Unsheath (SnS)",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Unsheath (DS)",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Unsheath (LS)",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Unsheath (HH)",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Unsheath (GL)",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Unsheath (Tonfa)",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "T.Boost (Tonfa)",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Fanged Wyvern",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Unsheathd Walk",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "T.Boost (SAF)",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "T.Boost (HBG)",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "GS Up",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "HBG Up",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Hammer Up",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Lance Up",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "SnS Up",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "LBG Up",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "DS Up",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "LS Up",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "HH Up",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Gunlance Up",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "Bow Up",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Tonfa Up",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "SAF Up",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "Magspike Up",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "Wait Time",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "Duration",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Fire Res",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "Water Res",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "Ice Res",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "Thunder Res",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Dragon Res",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Healing",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "Heroics",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "Element",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "Move Speed",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Element",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "Affinity",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "Stun",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "Healing",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "All Res",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "-------",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Rapid Norm LV1",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "Rapid Norm LV2",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "Rapid Prc LV1",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "Rapid Pel LV1",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "Rapid Crag LV1",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "Rapid Fire S.",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Rapid Water S.",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "Rapid Tnd S.",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Rapid Ice S.",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "Ult.R. Norm LV1",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Ult.R. Norm LV2",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "Ult.R. Prc LV1",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Ult.R. Pel LV1",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Ult.R. Crag LV1",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "Ult.R. Fire S.",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "Ult.R. Water S.",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "Ult.R. Tnd S.",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Ult.R. Ice S.",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Normal Norm LV1",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Normal Norm LV2",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "Normal Prc LV1",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Normal Pel LV1",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "Normal Crag LV1",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "Normal Fire S.",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "Normal Water S.",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Normal Tnd S.",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "Normal Ice S.",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "(SnS) Slide",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "(SnS) Shield B.",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "(SnS) Beam Slash",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "(DS) Frontflip",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "(DS) Rush Slash",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "(DS) Sharpening",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "(GS) Upswing",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "(GS) Rotation",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "(GS) Guard Slash",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "(LS) Piercing",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "(LS) Upswing",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "(LS) Retreating",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "(Lance) Shield",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "(Lance) Charge F",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "(Lance) Drill",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "(GL) Rush Thrust",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "(GL) Horizontal",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "(Hammer) B.Ball",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "(Hammer) Upswing",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "(Hammer) C. Move",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "(HH) Musical",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "(HH) Beatdown",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "(Bow) Pierce",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "(SnS) Length",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "(Lance) Length",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "[Normal] Shells",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "[Spread] Shells",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "[Long] Shells",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "Note 1 [White]",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "Note 1 [Purple]",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Note 1 [Blue]",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Note 1 [Yellow]",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "Note 1 [Red]",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "Note 1 [Green]",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Note 1 [Cyan]",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "Note 2 [White]",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "Note 2 [Purple]",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "Note 2 [Blue]",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "Note 2 [Yellow]",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "Note 2 [Red]",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Note 2 [Green]",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Note 2 [Cyan]",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "Note 3 [White]",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "Note 3 [Purple]",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "Note 3 [Blue]",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "Note 3 [Yellow]",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "Note 3 [Red]",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "Note 3 [Green]",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Note 3 [Cyan]",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "Arc [Wide]",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "Arc [Narrow]",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "Arc [Bomb]",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "Arc [Slicing]",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "Rarity 1",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Rarity 2",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "Rarity 3",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "Rarity 4",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "Rarity 5",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "Rarity 6",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "Rarity 7",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "Rarity 8",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Rarity 9",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "Rarity 10",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "Rarity 11",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "Rarity 12",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "(Bow) Shoryuken",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "(GS) Length",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "(LS) Length",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "(DS) Length",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "(Hammer) Length",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "(SnS) Inf Slash",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "Cat Breeder",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "(LBG) J Gauge",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "(Cluster) Nuke",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_LSWARD_1",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_HUMMER_1",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "(Lance)Unsheath",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_SWARD_1",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_WSWARD_1",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "(LS)Unsheath",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_HUMMER2_1",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "(GL)Unsheath",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "G_S_DSP_OPEN_ATK_UP_B_TONFA_1",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "(Tonfa) EX Gauge",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "(Pellet) Blunt",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "Unsheathd Walk",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "(SAF) Stun B.",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "(Tonfa) C. Gauge",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "(SAF) Guard",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "(SAF) Ch.Move",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "(LS) Blink",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "(HBG) Nuke Clust",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "技強化[重銃]Lv2",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "技強化[重銃]Lv3",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "GS Up",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "HBG Up",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "Hammer Up",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "Lance Up",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "SnS Up",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "LBG Up",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "DS Up",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "LS Up",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "HH Up",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "Gunlance Up",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "Bow Up",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "Tonfa Up",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "SAF Up",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Magspike Up",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "Wait Time",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "Duration",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "Fire Res",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "Water Res",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "Ice Res",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "Thunder Res",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Dragon Res",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Healing",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "Heroics",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "Element",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "Move Speed",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "Attack",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "Element",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "Affinity",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "Stun",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "Healing",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "All Res",
+      "target": ""
+    }
+  ]
+}

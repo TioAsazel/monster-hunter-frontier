@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_274",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Select what you want to check.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Select the type of item you want\nto check.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Select the type of title you want\nto check.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Select the title you wish to use.\n\n                        {k03}: Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Is this the title you want to use?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Select the type of weapon you\nwant to check.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Select the type of armor you\nwant to check.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "No corresponding weapons.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "No corresponding armor.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Select the nickname you wish to use.\n\n                        {k03}: Info",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "その通り名称号でいいですか？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "通り名称号の詳細を確認して\nください。\n                        {k03}：戻る",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "通り名称号を確認してください。\n\n                        {k03}：詳細",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "通り名称号の詳細を確認して\nください。\n                        {k03}：戻る",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Maintenance conditions not met.\nCannot use.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Use Guild Contribution Points (GCP)\nto renovate the interior of your\nHunter House.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Switch purchased themes.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Replace individual parts of themes\nyou have purchased.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Select theme you wish to purchase.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Select theme you wish to use.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Select parts you wish to change.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "確認したいお知らせを\n選択してください。",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "%sの操作方法や\n教官からのアドバイスなどを\n確認します。",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "%s、%s\nの極意を確認します。",
+      "target": ""
+    }
+  ]
+}

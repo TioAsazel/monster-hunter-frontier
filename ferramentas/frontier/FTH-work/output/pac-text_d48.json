@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d48",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Buy how many?\n\n\t~B00Purchase",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Purchase for %dGm?",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}Select the item to purchase.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}購入するアイテムを選択して下さい。\n\n{c06}装填可能！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}購入するアイテムを選択して下さい。\n{c02}アイテムポーチがいっぱいです。\n(２０種類以上は持てません)",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "%7d Gm",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%7dGm",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Road Skill Discount",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "エクストラコース割引",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "タワースキル&エクストラコース割引",
+      "target": ""
+    }
+  ]
+}

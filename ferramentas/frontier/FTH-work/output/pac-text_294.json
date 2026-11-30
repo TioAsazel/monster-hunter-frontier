@@ -1,0 +1,391 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_294",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Public Bar Select",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "No.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Message",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Party",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Stay No.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Name",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ID",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "接続状態",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Weapon",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "  Rank",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Target",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "RP",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Recruit Members",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Message：",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Confirm",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Member Details",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Select     ：Sort",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Members Currently in Bar",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "封",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "HR Reqs:",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Target：",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Message：",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Public Bar Search",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Start Search",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Group Search Results",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "現在地：",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Current Location",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "None Registered",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{c09}Checking…",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{/c}Mezeporta",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{c11}On Quest",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{/c}Village",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{/c}Public Bar",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{/c}Online",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{c10}Offline",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Delete",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Online mark",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Group Members:",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Title：",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "武器：",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Color ：",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "大闘技会：",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Wins",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Comment：",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Main Body",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Send",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Mark",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Friend List",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Guild List",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Keyboard Input",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Choose the Exchange Bar you want\nto enter. The Message represents\nthe objective and playstyle.",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Choose the Public Bar you want\nto enter. The Target represents\nthe hunting quarry.",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Search results have exceeded 99…",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Search Public Bars in Tavern.\nThe search extends to all Worlds,\nand can yield up to 100 results.",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Subject",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Date",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Save",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "You may choose the Message\nas there are no hunters\nthat have entered the Bar.",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Add Item",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Exchange Bar Select",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "狩猟技会場",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "募集文詳細：",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "募集文詳細を選択時に確認できる\n詳細内容を作成します。\n（最大で全角５０文字まで）",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "この募集文詳細で\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Public Bar Info",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "GR",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "  Rank",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Quick Party",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "※Quick Parties Excluded",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "{/c}メゼフェス",
+      "target": ""
+    }
+  ]
+}

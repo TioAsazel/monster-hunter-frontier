@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_pond/description",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "グークたちの遊び場となる\n水場。泳ぐとホッとする。\n≪きほんシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "砂漠のオアシスを模った水場。\nハンターさんの憩いの場。\n≪ミニチュアシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "シンプルでクールな水場。\n少し大人になった気がする。\n≪シックシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "小さな花を思わせる水場。\n水玉模様がおしゃれ。\n≪ラブリーシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "お城の形をした水場。\n見張りは居ないので安心。\n≪砦シリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンの噴水。\n心地良い音に癒される。\n≪ガーデンシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりの水場。\n歯車の仕掛けがおしゃれ。\n≪からくりシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "うっかり飲みたくなる\nしゅわしゅわソーダ。\n≪お菓子シリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ラヴィエンテをモチーフ\nにした愉快な水場。\n≪モンスターシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "あま～い、あま～い\nハチミツたっぷりな池。\n≪採集シリーズ≫",
+      "target": ""
+    }
+  ]
+}

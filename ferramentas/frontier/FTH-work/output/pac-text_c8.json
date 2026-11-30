@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ハンターさん、お疲れ様ですニャ。\n探索は順調かニャ？\n何か必要なものがあれば、\nボクがジェムと交換するニャ！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "気をつけて行くのニャ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "あっハンターさん！\nこの先はちょっとマズい感じがするのニャ。\nイヤ～な寒い空気がココまで流れてきてるニャ。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "かなりの「テダレ」じゃないと、突破は難しいと思うニャ。ヤツと戦うというニャらバンゼンの準備を整えていくことニャ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "If you need something,\nI will exchange them for gems nya!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "あっそうだニャ！\nこの先の扉は{c02}一度進んだら戻れない{/c}みたいニャ。\nクレグレも気をつけて行くのニャ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Nya? Not enough preparation?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Please be careful on your way, nya!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ハンターさん、はじめましてですニャ。\n天廊調査の頼れる味方、{c05}≪天廊ネコ≫{/c}とはボクのことだニャ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "本来ならば、天廊調査をする人にジェムと交換で必要な物をお渡しするのがボクのおしごとニャんですけど、",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "This time it is still in the sky corridor survey\nAs an unfamiliar hunter's senpai\nI'll teach you how to take a step!\nNice to meet you!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "First of all, the place where we are now, this is inside the heavenly corridor. \nApparently, there are traps here and there, so it's a really cool place.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "For example, I want you to see the stairs that have just come up.\nWhen you go up the stairs, the door closes, so once you go upstairs, you can't go back down.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "だけど、安心するニャ。\nこのあたりは特別で、調査の結果、安全が確保されているとギルドの人が言っていたニャ。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "So, learn the Kihon of the sky corridor survey here,\nI want you to use it for future research.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Well then, let's start right away!\nI will teach you the important things each time, so\nAnyway, let's go dong dong!",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Hunter, thank you for your hard work.\nWould you like to hear about the sky corridor again?",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "It seems that Felyne hasn't returned yet. I'm worried ...",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Nya! Hunter,\nIt looks like you're having trouble investigating, right?\nTo help the hunter who is in trouble\nMy work.\nI want my gem to be useful for investigation.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "I'm in trouble.\nIt looks like there is a lost Felyne.\nHunter, please.\nI want you to use this gem to find the lost Felyne.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Nya! Hunter,\nIt looks like you're having trouble investigating, right?\nThe future is extremely dangerous!\nTake this gem and get ready!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "あっハンターさん！\nこの先はちょっとマズい感じがするのニャ。\nイヤーなピリピリした空気がココまで流れてきてるニャ。",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_db4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sharp Level UP",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Skill Rank UP",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Attack Up",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Element・Status UP",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Critical Distance UP",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Coatings UP",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Defense Up",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Damage Reduction",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Health Recovery",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "G Armor Effect",
+      "target": ""
+    }
+  ]
+}

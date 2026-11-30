@@ -1,0 +1,5 @@
+index,source,target
+0,会話イベント,
+1,{c02}【Yes】{/c}　　No,
+2,{/c}　Yes　　{c02}【No】,
+3,Next,

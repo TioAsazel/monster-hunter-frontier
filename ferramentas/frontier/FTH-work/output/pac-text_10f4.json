@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{j}何も起こらなかった{j}どこかのドアが開いたようだ(仮",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{j}何も起こらなかった{j}乗っている間だけ反応するようだ(仮",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{j}何も起こらなかった{j}遠くで何かが崩れた音がした…(仮",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{j}何も起こらなかった{j}遠くで水の流れる音がする…(仮",
+      "target": ""
+    }
+  ]
+}

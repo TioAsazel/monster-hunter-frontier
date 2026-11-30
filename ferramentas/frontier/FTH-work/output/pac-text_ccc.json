@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_ccc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Listen to Basics",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Listen to Skill Info",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Rename Partner",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Change Partner Persona",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Dismiss Partner",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "You don't have a Partner!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}パートナーと別れます。\n{c02}パートナー専用ボックス内のアイテム、\nスキルやステータスなどのこれまで育成した\nデータは全て消去されます。\n{/c}\nよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}パートナーと別れます。\n{c02}消去された内容は、もとに戻すことができません。{/c}\n\n本当によろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "パートナーと別れました",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}パートナーの愛称を変更することができます。\n\n愛称の変更には{c02}%s{/c}が１枚必要です。\n\n{c02}%s{/c}１枚を消費して、\nパートナーの愛称を変更しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}一度決定すると、修正する際には\n再度{c02}%s{/c}が必要となります。\n\n愛称を決定してもよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{/c}パートナーの性格を変更することができます。\n\n性格の変更には{c02}%s{/c}が１枚必要です。\n\n{c02}%s{/c}１枚を消費して、\nパートナーの性格を変更しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{/c}一度決定すると、修正する際には\n再度{c02}%s{/c}が必要となります。\n\n性格を決定してもよろしいですか？",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "パートナーの愛称を変更しました",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "パートナーの性格を変更しました",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "アイテムが不足しています",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "現在の性格と同じです",
+      "target": ""
+    }
+  ]
+}

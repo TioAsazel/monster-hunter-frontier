@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_fd4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Left Arm",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Right Arm",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Tail",
+      "target": ""
+    }
+  ]
+}

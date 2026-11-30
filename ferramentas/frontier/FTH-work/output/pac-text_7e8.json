@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_7e8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Leave Guild",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "猟団長を委任されることを許可するかどうか設定できます。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "猟団長を委任されることを許可します。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c02}猟団長を委任されることを拒否します。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "入団の「許可」「拒否」を選択して、決定してください。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "猟団員の募集を許可します。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c02}猟団員の募集を拒否します。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "同盟の募集を許可します。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c02}同盟の募集を拒否します。",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "同盟加入の「許可」「拒否」を選択して、決定してください。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "入団の「許可」「拒否」を選択します。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "勧誘中のハンターの確認と管理を行います。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%sさん(勧誘:%s)の勧誘管理を行います。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "勧誘者が退団したため、本勧誘は無効になっています。",
+      "target": ""
+    }
+  ]
+}

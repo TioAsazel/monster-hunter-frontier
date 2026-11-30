@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d60",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "古宝品",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "古宝品有効期間",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "(%04d/%02d/%02d～%04d/%02d/%02d)",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k3} 古宝品を送る",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k11} 古宝品受取履歴",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k4}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k7}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "通信中・・・",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "古宝品受取履歴",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%04d/%02d/%02d",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k01}Close",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "古宝品を送る",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "%s %d/%d",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Member",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Comment",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "History",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "この古宝品を",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "へ送ります。",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Is this OK?",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "  No",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "%s【%s・%s】",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "「%s」",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "通信エラーです。",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "猟団員へ送る古宝品を選んでください。（2個以上の所持が必要）",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "古宝品を送る猟団員を選んでください。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "コメントを選んでください。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "クエスト中は操作できません。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "猟団員一覧",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "猟団に加入していないか\n送る相手がいません。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "コメント一覧",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "古宝品情報はありません。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "所持古宝品一覧",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "古宝品は有効ではありません。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "古宝品を送りました。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "相手はこの古宝品を持っているようです。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "%sを手に入れた！",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "古宝品の受取履歴を表示します。（最新順）",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "古宝品の受取履歴はありません。",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "選択",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "古宝品は%d個までしか持てません。",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "古宝品は１種類ごとに\n%d個までしか持てません。",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "手に入れた古宝品",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "古宝品収集ボーナス発動！【%s】",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "使用不可",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "→",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "！レベルが下がってしまいます！",
+      "target": ""
+    }
+  ]
+}

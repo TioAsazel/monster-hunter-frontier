@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_668",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "?????",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Keyboard",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Mouse",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Gamepad",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Exit",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Undo",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Control Guide",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c05}Setting ①",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c05}Setting ②",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c05}Setting ③",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k4}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k7}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Settings",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Button Assignment",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Analog Stick",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Analog Sensitivity",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Left Click",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Right Click",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "ホイール押し",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ホイール前回転",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ホイール後回転",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "ホイール押し前回転",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ホイール押し後回転",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "マウス移動",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Please Enter",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "左ボタン押し\n（Shift押下時）",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "ホイール回転\n（Ctrl押下時）",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "左ボタン押し",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "右ボタン押し\n（武器収納時）",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ホイール回転",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "右ボタン押し\n（武器出し時）",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "ホイール回転\n（Alt押下時）",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "マウス移動",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Test",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Test Mode",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Hold to end",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Enter key",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Please insert pad",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "2 or more pressed",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Unassigned",
+      "target": ""
+    }
+  ]
+}

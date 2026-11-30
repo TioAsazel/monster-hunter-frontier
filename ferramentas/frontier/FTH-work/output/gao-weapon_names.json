@@ -1,0 +1,1296 @@
+{
+  "metadata": {
+    "source_file": "mhfgao.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "gao/weapon_names",
+    "fingerprint": "a012ba94fbc9d090"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Cat Bone Pick",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Cat Paw Punch",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "レイアネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "レウスネコブレイド",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ディアネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "レックスネコ轟槌",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "覇剣ネコカムトルム",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ドスブルネコタスク",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ギルドネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ボーンネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "アイアンネコソード",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "マカネコピック",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "巨大ネコどんぐり",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ランポスネコピック",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "マキワリネコ斧",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "フルフルネコチクリ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "神ネコ剣ピカゴロ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "金色ネコノカラクリ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "クックネコカッター",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ワンドネコ＝ダオラ",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "カイザーネコメイス",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ガノスネコボード",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ブルーネコカッター",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ハートネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ルナネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "チャームネコチクリ",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "ソウルネコブレイド",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ソルネコブレイド",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "荒くれネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "ヒスイネコボード",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "エスピネコソード",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "カクトスネコソード",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "ペルレネコソード",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ヒプノネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "七色ネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "銀色ネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "ヴォルネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "マグマネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "ベルネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "ホープネコソード",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "ホープネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ゴゴネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "バンデネコソード",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "ネコの花団子・赤",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "ネコの花団子・青",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ネコの花団子・黒",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ネコの花団子・白",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "ロンドネコ＝ダオラ",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "ヴァシムネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ジェビアネコレイピア",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "ゲネポスネコピック",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "イーオスネコピック",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "ベルドラネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "神楽ネコ鈴",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "神座ネコ鈴",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "ゴールドネコソード",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "シルバーネコソード",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ブロンズネコソード",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "テンロウネコソード",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "レグヌムネコソード",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "つっぱりネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ロロネコフォーク",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "レイネコフォーク",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "エンプレネコメイス",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "ステイルネコソード",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "たるネコばくだん",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "ソラダケネコステッキ",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "モモダケネコステッキ",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "投影ネコ打撃弓",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "約束されたネコの剣",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "ガニアネコソード",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "ファルノネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "ゼルネコソード",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "ポカラネコソード",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "アカタマネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "ミドタマネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "ツリネコハンマー・青",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ツリネコハンマー・赤",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "ツリネコハンマー・黄",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "アミネコソード",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "ペンペンネコペーパー",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "ラヴィネコソード",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "ラヴィネコソード：狂",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "アビネコソード",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "ギアネコソード",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "キャロネコソード",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "お祭りネコハンマー",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "テンロウネコロッド",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "キャラバンネコ鎚",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "ペリネコソード",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "カロテネコソード",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "青たるネコばくだん",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "台湾版",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "東装ネコ剣・天晴",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "東装ネコ剣・北国",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "東装ネコ槌・奥羽",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "東装ネコ槌・江戸",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "東装ネコ剣・尾張",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "東装ネコ槌・浪速",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "東装ネコ槌・陰陽",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "東装ネコ槌・伊予",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "東装ネコ槌・筑紫",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "グークネコポコポコ",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "千歳ネコ神楽",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "エヴォネコソード",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "軌跡ネコノ剣・蒼",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "軌跡ネコノ剣・紅",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "軌跡ネコノ剣・暗",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "軌跡ネコノ剣・茜",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "軌跡ネコノ剣・菊",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "軌跡ネコノ剣・桜",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "軌跡ネコノ剣・空",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "軌跡ネコノ剣・宵",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "軌跡ネコノ剣・白",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "軌跡ネコノ剣・藤",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "軌跡ネコノ剣・陽",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "軌跡ネコノ剣・地",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "軌跡ネコノ斧・蒼",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "軌跡ネコノ斧・紅",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "軌跡ネコノ斧・暗",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "軌跡ネコノ斧・茜",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "軌跡ネコノ斧・菊",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "軌跡ネコノ斧・桜",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "軌跡ネコノ斧・空",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "軌跡ネコノ斧・宵",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "軌跡ネコノ斧・白",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "軌跡ネコノ斧・藤",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "軌跡ネコノ斧・陽",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "軌跡ネコノ斧・地",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "ネコ原初の火",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "聖女ネコの旗",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "でか焼鳥ニャ！",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "ダミー",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "ダミー",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4e8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "[Recipe 1]",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "[Recipe 2]",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "[Recipe 3]",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Recipe 1",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Recipe 2",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Recipe 3",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c02}Not Combined{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Combo Results",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Combo Fee",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Today's Combos Updated",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "P Cost",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "CP Cost",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Result",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Fee",
+      "target": ""
+    }
+  ]
+}

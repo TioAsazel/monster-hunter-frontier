@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/help/topic",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "About Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "About Diva Defense",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "About Guild Interception",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "About Strategies",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "About Special Guild Hall",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "About Tokotoko Partnya",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "About Uruki Pachinko",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "About Volpkun Together",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "About Guuku Scoop",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "About Nyanrendo",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "About Panic Honey",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "About Dokkan! Battle Cats",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "About Point Exchange",
+      "target": ""
+    }
+  ]
+}

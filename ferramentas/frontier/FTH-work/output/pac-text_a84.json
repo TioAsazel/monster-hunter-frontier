@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a84",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "――――――――――――――――――――――――――――",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "×２",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c50}≪Ａ級 ＷＴＤ≫{c49}",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c48}≪Ｂ級 ＷＴＤ≫{c49}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c51}≪Ｃ級 ＷＴＤ≫{c49}",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{c50}Over Rank Penalty Applied{c49}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%4dｚ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k0}Next",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Time Left：%3d",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{c50}ＨＲＰを上げる条件が満たされていません{c49}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c50}ＨＲＰは現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c50}ＨＲはこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c48}ハンターランクが上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{c50}死亡による減額あり{c49}",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c50}Rank correction available{c49}",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{c50}ＳＲＰを上げる条件が満たされていません{c49}",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c50}ＳＲＰは現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c50}ＳＲはこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c48}スキルランクが上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{c50}Rank correction available{c49}",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c55}Over Rank Penalty Negated{c49}",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{c55}ランク補正解除{c49}",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{c55}ランク補正解除{c49}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{SeparateLine -o--<}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{SeparateLine >--o-}",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{SeparateLine --}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{k0}{k1}戻る",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{c48}Ｇランクが上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{c50}Ｇランクはこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{c50}ＧＳＲクラス補正あり{c49}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{c55}ＧＳＲクラス補正解除{c49}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{c48}Ｇスキルランクが上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{c50}ＧＳＲＰは現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{c50}ＧＳＲはこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{c50}ＰＲＰは現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "{c50}PR will not increase any further{c49}",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "{c48}Partner Rank increased!{c49}",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "{c50}武器熟練度は現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "{c50}武器熟練度はこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "{c48}Weapon Rank increased!{c49}",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "{c50}ＰＮＲＰは現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "{c50}PNR will not increase any further{c49}",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "{c48}Partnya Rank increased!{c49}",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "{c50}踏破階数はこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "{c50}これ以上踏破階数を上げるには、{c49}",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "{c50}緊急依頼を受注し調査に向かって下さい{c49}",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "{c50}タワーランクはこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "{c48}タワーランクが上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "{c48}タワースキルポイントを入手しました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "手に入れた古宝品",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "古宝品は１種類ごとに\n１０個までしか保持できません",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "{c02}演習のため、このクエストでは一部の報酬を獲得できません{c49}",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "{c50}武器皆伝度は現在のポイント以下にはなりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "{c50}武器皆伝度はこれ以上上がりません{c49}",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "{c48}武器皆伝度が上がりました！{c49}",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "{k10} Return to Town",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Section:【%s】{k93}%d/%d{k94}",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "{c50}No more hunting points can be earned{c49}",
+      "target": ""
+    }
+  ]
+}

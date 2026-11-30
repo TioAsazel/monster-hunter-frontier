@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d78",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Choose a preset.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Various items can be set.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "設定を終了し、メニューを閉じます。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "All settings on, maximum quality.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Image quality prioritized.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Performance prioritized.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Options can be set at will.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Realistic shadows in Town.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Realistic shadows in Quests.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Things in the distance are softened.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "High Dynamic Range.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Natural appearing shadows.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Light rays appear through tree gaps.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Edges are anti-aliased.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Particles are softened against the background.",
+      "target": ""
+    }
+  ]
+}

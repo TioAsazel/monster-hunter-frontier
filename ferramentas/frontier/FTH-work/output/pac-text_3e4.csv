@@ -1,0 +1,113 @@
+index,source,target
+0,{c02}【Yes】{/c}　　No,
+1,{/c}　Yes　　{c02}【No】,
+2,"Each furniture has a {c20}place where it
+can be placed{c17} (floor, wall, ceiling).
+
+Therefore, it is not possible to place
+ceiling furniture on the floor.
+
+※Some can be placed on any floors,
+　walls, and ceilings.",
+3,"There is a maximum total of
+{c20}50 furnitures{c17} that can be placed
+in My Gallery, including floor,
+walls and ceiling.
+
+The Gallery Warehouse can store
+up to {c20}100 furnitures{c17} in total.
+
+※Not 100 types, it's {c05}[{c20}100 furnitures{c05}]{c05}{c17}!",
+4,"If you place an Armor Stand in the
+Gallery, you can {c20}decorate it{c17} with the
+equipment you have.
+
+After placing the Armor Stand in the
+Gallery, move the cursor over it,
+press {K000} and select {c20}""Change Clothes""{c17}
+from the submenu.
+
+Then it will be displayed the {c20}armors
+you have{c17}, so you can select it and
+equip it in the Armor Stand.
+
+※Armor Stand with weapon type's
+　name can only be equipped with that
+　weapon's type.",
+5,"If you select {c20}""Rotation""{c17} from the submenu,
+you can see the display status of the
+Armor Stand.
+
+　{c20}Auto Rotate/Stationary{c17}
+
+You can choose one of them.
+※The rotation's direction cannot be
+　selected.
+
+Be aware that you can place {c20}up
+to 5 Armor Stand in the Gallery
+at the same time{c17}, regardless of
+the amount you have.",
+6,"If you switch to Camera Control Mode,
+you can see the Gallery from a {c20}free
+perspective{c17} that is different from the
+usual hunter's perspective.
+
+You can move the perspective to any
+position, so if you have some close
+friend hunters, it might be fun to pose
+in front of your collection.",
+7,"This mode allows you to view the
+Gallery from the same perspective
+as during the quest.
+
+Once you've created your favorite
+layout, roam the laid-out space and
+admire your precious collection.",
+8,"{c20}Buy{c17} furnitures to decorate My Gallery.
+
+Furnitures can be bought form the
+""{c20}General Store{c17}"" in Mezeporta Square,
+press {K000} in front of the {c20}Gallery
+Warehouse{c17} to the left of My Gallery's
+entrance and take it out from the
+""{c20}Remove Furniture{c17}"" option.
+
+Use the Operation Mode on the upper right
+of the screen to switch to ""{c20}Furniture
+Control{c17}"", the character will be gone,
+try {c20}moving the furniture{c17} using the
+{c20}Operation Guide{c17} at the bottom left
+of the screen.
+　　　　　　　　{c05}…However (Next Page){c17}",
+9,"If other Hunter besides you enter the
+Gallery while you are placing the
+furniture, an {c20}exit advisory message{c17} will
+be displayed.
+
+To continue placing the furniture, the
+other Hunter needs to {c20}leave{c17}. Also, notice
+that you will be required to leave {c20}any
+Warehouse menu{c17}.
+
+While you are in this state, other Hunters
+won't be able to enter until you press {K259}
+to switch the Operation Mode.
+
+　　　　　　　　　　{c05}（Next Page）{c17}",
+10,"If you are not carrying any furniture,
+as soons as you switch to ""{c20}Furniture
+Control{c17}"" with {K259}, a {c20}cursor{c17} will be
+displayed.
+
+If you want to move the furniture in the
+Gallery, align the pointer with the
+furniture and press {K261} {c20}to hold and
+move the furniture{c17}.
+
+If you {c20}position{c17} the pointer in a furniture
+and press {K262}, the Submenu will
+be displayed.
+
+If you press {K262} in an empty space,
+the Warehouse menu will be displayed.",

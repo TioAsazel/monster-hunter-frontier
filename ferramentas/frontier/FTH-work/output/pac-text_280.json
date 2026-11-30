@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_280",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Monster Material",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Biological",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Ore",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Food/Medicine",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Support",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Books/Tickets/Coins",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Decorations",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Other",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Total Owned: %3d%",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "？？？？？？？？？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "No corresponding items.",
+      "target": ""
+    }
+  ]
+}

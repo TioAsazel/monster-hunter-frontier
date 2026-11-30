@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f1c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k200}　Diagonal Thrust/Note 2",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k216}　Hilt Stab/Note 3",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k229}　Left Swing/Note 1",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k237}　Right Swing/Note 1",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k289}　Encore※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k381}　Sakura Note※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k150}　Perform/Switch Strike",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k70}　Dodge",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k131}　Sheathe",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{k200}　Diagonal Thrust/Note 3",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k216}　Hilt Stab/Note 1",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{k230}　Note 1",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{k229}　Left Swing/Note 2",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{k237}　Right Swing",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k289}　Encore※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{k381}　Sakura Note※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{k150}　Perform/Switch Strike",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{k70}　Dodge",
+      "target": ""
+    }
+  ]
+}

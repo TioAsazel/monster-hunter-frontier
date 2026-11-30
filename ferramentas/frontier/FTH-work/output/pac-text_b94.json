@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b94",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Flora",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Guinelle",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Natasha",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Tiala",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Uwel",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Frau",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Taizo",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Lea",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Keith",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Circa",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Edward",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Leila",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Kaiji Ito",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Man in Coat",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Chloe",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Man in Coat",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Jeanne",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Mordred",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Siegfried",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Astolfo",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Graham",
+      "target": ""
+    }
+  ]
+}

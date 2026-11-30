@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_230",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "大変申し訳ありませんが",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c02}クエストの受注期限が切れています。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "再度、この特別イベントに挑戦するには",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "新しいイベントコードを入手して",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "認証を受けなおさなくてはなりません。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "クエストの受注期限",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1f8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "我らが四姉妹の敵ではなかったな。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ですが、これで終わりなのでしょうか？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "いや、こやつまだ息がありそうです…。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "まだ終わってはいないということか…。",
+      "target": ""
+    }
+  ]
+}

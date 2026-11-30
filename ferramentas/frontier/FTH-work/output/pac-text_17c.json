@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_17c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "…ズビャギン様、ヤツは弱ってきたようですぜ。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "最後のトドメだけ参加して報酬をいただく作戦。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "流石でございます、ズビャギン様。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "がっはっは！そうであろう、そうであろう！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ズ、ズビャギン様！大変でございます！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ん、どうした？",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "コヤツには特別な褒賞品があり…、",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "それは貢献度合で内容が変わるそうであります！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "なぬーっ！そんなチビチビやっとれんわ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "まぁ、そう言われずに今からでも…。",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "行かぬ。努力はワシの一番嫌いな言葉だ。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "…ズビャギン様、スネちゃったんですね。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "…しょうがない、せっかくだから参加するか。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ホッ。",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "がんばりましょう！",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "ズビャギン様、ちゃんと働いてくださいね。",
+      "target": ""
+    }
+  ]
+}

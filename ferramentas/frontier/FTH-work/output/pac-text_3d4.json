@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3d4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "同じ区の他のメゼポルタ広場に\n移動します。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "別の区のメゼポルタ広場に移動します。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "クエストボードの手前に移動します。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "求人板の手前に移動します。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "自分の所属している猟団の\n猟団部屋へ移動します。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "自分のマイハウスへ移動します。\n（求人区では使用できません）",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "武具工房へ移動します。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "くじを引きに武具工房へ移動します。",
+      "target": ""
+    }
+  ]
+}

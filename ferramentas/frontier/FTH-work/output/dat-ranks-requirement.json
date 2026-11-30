@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/ranks/requirement",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Unknown",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HR1～",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "HR2～",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "HR3～",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "HR4～",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "HR5～",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "HR6～",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "HR7～",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "GR1～",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "GR100~",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "GR200~",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "GR400~",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "GR600~",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "GR800~",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "GR999",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Unknown",
+      "target": ""
+    }
+  ]
+}

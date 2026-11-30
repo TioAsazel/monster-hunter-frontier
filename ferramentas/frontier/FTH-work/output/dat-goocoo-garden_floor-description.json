@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_floor/description",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "蝶々や小鳥も集まる芝生。\nグーク型の飾りがポイント。\n≪きほんシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "狩り場をモチーフにした床。\nモンスターは出ない。\n≪ミニチュアシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "レースで縁取られた床。花の\n飾りがおしゃれのポイント。\n≪シックシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "グーク柄のキュートな床。\n飾りのリボンがポイント。\n≪ラブリーシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "数々の戦歴を感じられる、\nちょっぴり物々しい床。\n≪砦シリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンの芝生。季節の\n草花でいつもふかふか。\n≪ガーデンシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりの床。床下は\nどうなっているんだろう…。\n≪からくりシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "うっかりかじりたくなる\nさくさくビスケット。\n≪お菓子シリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "モンスターの飾りが\n付いたおしゃれな床。\n≪モンスターシリーズ≫",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "風流な滝のある池。\n心地良い音が響く…。\n≪採集シリーズ≫",
+      "target": ""
+    }
+  ]
+}

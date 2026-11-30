@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_630",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Game Settings",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Key Settings",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Mouse Settings",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Cursor Settings",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Sound",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Volume (BGM)",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "(SE)",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Screen Brightness",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Reset Settings",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Return",
+      "target": ""
+    }
+  ]
+}

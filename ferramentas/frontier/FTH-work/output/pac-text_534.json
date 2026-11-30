@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_534",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Item Rotation",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Switch to View Control",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Switch to Item Control",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Zoom",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Switch to Normal View",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Switch to Character Control",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "View Help",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Close Help",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Exit Edit Mode",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{K259}Switch Mode",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Character Control",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Camera Controls",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Furniture Control",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{K000}Sit Down",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{K000}Stand Up",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k306}Help",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{K260}3D Move：",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Hor.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Ver.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Rotation",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{K263}{K264}{K265}{K266}Camera Control",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{K267}{K268}{K269}{K270}Move Cursor",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{K261}Take Furniture",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{K262}Sub Menu",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{K267}{K268}{K269}{K270}Move Furniture",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{K261}Put Furniture",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "No entry allowed!",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "{K262}Warehouse Menu",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{K297}Speed Up",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "{i110}",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "{i111}",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "{i112}",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "{i113}",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "{i118}",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "{K267}{K268}{K269}{K270}Furniture Control",
+      "target": ""
+    }
+  ]
+}

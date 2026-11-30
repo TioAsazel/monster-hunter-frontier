@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Buy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Sell",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunter Bento",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Packed a 4 Person Bento.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Made a 4 Person Meal.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Eat it on the way to the quest for vigor!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Do you want to cook this?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Bento was %s",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "a double punch of flavor!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "healthy and delicious!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "not very filling... but tasty!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "unremarkable",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "subtly flavored.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "so disgusting you feel you might be sick...",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "beyond your understanding.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "の料理になるニャ。いいのかニャ？",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c05}About the Hunter Bento!{/c}",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "・Bento will be served to all the participants",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "　of the quest you took!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "　Finish your meal along the way!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "・If you leave, the bento will be confiscated!",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "　It won't have effect in someone else's quest!",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "　To remake it, provide the ingredients again!",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "・Secret lunch boxes are immediately",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "　confiscated for competitive quests!",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "・Eating at \"My House\" is prioritized!",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "　",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "      Bento　　　 My Lunch　　　  Stop",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Bento　　　{c09}My Lunch　　　{/c}Stop",
+      "target": ""
+    }
+  ]
+}

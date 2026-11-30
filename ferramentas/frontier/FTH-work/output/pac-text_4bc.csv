@@ -1,0 +1,21 @@
+index,source,target
+0,"How many pieces of raw meat do
+you wish to use?
+{k00}: Confirm",
+1,Select a Meowka Pot.,
+2,OK to proceed with harvest?,
+3,"OK to go ahead and start
+planting?",
+4,Complete Task %3d,
+5,Found {c02}%s{/c},
+6,Let the owner know you've found a lost item.,
+7,Got {c02}%s{/c},
+8,Sent to the item box,
+9,Item box was full,
+10,Secret Metal Box,
+11,Secret Handbag,
+12,Secret Backpack,
+13,Secret Bag,
+14,Secret Little Bag,
+15,Secret Cloth,
+16,Give{c02} %s {/c},

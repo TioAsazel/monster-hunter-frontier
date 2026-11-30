@@ -1,0 +1,1296 @@
+{
+  "metadata": {
+    "source_file": "mhfgao.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "gao/armor_mail",
+    "fingerprint": "a012ba94fbc9d090"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "どんぐりネコメイル",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "レイアネコメイル",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "レウスネコメイル",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ディアネコメイル",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "レックスネコメイル",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "アカムネコウルンテ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ファンゴネコベスト",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ギルドネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "ボーンネコメイル",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "アロイネコメイル",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "フルフルネコエプロン",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "キリンネコベスト",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "黒子ネコノ装束",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "クックネコウェア",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "クシャナネコディール",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "カイザーネコローブ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "ガノスネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "ブルーネコウェア",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ハートネコメイル",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ルナネコメイル",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "チャームネコエプロン",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ソウルネコメイル",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ソルネコメイル",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "荒くれネコメイル",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ヒスイネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "エスピネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "カクトスネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ペルレネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "ヒプノネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "七色ネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "銀色ネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "ヴォルネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "マグマネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ベルネコメイル",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "ホープネコメイル",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "ゴゴネコメイル",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "バンデネココート",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "天日ネコ羽織・赤",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "天日ネコ羽織・青",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "天日ネコ羽織・黒",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "天日ネコ羽織・白",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ダオラネコディール",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "ヴァシムネコメイル",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "ジェビアネコメイル",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "ベルドラネコメイル",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "神楽ネコ【胸当て】",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "神座ネコ【胸当て】",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "テンロウネコメイル",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "レグヌムネコベスト",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ネコのしましま水着",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "つっぱりネコ学ラン",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ロロネコメイル",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "レイネコメイル",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "エンプレネコローブ",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "ステイルネコメイル",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "たるネコのからだ",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "ソラダケネコポンチョ",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "モモダケネコポンチョ",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "赤原礼装ネコメイル",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "騎士王ネコメイル",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "ガニアネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ペンペンネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "東装ネコ半被・金",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "東装ネコ半被・青",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "ファルノネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "アルテラネコメイル",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "ポカラネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "カエルネコスーツ・緑",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "カエルネコスーツ・桃",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "ネコシャツ・青魚",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "ネコシャツ・赤魚",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "ネコシャツ・黒魚",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "アミネコメイル",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "ラヴィネコメイル",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "ラヴィネコメイル：狂",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "アビネコベスト",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "ギアネコベスト",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "ラパンネコドレス",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "お祭りネコベスト",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "ワンスネコメイル",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "青気球ネコベスト",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "ペリネコメイル",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "ラビンネコドレス",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "青たるネコのからだ",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "グークネコメイル",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "千代ネコノ装束",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "エヴォネコメイル",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Ｔ２６０Ｇメイル",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "軌跡ネコ装束・蒼",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "軌跡ネコ装束・紅",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "軌跡ネコ装束・暗",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "軌跡ネコ装束・茜",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "軌跡ネコ装束・菊",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "軌跡ネコ装束・桜",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "軌跡ネコ装束・空",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "軌跡ネコ装束・宵",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "軌跡ネコ装束・白",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "軌跡ネコ装束・藤",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "軌跡ネコ装束・陽",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "軌跡ネコ装束・地",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "薔薇の舞踏服ネコＢ",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "救国の聖女ネコボディ",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "ロビンネコボディ",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "ローソンネコスーツ",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "ラッピーネコボディ",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "空き",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "空き",
+      "target": ""
+    }
+  ]
+}

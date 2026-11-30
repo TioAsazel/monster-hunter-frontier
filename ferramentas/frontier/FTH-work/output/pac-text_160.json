@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_160",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "皆様ご苦労さまであります！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ここの警備は万全であります！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "皆さんは背後を気にせず決戦に備えてください！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ご武運を！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "…………。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "…ハンス。も、もしや…。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "立ちながら寝てやがる。器用なヤツめ。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "…帰ったら、お仕置きが必要だな。",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_16c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ヨシッ、いくぜヤロウども！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "オウッ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ういっすー。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ラジャー！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "…オマエら、早くいかないのか？",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "セシナ姉さん、まずは準備運動ッスヨ！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "その通りッス。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "屈伸運動、屈伸運動、っと…。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "…オマエら、行く気ないダロ？",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "そ、そんなことないッスヨ！？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "そ、その通りッス。",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "次は腕立てをしないと…。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "……。",
+      "target": ""
+    }
+  ]
+}

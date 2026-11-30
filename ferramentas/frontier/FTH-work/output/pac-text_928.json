@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_928",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "山菜爺さん",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ただの爺さん",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "ようすのおかしい爺さん",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "なんだか顔が熱い爺さん",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "落ちかけ爺さん",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "あなたの爺さん",
+      "target": ""
+    }
+  ]
+}

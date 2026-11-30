@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/garden_floor/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "いつもの芝生",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ミニチュアな地面",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "シックな床",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ラブリーな床",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "たたかいの床",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "ガーデンの芝生",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "からくりの床",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "さくさくビスケット",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "モンスターな床",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "滝のある床",
+      "target": ""
+    }
+  ]
+}

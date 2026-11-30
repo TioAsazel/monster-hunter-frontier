@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_111c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Start Game{j}What is %s?{j}Join Game{j}Point Exchange{j}Random Start{j}Try Game{j}Change Command Display{j}Festival Ticket Conversion",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{c04}コマンド表示設定　現在：%-12s{/c}\n\n「ニャれんどう」のゲーム中に登場する、\n入力コマンドの表示形式を選択できます。{j}Gamepad{j}Keyboard",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "MezFes Solo Ticket{j}MezFes Group Ticket{j}Festival Points{j}%-16s： {/c}%s{j}-------{j}%5d枚{j}%7d{j}【Mezeporta Festival】",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}%sof\nYou can use the following to convert tickets.\nChoose the number of Tickets to convert.\n\n%s(+%d)× %2d\n\nConfirm{j}{/c}Convert to Festival Points\nIs that Ok ?\n\nFestival Points    +%4d{j}{/c}Festival Points exceed the limit.\ncannot receive the amount.\n(Limit：%d)\nIs that Ok ?\n\nFestival Points    +%4d{j}{/c}Converted to Festival Points\n\nFestival Points    +%4d",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Mezeporta Festival was held{j}Mezeporta Festival is over. The world will be closed.{j}（You will be forced to move to another World）{j}Please move to another World before the time ends.{j}The Mezeporta Festival will end in 5 minutes and the world will be closed.{j}The Mezeporta Festival will end in 10 minutes and the world will be closed.{j}The Mezeporta Festival will end in 20 minutes and the world will be closed.{j}The Mezeporta Festival will end in 30 minutes and the world will be closed.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Matching{j}＝＝＝＝＝＝＝＝＝＝＝{j}Member selection{j}Looking for members{j}Wait time：%3d {k01}Exit",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}Festival tickets have been given out.\n（Check them on the personal status screen）{j}{/c}Usage period ended\nFestival ticket was destroyed.{j}{/c}Usage period ended\nFestival ticket was destroyed.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "The number of players is no longer four{j}Game interrupted, return to the Town.{j}(Tickets won't be consumed){j}Exit{j}Time Remaining：%2d",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Mezeporta Festival was held!{j}Mezeporta Festival was held. Choose the world \"MezFes\" and enjoy the mini-games.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Connection has timed out.{j}Game interrupted, return to the Town.{j}(Tickets won't be consumed)",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Waiting for connection.",
+      "target": ""
+    }
+  ]
+}

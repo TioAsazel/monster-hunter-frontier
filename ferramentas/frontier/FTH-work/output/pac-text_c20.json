@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c20",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "It was full of a secret flavor exuding vitality!!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "It was full of a secret flavor reminiscent of nature!!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "It was full of a secret flavor you can't identify.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "It was exquisitely flavored!!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "It was absolutely perfect!!",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "It was unconventional... but appealing!!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "It was full-bodied and hearty!",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "It was packed with a fearless energy!!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "It was beyond the limits of flavor!!",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "It was rough and chewy. You've got guts to eat it!!",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "It was extremely flavorful!! It was a little overwhelming!",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "It was a delight without peer!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "It was protein-packed! Your muscles feel rock hard!",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "It was a myriad of flavors blending in your mouth!!",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "It was so vibrant you can still taste it!!",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "It was a firm meal that makes you feel determined!!",
+      "target": ""
+    }
+  ]
+}

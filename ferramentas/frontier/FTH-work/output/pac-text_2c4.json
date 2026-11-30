@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Gunner Only",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Blademaster Only",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Female Only",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Male Only",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Female Gunners",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Male Gunners",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Female Blademasters",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Male Blademasters",
+      "target": ""
+    }
+  ]
+}

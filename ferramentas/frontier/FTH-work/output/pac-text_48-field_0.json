@@ -1,0 +1,2126 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_48/field_0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "None",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "初心者",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Veteran",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "熟練ハンター（自称）",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Vagrant",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Stranger",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Ranger",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Rookie Hunter",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "ウッドマン",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Warden",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Beast Slayer",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Bone Duster",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Warrior",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "ブルファイター",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Berserker",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Mercenary",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Bounty Hunter",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "ベテランアタッカー",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "アイアンブレイカー",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Samurai",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "グランドウォーカー",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Strider",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Explorer",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Forest Guardian",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ロードオブハンター",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Glorious Braver",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Champion",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Hero",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Monster Hunter",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Legend",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Bourgeois Hunter",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "やりこみハンター",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "調合の賢者",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Gluttony",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "ホームパーティー王",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "人気者",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Arm Wrestler",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "酒豪",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Sniper",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Treasure Hunter",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "村長候補",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "ランポスハンター",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ゲネポスハンター",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "イーオスハンター",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "ドスファンゴハンター",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "クックハンター",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "ゲリョスハンター",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "ガレオスハンター",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "レイアハンター",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "フルフルハンター",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "ガノスハンター",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "モノブロスハンター",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ディアブロスハンター",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Basarios Hunter",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "グラビモスハンター",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "レウスハンター",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Kirin Hunter",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "イャンガルハンター",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "ザザミハンター",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "ギザミハンター",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "ドドブラハンター",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Congalala Hunter",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "クシャルハンター",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Chameleos Hunter",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "テオハンター",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "ナナハンター",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "青爪",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "碧牙",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "紅毒",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "猪突",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "赤鳥",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "閃光",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "砂塵",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "竜姫",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "白闇",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "激流",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "一角",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "双魔",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "隠岩",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "炎山",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "王者",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "雷神",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "黒狼",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "堅盾",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "鋭剣",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "剛力",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "道化",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "暴風",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "千彩",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Emperor of Flame",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "業火",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "金色",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "爆風",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "動砦",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "封龍士",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "浮岳",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Dragon Killer",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Dragon King",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "Dragon Emperor",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "生け捕り名人",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Giant",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "Gigantic",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "King of Kings",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "ビッグマスター",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "ジャイアントマスター",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "Titan",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Micro",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Minimum",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "チキンオブチキン",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "片手剣マニア",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "大剣マニア",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "ランスマニア",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "ハンマーマニア",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "双剣マニア",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "ライトボウガンマニア",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "ヘビィボウガンマニア",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "太刀マニア",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "弓マニア",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "ガンランスマニア",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "狩猟笛マニア",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Weapon Master",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "ベストドレッサー",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Fashion Leader",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "キノコ博士",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "キノコマスター",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "Egg Thief",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "Crystal Hunter",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "デンジャラスハンター",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Alpinist",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "運び屋",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "密林の案内人",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "砂漠の案内人",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "沼地の案内人",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "雪山の案内人",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "火山の案内人",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "森丘の案内人",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "道場ポイントゲッター",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "道場コインマスター",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "道場得点王",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "道場師範",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "道場教官",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Beast Master",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "ダメ ビースター",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "Guild Knight",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "ギルドの最終兵器",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "ジャンボの英雄",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "酒場の英雄",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "ドンドルマの英雄",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "ヒプノックハンター",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "ヴォルガノスハンター",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "ティガレックスハンター",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "アカムトルムハンター",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "エスピナスハンター",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "アクラハンター",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "ベルキュロスハンター",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "パリアプリアハンター",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "カムハンター",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "ノノハンター",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "デュラガウアハンター",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "グレンゼブルハンター",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "ルコディオラハンター",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "ゴゴモアハンター",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "春眠",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "溶岩",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "轟虎",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "覇王",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "覚醒",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "変幻",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "雷臨",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "暴食",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "双牙",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "双響",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "氷撃",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "瀑突",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "双極",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "跳影",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "王牙",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "昂臨",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "衝動",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "樹海の案内人",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "峡谷の案内人",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "高地の案内人",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "潮島の案内人",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "家族愛",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "語り継がれる狩人",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "片手剣道【極み】",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "双剣道【極み】",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "大剣道【極み】",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "太刀道【極み】",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "鎚道【極み】",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "狩猟笛道【極み】",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "槍道【極み】",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "銃槍道【極み】",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "軽銃道【極み】",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "重銃道【極み】",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "弓道【極み】",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "猟団のマスコット",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "猟団遊びつくし隊",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "アビオルグハンター",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "気分屋",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "タイクンザムザハンター",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "大君",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "クアルセプスハンター",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "他力本願",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "豪放",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "黒覇",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "蒼炎の覇者",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "弩覇",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "弩漠の覇者",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "呑覇",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "狂食の覇者",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "冥覇",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "白冥の覇者",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "炎覇",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "炎獄の覇者",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "双覇",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "双爛の覇者",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "制覇",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "秘伝を紡ぐ者",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "愛妻家",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "天真爛漫",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Funky",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "瓦釜雷鳴",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "狡猾",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "快刀乱麻",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "世捨人",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "跳梁跋扈",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "暴れん坊",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "勇往邁進",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "無頼漢",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "秋霜三尺",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "虚無",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "不撓不屈",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "磊落",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "紫電一閃",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "不敵",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "乾坤一擲",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "夢追人",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "天衣無縫",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "Mythical",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "極海の案内人",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "闘魂",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "怒髪衝天",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "真紅",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "奇奇怪怪",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "光輝",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "光芒一閃",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "凶星",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "黒金",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "孤軍奮闘",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "百花繚乱",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "鎧袖一触",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "凶焔",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "穿龍棍道【極み】",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "花畑の案内人",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "華麗",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "疾雷",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "燦然",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "光彩陸離",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "風雅",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "抜山蓋世",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "二律背反",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "熾凍を征し者",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "画竜点睛",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "蒼炎を征し者",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "演奏家",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "有志竟成",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "極氷",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "堅忍不抜",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "灼角",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "気炎万丈",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "怒濤",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "決河之勢",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "流麗",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "生生流転",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "変貌",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "表裏一体",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "震霆",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "雷霆万鈞",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "白湖の案内人",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "浮峰",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "綾羅錦繍",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "絶氷",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "不羈独立",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "貪欲",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "弱肉強食",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "爆砕",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "粉骨砕身",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "飛躍",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "清麗高雅",
+      "target": ""
+    },
+    {
+      "index": 290,
+      "source": "氷駆",
+      "target": ""
+    },
+    {
+      "index": 291,
+      "source": "滴水嫡凍",
+      "target": ""
+    },
+    {
+      "index": 292,
+      "source": "瞬激",
+      "target": ""
+    },
+    {
+      "index": 293,
+      "source": "瞬呑",
+      "target": ""
+    },
+    {
+      "index": 294,
+      "source": "巌破",
+      "target": ""
+    },
+    {
+      "index": 295,
+      "source": "至高の輝き【燦然】",
+      "target": ""
+    },
+    {
+      "index": 296,
+      "source": "至高の輝き【絢爛】",
+      "target": ""
+    },
+    {
+      "index": 297,
+      "source": "至高の輝き【煌然】",
+      "target": ""
+    },
+    {
+      "index": 298,
+      "source": "至高の輝き【玲瓏】",
+      "target": ""
+    },
+    {
+      "index": 299,
+      "source": "暴激を極めし者",
+      "target": ""
+    },
+    {
+      "index": 300,
+      "source": "嵐雪",
+      "target": ""
+    },
+    {
+      "index": 301,
+      "source": "凍風刹那",
+      "target": ""
+    },
+    {
+      "index": 302,
+      "source": "頑鎚",
+      "target": ""
+    },
+    {
+      "index": 303,
+      "source": "爆裂喝采",
+      "target": ""
+    },
+    {
+      "index": 304,
+      "source": "月下を極めし者",
+      "target": ""
+    },
+    {
+      "index": 305,
+      "source": "帝威",
+      "target": ""
+    },
+    {
+      "index": 306,
+      "source": "威風堂々",
+      "target": ""
+    },
+    {
+      "index": 307,
+      "source": "鋭迅",
+      "target": ""
+    },
+    {
+      "index": 308,
+      "source": "疾風残影",
+      "target": ""
+    },
+    {
+      "index": 309,
+      "source": "剣斧道【極み】",
+      "target": ""
+    },
+    {
+      "index": 310,
+      "source": "瞬妖",
+      "target": ""
+    },
+    {
+      "index": 311,
+      "source": "修羅",
+      "target": ""
+    },
+    {
+      "index": 312,
+      "source": "悪鬼羅刹",
+      "target": ""
+    },
+    {
+      "index": 313,
+      "source": "番狼",
+      "target": ""
+    },
+    {
+      "index": 314,
+      "source": "狼貪虎視",
+      "target": ""
+    },
+    {
+      "index": 315,
+      "source": "君臨せし者",
+      "target": ""
+    },
+    {
+      "index": 316,
+      "source": "丸太は持ったな！",
+      "target": ""
+    },
+    {
+      "index": 317,
+      "source": "イクラが大好物なんだよ",
+      "target": ""
+    },
+    {
+      "index": 318,
+      "source": "シャケが大好物なんだよ",
+      "target": ""
+    },
+    {
+      "index": 319,
+      "source": "これはいい丸太だな…",
+      "target": ""
+    },
+    {
+      "index": 320,
+      "source": "彩の滝の案内人",
+      "target": ""
+    },
+    {
+      "index": 321,
+      "source": "剣舞",
+      "target": ""
+    },
+    {
+      "index": 322,
+      "source": "一刀両断",
+      "target": ""
+    },
+    {
+      "index": 323,
+      "source": "災禍",
+      "target": ""
+    },
+    {
+      "index": 324,
+      "source": "一塵不染",
+      "target": ""
+    },
+    {
+      "index": 325,
+      "source": "邪毒の角",
+      "target": ""
+    },
+    {
+      "index": 326,
+      "source": "灼熱の翼",
+      "target": ""
+    },
+    {
+      "index": 327,
+      "source": "不落の盾",
+      "target": ""
+    },
+    {
+      "index": 328,
+      "source": "異形の面",
+      "target": ""
+    },
+    {
+      "index": 329,
+      "source": "夢歌の嘴",
+      "target": ""
+    },
+    {
+      "index": 330,
+      "source": "迎撃の達人",
+      "target": ""
+    },
+    {
+      "index": 331,
+      "source": "砕の剛腕",
+      "target": ""
+    },
+    {
+      "index": 332,
+      "source": "誉れ高い猟団員",
+      "target": ""
+    },
+    {
+      "index": 333,
+      "source": "煌煌の尾",
+      "target": ""
+    },
+    {
+      "index": 334,
+      "source": "壊裂の爪",
+      "target": ""
+    },
+    {
+      "index": 335,
+      "source": "疾迅を極めし者",
+      "target": ""
+    },
+    {
+      "index": 336,
+      "source": "巨嶽",
+      "target": ""
+    },
+    {
+      "index": 337,
+      "source": "戦士",
+      "target": ""
+    },
+    {
+      "index": 338,
+      "source": "将軍",
+      "target": ""
+    },
+    {
+      "index": 339,
+      "source": "皇帝",
+      "target": ""
+    },
+    {
+      "index": 340,
+      "source": "猟団1",
+      "target": ""
+    },
+    {
+      "index": 341,
+      "source": "猟団2",
+      "target": ""
+    },
+    {
+      "index": 342,
+      "source": "刺戟の針",
+      "target": ""
+    },
+    {
+      "index": 343,
+      "source": "氷塊の尾",
+      "target": ""
+    },
+    {
+      "index": 344,
+      "source": "極光",
+      "target": ""
+    },
+    {
+      "index": 345,
+      "source": "震天来光",
+      "target": ""
+    },
+    {
+      "index": 346,
+      "source": "機械生命体",
+      "target": ""
+    },
+    {
+      "index": 347,
+      "source": "ﾖﾙﾊ部隊",
+      "target": ""
+    },
+    {
+      "index": 348,
+      "source": "レジスタンス",
+      "target": ""
+    },
+    {
+      "index": 349,
+      "source": "相剋",
+      "target": ""
+    },
+    {
+      "index": 350,
+      "source": "天淵氷炭",
+      "target": ""
+    },
+    {
+      "index": 351,
+      "source": "起源",
+      "target": ""
+    },
+    {
+      "index": 352,
+      "source": "無始無終",
+      "target": ""
+    },
+    {
+      "index": 353,
+      "source": "爆速の脚",
+      "target": ""
+    },
+    {
+      "index": 354,
+      "source": "道場破り",
+      "target": ""
+    },
+    {
+      "index": 355,
+      "source": "剛毅果断",
+      "target": ""
+    },
+    {
+      "index": 356,
+      "source": "狩煉道を極めし者",
+      "target": ""
+    },
+    {
+      "index": 357,
+      "source": "狩煉道やってます",
+      "target": ""
+    },
+    {
+      "index": 358,
+      "source": "狩煉道の鬼",
+      "target": ""
+    },
+    {
+      "index": 359,
+      "source": "買うの忘れてた",
+      "target": ""
+    },
+    {
+      "index": 360,
+      "source": "磁極の翼",
+      "target": ""
+    },
+    {
+      "index": 361,
+      "source": "奇偉の頭",
+      "target": ""
+    },
+    {
+      "index": 362,
+      "source": "天乱",
+      "target": ""
+    },
+    {
+      "index": 363,
+      "source": "竜躍雲津",
+      "target": ""
+    },
+    {
+      "index": 364,
+      "source": "燈花の尾",
+      "target": ""
+    },
+    {
+      "index": 365,
+      "source": "均衡を極めし者",
+      "target": ""
+    },
+    {
+      "index": 366,
+      "source": "夢天の征覇者",
+      "target": ""
+    },
+    {
+      "index": 367,
+      "source": "虚無の征覇者",
+      "target": ""
+    },
+    {
+      "index": 368,
+      "source": "凶星の征覇者",
+      "target": ""
+    },
+    {
+      "index": 369,
+      "source": "凶焔の征覇者",
+      "target": ""
+    },
+    {
+      "index": 370,
+      "source": "極限の征伐者",
+      "target": ""
+    },
+    {
+      "index": 371,
+      "source": "紅月の狩人",
+      "target": ""
+    },
+    {
+      "index": 372,
+      "source": "久遠の狩人",
+      "target": ""
+    },
+    {
+      "index": 373,
+      "source": "お歌大好き",
+      "target": ""
+    },
+    {
+      "index": 374,
+      "source": "歌姫激推し",
+      "target": ""
+    },
+    {
+      "index": 375,
+      "source": "歌姫親衛隊",
+      "target": ""
+    },
+    {
+      "index": 376,
+      "source": "Diva",
+      "target": ""
+    },
+    {
+      "index": 377,
+      "source": "薔薇の皇帝",
+      "target": ""
+    },
+    {
+      "index": 378,
+      "source": "太陽の騎士",
+      "target": ""
+    },
+    {
+      "index": 379,
+      "source": "Hunting Rd P Ranking",
+      "target": ""
+    },
+    {
+      "index": 380,
+      "source": "Hunting Road S Ranking",
+      "target": ""
+    },
+    {
+      "index": 381,
+      "source": "Saint of Salvation",
+      "target": ""
+    },
+    {
+      "index": 382,
+      "source": "Knight of Treachery",
+      "target": ""
+    },
+    {
+      "index": 383,
+      "source": "Dragon Slayer",
+      "target": ""
+    },
+    {
+      "index": 384,
+      "source": "Knight of Phantom Horse",
+      "target": ""
+    },
+    {
+      "index": 385,
+      "source": "眩耀の翼",
+      "target": ""
+    },
+    {
+      "index": 386,
+      "source": "狂冥の角",
+      "target": ""
+    },
+    {
+      "index": 387,
+      "source": "脅威を極めし者",
+      "target": ""
+    },
+    {
+      "index": 388,
+      "source": "ロンリーウルフ",
+      "target": ""
+    },
+    {
+      "index": 389,
+      "source": "ぼっちマスター",
+      "target": ""
+    },
+    {
+      "index": 390,
+      "source": "百戦錬磨",
+      "target": ""
+    },
+    {
+      "index": 391,
+      "source": "フレイムタイラント撃破！",
+      "target": ""
+    },
+    {
+      "index": 392,
+      "source": "やはり狂人であったか",
+      "target": ""
+    },
+    {
+      "index": 393,
+      "source": "潰の掌腕",
+      "target": ""
+    },
+    {
+      "index": 394,
+      "source": "裂風",
+      "target": ""
+    },
+    {
+      "index": 395,
+      "source": "斬刃裂空",
+      "target": ""
+    },
+    {
+      "index": 396,
+      "source": "穿暴の鋸角",
+      "target": ""
+    },
+    {
+      "index": 397,
+      "source": "Sniper",
+      "target": ""
+    },
+    {
+      "index": 398,
+      "source": "ニャれんどうを極めし者",
+      "target": ""
+    },
+    {
+      "index": 399,
+      "source": "ハチミツばんざい",
+      "target": ""
+    },
+    {
+      "index": 400,
+      "source": "グークすくい名人",
+      "target": ""
+    },
+    {
+      "index": 401,
+      "source": "どっかん！大好き",
+      "target": ""
+    },
+    {
+      "index": 402,
+      "source": "パートニャーラヴァー",
+      "target": ""
+    },
+    {
+      "index": 403,
+      "source": "ぱっくんマスター",
+      "target": ""
+    },
+    {
+      "index": 404,
+      "source": "Pro Gamer",
+      "target": ""
+    },
+    {
+      "index": 405,
+      "source": "爆噴の腕",
+      "target": ""
+    },
+    {
+      "index": 406,
+      "source": "岩漿の躰",
+      "target": ""
+    },
+    {
+      "index": 407,
+      "source": "刺咬の頭",
+      "target": ""
+    },
+    {
+      "index": 408,
+      "source": "爆煙を極めし者",
+      "target": ""
+    },
+    {
+      "index": 409,
+      "source": "永劫の輝き【燦然】",
+      "target": ""
+    },
+    {
+      "index": 410,
+      "source": "永劫の輝き【絢爛】",
+      "target": ""
+    },
+    {
+      "index": 411,
+      "source": "永劫の輝き【煌然】",
+      "target": ""
+    },
+    {
+      "index": 412,
+      "source": "永劫の輝き【玲瓏】",
+      "target": ""
+    },
+    {
+      "index": 413,
+      "source": "ラッピーとあそんだ",
+      "target": ""
+    },
+    {
+      "index": 414,
+      "source": "Rare Drop☆Koi☆Koi!",
+      "target": ""
+    },
+    {
+      "index": 415,
+      "source": "マスターオブハンター",
+      "target": ""
+    },
+    {
+      "index": 416,
+      "source": "磁斬鎚道【極み】",
+      "target": ""
+    },
+    {
+      "index": 417,
+      "source": "新たな力",
+      "target": ""
+    },
+    {
+      "index": 418,
+      "source": "E缶大好き",
+      "target": ""
+    },
+    {
+      "index": 419,
+      "source": "ティウンティウン",
+      "target": ""
+    },
+    {
+      "index": 420,
+      "source": "奇巌の爪",
+      "target": ""
+    },
+    {
+      "index": 421,
+      "source": "緋銀の頭",
+      "target": ""
+    },
+    {
+      "index": 422,
+      "source": "紅輝を極めし者",
+      "target": ""
+    }
+  ]
+}

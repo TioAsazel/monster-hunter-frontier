@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_694",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Classic Type",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "No Numpad Type",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Numpad Type",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Portable Type",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Padless Type",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Portable A as Confirm",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Classic A as Confirm",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Portable B as Confirm",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Classic B as Confirm",
+      "target": ""
+    }
+  ]
+}

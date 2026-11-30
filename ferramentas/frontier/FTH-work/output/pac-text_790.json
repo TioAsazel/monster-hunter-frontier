@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_790",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Captomo",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "カプトーク",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "招待一覧",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "カプポイント",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "カプトロフィー",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Settings",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Help",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+index,source,target
+0,Please select a Pioneer Map,
+1,{c18}※Only 1 MAP may be developed at a time,
+2,To swap maps you will need to migrate or,
+3,restart in a new locale. Migration keeps,
+4,levels while restartting does not.,
+5,Worker Cat Settings,
+6,{c13}Daily wages{c01},
+7,【Employee's Rep's Comments】,
+8,%8d CP,
+9,"Are you sure?
+{c02}This will be locked for 24 hours!",
+10,Are you sure?,
+11,"{c02}Can't be changed while cats are working!
+（Unable to change for 24 hours）",
+12,Quest Delivery Settings,
+13,Quest Reward Settings,
+14,{c13}Monster Setting{c01},
+15,{c13}Monster Difficulty{c01},
+16,{c13}Publish MAP{c01},
+17,{c13}Comment setting,
+18,{c13}Confirm{c01},
+19,None,
+20,%3d x,
+21,Weak,
+22,Normal,
+23,Strong,
+24,Strongest,
+25,Publish,
+26,Don't Publish,
+27,Set which item?,
+28,"You can set the monster type.
+Types available depend on
+your ranks.",
+29,"There are 4 levels of monster
+difficulty. This setting affects the
+amount of rewards from the quest.",
+30,"In addition to being listed on
+the Pioneer List, you will also be
+eligble for public rewards.",
+31,"Set a comment.
+40 Characters Maximum.
+※ It resets every time.",
+32,Decide.,
+33,Area,
+34,Aria,
+35,Total Bases,
+36,Base A,
+37,Base B,
+38,Level　　 ：,
+39,Status 　 ：,
+40,Progress　：,
+41,Jungle,
+42,Desert,
+43,Snowy Mountains,
+44,Volcano,
+45,Gather,
+46,Mining,
+47,Insect,
+48,Relics,
+49,Defense,
+50,－－－,
+51,Working,
+52,Waiting,
+53,LV%d,
+54,Not Yet,
+55,Somewhat,
+56,そろそろ,
+57,Soon,
+58,Complete,
+59,Some bases are in danger of deterioration!,
+60,Some bases have deteriorated!,
+61,Avoided deterioration.,
+62,The degradation level was not reached.,
+63,Select Area,
+64,Select Location (Up/Down),
+65,Please select contents.,
+66,Consumed items,
+67,CP Cost ：%dCP,
+68,%4d(%3d)/%2d個,
+69,Establish Base,
+70,Yes 　　             No,
+71,"状態が「仕事中」の拠点がある場合は、仕事中の
+情報が反映されず、設定前に戻ります。
+（設定に消費したCPやアイテムは戻りません）
+
+状態が「待機中」の拠点を操作する場合は、その
+拠点のこれまでの情報が初期化されます。
+
+よろしいですか？",
+72,Unused,
+73,Not enough items,
+74,Insufficient CP,
+75,Work Started,
+76,Deleted Location,
+77,Area is not Published,
+78,No public rewards,
+79,Hiring requires more points,
+80,EX Course caused complete avoidance!,
+81,%4d(%3d)/{c05}%2d{/c}x,
+82,Req. CP ：{c05}%d{/c}CP,
+83,Received %d CP,
+84,"Could not take everything, limits reached!",
+85,同じMAPは選択できません！,
+86,Not enough CP!,
+87,数・種サービス,
+88,数・種(乱)サービス,
+89,数・種・レベルサービス,
+90,数・種(乱)・レベルサービス,
+91,"設置数そのまま。レベルは全て１。
+拠点の種類は元ＭＡＰのまま。
+仕事中の拠点は完成とみなす。",
+92,"設置数そのまま。レベルは全て１。
+拠点の種類はランダムで変更される。
+仕事中の拠点は完成とみなす。",
+93,"設置数、種類、レベルが元ＭＡＰの
+まま。
+仕事中の拠点は完成とみなす。",
+94,"設置数、レベルは元ＭＡＰのまま。
+拠点の種類はランダムで変更される。
+仕事中の拠点は完成とみなす。",
+95,査定の結果,
+96,%7d CP,
+97,になりました。,
+98,Is this OK?,
+99,プレミアムコース中のため完全に回避成功！,
+100,Revival Support,

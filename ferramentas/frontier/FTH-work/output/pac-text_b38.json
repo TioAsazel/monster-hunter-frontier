@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b38",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Listen to Explanation",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Pioneer Management",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "MAP Management",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Manage Worker Cats",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Pioneer Quest Settings",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Migration",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Restart",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Claim Rewards",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "MAP Management",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Manage Worker Cats",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Pioneer Quest Settings",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Migration",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Restart",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Claim Rewards",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Pioneer Quests",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Pioneers List",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Other",
+      "target": ""
+    }
+  ]
+}

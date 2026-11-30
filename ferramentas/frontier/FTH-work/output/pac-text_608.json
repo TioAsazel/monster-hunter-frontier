@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_608",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Choose a name for your character.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Set your character's clothing.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Set the shape of your character's face.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Set your character's hairstyle.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Set your character's hair color.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Set your character's voice.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Select the weapon type for the tutorial.\n{c05}※Weapon can be changed later.{/c}",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Set your character's gender.",
+      "target": ""
+    }
+  ]
+}

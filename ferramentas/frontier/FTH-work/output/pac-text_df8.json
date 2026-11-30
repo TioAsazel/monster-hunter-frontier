@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_df8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "【%s】分以内に、【%s】を討伐しろ！！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "【%s】分以内に、【%s】の【%s】を【%s】しろ！！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "達成でクエスト報酬【%s】【%s倍】獲得！！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "達成でクエスト報酬【%s】発動！！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "猟団狩人珠",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Zenny",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "ＣＰ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "大激運効果",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "超激運効果",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "猟団ミッション達成！ボーナス獲得！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "猟団ミッション失敗！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "大激運効果発動！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "超激運効果発動！",
+      "target": ""
+    }
+  ]
+}

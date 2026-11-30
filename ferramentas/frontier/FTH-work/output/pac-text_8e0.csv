@@ -1,0 +1,30 @@
+index,source,target
+0,"
+ {c05}Sky Corridor Preparation{/c}
+
+   No items will be permitted inside Sky Corridor.
+   Gems will be issued by the Guild upon arrival at
+   the base camp. Collect the necessary tools from
+   the Balloon or the store within Sky Corridor.
+   
+   Remaining Gems will be converted to TRP during
+   Quest Clear.
+
+          {k00}Close  {k03}Don't Show Again
+",
+1,"
+ {c05}≪特殊フロアへの入場≫{/c}
+
+   このフロアは、クエストの{c05}リタイア{/c}をすることができません。
+   代わりに、ギルドへ「救出要請」を行うことができます。
+   {c05}救出要請{/c}を行うと、街へ帰還することができます。
+   {c05}救出要請{/c}は、メニューから選択することが可能です。
+   
+   また、このフロアは、部屋に入らず通過することが可能です。
+   崩れた壁から、街へ帰還することができます。
+   
+   {c05}このフロアでは、クエストの成功・失敗に関わらず
+   次回出発時、次のフロアから開始されます。{/c}
+
+          {k00}閉じる  {k03}今後この表示をしない
+",

@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f54",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{k131}　 Sheathe",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{i169}＋{k200} Diagonal Thrust",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{k200}　 Overhead Smash/Note 2",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k216}　 Hilt Stab/Note 3",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{k229}　 Left Swing/Note 1",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k237}　 Right Swing/Note 1",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k289}　 Sonic Boom/Soundblast",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k289}　 Encore※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k381}　 Sakura Note※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k150}　 Perform/Switch Strike",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{i169}×2　Dash (Unsheathe)",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{k70}　 Dodge/Breakfall",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{k131}　 Sheathe/Note 1",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{i169}＋{k200} Diagonal Thrust",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{k200}　 Overhead Smash/Note 3",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{k216}　 Hilt Stab/Note 1",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{k229}　 Left Swing/Note 2",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{k237}　 Right Swing",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{k289}　 Sonic Boom/Soundblast",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{k289}　 Encore※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{k381}　 Sakura Note※Mid-Perf.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{k150}　 Perform/Switch Strike",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{i169}×2　Dash (Unsheathe)",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{k70}　 Dodge/Breakfall",
+      "target": ""
+    }
+  ]
+}

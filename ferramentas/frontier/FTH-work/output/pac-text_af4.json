@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_af4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "ギルド忠誠度ＵＰ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "ギルド信頼度ＵＰ",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "武器種の選択",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "忠誠度ＵＰ",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "信頼度ＵＰ",
+      "target": ""
+    }
+  ]
+}

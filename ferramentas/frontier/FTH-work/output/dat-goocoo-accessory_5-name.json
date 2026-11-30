@@ -1,0 +1,331 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/accessory_5/name",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "はずす",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "サンダン・サボテン",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "フラワー・サボテン",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "ボール・サボテン",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "ペタンコ・サボテン",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "もえるフラッグ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "せいけつフラッグ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "さわやかフラッグ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "キリッとフラッグ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "レッドスタア",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "ゴールドスタア",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "シルバースタア",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ピンクスタア",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "うみの浮き輪",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "そらの浮き輪",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "つきの浮き輪",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "たいようの浮き輪",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "ハンターミートⅠ",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "ハンターミートⅡ",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "ハンターミートⅢ",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ハンターミートⅣ",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "紳士のステッキ・赤",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "紳士のステッキ・白",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "紳士のステッキ・青",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "紳士のステッキ・黒",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "雪だるま１号",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "雪だるま２号",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "雪だるま３号",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "雪だるま４号",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "キホンなコック道具",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "ホットなコック道具",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "クールなコック道具",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "カレイなコック道具",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "赤ワイン",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "白ワイン",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "すっごい勲章",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "すっごいメダル",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "可愛いヒマワリ",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "可憐なチューリップ",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "ぞろぞろ旗・青",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "ぞろぞろ旗・黄",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "ライダーベルト・黒",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ライダーベルト・赤",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "ライダーベルト・青",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "ライダーベルト・緑",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "みんみんぜみ君",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "てんとうむしさん",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "金の虫あみ",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "銀の虫あみ",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "メモリアルバナー・藍",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "メモリアルバナー・赤",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "メモリアルバナー・黒",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "メモリアルバナー・白",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "お祭りうちわ・白",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "お祭り扇子・桃",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "お祭りうちわ・青",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "お祭り扇子・緑",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "小鬼乃金棒・黒",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "小鬼乃金棒・青",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "小鬼乃金棒・赤",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "小鬼乃金棒・白",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "ヒプノックな尾羽",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "ヒプノック繁殖期な尾羽",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "ヒプノック希少種な尾羽",
+      "target": ""
+    }
+  ]
+}

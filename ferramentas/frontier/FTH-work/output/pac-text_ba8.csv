@@ -1,0 +1,309 @@
+index,source,target
+0,Great Slaying Quest functions,
+1,will be explained below.,
+2,"■ What is the Great Slaying Quest?
+This is a Special Quest (Event) that
+confronts one monster with a phases basis.
+
+Multiple parties will depart in several
+quests and will only be able to subdue
+the monster by cumulative damage.
+
+The Balloon's capacity to travel to and
+from ""Solitude Island"" is of ""up to 8
+Hunters (32 Hunters for Berserk)"".
+(Max 8 for Berserk (Practice))
+The Great Slaying will be repeated several
+times within the three ""Preparation Phase"",
+""Great Slaying Phase"" and ""Hunters' Party
+Phase"".",
+3,"【Preparation Phase】
+Talk to Chief to register in the Event.
+Timer: Great Slaying starts after timer
+　　　 ends and there is enough Hunters
+※The first person chooses ""Raviente"",
+　""Violent Raviente"", ""Berserk Raviente"",
+　""Extreme Raviente"" or ""Berserk Raviente
+　(Practice)"".
+
+<Warning>
+・You can start the Great Slaying with the
+　least needed Hunters or more anytime,
+　but do not start it without talking
+　to others first.",
+4,"【Great Slaying Phase】
+Phase to hunt Raviente.
+Timer: Up to 3 hours
+※Main Phase of Great Slaying Quest.
+
+【Hunters' Party Phase】
+Reward phase only after slaying Raviente.
+Timer: Up to 24 hours after slaying
+※Only the Hunters that participated can
+　join even from another Land.",
+5,"■ 5 Great Slaying Quest Types
+You can participate in one of the
+Great Slaying Quests.
+
+●Raviente
+HR2+
+Available in Novice, Normal, Cities World.
+From 4 up to 8 Hunters.
+
+●Violent Raviente
+HR5+
+Available in Novice, Normal, Cities World.
+From 4 up to 8 Hunters.",
+6,"●Berserk and Extreme Raviente
+GR1+
+Available in Normal and Cities World.
+From 24 up to 32 Hunters.
+
+●Berserk Raviente (Practice)
+GR1+
+Available in Normal and Cities World.
+From 4 up to 8 Hunters.",
+7,"<Warning>
+・If a Great Slaying is active in that
+　Land, Raviente's icon will be shown
+　in the upper left of the screen, you
+　can know which one by the icon color.
+　(You can also see it in the Caravan's
+　Entrance from Mezeporta Square)
+
+　　Brown Icon: Raviente
+　　White Icon: Violent Raviente
+　　Blue Icon: Berserk Raviente
+(! is shown near the icon for the Extreme)",
+8,"●Restrictions for Extreme Raviente
+The host can set restrictions for Extreme
+Raviente as he/she wants.
+
+<Regarding Restrictions>
+Only Hunters with the following titles can
+set and participate in the restricted
+Great Slaying Quests.
+
+　・Supreme Lustre ""Flash""
+　・Supreme Lustre ""Shine""
+　・Supreme Lustre ""Glory""
+　・Supreme Lustre ""Clear""
+
+During the restricted Great Slaying,
+the Berserk Icon will be locked.",
+9,"■ Quests during Great Slaying Phase
+●There are two types of quest clear. 
+The ""Temporary Return"" and ""Slaying"".
+
+【Temporary Return】
+Occurs when dealt certain amount of
+damage and injury Raviente to progress.
+
+【Slaying】
+Occurs only when Raviente is slayed.
+You can check the progress to slay it
+in the Clock above the Quest
+Board.
+Notice that the Clock will change as
+you progress through phases.",
+10,"●Continue hunting no matter what
+While the ""Resurrection Support"" is active
+during the ""Great Slaying Phase"" you can
+continue hunting no matter how many times
+you fainted. However, if the resurrection
+support becomes ""Unrecoverable"" and if
+someone faint during that time the Quest
+will fail and they will return to Pallone.
+
+To prevent the ""Unrecoverable"" state,
+deliver the necessary items to the
+""Support Cat"" that appears only during
+the ""Great Slaying Phase"". Doing so will
+recovers the ""Resurrection Support"".
+※Support will be carried within quests
+during the Berserk Raviente.",
+11,"●Power Up with the Heat-Up Gauge
+Quests during the ""Great Slaying Phase""
+will have the ""Heat-Up Gauge"" shown at
+the bottom left of the screen.
+
+The Heat-Up Gauge will fill as time passes
+during the quest and while support is
+provided, it will increase both attack and
+defense of the Hunter.
+If you have a weak armor, depending on
+the Heat-Up Gauge Level you can play
+an active role as if you have a strong
+armor.",
+12,"<Warning>
+・The accumulation of the Heat-Up Gauge
+　is valid only during the Great Slaying
+　Quest, if you log out the gauge will
+　be empty.
+※During Berserk Raviente it is valid only
+　while in the quest.",
+13,"■ Purchase of Supply Items
+While in the Great Slaying Quest you
+can buy items from Oriol in the base
+camp (Balloon).
+※Oriol is not present during  Berserk
+　Raviente, so items cannot be bought.
+
+Items are bought with CP (Caravan Points).
+
+The item list will change during the quest
+progresses. Participate and check there
+which items can be bought after
+some progression.",
+14,"●Some useful Items that can be bought
+(Not always available from the beginning)
+
+【Farcaster】
+When used, smoke rises and you
+return to the base camp.
+※You can use it to replenish useful items
+that you have consumed, such as Farcaster.
+
+【Ration】
+Restores a small amount of stamina.
+※This is a supply item and cannot be
+　taken back from the quest.",
+15,"【Cat Balloon Flute】
+When used the Balloon will appears and
+give support for a certain period of time.
+
+【Signal Flare】
+When used, a supportive attack is launched
+over Raviente's head, which can be stunned
+by its accumulation.
+※If multiple Hunters do it, it will be
+　easier to stun, try it if possible.",
+16,"■ Great Slaying Navigation
+Chief will give you various advices in
+the Great Slaying Chat, depending on the
+progress and situation of the Great
+Slaying.
+※You can turn this On and Off by setting
+　the ""Raviente Guide"" in the ""Chat""
+　option in the Main Menu.",
+17,"■ Support for Great Slaying
+During the Great Slaying Quest, a
+""Support Cat"" will appear near the
+Quest Counter. The following are
+the items that can be delivered to him.
+
+　Name: Resurrection Support
+　Effect: You can revive as many times
+　　　　  as necessary if you faint.
+　Deliver: Mega Potion x 10
+
+　Name: Destruction Support
+　Effect: Destroy Raviente part that can
+　　　　  only be destroyed by support.
+　Deliver: Lg Barrel-Bomb x 3",
+18,"Name: Sedation Support
+　Effect: Calms angry Raviente
+　Deliver: Tranquilizer x 10
+
+Name: Poison Support
+　Effect: Poisons Raviente
+　Deliver: Toadstool x 20
+
+※""Mega Potion"" cannot be bought,
+　so combine Potion and Honey.
+※""Toadstool"" can be bought at the
+　shop only with the Extra Course.
+※""Lg Barrel-Bomb"" and ""Tranquilizer""
+　can be bought at the shop.",
+19,"<Warning>
+・To deliver items you need them in
+　you Item Pouch. Take them from the
+　Item Box if needed.
+・Only 1 Hunter can talk to the Support
+　Cat. Wait for others to finish talking
+　to him if you want to help.
+・If 30 seconds have passed since you
+　talked to the Support Cat, the
+　conversation will be forcibly terminated.
+　Deliver quickly and let other Hunters
+　to help.",
+20,"■ Great Slaying Support (for Berserk)
+During Berserk Raviente instead of
+delivering items to the Support Cat,
+Hunters will depart in a ""Support Quest""
+and load (use) obtained items there in a
+huge cannon. Those are as follows.
+
+　Name: Resurrection Support
+　Effect: You can revive as many times
+　　　　  as necessary if you faint
+　Load: Revival Ore (green mineral)
+
+　Name: Destruction Support
+　Effect: Destroy Raviente part that can
+　　　　  only be destroyed by support
+　Load: Destruction Ore (white mineral)",
+21,"Name: Sedation Support
+　Effect: Calms angry Raviente
+　Load: Sedative Ore (blue mineral)
+
+　Name: Poison Support
+　Effect: Poisons Raviente
+　Load: Deadly Ore (purple mineral)
+
+<Warning>
+・If a different type of ore is loaded,
+　it will be reset and reloaded.
+
+※For small group quests, you can support
+by just loading one ore.",
+22,"■ About the Hunters' Party
+If the Great Slaying progresses through
+the final stage within the time limit
+(3 hours) and succesfully slay Raviente,
+the registered Hunters of the Great Slaying
+Quest will start the ""Hunters' Party Phase"".
+
+In the ""Hunters' Party Phase"" you can
+participate in the ""Raviente's Carve Quest""
+and ""Claim Rewards from Chief"".
+
+Both available within 24 hours after
+slaying Raviente, so make sure and don't
+forget to claim the rewards!",
+23,"■ Consolation Reward
+If Raviente's slaying is not achieved
+during the Great Slaying Phase, the Hunting
+Feast will not occur, but registered
+Hunters can ""Claim the Consolation Reward""
+from Chief.
+
+<Warning>
+・The Consolation Reward can only be
+　claimed during the next ""Preparation
+　Phase"" after failing the Great Slaying.
+・You cannot claim points if you did not
+　get a certain amount of contribution
+　points.",
+24,"■ Retirement Reward
+If you retire from the Great Slaying that
+is registered, you can ""Claim Retirement
+Reward"" from Chief and claim the
+participation points up to there.
+
+<Warning>
+・You cannot claim points if you did not
+　get a certain amount of contribution
+　points.",
+25,"■ Part Break Rewards
+If a ""Part Break"" occurs during
+the Great Slaying Quest the
+""Part Break Rewards"" will be
+given during the reward screen
+when returning from that quest.
+
+<Warning>
+・This Part Break Reward is only
+　available to ""hunters who confirmed
+　the part break while participating
+　in the quest"".",

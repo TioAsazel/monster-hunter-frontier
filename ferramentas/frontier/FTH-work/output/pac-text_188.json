@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_188",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "はじめまして。今回は私たちが同行します。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "みんなの狩りを、しっかりと応援するからね！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "狩りに疲れたら、ここで軽く休んでって～。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "珍妙な装備が嫌いでない方は、私のもとへどうぞ。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "気合の入った、いい狩猟を展開してるね。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "どんなに倒されても、ヤツを倒すまで立ち向かおう！",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "大討伐は、集中力を持続させることが肝心です。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "ここで息を調えながら、熱い狩猟を続けましょう。",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "顔面をあしらった装備がお好きな方は私のもと(略)。",
+      "target": ""
+    }
+  ]
+}

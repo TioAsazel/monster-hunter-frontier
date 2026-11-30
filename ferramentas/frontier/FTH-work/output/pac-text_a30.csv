@@ -1,0 +1,33 @@
+index,source,target
+0,はじめに　　{k79},
+1,Menu　　{k10},
+2,Chat　　{k61},
+3,Action　{k44},
+4,Zoom　　{k250}{k252},
+5,Move Menu{k352},
+6,Menu　　{k10},
+7,Chat　　{k61},
+8,Zoom　　{k250}{k252},
+9,Move Menu{k352},
+10,"Open your Item Pouch to see
+the items you are carrying.",
+11,Combine items.,
+12,ステータス情報の確認を行います。,
+13,"クエスト達成状況や、依頼書の内容を
+確認します。",
+14,各種情報の確認を行います。,
+15,定型文の編集を行います。,
+16,Change various game settings.,
+17,ゲームを一時停止します。,
+18,アドバイスを再確認します。,
+19,"チャットログの確認や、
+定型分の編集を行います。",
+20,自分のステータス状態を確認します。,
+21,"Check detailed information on
+equipped equipment.",
+22,教官のヒントを聞く事ができます。,
+23,教官からの伝言を聞く事ができます。,
+24,"View the details of the
+currently accepted quest.",
+25,"Assign items and crafting
+to function keys.",

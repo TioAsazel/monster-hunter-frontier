@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_28",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Items{j}Combine{j}Status{j}Quest Confirmation{j}Misc Info{j}Chat{j}Bind F Key{j}Options",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Items{j}{c10}Combine{/c}{j}Status{j}Quest Confirmation{j}Misc Info{j}Chat{j}Bind F Key{j}Options",
+      "target": ""
+    }
+  ]
+}

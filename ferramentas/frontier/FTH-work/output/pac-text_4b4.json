@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4b4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}Select the furniture to buy.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}How many?\n\nPrice%9d%s   {k00}Purchase",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "This will be %d%s.\nConfirm?\n              %s",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Select the furnite to sell.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Use %d Stamps.\nConfirm?\n              %s",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{c02}Stop purchasing",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}Stop purchasing.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Use the Stamp?\n\n              %s",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Check Stamp.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Check Stamp\n\n                      {k00} Use",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Check Stamp\n\n                      {k00} Confirm",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Select Stamp Bonus.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Select the item of furniture you\nwish to dismantle.\n\n{k03}: Info",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "OK to dismantle?\n%s",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{/c}Select the item to buy.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{/c}Check the required items.\n\n                      {k03}Info",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{/c}何How many?\n{c05}Warehouse is full\n{/c}Price %9d%s",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "\n\n                      {k00} Confirm",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "{/c}How many?\n\nPrice %9d%s   {k00}Sell",
+      "target": ""
+    }
+  ]
+}

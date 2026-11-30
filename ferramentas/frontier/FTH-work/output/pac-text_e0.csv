@@ -1,0 +1,36 @@
+index,source,target
+0,"Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…",
+1,"Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…",
+2,"Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…",
+3,"Master {u0},
+I'd like to help too in some way.
+Although there's not much that I can do…",
+4,"I came up with a nice idea.
+You can leave your items with me and 
+I will transport them back to Mezeporta Square.
+
+
+Shall I take your items with me right away?",
+5,"I can transport up to {c05}≪10 kinds≫
+{/c} of items back home.
+{c05}≪You can swap the items at any time≫{/c}, 
+so please feel free to let me know.",
+6,"All right.
+Please let me know if you've decided on the items 
+you want me to carry back home.",
+7,"Master {u0}, 
+please stay safe…!",
+8,"Now then.
+If the item box that is being delivered to happens to be full, 
+I will refund you and deliver the items back to you. 
+If your item pouch also happens to be full at that time, 
+I will regretfully have to discard any items I have received.",
+9,"Also, items can only be delivered to the item box, 
+they cannot be sent to the additional item box.
+Please keep that in mind.",

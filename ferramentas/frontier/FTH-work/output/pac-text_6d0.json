@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6d0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "保存済みの設定を読み込みます。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "現在の設定を保存します。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "操作タイプを変更します。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "キー設定を終了します。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "テストモードに切り替えます。\nテストモードでは設定したキーの入力テストが行えます。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "初期化するときのキー設定を選択します（開発中）",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "",
+      "target": ""
+    }
+  ]
+}

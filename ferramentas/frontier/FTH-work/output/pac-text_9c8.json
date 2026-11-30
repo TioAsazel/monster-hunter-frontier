@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9c8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "アイテムゲット！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "が出来た",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "になってしまった",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": " was caught!!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": " was received.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "の最大所持数を超えるので受け取れません",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": " was given.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": " was found, but you can't carry any more.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": " has abandoned the quest.",
+      "target": ""
+    }
+  ]
+}

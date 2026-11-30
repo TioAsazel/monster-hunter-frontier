@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_10f0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "RSP:%8d{j}COST:%3d/%3d{j}{c05}【%s】LV%d\n{/c}Required RSP：%dRSP\nAre you sure you want to learn it?{j}{/c}Learing Condition not met.{j}{c05}【%s】LV%d / Equip Cost：%d{/c}{j}{c05}Learn Condition：{/c}%d RSP / RdR %d{j}{c05}Road Respec　１ is required{/c} to restore\nall the Skills, are you sure about this?\n\nRoad Skill Points restored will be\n%d RSP{j}{/c}本当に実行してもよろしいですか？\n{j}{c05}再覚之古書・煉{/c}が不足しています！{j}リセットしました！{j}スキルを習得しました！{j}{c05}%s %d個{/c}を\n{c05}狩煉道スキルポイント %dポイント{/c}に変換します\n\n{c05}1度変換するともとに戻すことはできません{/c}\n変換前の狩煉道スキルポイント　　　　%8d\n変換後の狩煉道スキルポイント　　　　%8d\n\nよろしいですか？{j}{/c}%sが足りません\n狩SPに変換するには{c05}最低%d個{/c}必要です。{j}変換しました！{j}{c05}%s　%d個{/c}を使用して\n{c05}狩煉道スキルのコスト上限を　%dポイント{/c}拡張します\n\n{c05}一度交換するともとに戻すことはできません\n{/c}拡張前の狩煉道スキルのコスト上限　%d\n{/c}拡張後の狩煉道スキルのコスト上限　%d\n\n{/c}よろしいですか？{j}{/c}「%s」が足りません！\n狩煉道スキルのコスト上限拡張には{c05}最低%d個{/c}必要です。{j}コスト上限を拡張しました！{j}すでにコスト上限が最大値に達しています。{j}コスト不足のため装備できません！{j}スキルがありません！{j}{k04}Using{k07}{j}Using{j}{k03}Remove {k04}{k07}Swap Page{K11}Remove All{j}{k03}Remove {k04}{k07}{c09}Swap Page{/c}{K11}Remove All{j}狩煉道スキルを習得していないので、やり直しできません！{j}{/c}受付で会話をした後、取得することができます。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Unlock Skill{j}Equip Skill{j}Redo{j}Show All{j}SP Conversion{j}Cost Increase",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Show All{j}Learned{j}Untrained{j}Taijutsu{j}Skill{j}Special",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{c05}【Unlock Skill】{/c}\nLearn Hunting Road Skills.\nHunting Road Skill Points (Road SP) are required to unlock\nRoad Skills, some have unlocking conditions.{j}{c05}【Equip Skill】{/c}\nEquip Hunting Road Skills.\nThere is a \"Cost\" to equip Road Skills.\nRequired Cost depends on the Equipped Skill up to %d.{j}{c05}【Redo】{/c}\nRestores all Unlocked Road Skills.\nA special item is required to restores it.{j}{c05}【Display】{/c}\nChanges the Skills Icons to match the Display Conditions.{j}{c05}【Road SP Conversion】{/c}\nConverts exclusive items into Road Skill Points (Road SP).\nA certain amout of items are required for this.{j}{c05}【Cost Increase】{/c}\nIncreases the \"Cost\" limit with exclusive items.\nA certain amout of items are required for this.{j}{c05}【Check Equipped Skills】{/c}\nCheck the Road Skills details with the Ok Button.\n※Cannot be unlocked or changed.{j}No Road Skills Equipped.\n※Unlock and equip Skills only before joining a Quest.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c05}【Show All】{/c}\nShows all Hunting Road Skills.{j}{c05}【Learned】{/c}\nShows only unlocked Skills.{j}{c05}【Untrained】{/c}\nShows all locked Skills you lacks to master.{j}{c05}【Taijutsu】{/c}\nOnly Martial Arts Skills will be shown.{j}{c05}【Skill】{/c}\nOnly Skill-based Skills will be shown.{j}{c05}【Special】{/c}\nOnly Special Skills will be shown.",
+      "target": ""
+    }
+  ]
+}

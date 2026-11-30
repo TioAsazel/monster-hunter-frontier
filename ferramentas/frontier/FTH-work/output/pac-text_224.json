@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_224",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "特別イベントに対応した{c02}イベントコード{/c}を",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "入手して、受付から認証をうけよう！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "特別イベントに参加されるお客様は",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "参加前に{c02}公式サイト{/c}をご確認ください。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{k01}Close",
+      "target": ""
+    }
+  ]
+}

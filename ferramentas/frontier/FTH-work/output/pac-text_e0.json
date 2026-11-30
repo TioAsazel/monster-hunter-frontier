@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Master {u0},\nI'd like to help too in some way.\nAlthough there's not much that I can do…",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Master {u0},\nI'd like to help too in some way.\nAlthough there's not much that I can do…",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Master {u0},\nI'd like to help too in some way.\nAlthough there's not much that I can do…",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Master {u0},\nI'd like to help too in some way.\nAlthough there's not much that I can do…",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "I came up with a nice idea.\nYou can leave your items with me and \nI will transport them back to Mezeporta Square.\n\n\nShall I take your items with me right away?",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "I can transport up to {c05}≪10 kinds≫\n{/c} of items back home.\n{c05}≪You can swap the items at any time≫{/c}, \nso please feel free to let me know.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "All right.\nPlease let me know if you've decided on the items \nyou want me to carry back home.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Master {u0}, \nplease stay safe…!",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Now then.\nIf the item box that is being delivered to happens to be full, \nI will refund you and deliver the items back to you. \nIf your item pouch also happens to be full at that time, \nI will regretfully have to discard any items I have received.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Also, items can only be delivered to the item box, \nthey cannot be sent to the additional item box.\nPlease keep that in mind.",
+      "target": ""
+    }
+  ]
+}

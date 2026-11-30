@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_924",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "会話イベント",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{c02}【報酬もらった時くらい】{/c}　　薬草取った時くらい",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}　報酬もらった時くらい　　{c02}【薬草取った時くらい】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{c02}【…ナイショ】{/c}　　オール100！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}　…ナイショ　　{c02}【オール100！】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c02}【山菜採りルックで！】{/c}　　豪華なドレスとか？",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}　山菜採りルックで！　　{c02}【豪華なドレスとか？】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c02}【ネコの手料理！】{/c}　　狩人弁当かな…",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}　ネコの手料理！　　{c02}【狩人弁当かな…】",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{c02}【潔く諦めます】{/c}　　捨てないで！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{/c}　潔く諦めます　　{c02}【捨てないで！】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c02}【今すぐ行こう！】{/c}　　…また今度ね",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{/c}　今すぐ行こう！　　{c02}【…また今度ね】",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c02}【背中は任せて！】{/c}　　一緒に採りたいな…",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{/c}　背中は任せて！　　{c02}【一緒に採りたいな…】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{c02}【それでそれで？】{/c}　　…寝てないですよ",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{/c}　それでそれで？　　{c02}【…寝てないですよ】",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{c02}【分け前はいらない】{/c}　　綺麗に半分で！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "{/c}　分け前はいらない　　{c02}【綺麗に半分で！】",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "{c02}【伝説の山菜採り】{/c}　　別に…",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "{/c}　伝説の山菜採り　　{c02}【別に…】",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "爺さんに魅了された",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "（・・・ああ・・・。）",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "（・・・夢で良かった・・・。）",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "山菜爺さんに会いに行け！",
+      "target": ""
+    }
+  ]
+}

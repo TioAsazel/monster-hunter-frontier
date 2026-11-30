@@ -1,0 +1,11 @@
+index,source,target
+0,Cannot Pick Up Item.,
+1,Nothing Left.,
+2,Reward Becomes 0Z.,
+3,You've fainted,
+4,Reward Becomes 0Z.,
+5,No More Revives.,
+6,Reward Reduced.,
+7,%d Remaining Revives,
+8,%s can no longer resurrect.,
+9,Task reward reduced to 0Z。,

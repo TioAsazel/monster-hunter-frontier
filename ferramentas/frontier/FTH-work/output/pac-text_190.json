@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_190",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "さあ！　オマエの力を見せてみろ！！",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "とっとと狩り始めようぜッ！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "なに二人ともガツガツしてんのさ？落ち着きな！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "もうっ！　そう言うアナタも突っ込みすぎよ！",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "いってぇｯ！くそっ、思ったよりやりやがる！",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "…手強い相手ね。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "コッチが苦しい時はアッチも苦しいってことさ！",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "…だな。もうひと踏ん張りいこうぜ！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "しかけるぞ！　きっちり合わせてくれよ！",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "誰に向かってもの言ってんのサッ！任せときな！",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "後方支援するわ！　後ろは気にしないで！",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "見せてやろうぜ！オレたちの友情ってヤツを！",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "友情ゴッコは一人でやってな！余裕ないっての！",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "そうよ、集中、集中！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "はいはい、わかってますよっと！",
+      "target": ""
+    }
+  ]
+}

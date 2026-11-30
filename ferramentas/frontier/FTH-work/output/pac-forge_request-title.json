@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/forge_request/title",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "◆炉の性能を上げろ！◆",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "◆弟子入り志願者、殺到！◆",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "◆冷却装置スタンバイ！◆",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "◆石材を集めよう◆",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "◆大型炉の建造◆",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "◆大型船の船底作り◆",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "◆大型船にマストを！◆",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "◆イカリの素材集め◆",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "◆動力源、作動よし！◆",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "◆大型船、最後の仕上げ◆",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "◆村長の腕だめし◆",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "◆調合屋の開店準備◆",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "◆２頭の大型モンスター◆",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "◆新天地で素材収集◆",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "◆行商ばあちゃんのお願い◆",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "◆氷の山の特産品◆",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "◆求む、村の拡張資金◆",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "◆忘れられた領域へ◆",
+      "target": ""
+    }
+  ]
+}

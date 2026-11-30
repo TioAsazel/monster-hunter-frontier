@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_4b0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "No prizes.\nParticipate in the Gallery Contest.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Cannot accept prize--carrying\ntoo many items. Arrange\nyour items and come back.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Cannot accept prize--storage\nis full. Arrange your items\nand come back.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Cannot accept prize--carrying\ntoo much gear. Arrange\nyour gear and come back.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Your prize has been sent to\nyour Item Box.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Your prize has been sent to\nyour Lounge Storage.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Your prize has been sent to\nyour Item Box.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Your prize will be kept until\nthe next D.cor Derby.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Prize List",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_23c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Event・Promo",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Package Benefits",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Merch Benefits",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Hunting Contest Prizes",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Other",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Package Premium Kit",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Original Premium Kit",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Booster Pack",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Turbo Pack",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Poogie Costume",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Other Products",
+      "target": ""
+    }
+  ]
+}

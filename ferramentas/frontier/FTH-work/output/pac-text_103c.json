@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_103c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "シジル焼き付け不可",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "残りクリア可能回数 %d/%d回",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "アンリミテッド専用クエスト",
+      "target": ""
+    }
+  ]
+}

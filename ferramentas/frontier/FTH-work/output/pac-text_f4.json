@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_f4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Esteemed Hunter, thank you fur your hard\nwork. If there's any items you need,\nI can trade them fur Gems...nya!\n　\nYou can also choose a destination.\n*Cough!*",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Take care meow!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Ah, esteemed Hunter!\nThings are looking a bit grim from this point on.\nThere's this bad omen in the air…\n\nThis will be difficult to overcome without a considerable\nameownt of 「skill」, I think.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "There's no going back after this.\nIf you're going to fight this guy, make sure you're purrfectly\nprepared!",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "うえっほん！\nIf there's an item you need, I can trade it fur gems.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Please be very careful!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "What's this meow?\nNot ready yet?",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Please be very careful!",
+      "target": ""
+    }
+  ]
+}

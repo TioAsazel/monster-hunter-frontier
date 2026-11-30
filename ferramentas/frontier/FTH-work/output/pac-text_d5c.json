@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d5c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Time Limit is %d Minutes",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Time Limit is %d Seconds",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Time Limit increased by %d Minutes",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Time Limit increased by %d Seconds",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Time Limit decreased by %d Minutes",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Time Limit decreased by %d Seconds",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Time Limit has %d Minutes left",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Time Limit has %d Seconds left",
+      "target": ""
+    }
+  ]
+}

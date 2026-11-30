@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_e30",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Attack Up",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Affinity UP",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Quick Sheathing",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Power Crystals",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Blast Shots",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Acid Shots",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Impact Shots",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Coatings Up",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Mind's Eye\n　※ With max HP and Stamina",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Bomb Crystals",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Special Sharpness",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Super Rapid Fire",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Heat Beam",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Blast Coatings can be used",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Rare Relaxation",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Sharp Step UP",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Affinity UP",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Power Coating Up",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Status Coating UP",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "1.20x CP",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Zenith Part Breaker",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Ele Value UP",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Featured Weapon Effect",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Critical Distance UP",
+      "target": ""
+    }
+  ]
+}

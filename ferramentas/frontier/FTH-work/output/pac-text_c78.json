@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c78",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "スクリーンショットの投稿を完了しました。",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "スクリーンショット撮影を行っていません。",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "現在は投稿することができません。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "認証の期限が切れています。\n認証をしなおしてください。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "サーバー側でエラーが発生しました。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "エラーが発生しました。",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "投稿を行うことが出来ません。",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "投稿を行う",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Post",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "確認",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "撮影した画像を確認します。\n{c05}（ＳＳ掲示板への投稿は\nロビーで行ってください）{/c}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "入力情報が適切ではありません。",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "キャラクターを作成してから一定時間は投稿できません。",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "現在はSS掲示板に投稿ができない状態になっています。",
+      "target": ""
+    }
+  ]
+}

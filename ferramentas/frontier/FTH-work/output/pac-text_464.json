@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_464",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}   Not Set",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}Ready for Quests",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}Ready for the Dojo",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}Ready for the Arena",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}In the Thick of It",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}   Playing Solo",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}Currently Away",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}   No Gamepad",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{/c}Private",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}Desires a Den",
+      "target": ""
+    }
+  ]
+}

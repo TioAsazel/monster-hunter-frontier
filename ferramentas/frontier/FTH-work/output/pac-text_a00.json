@@ -1,0 +1,501 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a00",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "dummy",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Fortress",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Forest and Hills",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Desert",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Swamp",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Volcano",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Jungle",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Castle Schrade",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Battlefield",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Large Arena",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Arena",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Snowy Mountains",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Town",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Tower",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Tower",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Tower",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Forest and Hills",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Desert",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Swamp",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Volcano",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Jungle",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Snowy Mountains",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Town",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Fortress",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Large Arena",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Arena",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Great Forest",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Great Forest",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Volcano",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Volcano",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "夢の中",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Gorge",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Gorge",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "洞窟",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "洞窟",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Battlefield",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Large Arena",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Large Arena",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Arena",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Arena",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "地底湖闘技場",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "地底湖闘技場",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "湿原",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "湿原",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Top of Great Forest",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Balloon",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Balloon",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Solitude Island",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Solitude Island",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Solitude Island",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Highlands",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Highlands",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Tower",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Competition Arena",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Competition Arena",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Interceptor's Base",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Interceptor's Base",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Tidal Island",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Tidal Island",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Tidal Island",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Polar Sea",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Polar Sea",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "World's End",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Exploration Ship",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Flower Field",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Flower Field",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Deep Crater",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Bamboo Forest",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Bamboo Forest",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Battlefield",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "－－－－",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "White Lake",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "White Lake",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Solitude Island Depths",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Cloud Viewing Fort",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "Painted Falls",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "Painted Falls",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "Sanctuary",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "Hunting Road",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "Sacred Pinnacle",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Historical Site",
+      "target": ""
+    }
+  ]
+}

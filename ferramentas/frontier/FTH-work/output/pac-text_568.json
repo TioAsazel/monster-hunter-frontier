@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_568",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Stage",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "HR",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Effect",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "COMBO%d",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{c17}<Monster Puzzler F>\nAim for a high score!\n{c18}Main Target:{c17}\nA high score!\n{c18}Sub-target A:{c17}\nNothing\n{c18}Sub-target B:{c17}\nNothing\n{c18}Conditions:{c17}\nNone",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Den Games",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c17}<Results>\n{c18}Score:{c17}\n%d\n{c18}Level:{c17}\n%d\n{c18}Pieces Erased:{c17}\n%d\n",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Can't place more",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "You've fainted",
+      "target": ""
+    }
+  ]
+}

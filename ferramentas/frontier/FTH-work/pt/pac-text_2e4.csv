@@ -1,0 +1,778 @@
+index,source,target
+0,"{/c}Select the decoration you
+wish to craft.",
+1,"How many do you wish to
+craft?
+{k00}:Craft",
+2,"This will be $ｚ.
+Are you sure?",
+3,Can´t be Upgraded,
+4,Can´t be Upgraded,
+5,"Choose an weapon to Upgrade
+
+                       {k03}Info","Escolha arma p/ melhorar
+
+                       {k03}Info"
+6,"Choose the upgrade to craft
+
+                       {k03}Info","Escolha a melhoria p/ criar
+
+                       {k03}Info"
+7,"Choose an armor to Upgrade
+
+                       {k03}Info","Escolha armadura p/ melhorar
+
+                       {k03}Info"
+8,"Requires Materials & $ｚ 
+Confirm ?",
+9,{/c}Equip it now ？,
+10,"{c05}Changing weapons can cause
+armor to be removed. {/c}Proceed?",
+11,"{/c}Requires Materials & $z          
+{/c}Confirm ？",
+12,【Upgradable Weapon】,
+13,【Bowgun Upgrade】,
+14,－－－－－－－－－－,
+15,【Required Mats】,[Mats Necess.]
+16,【Consumed Mats】,[Mats Consumidos]
+17,【Armor Upgrade】,
+18,No materials required,
+19,Level Up,
+20,Mount Silencer,
+21,Remove Silence,
+22,Mount Long Barrel,
+23,Remove Long Barrel,
+24,Attach Variable Scope,
+25,Attach Fixed Scope,
+26,Attach Shield,
+27,Remove Shield,
+28,Attach Power Barrel,
+29,Remove Power Barrel,
+30,"{/c}[Level-Up]
+Attack power will increase, and
+initial bullet velocity and accuracy
+will be slightly boosted.",
+31,"{/c}[Attach Silencer]
+Rentable from the shop, it muffles
+your shots, meaning you'll be less
+likely than your allies to attract
+monsters' attention. Cannot attach
+at same time as a Long Barrel.",
+32,"{/c}[Remove Silencer]
+Remove the Silencer to return
+the weapon to its original state.
+The Silencer will be returned to
+the shop.",
+33,"{/c}[Attach Long Barrel]
+An accessory you can rent from the
+shop. Greatly boosts accuracy as
+well as increasing initial bullet
+velocity slightly. Cannot attach
+at the same time as a Silencer.",
+34,"{/c}[Remove Long Barrel]
+Remove the Long Barrel to return
+the weapon to its original state.
+The Long Barrel will be returned
+to the shop.",
+35,"{/c}[Attach Variable Scope]
+An accessory you can rent from the
+shop. Use {k233} and {k242} to zoom
+in and out.",
+36,"{/c}[Fixed-range Scope]
+Return to original fixed scope.
+The Variable Scope will be
+returned to the shop.",
+37,"{/c}[Attach Shield]
+An accessory you can rent from the
+shop. Allows you to activate Auto-
+Guard. Cannot attach at same time
+as the Power Barrel.",
+38,"{/c}[Remove Shield]
+Remove the Shield and return it
+to the shop.",
+39,"{/c}[Attach Power Barrel]
+An accessory you can rent from the
+shop. Greatly boosts accuracy as
+well as increasing attack power
+slightly. Cannot attach at same time
+as the Shield.",
+40,"{/c}[Remove Power Barrel]
+Remove the Power Barrel and
+return it to the shop.",
+41,"You'll need to pay a modification
+fee of {/c}$z.
+Is that OK?",
+42,"You'll need to pay a modification
+fee of {/c}$z. Is this OK?
+{c05}The Silencer will be removed.",
+43,"You'll need to pay a modification
+fee of {/c}$z.
+Is that OK?
+{c05}The Long Barrel will be
+removed.",
+44,"You'll need to pay a modification
+fee of {/c}$z.
+Is that OK?
+{c05}The Shield will be removed.",
+45,"You'll need to pay a modification
+fee of {/c}$z.
+Is that OK?
+{c05}The Power Barrel will be
+removed.",
+46,"{/c}Select the weapon to craft.
+
+                       {k03}Info","{/c}Escolha a arma p/ criar.
+
+                       {k03}Info"
+47,"{/c}Select the armor to craft.
+
+                       {k03}Info","{/c}Escolha a armadura p/ criar.
+
+                       {k03}Info"
+48,"{/c}Insert to which Equipment？
+
+                       {k03}Info",
+49,"{/c}Insert to which Equipment？
+{c05}Free Slots：$
+                       {/c}{k03}Info",
+50,"{/c}Insert to which Equipment？
+{c02}There are no Free Slots in
+this Equipment           {/c}{k03}Info",
+51,"{c02}Decoration cannot be inserted
+in this Equipment.",
+52,"{c02}There are not enough Slots
+to insert Decoration.",
+53,"{c02}Not enough zenny to
+insert Decoration.",
+54,{/c}Choose the Decoration.,
+55,"{/c}Decoration and $ｚ are required
+Are you sure?",
+56,{c04}No Decoration found,
+57,"{/c}Select Equipment to remove Deco
+
+{k11}Remove all Deco   {k03}Info",
+58,"{/c}Select Equipment to remove Deco
+{c02}No Deco to remove                     {/c}
+{k11}Remove all Deco   {k03}Info",
+59,"{/c}Select Decoration to Discard.
+{c02}The Decoration will be gone.",
+60,"That will be {/c}$z.
+{c05}The discarded decoration
+will be lost.",
+61,"Press {c04}{k11} to
+display decorations.",
+62,{/c}Select the one(s) to Craft.,{/c}Escolha p/ criar.
+63,"Craft how many?
+
+　{k00}Craft",
+64,No decorations can be made,Sem decoracoes p/ criar.
+65,There is no preview,
+66,{/c}Which do you want to equip?,
+67,{/c}Remove which Decoration?,
+68,{c02}アイテムボックスがいっぱいです。,
+69,{/c}$ｚ is the price.,
+70,Can't upgrade a Rasta's equipment,
+71,Mount Heat Beam,
+72,Remove Heat Beam,
+73,"{/c}[Attach Exhaust Injector]
+An accessory that can be rented
+from the shop. Enables an attack
+utilizing the Bowgun's internal
+heat. Cannot be attached at the
+same time as a Heavy Barrel.",
+74,"{/c}[Remove Exhaust Injector]
+Remove the Exhaust Injector
+and return it to the shop.",
+75,"{/c}[Attach Heavy Barrel]
+An accessory that can be rented
+from the shop. Greatly boosts
+accuracy and attack power. Cannot
+be attached at the same time as
+an Exhaust Injector.",
+76,"You'll need to pay a modification
+fee of {/c}$z.
+{c05}The Exhaust Injector will be
+removed.
+Is that OK?",
+77,Attach Heavy Barrel,
+78,Remove Heavy Barrel,
+79,"{/c}[Remove Heavy Barrel]
+Remove the Heavy Barrel
+and return it to the shop.",
+80,"You'll need to pay a modification
+fee of {/c}$z.
+{c05}The Heavy Barrel will be
+removed.
+Is that OK?",
+81,"{/c}decorations will be needed.
+Is that OK?",
+82,{/c}Remove Skill Cuff?,{/c}Tirar Pulseira?
+83,{/c}Choose Skill Cuffs to Equip,{/c}Escolha Pulseiras p/ equipar
+84,{/c}Choose Skill Cuffs to Remove,{/c}Escolha Pulseiras p/ tirar
+85,"{/c}Cannot equip anymore Skill Cuffs
+to this Poogie's costume.","{/c}Sem mais Pulseiras
+nesta roupa de Poogie."
+86,"{/c}Select Skill Cuff to equip.
+{c02}Cannot be equipped to this costume.","{/c}Escolha Pulseira p/ equipar.
+{c02}Nao equipa nesta roupa."
+87,"{/c}Select Skill Cuff to equip.
+{c02}No slots empty for this costume.","{/c}Escolha Pulseira p/ equipar.
+{c02}Sem slots livres nesta roupa."
+88,"{/c}Select Skill Cuff to equip.
+{c05}Free Slots：１","{/c}Escolha Pulseira p/ equipar.
+{c05}Slots Livres:1"
+89,"{/c}Select Skill Cuff to equip.
+{c05}Free Slots：２","{/c}Escolha Pulseira p/ equipar.
+{c05}Slots Livres:2"
+90,{c04}You dont have any Skill Cuffs,{c04}Voce nao tem Pulseiras
+91,"Checking refinement details.
+{c05}Cannot craft while checking.{/c}
+           {k03}:Info",
+92,Cannot craft using materials.,
+93,"Checking refinement details.
+{c05}Cannot refine while checking.{/c}
+           {k03}:Info",
+94,Can't refine while in use by Rasta,
+95,Only some G armor can be refined,
+96,Max Level required for refining,
+97,【Refined Decorations】,
+98,Cannot be refined while equipped,
+99,Confirm refining?,
+100,"{/c}Armor piece will be consumed.
+{/c}Do you want to continue?",
+101,"Select the Armor to Refine.
+
+                       {k03}Info",
+102,"Do you want to Refine it?
+
+                       {k03}Info",
+103,アイテムボックスがいっぱいです,
+104,"{/c}どの装備に焼き付けますか？
+
+                       {k03}詳細表示",
+105,"{/c}どの装備に焼き付けますか？
+{c05}空きスロット：$
+                       {/c}{k03}詳細表示",
+106,"{/c}どの装備に焼き付けますか？
+{c02}この装備は空きスロットが無いため、
+上から焼き直しします。 {/c}{k03}詳細表示",
+107,"{c02}選択済みの装備に焼き付けできない
+シジルです。",
+108,"{c02}スロット数が足りないので
+焼き付けできません。",
+109,"{c02}所持金が足りないので
+焼き付けできません。",
+110,"{/c}どの装備に焼き付けますか？
+{c02}この装備はＧ級武器では
+ありません。           {/c}{k03}詳細表示",
+111,"{/c}どのシジルを焼き付けますか？
+
+                       {k03}詳細切替",
+112,"{/c}このシジルを焼き付けます。
+よろしいですか？",
+113,{c04}シジルを所持していません。,
+114,"{/c}どの装備から回収しますか？
+
+{k11}全てのシジルを外す   {k03}詳細表示",
+115,"{/c}どの装備から回収しますか？
+{c02}シジルが焼き付いていません。
+{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+116,"{/c}どのシジルを破棄しますか？
+{c02}破棄したシジルは無くなります。",
+117,"{/c}$ｚになります。
+{c05}破棄したシジルは無くなります。",
+118,"{/c}どの装備から回収しますか？
+{c02}武器のLVが足りません。
+                       {/c}{k03}詳細表示",
+119,{/c}上記内容でシジルを回収しますか？,
+120,"{/c}どの装備から回収しますか？
+{c02}この装備はＧ級武器ではありません。
+{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+121,"{/c}どの装備から回収しますか？
+{c02}装備中です
+                       {/c}{k03}詳細表示",
+122,Recipe 1,
+123,Recipe 2,
+124,Recipe 3,
+125,"{c05}Craft{/c} Weapons by using
+Hunting & Gathering Materials.","{c05}Criar{/c} armas com
+mats de caca e coleta."
+126,"{c05}Upgrade{/c} Crafted Weapons
+also contains some
+{c05}≪G Rank Weapon Upgrades≫{/c}","{c05}Melhorar{/c} armas criadas
+inclui
+{c05}≪Melhoria Arma Rank G≫{/c}"
+127,"Craft Gou Weapons
+needs {c05}Gou{/c} Monster Materials","Criar armas Gou
+precisa de mats de monstros {c05}Gou{/c}"
+128,"Craft {c05}Ｇ Rank Supremacy{/c} Weapons
+needs {c05}≪Gz≫{/c} Currency.","Criar armas {c05}Supremacia Rank G{/c}
+precisa de moeda {c05}≪Gz≫{/c}."
+129,"Craft {c05}Ｇ Rank{/c} Weapons
+needs {c05}≪Gz≫{/c} Currency","Criar armas {c05}Rank G{/c}
+precisa de moeda {c05}≪Gz≫{/c}"
+130,"Increase {c05}Ｇ Rank{/c} Weapon Level
+needs {c05}≪Gz≫{/c} Currency","Subir nivel de arma {c05}Rank G{/c}
+precisa de moeda {c05}≪Gz≫{/c}"
+131,"Craft Exotic Weapons
+needs {c05}Exotic{/c} Monster Materials.","Criar armas exoticas
+precisa de mats {c05}exoticos{/c}."
+132,"{c05}Evolution{/c} Weapon Upgrades
+and {c05}≪g≫{/c} Extraction","{c05}Evolucao{/c} de armas
+e extracao {c05}≪g≫{/c}"
+133,Craft {c05}Premium{/c} Weapons etc...,Criar armas {c05}Premium{/c} etc...
+134,"Craft Zenith Weapons
+needs {c05}Zenith{/c} Monster Materials.","Criar armas Zenith
+precisa de mats {c05}Zenith{/c}."
+135,"Craft Basic armors and Try On
+some needs Hunting and Gathering
+Materials to craft these.","Criar armaduras basicas e Provar
+(algumas precisam de mats
+de caca e coleta)."
+136,"{c05}Upgrade{/c} Crafted Armors needs
+Hunting & Gathering Materials","{c05}Melhorar{/c} armaduras criadas
+precisa de mats de caca e coleta"
+137,Change the {c05}Apparence{/c} of your Armor,Mudar a {c05}aparencia{/c} da armadura
+138,"Craft {c05}Gou{/c} Rank Armor
+needs {c05}Gou{/c}  Monster Materials","Criar armadura rank {c05}Gou{/c}
+precisa de mats {c05}Gou{/c}"
+139,"Craft {c05}Ｇ Rank{/c} Armor
+needs {c05}≪Gz≫{/c} Currency.","Criar armadura {c05}Rank G{/c}
+precisa de moeda {c05}≪Gz≫{/c}."
+140,"Refine fully upgraded{c05} Ｇ Rank{/c}
+Armors into Decorations.","Refinar armaduras {c05}Rank G{/c} no max.
+em decoracoes."
+141,"Craft Exotic Armors
+needs {c05}Exotic{/c} Monster Materials.","Criar armaduras exoticas
+precisa de mats {c05}exoticos{/c}."
+142,"Craft Zenith Armors
+needs {c05}Zenith{/c} Monster Materials.","Criar armaduras Zenith
+precisa de mats {c05}Zenith{/c}."
+143,"Craft {c05}Guild, Event{/c}
+{c05}SP & Hiden Armors{/c}","Criar armaduras {c05}de Guilda, Evento{/c}
+{c05}SP e Hiden{/c}"
+144,Craft {c05}Premium{/c} Armors etc...,Criar armaduras {c05}Premium{/c} etc...
+145,"{/c}どの装備に装着しますか？
+{c02}Ｇ級武器には装着
+できません。           {/c}{k03}詳細表示",
+146,"Requires Materials & $Gz 
+Confirm ?","Precisa de mats e $Gz 
+Confirma ?"
+147,"{/c}Requires Materials & $Gz 
+{/c}Confirm  ？","{/c}Precisa de mats e $Gz 
+{/c}Confirma ？"
+148,"{/c}Requires Materials & $Gg 
+{/c}Confirm  ？","{/c}Precisa de mats e $Gg 
+{/c}Confirma ？"
+149,This armor cant be refined,Esta armadura nao refina
+150,{/c}どの装備に焼き付けますか？,
+151,{k03}Change Details,
+152,Recipe %s,
+153,"{/c}どの装備から回収しますか？
+
+{k11}全てのシジルを外す   {k03}詳細表示",
+154,"{/c}どの装備から回収しますか？
+
+{k11}全てのシジルを外す   {k03}詳細表示",
+155,"どの強化レシピで
+{c05}≪特別強化≫{/c}を行いますか？
+                       {k03}詳細切替",
+156,"{/c}Ｇ級プーギーを解放していないため
+生産できません。
+{c05}（マイトレで解放が可能です）",
+157,"{/c}どの装備から回収しますか？
+{c02}シジルが焼き付いていません。
+{/c}{k11}全てのシジルを外す   {k03}詳細表示",
+158,"{/c}どの装備に焼き付けますか？
+{c02}Ｇ級覇種武器には、シジルを
+焼き付けられません。   {/c}{k03}詳細表示",
+159,"{/c}どの装備に焼き付けますか？
+{c02}烈種武器には、シジルを
+焼き付けられません。   {/c}{k03}詳細表示",
+160,"{/c}Requires a fee of $Gz.
+Confirm？",
+161,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}サイレンサーは
+外されます。",
+162,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}ロングバレルは
+外されます。",
+163,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}シールドは
+外されます。",
+164,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}パワーバレルは
+外されます。",
+165,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}排熱噴射機構は
+外されます。",
+166,"{/c}$Gzの改造費が必要です。
+よろしいですか？　{c05}ヘビィバレルは
+外されます。",
+167,"{/c}Insert Decorations.
+Are you sure?","{/c}Colocar decoracoes.
+Confirma?"
+168,"{/c}Remove Decorations.
+Are you sure?","{/c}Tirar decoracoes.
+Confirma?"
+169,"{/c}Insert to which Equipment？
+{c05}Free Slots：$
+                       {/c}{k03}Info",
+170,"{/c}どの装備に装着しますか？
+{c02}この装備は空きスロットが無いため、
+上書き装着します。     {/c}{k03}詳細表示",
+171,"{/c}どの装備に装着しますか？
+{c02}この装備は天廊武器では
+ありません。           {/c}{k03}詳細表示",
+172,"{/c}どの装備から回収しますか？
+
+                       {k03}詳細表示",
+173,"{/c}どの装備から回収しますか？
+{c02}天廊石が装着されていません。
+                       {/c}{k03}詳細表示",
+174,{/c}どの天廊石を回収しますか？,
+175,"{/c}天廊石を回収します。
+よろしいですか？",
+176,"{/c}どの装備から回収しますか？
+{c02}この装備は天廊武器では
+ありません。           {/c}{k03}詳細表示",
+177,"{/c}天廊石を装着します。
+よろしいですか？",
+178,"{c05}注意{/c}
+
+一度装着した天廊石を取り外すには、
+専用のアイテムが必要になります。
+
+よろしいですか？",
+179,"{c05}注意{/c}
+
+一度装着した天廊石を取り外すには、
+専用のアイテムが必要になります。
+
+また、上書きして装着する場合、
+古い天廊石は無くなり、
+二度と使用できなくなります。
+
+よろしいですか？",
+180,{/c}生産する天封印を選択して下さい。,
+181,"{/c}天封印を装着します。
+よろしいですか？",
+182,"{/c}天封印を回収します。
+よろしいですか？",
+183,[Upgrade Items],[Melhorar Itens]
+184,Cost,Custo
+185,%3d/%3d,
+186,"{/c}必要素材及び$コストが必要です。
+{/c}強化しますか？",
+187,[Setting Items],[Ajustar Itens]
+188,{/c}どの天封印を装着しますか？,
+189,"{c02}選択済みの装備に装着できない
+天封印です。",
+190,"{c02}There are not enough Slots
+to insert Decoration.","{c02}Sem slots p/
+colocar decoracao."
+191,{/c}どの天廊石を装着しますか？,
+192,"{c02}選択済みの装備に装着できない
+天廊石です。",
+193,"{/c}どの天廊石を上書き
+装着しますか？",
+194,"どの武器のタイプを変更しますか？
+
+                       {k03}詳細表示",
+195,"{/c}素材が必要です。
+{/c}変更しますか？",
+196,"どのタイプの変更を行ないますか？
+
+                       {k03}詳細切替",
+197,"{c05}注意{/c}
+
+この天封印を上書きした場合、
+既に強化を行った属性値がリセットされ、
+属性の強化に使用したコストが減算されます。
+
+上書きしてよろしいですか？",
+198,"{c05}注意{/c}
+
+この天封印を上書きした場合、
+既に強化を行った状態異常値がリセットされ、
+状態異常の強化に使用したコストが減算されます。
+
+上書きしてよろしいですか？",
+199,"{c05}注意{/c}
+
+天封印を上書きしてよろしいですか？",
+200,"{c05}注意{/c}
+
+この天封印を上書きした場合、
+既に強化を行った会心率がリセットされ、
+会心率の強化に使用したコストが減算されます。
+
+上書きしてよろしいですか？",
+201,同じ天封印は装着できません！,
+202,ここには装着できません！,
+203,{c04}天廊石を所持していません。,
+204,{c04}天封印を所持していません。,
+205,{/c}どの天廊石を装着しますか？,
+206,{/c}どの天封印を装着しますか？,
+207,現在の武器種には装着できません！,
+208,{/c}どの天封印に上書きしますか？,
+209,"{/c}どの装備に装着しますか？
+{c02}この装備には装着できません。
+                       {/c}{k03}詳細表示",
+210,"{/c}どの装備に装着しますか？
+{c02}この装備は空きスロットが無いため、
+上書き装着します。     {/c}{k03}詳細表示",
+211,設定が変更されていません！,
+212,変更してよろしいですか？,
+213,No change,Sem mudanca
+214,Required materials,Mats necessarios
+215,%dx,
+216,Yes 　　             No,Sim 　　             Nao
+217,素材が不足しています！,
+218,Owned,Com voce
+219,"どの強化を行ないますか？
+{c02}コストが不足しています{/c}
+                       {k03}詳細切替",
+220,"どの強化を行ないますか？
+{c02}これ以上強化できません{/c}
+                       {k03}詳細切替",
+221,"どの強化を行ないますか？
+{c02}素材が不足しています{/c}
+                       {k03}詳細切替",
+222,{/c}どの天廊石に上書きしますか？,
+223,"{/c}どの装備に装着しますか？
+{c02}この装備には天廊石を  
+装着できません。       {/c}{k03}詳細表示",
+224,"{/c}どの装備に装着しますか？
+{c02}この装備には天封印を  
+装着できません。       {/c}{k03}詳細表示",
+225,"{/c}どの天廊石を上書き
+装着しますか？
+{c02}同じ天廊石を装着しています。{/c}",
+226,"{/c}どの装備に装着しますか？
+{c02}この装備は天廊防具では
+ありません。           {/c}{k03}詳細表示",
+227,"{/c}どの装備に装着しますか？
+{c02}この装備には天刻印を  
+装着できません。       {/c}{k03}詳細表示",
+228,"{/c}どの装備に装着しますか？
+{c02}この装備は空きスロットが無いため、
+印を消去して下さい。   {/c}{k03}詳細表示",
+229,{/c}どの天刻印に上書きしますか？,
+230,"{c05}注意{/c}
+
+この天刻印を上書きした場合、
+古い天刻印は無くなり、
+二度と使用できなくなります。
+
+上書きしてよろしいですか？",
+231,同じ天刻印は装着できません！,
+232,空きスロットが不足しています！,
+233,この防具には装着できません！,
+234,{/c}どの天刻印を装着しますか？,
+235,"{c02}選択済みの装備に装着できない
+天刻印です。",
+236,【Selected Sigil】,
+237,"{/c}選択した印に
+上書きしてよろしいですか？",
+238,天刻印を消去しました！,
+239,"{/c}天刻印を消す装備を選択して下さい。
+
+                       {k03}詳細表示",
+240,"{/c}天刻印を消す装備を選択して下さい。
+{c02}天刻印が装着されていません。
+                       {/c}{k03}詳細表示",
+241,"{/c}どの装備から消去しますか？
+{c02}この装備は天廊防具では
+ありません。           {/c}{k03}詳細表示",
+242,{/c}どの天刻印を消去しますか？,
+243,"{/c}天刻印を消去します。
+よろしいですか？",
+244,空きスロットが無いので装着できません！,
+245,天刻印が装着されていません！,
+246,"{c05}注意{/c}
+
+この天刻印を消去した場合、
+天刻印は無くなり、
+二度と使用できなくなります。
+
+消去してよろしいですか？",
+247,{/c}生産する天刻印を選択して下さい。,
+248,"{/c}どの装備に装着しますか？
+{c02}この装備は天封印スロットが、
+ありません             {/c}{k03}詳細表示",
+249,"{/c}天刻印を装着します。
+よろしいですか？",
+250,{c04}天刻印を所持していません。,
+251,スロットが無いので装着できません！,
+252,"{c02}There are not enough Slots
+to insert Decoration.",
+253,"{/c}どの装備から消去しますか？
+
+                       {k03}詳細表示",
+254,"{/c}どの装備に焼き付けますか？
+{c02}始種武器には、シジルを
+焼き付けられません。   {/c}{k03}詳細表示",
+255,"Craft {c05}Premium{/c}, {c05}Beginner{/c},
+{c05}Memorial{/c}, {c05}Anniversary{/c} Weapons",
+256,"Craft {c05}Kit{/c} Weapons
+Requires {c05}Special{/c} Materials",
+257,"Craft {c05}Gacha{/c} Weapons
+Requires {c05}Special{/c} Materials",
+258,"Craft {c05}NetCafe{/c} Weapons
+Requires {c05}Special{/c} Materials",
+259,"Craft {c05}ＨＬ・ＥＸ Course{/c} &
+a variety of Long-Play Weapons",
+260,Craft {c05}Promotional{/c} Weapons,
+261,"Craft {c05}Exotic{/c} Weapons
+needs {c05}Special{/c} Materials",
+262,"Craft {c05}Guild{/c} & {c05}Festival{/c} armors
+",
+263,Craft {c05}Event{/c} armors here,
+264,Craft {c05}SP{/c} armors here,
+265,Craft {c05}Hiden{/c} armors here,
+266,"Craft {c05}Premium{/c}, {c05}Beginner{/c},
+{c05}Memorial{/c}, {c05}Anniversary{/c} Armors",
+267,"Craft {c05}Kit{/c} Armors
+Requires {c05}Special{/c} Materials",
+268,"Craft {c05}Gacha{/c} Armors
+Requires {c05}Special{/c} Materials",
+269,"Craft {c05}NetCafe{/c} Armors
+Requires {c05}Special{/c} Materials",
+270,"Craft {c05}ＨＬ・ＥＸ Course{/c} &
+a variety of Long-Play Armors",
+271,"Craft {c05}Guild Contribution Points{/c}
+Armors",
+272,Craft {c05}Promotional{/c} Armors,
+273,"Craft {c05}Exotic{/c} Armors
+needs {c05}Special{/c} Materials",
+274,Craft ＳＡ Skill Cuffs,Criar Pulseiras SA
+275,Craft ＳＢ Skill Cuffs,Criar Pulseiras SB
+276,Craft ＳＣ Skill Cuffs,Criar Pulseiras SC
+277,"Craft ＰＡ Skill Cuffs
+Needs {c05}ＰＡ Cuff Tickets{/c}","Criar Pulseiras PA
+Precisa de {c05}Tickets Pulseira PA{/c}"
+278,"Craft ＰＢ Skill Cuffs
+Needs {c05}ＰＢ Cuff Tickets{/c}","Criar Pulseiras PB
+Precisa de {c05}Tickets Pulseira PB{/c}"
+279,"Craft ＰＣ Skill Cuffs
+Needs {c05}ＰＣ Cuff Tickets{/c}","Criar Pulseiras PC
+Precisa de {c05}Tickets Pulseira PC{/c}"
+280,"Make {c05}Evolution{/c} Weapon Upgrades
+needs {c05}≪g≫, ≪Gg≫{/c} Currency",
+281,Extract {c05}≪g≫{/c} Currency.,
+282,Extract {c05}≪Gg≫{/c} Currency.,
+283,"{/c}どの装備に焼き付けますか？
+{c02}この装備は空きスロットが
+ありません。           {/c}{k03}詳細表示",
+284,"その武器種は{c05}かんたん操作{/c}には
+対応していません。変更しますか？",
+285,{/c}Remove Try On Armor ?,
+286,{/c}Craft Try On Armor ？,
+287,"必要素材及び%dzと
+%dGzが必要です。
+生産しますか？",
+288,"{/c}Which Armor do you want removed
+
+                       {k03}Info",
+289,Crafting Try On,
+290,Try On Armor,
+291,{/c}Which Armor do you want removed,
+292,{/c}Craft all equipped try on Armor,
+293,"{/c}Craft all listed Try On´s
+{c02}Not enough Materials{/c}
+       {k03}Info",
+294,"{/c}Craft all listed Try On´s
+{c02}Not enough Materials{/c}",
+295,"{c05}To Close the Menu       
+Try On Armor needs to be removed
+{/c}Take it off ?",
+296,"{/c}生産する防具を選択してください。
+{c02}※アイテムボックスがいっぱいです。{/c}",
+297,"{/c}Equip it now ?
+{c05}※Try On armor will be removed",
+298,Craft ＳＺ Skill Cuffs,Criar Pulseiras SZ
+299,"Craft ＰＺ Skill Cuffs
+Needs {c05}ＰＺ Cuff Tickets{/c}","Criar Pulseiras PZ
+Precisa de {c05}Tickets Pulseira PZ{/c}"
+300,"Choose an Armor to Change
+
+                       {k03}Info",
+301,"Change Apparence
+Confirm？",
+302,"Remove Transmog
+Confirm？",
+303,"Choose which one to remove
+
+                       {k03}Info",
+304,Change or Unlock Transmogs,
+305,Unlock Transmog armors,
+306,Remove applied Transmogs,
+307,Standart Transmogs,
+308,Event Transmogs,
+309,Premium and other Transmogs,
+310,Your unlocked Transmogs,
+311,"Transmog cant be used with Try On
+Remove Try On？ 
+",
+312,"{/c}Select a Transmog
+{c05}Lock icon Transmog need
+to be unlocked first{/c}",
+313,"{/c}外装を選択してください。
+{c05}ハンタータイプが異なるため
+変更できません。{/c}",
+314,解放済の外装はありません,
+315,外装を取り外しました。,
+316,Transmog Unlocked,
+317,"Change Apparence
+Confirm？",
+318,[Free Material],
+319,{c02}Released,
+320,Standart Transmog,
+321,Event Transmog,
+322,Premium and other Transmogs,
+323,{/c}Choose a Transmog to Unlock,
+324,"{/c}どの防具の外装を変更しますか？
+{c05}ラスタ装備中は変更できません。{/c}
+                       {k03}詳細切替",
+325,"Unlock needs Materials
+Confirm？",
+326,{/c}Choose a Transmog,
+327,"{/c}Choose a Transmog
+{c05}Already Unlocked{/c}",
+328,[Buying Options],
+329,Zenny or Gzenny Exchange,
+330,GCP Exchange,
+331,N Point Exchange,
+332,Road Points Exchange,
+333,{k01}Back　{k00}Ok,
+334,交換条件を満たしていません。,
+335,"{c05}Yellow materials can be
+bought directly from stores.",
+336,Getting Shop list…,
+337,"{/c}Insert how many?
+
+　{k00}Insert",
+338,"防具の{c05}生産{/c}を行います。
+生産には狩猟や採集で手に入る
+素材が必要です。",
+339,"プレミアムパッケージ特典や
+プレミアムキットなど、各種
+{c05}特典防具{/c}の生産を行います。",
+340,"{/c}Select Equipment to remove Deco
+
+                       {k03}Info",
+341,"{/c}Select Equipment to remove Deco
+{c02}No Deco attached
+                       {/c}{k03}Info",
+342,Craft Hiden Skill Cuffs.,Criar Pulseiras Hiden.
+343,"Upgrade Hiden Skill Cuffs.
+{c05}Basic Skill Cuffs{/c} are required
+for this.","Melhorar Pulseiras Hiden.
+{c05}Pulseiras Basicas{/c} necessarias."
+344,"Upgrade to True Skill Cuffs.
+Corresponding {c05}Hiden Jewel{/c} is
+required for this.","Virar Pulseiras Verdadeiras.
+{c05}Joia Hiden{/c} necessaria."
+345,"{/c}Select Skill Cuff to equip.
+{c02}Only 1 Hiden Cuff can be equipped.",

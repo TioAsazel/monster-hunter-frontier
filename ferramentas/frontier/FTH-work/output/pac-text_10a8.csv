@@ -1,0 +1,6 @@
+index,source,target
+0,S Mission Info{j}Confirm/Change Mission{j}About My Missions,
+1,R Mission Info{j}Confirm/Change Mission{j}About My Missions,
+2,受けるミッションを選択してください{j}Done!{j}ミッション継続中{j}今からマイミッションへ行き、報告しよう！{j}Mission{j}達成条件【ログイン内のクエスト中】{j}制限事項{j}狩猟「%s」{j}目標狩猟数「%d」{j}現在の達成数 %d{j}秘伝書を装備した状態(スタイル問わず){j}参加したハンター全員が制限事項対象{j}クエスト自体は必ず達成する{j}HR%3d Quests or above{j}取得項目{j}取得条件【ログイン内のクエスト中】{j}{k00}Ok{j}ハードコアモード限定{j}●{j}{j}武器倍率{j}Damage Reduction{j}攻撃力上限解放{j}我慢力{j}Recovery{j}Mission Start!{j}秘伝書育成ミッション継続中{j}You cannot enter the smithy during a Mission.{j}狩猟数：あと%d{j}制限事項未達成のためミッション対象外{j}もしくは「%s%d枚」{j}　　所持数「%d枚」{j}%d Chapter{j}Confirm Changes{j}用{j}Mission %d{j}※達成したら「%s」取得！{j}秘伝書育成ミッションスタート{j}ＨＲ６未満は選択できません。{j}秘伝書が有効ではありません。{j}他人のマイハウスでは選択できません。{j}討伐数：あと%d{j}討伐「%s」{j}目標討伐数「%d」{j}ミッション中は利用できません。{j}Completed {c05}My Missions No. %d{/c}!{j}My Missions{j}%d{j}【HC Only】{j}HR%d or higher required to complete mission.{j}G Rank insufficient.{j}or「Gacha Coins Ｇ x%d」{j}held「x%d」{j}GSR of at least %d required to complete mission.{j}Quest limited to GSR %3d or more{j}Limited to HR%3d or more{j}Limited to GSR%3d or more{j}Progress %d/ %d,
+3,S Mission Info{j}Confirm Mission{j}About My Missions,
+4,R Mission Info{j}Confirm Mission{j}About My Missions,

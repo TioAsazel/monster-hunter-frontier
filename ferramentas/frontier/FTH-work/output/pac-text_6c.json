@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_6c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Common Actions",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Menu Controls",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Chat",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Sword & Shield",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Dual Swords",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Long Sword",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Hunting Horn",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Gunlance",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Switch Axe F",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Tonfa",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Magnet Spike 1",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Magnet Spike 2",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Bowgun",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Bow",
+      "target": ""
+    }
+  ]
+}

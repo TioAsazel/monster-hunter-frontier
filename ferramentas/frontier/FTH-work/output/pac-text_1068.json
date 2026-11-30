@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1068",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "That was a double punch of flavor!!{j}This must be what heaven tastes like!!{j}An enjoyable meal!!{j}What a mysterious flavor!!",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "It was both delicious and healthy!{j}It tasted delicate, yet bold!{j}What a strange, savory flavor!{j}That tasted healthy!",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "It tasted good, there just wasn't much of it.{j}The flavors were well-balanced.{j}It tasted healthy!{j}It had a strange, almost worldly flavor.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "That tasted pretty normal.{j}That tasted pretty normal.{j}That tasted pretty normal.{j}That tasted pretty normal.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "A subtle flavor.{j}You bend your neck trying to identify the flavors.{j}What even IS this???{j}You don't think you'd want to eat that again anytime soon.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "You think you might be sick...{j}You feel like the food harmed you somehow...{j}You could go without ever tasting that again...{j}It overpowers your nostrils...",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "It was an incomprehensible flavor...{j}The taste defies your imagination...{j}It was so overseasoned you feel faint...{j}This cooking could kill...",
+      "target": ""
+    }
+  ]
+}

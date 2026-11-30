@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1080",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Playstyle{j}Play Schedule{j}Real Identity{j}Interest",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Not Set{j}Light{j}Neutral{j}Hard",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Not Set{j}Few Minutes{j}Few Hours{j}No Limits",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Not Set{j}I'm a working adult{j}I'm a student{j}It's a secret",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Not Set{j}Busy{j}Playing Solo{j}Leaving for a bit{j}Leaving for a while{j}Away...{j}No Gamepad{j}Playing in NetCafe{j}Sneak{j}Guild is recruiting!{j}Looking for Guild!{j}I'm a novice!{j}Let's chat!{j}Playing with friends{j}I'm a female hunter!{j}Looking for friends!{j}Need consultation!{j}Giving advice!{j}Helping!{j}I'm a love hunter!{j}Have Keyboard",
+      "target": ""
+    }
+  ]
+}

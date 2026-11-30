@@ -1,0 +1,396 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_a60",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "♪：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Movement Speed Increased",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Attacks Don't Bounce Anymore",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Attack Boost【Small】",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Further Attack Boost",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Attack Boost【Large】",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Further Attack Boost",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Defense Boost【Small】",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Further Defense Boost",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Defense Boost【Large】",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Further Defense Boost",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Health Boost【Small】",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Health Boost【Small】",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Health Boost【Medium】",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Health Boost【Small】",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Health Boost【Large】",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Health Boost【Large】",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Wind Pressure Reduction",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Wind Pressure Negated",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Wind Pressure Negated",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Wind Pressure Immunity",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Wind Pressure Immunity",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Wind Pressure Immunity",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Stamina Use Negated【Small】",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Stamina Use Negated【Small】",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Stamina Use Negated【Large】",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Stamina Use Negated【Large】",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Health Recovery【Slightly】",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Health Recovery【Small】",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Health Recovery【Medium】",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Health Recovery【Large】",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Fire Resistance【Small】",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Further Fire Resistance",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Fire Resistence【Large】",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Further Fire Resistance",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Water Resistence【Small】",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Further Water Resistence",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "Water Resistence【Large】",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "Further Water Resistence",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "Thunder Resistence【Small】",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Further Thunder Resistence",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "Thunder Resistence【Large】",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "Further Thunder Resistence",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "Ice Resistence【Small】",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "Further Ice Resistence",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "Ice Resistence【Large】",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Further Ice Resistence",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "Dragon Resistence【Small】",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Further Dragon Resistence",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "Dragon Resistence【Large】",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "Further Dragon Resistence",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Antidote",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "Stamina Use Negated",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Health＋Antidote【Slightly】",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Health＋Antidote【Small】",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "Health＋Antidote【Medium】",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Health＋Deodorant【Slightly】",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "Health＋Deodorant【Small】",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "Health＋Deodorant【Medium】",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "Psychic",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Health Recovery Speed【Small】",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "Health Recovery Speed【Large】",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "Divine Protection",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Cold Cancel",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "Heat Cancel",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "Earplug【Small】",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "Earplug【Large】",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "Negate Stun",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "Negate Para",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "Quake Res",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Elemental Attack Increased",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "Sharpness Recovery【Small】",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "Sharpness Recovery【Large】",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Courage",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "Razor Sharp",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "Slugger",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "Status Attack Up",
+      "target": ""
+    }
+  ]
+}

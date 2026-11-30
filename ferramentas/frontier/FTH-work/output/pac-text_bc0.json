@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_bc0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "{/c}マイトレポイント　　{c05}  30ポイント{/c}を　　　　　\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{/c}ギルド貢献ポイント　{c05}3000ポイント{/c}に交換します\n",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{/c}{c05}1度交換すると元に戻すことはできません\n\n",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}よろしいですか？\n",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Yes 　　             No",
+      "target": ""
+    }
+  ]
+}

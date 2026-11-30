@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d9c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Transcendence",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Arcane Pulse",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "≪%s≫の習得深度が%d上がりました。",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "タワーランクが足りません。",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "≪%s≫を強化しました。",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "習得深度が上がりませんでした。",
+      "target": ""
+    }
+  ]
+}

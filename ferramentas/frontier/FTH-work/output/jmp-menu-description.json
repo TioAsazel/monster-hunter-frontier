@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "source_file": "mhfjmp.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "jmp/menu/description",
+    "fingerprint": "881348497dceadd0"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Move to another Land in the\nsame World.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Move to another Mezeporta World.",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Move to Quest Board.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Move to Bounty Board.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Move to your Guild's Hall.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Move to My House.",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Move to Blacksmith.\n（Can't be used under Mission）",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Move to Gacha Cat in the Blacksmith.\n（Can't be used under Mission）",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Move to Mezeporta Square.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Move to Pallone Caravan.\n（Unavailable in Novice World）\n（Unlocked on HR2）",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Move to My Gallery.\n（Unavailable in Novice World）",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Move to My Garden.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Move to My Tore.\n（Unlocked on HR4）",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Move to My Support.\n（Unavailable at someone else's\n　Series）",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Move to My Mission.\n（Unlocked on HR5）",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Move to Public Bar.\n（Available only after entering\n　My Series from the Public Bar）",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Move to Exchange Tavern.\n（Available only after entering\n　My Series from the Exchange Tavern）",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Move to Public Tavern Entrance.\n（Available only in Tavern World）",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Move to Exchange Bar Entrance.\n（Available only in Cities World）",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Move to Quest Board.",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Move to Chief Kihel.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Move to Guild Hall.\n（Available only after entering\n　My Series from the Guild Hall）",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Move to another Mezeporta Festa\nin the same World.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Move to another Mezeporta World.",
+      "target": ""
+    }
+  ]
+}

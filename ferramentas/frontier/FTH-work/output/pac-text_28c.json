@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_28c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Item Delivery",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Quest Orders",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Limit：",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Client:",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Deliver",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "{/c}Select items to deliver.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{/c}Select items to deliver.\n{c02}You don't have enough items.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{/c}Deliver these items?",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{/c}Items delivered.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Anytime",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Until Next Season",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{/c}Select Quest to initiate.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "{/c}Select Quest to initiate.\n{c02}You cannot afford the contract fee.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "{c02}You have already initiated a Quest.\nCancel it at the Bar first.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "{/c}Pay contract fee and initiate Quest?",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "{/c}Quest initiated. Depart on Quest by\npressing {k00} at the village exit.",
+      "target": ""
+    }
+  ]
+}

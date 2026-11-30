@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_680",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "キー設定データを読込みますか？",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "キー設定データを保存しますか？",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "操作方法を設定しますか？",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "キー設定を終了しますか？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "どちらのタイプで初期化しますか？\n",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "どのタイプに設定しますか？",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "操作方法を選択してください",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "標準化しますか？",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "    選択   決定   キャンセル",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "操作方法を決定しますか？",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "操作方法を選択してください",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "    選択   決定",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_5ec",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Chat Window",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": " Yes",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "  No",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "セーブする",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "セーブせずに終了",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "OK",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "オンライン",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "クエスト中",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "オフライン",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "－－－－－－",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c04}送信成功",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{c10}送信失敗",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "：閉じる",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Close",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Next",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Return",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "承諾する",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "辞退する",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Online Details",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "ＨＲ０　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "ＨＲ２　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "ＨＲ２　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "ＨＲ２　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "ＨＲ２　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "ＨＲ２　 ～ ＨＲ２",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Great Sword",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "Bowgun",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "Hammer",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "Lance",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "Sword & Shield",
+      "target": ""
+    }
+  ]
+}

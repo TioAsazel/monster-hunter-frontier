@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_9c4",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": " obtained.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "が落ちてきた！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "を達成！！",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": " was found, but you can't carry any more.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": " has fainted.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": " has broken!",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": " was stolen.",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": " recovered.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": " delivered.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "が出来た",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "になってしまった",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": " was caught!!",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": " has abandoned the quest.",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": " was received.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": " has broken.",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "の最大所持数を超えるので受け取れません",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": " was given.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "を全部渡した",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "をつくりました！",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": " sunk its teeth into you!!",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": " is extremely hot!!",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "を装填しました",
+      "target": ""
+    }
+  ]
+}

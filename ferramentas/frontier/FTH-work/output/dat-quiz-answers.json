@@ -1,0 +1,1461 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/quiz/answers",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "マイレストラン{j}マイコレ{j}マイドリーム{j}My Garden",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "蒼眠鳥{j}白眠鳥{j}蒼白眠鳥{j}白銀眠鳥",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "火属性{j}龍属性{j}雷属性{j}光属性",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "応援{j}Gather{j}Recovery{j}Bomb",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "FREEDOM{j}FRIEND{j}FRONTIER{j}FACTORY",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "岩{j}Gravios{j}Rukodiora{j}Mosswine",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "White Monoblos{j}Black Gravios{j}Ashen Lao-Shan Lung{j}ヒプノック亜種",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "猟団の心得{j}教官の教え{j}Hunter Knowledge{j}ハント歴",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "テーマ購入{j}ライト変更{j}テーマ変更{j}パーツ変更",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "支給品ボックス{j}支給品専用ボックス{j}納品専用ボックス{j}納品ボックス",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "エフィーについて{j}ギルドについて{j}About Instructor{j}About Guilds",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Lifecrystals{j}Stone{j}Power Extract{j}Honey",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "２個{j}3{j}5{j}１０個",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "１０個{j}5{j}4{j}3",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Frog{j}Firefly{j}Worm{j}Mega Fishing Fly",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Nono Orugaron{j}Lunastra{j}Kamu Orugaron{j}Rathian",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "極彩龍{j}極龍{j}極光竜{j}極竜",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "グーク{j}Halk{j}Partnyaa{j}Pugi",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Bar{j}Grocery Store{j}Clothes Store{j}General Store",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "穿龍根{j}Tonfa{j}穿龍昆{j}川柳魂",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Pugi Farm{j}Guild Hall{j}Combiner{j}My Garden",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "首を伸ばす{j}天井に貼りつく{j}電撃を発する{j}口から毒液を吐く",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "４人{j}５人{j}6 People{j}7 People",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Special Game Room{j}特典猟団部屋{j}格別猟団部屋{j}褒賞猟団部屋",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Congalala{j}Taikun Zamuza{j}Yama Tsukami{j}Chameleos",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "Flying Wyvern{j}Leviathan{j}Elder Dragon{j}Brute Wyvern",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "ハチミシ{j}ハテミツ{j}Honey{j}ハテミシ",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "ハチミシ{j}ハ手ミツ{j}ハチ三ツ{j}Honey",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "ハテミツ{j}Honey{j}ハ手ミツ{j}ハチ三ツ",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "はりまとうりゅう{j}はりめっちゃりゅう{j}しんてんりゅう{j}してんりゅう",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "おしょうがつ{j}びしょうかつ{j}びしょうさそり{j}びしょうけつ",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "Shagaru Magala{j}ガラムマサラ{j}Shagaru Magala{j}シャガルマカラ",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "Khezu{j}Espinas{j}Hypnoc{j}Rathalos",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "Keith{j}Guinelle{j}Edward{j}Leila",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "Bonus{j}Expansion{j}Assistance{j}Conquest",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "Garuba Daora{j}Teostra{j}Gore Magala{j}Kushala Daora",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "Velocidrome{j}Iodrome{j}Gendrome{j}ドスギアノス",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "超ねじれた角{j}Blk Twisted Horn{j}Diablos Super Horn{j}超ねじれた黒角",
+      "target": ""
+    },
+    {
+      "index": 38,
+      "source": "乙女のケーキ{j}ふんわりケーキ{j}Fluffy Cake{j}苺のケーキ",
+      "target": ""
+    },
+    {
+      "index": 39,
+      "source": "食事ネコ{j}奉仕ネコ{j}料理ネコ{j}Serving Cat",
+      "target": ""
+    },
+    {
+      "index": 40,
+      "source": "Gou Weap{j}RNGou Weap{j}Raviente Weapons{j}ＨＧ武器",
+      "target": ""
+    },
+    {
+      "index": 41,
+      "source": "料理屋の女将{j}食材屋の女将{j}弁当屋の女将{j}フードマスター",
+      "target": ""
+    },
+    {
+      "index": 42,
+      "source": "ワルキー{j}Uruki{j}テルキー{j}ヴルキー",
+      "target": ""
+    },
+    {
+      "index": 43,
+      "source": "気くばり屋{j}Worry{j}がんばり屋{j}努力家",
+      "target": ""
+    },
+    {
+      "index": 44,
+      "source": "舌{j}尻尾{j}脚{j}鼻の下",
+      "target": ""
+    },
+    {
+      "index": 45,
+      "source": "液体{j}流体{j}流動{j}漿液",
+      "target": ""
+    },
+    {
+      "index": 46,
+      "source": "Midogaron{j}オルガロン{j}Gougarf{j}Volganos",
+      "target": ""
+    },
+    {
+      "index": 47,
+      "source": "松{j}竹{j}蔦{j}桜",
+      "target": ""
+    },
+    {
+      "index": 48,
+      "source": "Elder Dragon{j}不明{j}Flying Wyvern{j}Bird Wyverns",
+      "target": ""
+    },
+    {
+      "index": 49,
+      "source": "調合屋のおやじ{j}Combiner{j}調合屋のあるじ{j}調合屋のオヤジ",
+      "target": ""
+    },
+    {
+      "index": 50,
+      "source": "食べる{j}投げる{j}増やす{j}育てる",
+      "target": ""
+    },
+    {
+      "index": 51,
+      "source": "Sunset Herb{j}Godbug{j}Blue Mushroom{j}Day Herbs",
+      "target": ""
+    },
+    {
+      "index": 52,
+      "source": "ボク{j}ウチ{j}Frau{j}アタシ",
+      "target": ""
+    },
+    {
+      "index": 53,
+      "source": "Partnyaa{j}Pugi{j}グーク{j}Halk",
+      "target": ""
+    },
+    {
+      "index": 54,
+      "source": "Blangonga{j}Rajang{j}Tigrex{j}Deviljho",
+      "target": ""
+    },
+    {
+      "index": 55,
+      "source": "クローズ{j}ベスト{j}イクス{j}ジャスト",
+      "target": ""
+    },
+    {
+      "index": 56,
+      "source": "Pugi{j}Partnyaa{j}グーク{j}Halk",
+      "target": ""
+    },
+    {
+      "index": 57,
+      "source": "３０日{j}６０日{j}９０日{j}１２０日",
+      "target": ""
+    },
+    {
+      "index": 58,
+      "source": "攻撃＋５{j}達人＋５{j}特殊攻撃＋５{j}気絶＋５",
+      "target": ""
+    },
+    {
+      "index": 59,
+      "source": "剣晶{j}プレート{j}オーブ{j}Sigils",
+      "target": ""
+    },
+    {
+      "index": 60,
+      "source": "Halk{j}グーク{j}Pugi{j}Instructor",
+      "target": ""
+    },
+    {
+      "index": 61,
+      "source": "釣師杯{j}大魚杯{j}巨大魚杯{j}大釣杯",
+      "target": ""
+    },
+    {
+      "index": 62,
+      "source": "韋駄天杯{j}Ｇ級韋駄天杯{j}偉駄天杯{j}Ｇ級偉駄天杯",
+      "target": ""
+    },
+    {
+      "index": 63,
+      "source": "Bonus Quest{j}シークレット試練{j}スペシャル試練{j}ボーナス試練",
+      "target": ""
+    },
+    {
+      "index": 64,
+      "source": "２頭{j}３頭{j}５頭{j}８頭",
+      "target": ""
+    },
+    {
+      "index": 65,
+      "source": "祈珠{j}勾玉{j}歌玉{j}祈玉",
+      "target": ""
+    },
+    {
+      "index": 66,
+      "source": "５色{j}７色{j}１２色{j}９色",
+      "target": ""
+    },
+    {
+      "index": 67,
+      "source": "快足快便{j}快眠学習{j}Sleep Doubled{j}睡眠学習",
+      "target": ""
+    },
+    {
+      "index": 68,
+      "source": "My Support{j}My House{j}Pugi Farm{j}My Garden",
+      "target": ""
+    },
+    {
+      "index": 69,
+      "source": "避雷針{j}招雷針{j}Lightningrod{j}誘雷針",
+      "target": ""
+    },
+    {
+      "index": 70,
+      "source": "Taizo{j}Edward{j}Keith{j}ミヤモア",
+      "target": ""
+    },
+    {
+      "index": 71,
+      "source": "１６{j}１３{j}１５{j}１４",
+      "target": ""
+    },
+    {
+      "index": 72,
+      "source": "デュール{j}クロエ{j}メラン{j}キャロル",
+      "target": ""
+    },
+    {
+      "index": 73,
+      "source": "Squat{j}Exercise{j}逆立ち{j}Combat Ready",
+      "target": ""
+    },
+    {
+      "index": 74,
+      "source": "カトレア{j}カトリナ{j}カナリア{j}カナレア",
+      "target": ""
+    },
+    {
+      "index": 75,
+      "source": "@re{j}@here{j}@log{j}@help",
+      "target": ""
+    },
+    {
+      "index": 76,
+      "source": "BBQ Expert{j}Fishing Expert{j}採掘名人{j}Carving Expert",
+      "target": ""
+    },
+    {
+      "index": 77,
+      "source": "FC25ブンブンステッキ{j}FB25ポスポスグローブ{j}FD25クンクンアロマ{j}FA25グイグイダンベル",
+      "target": ""
+    },
+    {
+      "index": 78,
+      "source": "Flounder Fruit{j}ヒラヒラ虫{j}プリケツの実{j}グァーグァー草",
+      "target": ""
+    },
+    {
+      "index": 79,
+      "source": "Gurenzeburu{j}Guanzorumu{j}Pariapuria{j}Anorupatisu",
+      "target": ""
+    },
+    {
+      "index": 80,
+      "source": "Aruganosu{j}Volganos{j}Baruragaru{j}Cephadrome",
+      "target": ""
+    },
+    {
+      "index": 81,
+      "source": "Herbal Medicine{j}Immunizer{j}Nutrients{j}Energy Drink",
+      "target": ""
+    },
+    {
+      "index": 82,
+      "source": "Fire Herb{j}Nitroshroom{j}Gunpowder{j}Trap Tool",
+      "target": ""
+    },
+    {
+      "index": 83,
+      "source": "Earth Crystal{j}Stone{j}Machalite Ore{j}Iron Ore",
+      "target": ""
+    },
+    {
+      "index": 84,
+      "source": "Bone{j}Spiderweb{j}Sm Monster Bone{j}Ivy",
+      "target": ""
+    },
+    {
+      "index": 85,
+      "source": "Gypceros{j}Remobra{j}Midogaron{j}Chameleos",
+      "target": ""
+    },
+    {
+      "index": 86,
+      "source": "エスタ{j}バスタ{j}Fosta{j}Rasta",
+      "target": ""
+    },
+    {
+      "index": 87,
+      "source": "クロエ{j}Leila{j}Lea{j}Frau",
+      "target": ""
+    },
+    {
+      "index": 88,
+      "source": "青{j}白{j}紫{j}空",
+      "target": ""
+    },
+    {
+      "index": 89,
+      "source": "7 People{j}8 People{j}9 People{j}6 People",
+      "target": ""
+    },
+    {
+      "index": 90,
+      "source": "Tiala{j}Circa{j}Uwel{j}Lea",
+      "target": ""
+    },
+    {
+      "index": 91,
+      "source": "Hyujikiki{j}Odibatorasu{j}Pariapuria{j}Gasurabazura",
+      "target": ""
+    },
+    {
+      "index": 92,
+      "source": "100 Flower Cactus{j}Gastronome Tuna{j}Well-Done Steak{j}Burning Cactus",
+      "target": ""
+    },
+    {
+      "index": 93,
+      "source": "ア才キノコ{j}マオキノコ{j}アオきノコ{j}Blue Mushroom",
+      "target": ""
+    },
+    {
+      "index": 94,
+      "source": "２本{j}４本{j}６本{j}８本",
+      "target": ""
+    },
+    {
+      "index": 95,
+      "source": "None{j}２人{j}３人{j}４人",
+      "target": ""
+    },
+    {
+      "index": 96,
+      "source": "シトウ{j}ゴクトオ{j}ショクトウ{j}ゴクトウ",
+      "target": ""
+    },
+    {
+      "index": 97,
+      "source": "Giaorugu{j}Zenaserisu{j}Rathalos{j}Hyujikiki",
+      "target": ""
+    },
+    {
+      "index": 98,
+      "source": "至天レシピ「槌」{j}至天レシピ「双」{j}至天レシピ「極」{j}至天レシピ「重銃」",
+      "target": ""
+    },
+    {
+      "index": 99,
+      "source": "カン{j}Coating{j}ホン{j}ドン",
+      "target": ""
+    },
+    {
+      "index": 100,
+      "source": "Uragaan{j}Brachydios{j}Abiorugu{j}Dyuragaua",
+      "target": ""
+    },
+    {
+      "index": 101,
+      "source": "ダレス{j}ターレス{j}タレス{j}ダーレス",
+      "target": ""
+    },
+    {
+      "index": 102,
+      "source": "Godbug{j}Energy Drink{j}Blue Mushroom{j}Honey",
+      "target": ""
+    },
+    {
+      "index": 103,
+      "source": "C. Demon{j}B. Flame{j}聖光{j}L. Rod",
+      "target": ""
+    },
+    {
+      "index": 104,
+      "source": "Gook Tear{j}Gook Junk{j}Gook Memories{j}グークのおもちゃ",
+      "target": ""
+    },
+    {
+      "index": 105,
+      "source": "ガハハハハ{j}ニュヒヒ{j}ニョホヒュイ{j}ヒャッヒャッ",
+      "target": ""
+    },
+    {
+      "index": 106,
+      "source": "Hyujikiki{j}Pokaradon{j}Farunokku{j}Disufiroa",
+      "target": ""
+    },
+    {
+      "index": 107,
+      "source": "Ioprey{j}Remobra{j}Cephalos{j}Egyurasu",
+      "target": ""
+    },
+    {
+      "index": 108,
+      "source": "Honey{j}八チミツ{j}八チミシ{j}八テミツ",
+      "target": ""
+    },
+    {
+      "index": 109,
+      "source": "八チミツ{j}Honey{j}ハテミツ{j}ハチミシ",
+      "target": ""
+    },
+    {
+      "index": 110,
+      "source": "Cephadrome{j}Velocidrome{j}Gendrome{j}ドスイー才ス",
+      "target": ""
+    },
+    {
+      "index": 111,
+      "source": "自湖{j}White Lake{j}日湖{j}百湖",
+      "target": ""
+    },
+    {
+      "index": 112,
+      "source": "勤勉{j}物知り{j}Serious{j}訳有り",
+      "target": ""
+    },
+    {
+      "index": 113,
+      "source": "５z{j}１０z{j}５０z{j}１z",
+      "target": ""
+    },
+    {
+      "index": 114,
+      "source": "わがはい{j}ワガハイ{j}我輩{j}吾輩",
+      "target": ""
+    },
+    {
+      "index": 115,
+      "source": "Volcano{j}Swamp{j}Tidal Island{j}Polar Sea",
+      "target": ""
+    },
+    {
+      "index": 116,
+      "source": "酒{j}パ{j}鍋{j}タコ",
+      "target": ""
+    },
+    {
+      "index": 117,
+      "source": "ツァーリ{j}イグニール{j}マサムネ{j}Taizo",
+      "target": ""
+    },
+    {
+      "index": 118,
+      "source": "シャクレアール{j}セクレアール{j}ゼニクレア{j}レボルシア",
+      "target": ""
+    },
+    {
+      "index": 119,
+      "source": "Kuarusepusu{j}Gurenzeburu{j}Abiorugu{j}Kirin",
+      "target": ""
+    },
+    {
+      "index": 120,
+      "source": "Farunokku{j}Rathian{j}Bulldrome{j}Espinas",
+      "target": ""
+    },
+    {
+      "index": 121,
+      "source": "耀光剣{j}解放剣{j}不動剣{j}輝烈剣",
+      "target": ""
+    },
+    {
+      "index": 122,
+      "source": "Scavenger{j}Gourmand{j}Speed Eating{j}Slow Eating",
+      "target": ""
+    },
+    {
+      "index": 123,
+      "source": "匠＋５{j}達人＋５{j}研ぎ師＋５{j}反動＋５",
+      "target": ""
+    },
+    {
+      "index": 124,
+      "source": "うたむかい{j}うたむかえ{j}むかえうた{j}かげい",
+      "target": ""
+    },
+    {
+      "index": 125,
+      "source": "珍面{j}珍妙{j}怪面{j}奇面",
+      "target": ""
+    },
+    {
+      "index": 126,
+      "source": "レア度に「Ｓ」{j}レア度に「ＯＫ」{j}レア度に「Ｍ」{j}レア度に「ＳМ」",
+      "target": ""
+    },
+    {
+      "index": 127,
+      "source": "ドバット{j}マルット{j}ササット{j}ザクット",
+      "target": ""
+    },
+    {
+      "index": 128,
+      "source": "Disufiroa{j}Raviente{j}Odibatorasu{j}Akantor",
+      "target": ""
+    },
+    {
+      "index": 129,
+      "source": "キャラバン{j}もてなし{j}てんくうの{j}とくべつ",
+      "target": ""
+    },
+    {
+      "index": 130,
+      "source": "山菜ジジィ{j}Espinas{j}Erupe{j}Popo",
+      "target": ""
+    },
+    {
+      "index": 131,
+      "source": "Serious{j}Cozy{j}物憂げ{j}Naughty",
+      "target": ""
+    },
+    {
+      "index": 132,
+      "source": "登録と受取{j}入力と受領{j}申請と認可{j}通常と特典",
+      "target": ""
+    },
+    {
+      "index": 133,
+      "source": "Demetria{j}Hilde{j}Effie{j}アネット",
+      "target": ""
+    },
+    {
+      "index": 134,
+      "source": "アイドル度{j}Happiness{j}知名度{j}ワイルド度",
+      "target": ""
+    },
+    {
+      "index": 135,
+      "source": "女神の気まぐれ{j}Devil's Whim{j}Spirit's Whim{j}Spectre's Whim",
+      "target": ""
+    },
+    {
+      "index": 136,
+      "source": "ポポルバルム{j}ボポルパルム{j}ボボルパルム{j}Poborubarumu",
+      "target": ""
+    },
+    {
+      "index": 137,
+      "source": "照れ屋{j}はにかみ屋{j}キザ{j}ナルシスト",
+      "target": ""
+    },
+    {
+      "index": 138,
+      "source": "氷と雷{j}水と氷{j}氷と龍{j}水と龍",
+      "target": ""
+    },
+    {
+      "index": 139,
+      "source": "Blue Yian Kut-Ku{j}Black Diablos{j}Green Plesioth{j}Purple Gypceros",
+      "target": ""
+    },
+    {
+      "index": 140,
+      "source": "雷と氷{j}雷と火{j}雷と水{j}雷と龍",
+      "target": ""
+    },
+    {
+      "index": 141,
+      "source": "Mind{j}Wall{j}Cloak{j}Focus",
+      "target": ""
+    },
+    {
+      "index": 142,
+      "source": "属匠{j}属束{j}属昇{j}属脈",
+      "target": ""
+    },
+    {
+      "index": 143,
+      "source": "種植え{j}エサやり{j}Cleaning{j}栽培",
+      "target": ""
+    },
+    {
+      "index": 144,
+      "source": "ヴォーラ{j}クシャナ{j}エスピナ{j}Shantien",
+      "target": ""
+    },
+    {
+      "index": 145,
+      "source": "Drug Knowledge{j}Status Attack Up{j}Elemental Exploit{j}Elemental Attack Up",
+      "target": ""
+    },
+    {
+      "index": 146,
+      "source": "Midogaron{j}Lolo Gougarf{j}Pokaradon{j}Gogomoa",
+      "target": ""
+    },
+    {
+      "index": 147,
+      "source": "忍耐力{j}精神力{j}自然治癒力{j}Defence",
+      "target": ""
+    },
+    {
+      "index": 148,
+      "source": "精錬{j}製錬{j}精練{j}製煉",
+      "target": ""
+    },
+    {
+      "index": 149,
+      "source": "7th{j}17th{j}10th{j}15th",
+      "target": ""
+    },
+    {
+      "index": 150,
+      "source": "Immunizer{j}Potion{j}Nutrients{j}Dragon Herb",
+      "target": ""
+    },
+    {
+      "index": 151,
+      "source": "Uragaan{j}Barioth{j}Deviljho{j}Zinogre",
+      "target": ""
+    },
+    {
+      "index": 152,
+      "source": "Gasurabazura{j}ガスラパズラ{j}ガスラパスラ{j}ガスラバスラ",
+      "target": ""
+    },
+    {
+      "index": 153,
+      "source": "ニャ{j}ミャ{j}ニャン{j}ミャン",
+      "target": ""
+    },
+    {
+      "index": 154,
+      "source": "Assistant Cat{j}Balloon Cat{j}Technology Head{j}Scholar Cat",
+      "target": ""
+    },
+    {
+      "index": 155,
+      "source": "６０zで購入可能{j}属性やられを治す{j}１Ｎポイントと交換{j}売却価格３０z",
+      "target": ""
+    },
+    {
+      "index": 156,
+      "source": "穿極嵐舞{j}穿極闘舞{j}穿極拳舞{j}穿極穿舞",
+      "target": ""
+    },
+    {
+      "index": 157,
+      "source": "極竜滅砲{j}消竜轟砲{j}滅竜轟砲{j}滅竜極砲",
+      "target": ""
+    },
+    {
+      "index": 158,
+      "source": "Hunter Support Course{j}エキストラコース{j}N Boost Course{j}Premium Course",
+      "target": ""
+    },
+    {
+      "index": 159,
+      "source": "ゲームサーバー保守{j}ログリセット{j}セーブデータ保守{j}ゲーム稼働チェック",
+      "target": ""
+    },
+    {
+      "index": 160,
+      "source": "爆発回避{j}爆風回避{j}爆音回避{j}空中回避",
+      "target": ""
+    },
+    {
+      "index": 161,
+      "source": "秘伝教官Ｒの兄{j}秘伝教官Ｒの恋人{j}教官のイトコ{j}教官の兄",
+      "target": ""
+    },
+    {
+      "index": 162,
+      "source": "Forokururu Nectar{j}華鳳鳥の蜜{j}華鳳鳥の花粉{j}華鳳鳥の涙",
+      "target": ""
+    },
+    {
+      "index": 163,
+      "source": "キリエ{j}キエル{j}キラカ{j}キアナ",
+      "target": ""
+    },
+    {
+      "index": 164,
+      "source": "極み総べる{j}極み駆ける{j}極み爆ぜる{j}極み吼える",
+      "target": ""
+    },
+    {
+      "index": 165,
+      "source": "火と水{j}火と氷{j}炎と水{j}炎と氷",
+      "target": ""
+    },
+    {
+      "index": 166,
+      "source": "マソドラゴラ{j}アンドラゴラ{j}Dragon Toadstool{j}マンドラゴフ",
+      "target": ""
+    },
+    {
+      "index": 167,
+      "source": "文字列{j}素材{j}Attack{j}Rarity",
+      "target": ""
+    },
+    {
+      "index": 168,
+      "source": "FF25ビヨーンベルト{j}FB25ポスポスグローブ{j}スヤスヤマクラ{j}ラクラクマクラ",
+      "target": ""
+    },
+    {
+      "index": 169,
+      "source": "発達部位{j}辿異部位{j}進化部位{j}超化部位",
+      "target": ""
+    },
+    {
+      "index": 170,
+      "source": "ドクドク{j}ワクワク{j}グラグラ{j}トクトク",
+      "target": ""
+    },
+    {
+      "index": 171,
+      "source": "Single Minded{j}Great{j}Wild {j}Passionate",
+      "target": ""
+    },
+    {
+      "index": 172,
+      "source": "運気＋１０{j}千里眼＋５{j}スタミナ＋５{j}風圧＋１０",
+      "target": ""
+    },
+    {
+      "index": 173,
+      "source": "英雄のしるし{j}公式のしるし{j}絆のしるし{j}栄誉のしるし",
+      "target": ""
+    },
+    {
+      "index": 174,
+      "source": "韋駄天メダル{j}King's Medal{j}覇者のメダル{j}頂点のメダル",
+      "target": ""
+    },
+    {
+      "index": 175,
+      "source": "Bamboo Forest{j}竹林深部{j}竹林奥地{j}竹林最奥地",
+      "target": ""
+    },
+    {
+      "index": 176,
+      "source": "コネコネ{j}ただコネ{j}Spoilt{j}だたコネ",
+      "target": ""
+    },
+    {
+      "index": 177,
+      "source": "Wall{j}Mind{j}Speed{j}Cloak",
+      "target": ""
+    },
+    {
+      "index": 178,
+      "source": "一閃六華{j}六華一閃{j}閃舞六華{j}六華閃舞",
+      "target": ""
+    },
+    {
+      "index": 179,
+      "source": "Abiorugu{j}Gogomoa{j}Espinas{j}Farunokku",
+      "target": ""
+    },
+    {
+      "index": 180,
+      "source": "大宴会{j}狩人ノ宴{j}狩ノ宴{j}討伐ノ宴",
+      "target": ""
+    },
+    {
+      "index": 181,
+      "source": "Lv3 : Hard Working Hunter{j}Lv4 : Familiar Hunter{j}Lv11: Reliable Hunter{j}Lv5 : Tale Telling Hunter",
+      "target": ""
+    },
+    {
+      "index": 182,
+      "source": "モドセ玉{j}モドロ玉{j}810Fモドレ玉{j}モドレ玉",
+      "target": ""
+    },
+    {
+      "index": 183,
+      "source": "Title{j}Street Name{j}知名度{j}異名",
+      "target": ""
+    },
+    {
+      "index": 184,
+      "source": "ゼニー獲得１．５倍{j}素材獲得２倍{j}ギルド貢献Ｐが２倍{j}剥ぎ取り＋１",
+      "target": ""
+    },
+    {
+      "index": 185,
+      "source": "ファンゴ{j}ランゴ{j}Blango{j}ダンゴ",
+      "target": ""
+    },
+    {
+      "index": 186,
+      "source": "Job Board{j}My Mission Information{j}Quest Board{j}取引価格案内",
+      "target": ""
+    },
+    {
+      "index": 187,
+      "source": "明日も元気{j}ハンター達の味方{j}元気で明るい{j}元気に武具をお届け",
+      "target": ""
+    },
+    {
+      "index": 188,
+      "source": "２週間{j}１ヶ月間{j}３週間{j}５週間",
+      "target": ""
+    },
+    {
+      "index": 189,
+      "source": "５{j}７{j}３{j}１０",
+      "target": ""
+    },
+    {
+      "index": 190,
+      "source": "Tuna Blowfish{j}Millenium Rice{j}Thin Wyvern Cut{j}Silver Liver",
+      "target": ""
+    },
+    {
+      "index": 191,
+      "source": "Swift Battle{j}Lone Attack{j}Rising Intent{j}わが身を盾に",
+      "target": ""
+    },
+    {
+      "index": 192,
+      "source": "緑{j}赤{j}白{j}茶",
+      "target": ""
+    },
+    {
+      "index": 193,
+      "source": "究極のよろず焼き{j}猟団闇鍋{j}真紅のグリル{j}ヤル気トースト",
+      "target": ""
+    },
+    {
+      "index": 194,
+      "source": "Scavenger{j}Gourmand{j}Hunger Negated{j}Slow Eating",
+      "target": ""
+    },
+    {
+      "index": 195,
+      "source": "もちもち{j}しろまる{j}コロコロ{j}モキュモキュ",
+      "target": ""
+    },
+    {
+      "index": 196,
+      "source": "ブーブーアタック術{j}ブーブーガード術{j}Pugi Status Attack{j}ブーブー幸運術",
+      "target": ""
+    },
+    {
+      "index": 197,
+      "source": "水と氷{j}水と龍{j}水と火{j}氷と龍",
+      "target": ""
+    },
+    {
+      "index": 198,
+      "source": "スキル発動枠＋２{j}防御＋２{j}反射＋２{j}ガード性能＋２",
+      "target": ""
+    },
+    {
+      "index": 199,
+      "source": "20P{j}24P{j}30P{j}36P",
+      "target": ""
+    },
+    {
+      "index": 200,
+      "source": "Disufiroa{j}Rukodiora{j}Kuarusepusu{j}Rebidiora",
+      "target": ""
+    },
+    {
+      "index": 201,
+      "source": "Naughty{j}Serious{j}Hot Blooded{j}Naughty",
+      "target": ""
+    },
+    {
+      "index": 202,
+      "source": "１５{j}１６{j}１７{j}１８",
+      "target": ""
+    },
+    {
+      "index": 203,
+      "source": "VS. Quests{j}至天征伐戦{j}Extreme Conquests{j}Hunting Skill Quests",
+      "target": ""
+    },
+    {
+      "index": 204,
+      "source": "暴風の祈珠{j}万雷の祈珠{j}風韻の祈珠{j}雨風の祈珠",
+      "target": ""
+    },
+    {
+      "index": 205,
+      "source": "Very Short{j}Very Long{j}超長{j}Short",
+      "target": ""
+    },
+    {
+      "index": 206,
+      "source": "帽子{j}Felyne{j}兜{j}蛙",
+      "target": ""
+    },
+    {
+      "index": 207,
+      "source": "気性の激しい牛{j}暴れ狂う牛{j}獰猛な牛{j}すこぶる元気な牛",
+      "target": ""
+    },
+    {
+      "index": 208,
+      "source": "Burst Species{j}Origin Species{j}覇種{j}Zenith Species",
+      "target": ""
+    },
+    {
+      "index": 209,
+      "source": "パートニャー度胸{j}素材排出率{j}パートナー攻撃力{j}獲得ゼニー",
+      "target": ""
+    },
+    {
+      "index": 210,
+      "source": "グラグラタン{j}オッタマケーキ{j}ヒーヒーカレー{j}ホクホク鍋",
+      "target": ""
+    },
+    {
+      "index": 211,
+      "source": "赤錆{j}白群{j}銀青{j}杜若",
+      "target": ""
+    },
+    {
+      "index": 212,
+      "source": "おさっし{j}まあまあ{j}そこそこ{j}Somewhat",
+      "target": ""
+    },
+    {
+      "index": 213,
+      "source": "謎の調味料{j}秘伝のタレ{j}失敗しない裏技{j}上達のコツ",
+      "target": ""
+    },
+    {
+      "index": 214,
+      "source": "Velocidrome{j}Gendrome{j}Iodrome{j}Bulldrome",
+      "target": ""
+    },
+    {
+      "index": 215,
+      "source": "Baruragaru{j}Espinas{j}Gasurabazura{j}Chameleos",
+      "target": ""
+    },
+    {
+      "index": 216,
+      "source": "アルバトロス{j}オリオール{j}ヘルメール{j}アトラン",
+      "target": ""
+    },
+    {
+      "index": 217,
+      "source": "フローラ{j}Guinelle{j}Natasha{j}Frau",
+      "target": ""
+    },
+    {
+      "index": 218,
+      "source": "Harudomerugu{j}Shantien{j}Rukodiora{j}Keoaruboru",
+      "target": ""
+    },
+    {
+      "index": 219,
+      "source": "Max Potion{j}Ancient Potion{j}Electro Sac{j}Paralysis Sac",
+      "target": ""
+    },
+    {
+      "index": 220,
+      "source": "乙女の心【食】{j}乙女の心【技】{j}Maiden's Heart (HP){j}乙女の心【運】",
+      "target": ""
+    },
+    {
+      "index": 221,
+      "source": "Nargacuga{j}Uragaan{j}べリオロス{j}Brachydios",
+      "target": ""
+    },
+    {
+      "index": 222,
+      "source": "Combat Supremacy{j}Rush{j}Stylish{j}Obscurity",
+      "target": ""
+    },
+    {
+      "index": 223,
+      "source": "A12Bド根性ハリセン{j}リセットチケット{j}ド根性ビンタ{j}パートナーリセット",
+      "target": ""
+    },
+    {
+      "index": 224,
+      "source": "龍属性80%{j}火属性80%{j}水属性80%{j}雷属性80%",
+      "target": ""
+    },
+    {
+      "index": 225,
+      "source": "Flame Sac{j}Large Barrel Bomb{j}Fire Herb{j}Trap Tool",
+      "target": ""
+    },
+    {
+      "index": 226,
+      "source": "生えてない{j}２本{j}４本{j}６本",
+      "target": ""
+    },
+    {
+      "index": 227,
+      "source": "かがみ照準撃ち{j}しゃがみ照準撃ち{j}低空照準撃ち{j}秘伝照準撃ち",
+      "target": ""
+    },
+    {
+      "index": 228,
+      "source": "白虎と玄武{j}白虎か青龍{j}白虎と青龍{j}白虎か玄武",
+      "target": ""
+    },
+    {
+      "index": 229,
+      "source": "回避性能＋１０{j}全耐性UP＋２０{j}聴覚保護＋５{j}防御＋４５",
+      "target": ""
+    },
+    {
+      "index": 230,
+      "source": "クリティカル率上昇{j}状態異常の効果上昇{j}溜め時間の軽減{j}装填速度の上昇",
+      "target": ""
+    },
+    {
+      "index": 231,
+      "source": "治癒力{j}我慢力{j}Damage Reduction{j}攻撃力上限解放",
+      "target": ""
+    },
+    {
+      "index": 232,
+      "source": "バリバリの{j}狩り狩りの{j}開始間際の{j}黄金の",
+      "target": ""
+    },
+    {
+      "index": 233,
+      "source": "Abiorugu{j}Akura Jebia{j}覇種オディバトラス{j}Rukodiora",
+      "target": ""
+    },
+    {
+      "index": 234,
+      "source": "３本{j}５本{j}４本{j}２本",
+      "target": ""
+    },
+    {
+      "index": 235,
+      "source": "森へお花を摘みに{j}逆襲！モス{j}Ｇの洗礼を受けよ{j}新発見！メガ個体！",
+      "target": ""
+    },
+    {
+      "index": 236,
+      "source": "モスの貫録{j}ドスドスドス！{j}アルビノの伸縮{j}暴君のニャわばり",
+      "target": ""
+    },
+    {
+      "index": 237,
+      "source": "１～６{j}１～１００{j}１～１０{j}１～１２",
+      "target": ""
+    },
+    {
+      "index": 238,
+      "source": "黒い○{j}赤い☆{j}赤い○{j}黄色い☆",
+      "target": ""
+    },
+    {
+      "index": 239,
+      "source": "我輩の武勇伝{j}亜種と我輩{j}腕前確認{j}初恋物語？",
+      "target": ""
+    },
+    {
+      "index": 240,
+      "source": "Great Forest{j}Swamp{j}Gorge{j}Highlands",
+      "target": ""
+    },
+    {
+      "index": 241,
+      "source": "3{j}4{j}5{j}6",
+      "target": ""
+    },
+    {
+      "index": 242,
+      "source": "Korerudonia{j}Koresukareigu{j}Koregerudexia{j}Koregakiaida",
+      "target": ""
+    },
+    {
+      "index": 243,
+      "source": "Attack{j}Crit Conversion{j}Status Assault{j}Stylish Assault",
+      "target": ""
+    },
+    {
+      "index": 244,
+      "source": "Sword and Shield{j}Long Sword{j}Hunting Horn{j}Bow",
+      "target": ""
+    },
+    {
+      "index": 245,
+      "source": "叩かれて伸びる{j}おだてりゃ伸びる{j}褒められて伸びる{j}撫でられて伸びる",
+      "target": ""
+    },
+    {
+      "index": 246,
+      "source": "12 Hours{j}24 Hours{j}48 Hours{j}72 Hours",
+      "target": ""
+    },
+    {
+      "index": 247,
+      "source": "影光の鎮魂歌{j}双哭招く終末{j}朱乱の饗宴{j}邂逅せし瘴炎",
+      "target": ""
+    },
+    {
+      "index": 248,
+      "source": "Long Sword{j}Dual Swords{j}Sword and Shield{j}Lance",
+      "target": ""
+    },
+    {
+      "index": 249,
+      "source": "Fishing Outfit{j}グークっぽい服{j}野性的な服{j}Mischievous Outfit",
+      "target": ""
+    },
+    {
+      "index": 250,
+      "source": "序・中・極・天{j}序・中・極・絶{j}魂・綬・勲・天{j}綬・勲・極・天",
+      "target": ""
+    },
+    {
+      "index": 251,
+      "source": "ブラックリスト{j}同じ猟団員{j}Quick Party{j}復帰区の狩人",
+      "target": ""
+    },
+    {
+      "index": 252,
+      "source": "美しさ{j}優雅さ{j}保温力{j}香ばしさ",
+      "target": ""
+    },
+    {
+      "index": 253,
+      "source": "Tranquilizer{j}Ultra Hot Drink{j}Mega Demondrug{j}Potion G2",
+      "target": ""
+    },
+    {
+      "index": 254,
+      "source": "四方の理{j}貝王{j}Ｇ級秘伝への導き{j}天嵐への導き",
+      "target": ""
+    },
+    {
+      "index": 255,
+      "source": "戦龍コーーン{j}戦龍コーーーン{j}戦龍コーーーーン{j}戦龍コーン",
+      "target": ""
+    },
+    {
+      "index": 256,
+      "source": "希少価値{j}保湿性{j}売却価格{j}傷ついている確率",
+      "target": ""
+    },
+    {
+      "index": 257,
+      "source": "３{j}３００{j}１５{j}９９９",
+      "target": ""
+    },
+    {
+      "index": 258,
+      "source": "赤色のカギ{j}黄色のカギ{j}灰色のカギ{j}青色のカギ",
+      "target": ""
+    },
+    {
+      "index": 259,
+      "source": "磁力属性{j}凍傷属性{j}爆破属性{j}出血属性",
+      "target": ""
+    },
+    {
+      "index": 260,
+      "source": "じゃんけん{j}キャンプファイヤー{j}Arm Wrestling{j}あやとり",
+      "target": ""
+    },
+    {
+      "index": 261,
+      "source": "食い溜め禁止{j}注文は一度きり{j}危険な料理もある{j}自然の恵みに感謝",
+      "target": ""
+    },
+    {
+      "index": 262,
+      "source": "Deadly Paralysis Sac{j}烈麻痺袋{j}AImmobilizing Sac{j}Strong Stun Sac",
+      "target": ""
+    },
+    {
+      "index": 263,
+      "source": "垂刃{j}垂剣{j}垂尾{j}垂刀",
+      "target": ""
+    },
+    {
+      "index": 264,
+      "source": "ロベルト{j}ザラディン{j}アシエル{j}ユージン",
+      "target": ""
+    },
+    {
+      "index": 265,
+      "source": "ドラゴン刈り{j}ブラザーアフロ{j}ポルタ編み{j}ポルテール",
+      "target": ""
+    },
+    {
+      "index": 266,
+      "source": "夜型メイン。{j}とにかく狩り。{j}初心者歓迎。{j}狩友になろう。",
+      "target": ""
+    },
+    {
+      "index": 267,
+      "source": "Keoaruboru{j}Poborubarumu{j}Odibatorasu{j}Akantor",
+      "target": ""
+    },
+    {
+      "index": 268,
+      "source": "Nyanrendo{j}Uruki Pachinko{j}Gook Scoop{j}Panic Honey",
+      "target": ""
+    },
+    {
+      "index": 269,
+      "source": "温かく懐かしい{j}超弩級に個性的{j}心がときめく{j}破滅と臨死体験",
+      "target": ""
+    },
+    {
+      "index": 270,
+      "source": "究極連撃{j}解放連撃{j}爆絶連撃{j}超絶連撃",
+      "target": ""
+    },
+    {
+      "index": 271,
+      "source": "聴覚保護＋２５{j}はらへり－１５{j}龍耐性＋２０{j}断食＋２０",
+      "target": ""
+    },
+    {
+      "index": 272,
+      "source": "BD02魂を宿す唄{j}BF02生命に捧ぐ唄{j}BE02精霊へ歌う唄{j}終わりのない唄",
+      "target": ""
+    },
+    {
+      "index": 273,
+      "source": "チャランス{j}チャチャランス{j}チャス{j}チャンス",
+      "target": ""
+    },
+    {
+      "index": 274,
+      "source": "Attack{j}Defence{j}Affinity{j}Movement Speed",
+      "target": ""
+    },
+    {
+      "index": 275,
+      "source": "Year 2008{j}Year 2010{j}Year 2011{j}Year 2009",
+      "target": ""
+    },
+    {
+      "index": 276,
+      "source": "注意勧告{j}自動解散{j}解散勧告{j}強制解散",
+      "target": ""
+    },
+    {
+      "index": 277,
+      "source": "Extreme Conquests{j}Official Hunting Contest{j}至天征伐戦{j}Diva Defence",
+      "target": ""
+    },
+    {
+      "index": 278,
+      "source": "水属性70%{j}雷属性70%{j}龍属性70%{j}氷属性70%",
+      "target": ""
+    },
+    {
+      "index": 279,
+      "source": "楽々強化シリーズ{j}秘伝継承シリーズ{j}千載一遇シリーズ{j}一挙両得シリーズ",
+      "target": ""
+    },
+    {
+      "index": 280,
+      "source": "７{j}５{j}４{j}８",
+      "target": ""
+    },
+    {
+      "index": 281,
+      "source": "青{j}黄{j}ピンク{j}緑",
+      "target": ""
+    },
+    {
+      "index": 282,
+      "source": "黄{j}赤{j}緑{j}紫",
+      "target": ""
+    },
+    {
+      "index": 283,
+      "source": "ゴゴネコ{j}ココネコ{j}ファンゴネコ{j}カニネコ",
+      "target": ""
+    },
+    {
+      "index": 284,
+      "source": "Kirin{j}ババコンガ変種{j}Kushala Daora{j}Purple Gypceros",
+      "target": ""
+    },
+    {
+      "index": 285,
+      "source": "周期枠{j}バーゼル{j}日照枠{j}ベゼル",
+      "target": ""
+    },
+    {
+      "index": 286,
+      "source": "勢い{j}信頼度{j}強さ{j}サイズ",
+      "target": ""
+    },
+    {
+      "index": 287,
+      "source": "赤{j}黄{j}白{j}緑",
+      "target": ""
+    },
+    {
+      "index": 288,
+      "source": "ギャラリーボックス{j}Gallery{j}ギャラリー収納{j}アトリエボックス",
+      "target": ""
+    },
+    {
+      "index": 289,
+      "source": "４５００Ｐ{j}１００００Ｐ{j}５０００Ｐ{j}３５０００Ｐ",
+      "target": ""
+    }
+  ]
+}

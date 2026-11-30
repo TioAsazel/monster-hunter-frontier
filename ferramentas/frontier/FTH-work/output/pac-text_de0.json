@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_de0",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": " ",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Total Floors %d",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "TRP %d Acquired",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "%d Treasure Chests",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "%d Old Treasure Chests",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Defeated %d Large Monsters",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "%d 1st Dist Dure Slays",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "%d 2nd Dist Dure Slays",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "%d 3rd Dist Dure Slays",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "%d 4th Dist Dure Slays",
+      "target": ""
+    }
+  ]
+}

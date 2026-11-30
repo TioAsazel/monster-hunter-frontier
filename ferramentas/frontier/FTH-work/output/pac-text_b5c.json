@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_b5c",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "All Hunters",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "English Patch JP Ver Press F for Dec 18th{/c}\n{c21}● Thanks to DionMid, nzxth2, Malckyor, SephVII, Rahka, ≪UNKNOWN≫,\n  and all the people who made the previous patch.{/c}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "\n{c02}● This is the work of multiple people from different teams. \n　It is a non-profit labor of love from fans.{c19}\n{c02}● By being a community-driven project you should not expect \n　top-level quality: some features may not being fully implemented \n　yet but keep an eye on the project as it is constantly\n　being worked on.{/c}\n{c02}● The work is based on the Erupe build made by another team and \n　was carried on by other people (too many to be all named here). \n　Please, regardless of what has been told to you don't harass anyone\n　involved in this.{/c}\n● This game contains strong and fast flashes; If you experience \n　symptoms such as dizziness or nausea during play, stop \n　playing immediately and seek a doctor. \n　It is advised to take a 15 minute break for every hour of play.\n\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "【Continue】      　　　　　　    【Back】",
+      "target": ""
+    }
+  ]
+}

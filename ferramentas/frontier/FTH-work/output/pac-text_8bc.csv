@@ -1,0 +1,10 @@
+index,source,target
+0,Channel: World,
+1,Channel: Local,
+2,Channel: Guild,
+3,Channel: Alliance,
+4,Channel: Party,
+5,%sに送信,
+6,Channel: Raviente,
+7,Channel: Raviente,
+8,VS参加者全員に送信,

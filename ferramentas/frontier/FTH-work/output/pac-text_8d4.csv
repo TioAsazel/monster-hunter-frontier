@@ -1,0 +1,94 @@
+index,source,target
+0,"
+      {c05}≪Retire Quest≫{/c}
+
+ Stop the Quest and return
+ to town?【1P】
+
+ You will revert to your
+ pre-Quest status, and any
+ progress made during this
+ Quest will be lost.",
+1,"
+      {c05}≪Retire Quest≫{/c}
+
+ Stop the Quest and return
+ to town?
+
+ You will revert to your
+ pre-Quest status, and any
+ progress made during this
+ Quest will be lost.",
+2,"
+    {c05}≪起きるかミャ～？≫{/c}
+
+ 操作練習を中断して無理やり
+ 起きるかミャ～？
+ 剥ぎ取ったり採集した素材は
+ 持ち帰りはできないミャ～
+ ご主人様の状態は、寝る前
+ の状態に戻るミャ～
+
+     いいかミャ～？",
+3,"
+　    {c05}≪クエスト終了≫　{/c}
+
+ クエストを中断して【１人】
+ で街へ戻り、勝利報酬のみを
+ 受け取ります。            
+ 現在のクエストに復帰するこ
+ とはできません。また、アイ
+ テムポーチやゼニーは【現在
+ の状態】で街に戻ります。
+ 
+     よろしいですか？",
+4,"
+　    {c05}≪クエスト終了≫　{/c}
+
+ クエストを終了して【１人】
+ で街に戻ります。          
+ 
+ 現在のクエストに復帰するこ
+ とはできません。また、アイ
+ テムポーチやゼニーは【現在
+ の状態】で街に戻ります。
+ 
+     よろしいですか？",
+5,"
+　   {c05}≪Rescue Signal≫{/c}
+
+ Signal the Guild to escape
+ from the Floor.
+ {c05}※It is counted as a Quest{/c}
+ {c05}Clear and you will return{/c}
+ {c05}to town.【1P】{/c}
+
+ After being rescued, you
+ will be unable to return
+ to this Floor.",
+6,"
+　　    {c05}≪強制離脱≫{/c}
+ この操作を行うとステージ
+ から離脱し、精算画面へと
+ 移行します。
+ {c05}※クエストクリアとなり、{/c}
+ {c05}【１人】で街に戻ります。{/c}
+ 
+ 強制離脱後は、この
+ ステージに戻ってくること
+ はできません。
+ 
+     よろしいですか？",
+7,"
+　　    {c05}≪強制離脱≫{/c}
+ この操作を行うとステージ
+ から離脱し、精算画面へと
+ 移行します。
+ {c05}※クエスト失敗となり、{/c}
+ {c05}【１人】で街に戻ります。{/c}
+ 
+ 強制離脱後は、この
+ ステージに戻ってくること
+ はできません。
+ 
+     よろしいですか？",

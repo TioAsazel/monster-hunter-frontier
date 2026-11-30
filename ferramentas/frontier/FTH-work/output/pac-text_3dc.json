@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_3dc",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "《My Gallery・Help》\n",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "\n",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "You can {c20}decorate{c17} My Gallery with items\n",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "bought in the {c20}Farm and Furniture{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "from the {c20}General Store{c17}\n",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "at Mezeporta Square.\n",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "\n",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Once you have your favorite layout",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{c20}invite{c17} your close Hunter friends",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "to show them your nice collection!",
+      "target": ""
+    }
+  ]
+}

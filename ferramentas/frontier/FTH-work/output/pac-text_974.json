@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_974",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Very large",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Large",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Medium",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Small",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Smaller",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Very Small",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Smallest",
+      "target": ""
+    }
+  ]
+}

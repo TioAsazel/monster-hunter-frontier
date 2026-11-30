@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_d08",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "...............",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "トレジャー隊員を\n選ぶニャ！！",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "隊員は%d匹以上で\n出発できるニャ～",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "これで出発しても\nいいかニャ？",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "トレジャー隊\n出発だニャ～",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "特性色をあわせると\n力を発揮するニャ",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "行先ごとに\n特性色も変わるニャ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "大人数の方が良いもの\n発見しやすいニャ！",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "最近ちょっぴり\nお疲れだニャ～",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "いい運動になるニャ",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "がんばってお宝を\n見つけてくるニャ～",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "行先を選んで\nほしいニャ～",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "ゆっくり温泉にでも\n浸かりたいニャ～",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "とてつもないお宝の\nにおいがするのニャ！",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "トレジャー隊は\nがんばってるかニャ～",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "お宝を期待して\nまっていてニャ♪",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "お魚を焼いてる\nにおいがするのニャ～♪",
+      "target": ""
+    }
+  ]
+}

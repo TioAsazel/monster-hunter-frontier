@@ -1,0 +1,5 @@
+index,source,target
+0,Achieving Guild Goals{j}【猟団総入魂数】{j}[Reward]{j}アイテムはポーチかアイテムボックスへ送られます。{j}Close{j}Check the reward list{j}猟団の目標　次回の目標{j}褒賞を目指して頑張ろう！{j}猟団の目標　褒賞リスト{j}総入魂数{j}number{j}{j}ＨＲ１～４{j}ＨＲ５～７{j}GR Unit{j}個人の入魂が猟団の目標に反映されるには時間がかかります。{j}個人の目標の達成{j}【個人総入魂数】{j}個人の目標　次回の目標{j}個人の目標　褒賞リスト{j}個人の目標の褒章をすべて受け取りました。{j}猟団の目標の褒章をすべて受け取りました。,
+1,"Confirm Prizes{j}◆　今回のトピック　◆{j}■祭典の証（ＨＲ・ＧＲでもらえます）{j}■祭典の熱気（ＧＲでもらえます）{j}※「優秀褒賞」と「努力褒賞」は、
+　入魂数が上位300位内の猟団に所属する猟団員に授与されます。{j}Winning Team{j}Losing Team{j}Draw{j}Guild Order{j}参加賞{j}勝ち組褒賞{j}Other rewards{j}合計{j}Top 300{j}Other{j}All{j}%d{j}%d(優秀褒賞){j}%d(努力褒賞){j}-",
+2,Winning Team{j}Losing Team{j}Draw{j}Top %d{j}Other{j}%d{j}Guild Order{j}合計{j}All,

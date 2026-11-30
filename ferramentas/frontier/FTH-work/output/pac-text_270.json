@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_270",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Settings",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Hunt Log",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Hunter Knowledge",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "My Series Info",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Guild Notices",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "G Rank Knowledge",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Instructor's Advice",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "LBB_SELECT_NUM",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "My House Invitation Settings",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Hunter Knowledge",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Item Collection",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Weapon Collection",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Armor Collection",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Title",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "狩猟笛の楽譜",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "古の狩猟笛の楽譜",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Nickname",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "My Tore Info",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "My House Info",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "My Garden Info",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Nickname",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "About Hybrid Eles",
+      "target": ""
+    }
+  ]
+}

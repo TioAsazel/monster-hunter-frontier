@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfdat.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "dat/goocoo/interaction_manner",
+    "fingerprint": "346621f911d90b38"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "心をこめてやさしく",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "励ますように強く",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "念入りにまんべんなく",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "母親のようにやさしく",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "師匠のように力強く",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "モンスターのように恐ろしく",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "仲間の大切さ",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "個性の大切さ",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "健康の大切さ",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "子守唄",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "オリジナルソング",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "メゼポルタの祭唄",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "くすぐる",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "大声でおどろかす",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "ノックする",
+      "target": ""
+    }
+  ]
+}

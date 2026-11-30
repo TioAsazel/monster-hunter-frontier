@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_1038",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Information about the message board have been updated.\nPlease close the message board and try again.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "{k393}",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "New Post",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "{k392}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Edit",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "{k396}",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Delete Post",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "{k397}",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "{k394}",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k395}",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "{/c}Is this message your own ?\nIt can only be deleted by an Instructor{/c}",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "{c05}Delete the messages?{c01}",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "{/c}Deleted.{c01}",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Do you want to edit your message?",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Do you want to cancel?",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "Do you want to post this message?",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Do you want to delete the posted content?",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "{c05}Title or message is\nCannot be sent because it is blank{/c}",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "{k387}",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Guild Notice",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "Guild Message",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "Post",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "{k398}",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "{k399}",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Cancel",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{k392}",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "Delete Post",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "%d chars left",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "{k400}",
+      "target": ""
+    }
+  ]
+}

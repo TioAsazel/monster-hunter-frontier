@@ -1,0 +1,58 @@
+index,source,target
+0,"{j}{c05}%s{/c}を習得
+
+ギルド貢献ポイントを{c05}%5d{/c}消費して
+スキルを習得しますか？{j}Skill List{j}Choose Skill to learn{j}習得するスキルを選んでください
+{c05}すでに習得済みです{j}習得するスキルを選んでください
+{c05}ポイントが不足しています{j}Point Cost{j}Cost{j}Acquired{j}Choose skill to equip{j}装備するスキルを選んでください
+{c05}すでに装備済みです{j}装備するスキルを選んでください
+{c05}コストが不足しています{j}Equipped{j}{c05}%s{/c}を習得しました！{j}習得スキルがありません{j}！{j}%3d/%3d{j}－－－－－－－－－－{j}{c05}スキル装備{/c}{j}{c02}これ以上装備できません！{/c}{j}習得できるスキルがありません{j}---------------------------------------{j}装備するスキルを選んでください
+{c05}同系統のスキルを装備済みです{j}{c05}決定すると、後から変更することができません。
+以下の設定でよろしいですか？{/c}
+
+≪性別≫　　　：%-14s
+≪性格≫　　　：%-14s
+≪初期武器種≫：%-14s
+
+{c05}※使用できる武器種は
+パートナーを成長させると解放できます。{/c}{j}{/c}新たに {c05}%s{/c} を使用可能にするには
+ギルド貢献ポイント {c05}%d{/c} 必要です。
+
+ギルド貢献ポイントを消費して、
+新たな武器種を解放しますか？{j}武器種が解放されていないため装備できませんでした{j}{c05}パートナーの見た目を決定します。{/c}
+
+名前
+髪型・髪色
+インナー
+顔・声
+を変更できます。
+
+{c05}※決定すると名前は変更できません。{/c}
+その他は美容室のイメチェンで変更できます。{j}Don't use Item{j}このアイテムを持たせますか？{j}何もアイテムを持たせませんか？{j}パートナーにアイテムを持たせました。{j}パートナーにアイテムを持たせませんでした。{j}%4d(%3d)個",
+1,Talk{j}View Status{j}Equipment Settings{j}Skill Settings{j}Item Settings,
+2,Give Equipment{j}Partner Exclusive Box,
+3,Change Equipment{j}Sort Equipment{j}Sell Equipment,
+4,Name{j}Hair{j}Hair Color{j}Clothing{j}Face{j}Voice{j} OK,
+5,Partner{j}{j}{k187} Test Voice{j}{k00}Ok{j}{k01}Cancel{j}{k11}Reset{j}{k17} Rotate {k18}{j}{j} OK,
+6,"Unavailable  Help{j}{c18}パートナーが様々な粉塵を使用して
+{c18}回復補助を行ってくれる。{j}{c18}パートナーが様々な笛を使用して
+{c18}支援してくれる。{j}{c18}パートナーが状態異常の補助攻撃を
+{c18}行ってくれる。{j}{c18}パートナーが罠を使用してくれる。{j}{c18}パートナーが狩煉道の緊急討伐依頼
+{c18}中に、回復補助や救護を行ってくれる。",
+7,Player{j}Partner,
+8,"Change the Player's Hairstyle
+and Image.{j}Change the Partner's Hairstyle
+and Image.{j}Craft Player Armor, Weapons etc...
+
+Crafting・Upgrading{j}Craft Partner Armor, Weapons etc...
+
+Crafting・Upgrading{j}Upgrade the Player's Armor.{j}Upgrade the Partner's Armor.",
+9,Marco{j}Luke{j}Azel{j}Freyr{j}Eric{j}Gin{j}Keira{j}Gibson{j}Kotetsu{j}Dewey{j}Akashi{j}Riui{j}Gladys{j}Neil{j}Will{j}Lloyd{j}Ethan{j}Nicole{j}Sieg{j}Rock,
+10,Emily{j}Ibuki{j}Lily{j}Yuri{j}Naja{j}Leila{j}Tia{j}Bell{j}Flare{j}Yuku{j}Charlotte{j}Melissa{j}Elise{j}Haruka{j}Esther{j}Irene{j}Karen{j}Fear{j}Lara{j}Mimosa,
+11,Weapons{j}Armors,
+12,Unlock Skill{j}Unlock Auto Skills{j}Equip Skill{j}Skill Info,
+13,PR　　：{j}PRP　：{j}{j}Health　：{j}Stamina ：{j}Attack　：{j}Defense ：,
+14,【Partner Name】{j}Basics{j}Weapon{j}【Active Skill】{j}【Weapon Skill】{j}(Next:%d){j}ＭＡＳＴＥＲ{j}No Skills{j}【Tower Skills】{j}%-24s  LV%d{j}{k04}Switch{k07}{j}【Weapon Skill/Melee】{j}【Weapon Skill/Ranged】,
+15,Use Items{j}Item Use,
+16,{c05}【Normal】{/c}{j}{c05}【Urgent Quest】{/c},
+17,Unlock Skill{j}Equip Skill{j}Skill Info,

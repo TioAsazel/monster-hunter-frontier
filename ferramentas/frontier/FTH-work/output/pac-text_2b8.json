@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_2b8",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Members ：",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "CAPCOM",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "No combinable items.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Please Press {k00}",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Character Name:",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Back to Land Select",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Accept",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Don't Accept",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Read Terms of Use",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "{k00} Next",
+      "target": ""
+    }
+  ]
+}

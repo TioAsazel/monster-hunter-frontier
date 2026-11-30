@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_c58",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Search for a Guild to join.",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Search for a Guild to join.\n※Returnees can join a\n  Return Guild",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Search for recruting and\na Guild that suits you.",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Apply for a recruting Guild.",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Cancel the Guild application\nrequested.",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Create a Guild.\n※Hunter's Life Course Only",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Create a Guild.\n※Guildless Hunters Only",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Open the Guild Menu.",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Enter the Guild Hall\n※Only for Guild Rank Lv.2 and\n  above.",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Donate Guild Points to the Guild.",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "Donate points to upgrade\nand expand the Guild Rank\nand functions.",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "Donate points to exchange\nthem for Guild Event items.",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "Manage Guild Points\nExchange Event items\nReceive Monthly Gift's",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "Check the accumulated Guild Points.",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "Guild Points can be exchanged\nfor items.\n※Guild Leader only",
+      "target": ""
+    },
+    {
+      "index": 15,
+      "source": "一ヶ月に一度【イベント補助券】を\n受け取ることができます。\n※猟団長専用",
+      "target": ""
+    },
+    {
+      "index": 16,
+      "source": "Check applicant members.",
+      "target": ""
+    },
+    {
+      "index": 17,
+      "source": "Form an Alliance with other\nGuilds or search for them.",
+      "target": ""
+    },
+    {
+      "index": 18,
+      "source": "Find Alliances or request one.",
+      "target": ""
+    },
+    {
+      "index": 19,
+      "source": "Form an Alliance with another\nGuild\n※Guild Leader Only",
+      "target": ""
+    },
+    {
+      "index": 20,
+      "source": "【Guild Rules】\n will be opened on the Official\n Website.",
+      "target": ""
+    },
+    {
+      "index": 21,
+      "source": "【Guild, Alliance, Rasta Board】\n will be opened on the Official\n Website.",
+      "target": ""
+    },
+    {
+      "index": 22,
+      "source": "Search for Guilds.",
+      "target": ""
+    },
+    {
+      "index": 23,
+      "source": "Check and Report Goals.",
+      "target": ""
+    },
+    {
+      "index": 24,
+      "source": "Check and set Goals.",
+      "target": ""
+    },
+    {
+      "index": 25,
+      "source": "{c05}猟団チケット{/c}を消費して、\n設定中の目標の達成数を\n増やすことができます。",
+      "target": ""
+    },
+    {
+      "index": 26,
+      "source": "{c05}猟団チケット{/c}を消費して、\n目標を取り消すことができます。",
+      "target": ""
+    },
+    {
+      "index": 27,
+      "source": "モンスターの狩猟報告、\n収集した素材などの納品を行い、\n目標の達成報告ができます。",
+      "target": ""
+    },
+    {
+      "index": 28,
+      "source": "猟団目標に関する説明を\n見ることができます。",
+      "target": ""
+    },
+    {
+      "index": 29,
+      "source": "猟団成果の確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 30,
+      "source": "猟団征伐戦の結果や実績などの確認、\n報酬の受取ができます。",
+      "target": ""
+    },
+    {
+      "index": 31,
+      "source": "猟団や個人が獲得した実績や\n結果の確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 32,
+      "source": "HR帯ごとに受け取れる報酬の\n確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 33,
+      "source": "報酬を受け取ることができます。",
+      "target": ""
+    },
+    {
+      "index": 34,
+      "source": "猟団征伐戦が開催される時間帯を\n確認できます。",
+      "target": ""
+    },
+    {
+      "index": 35,
+      "source": "猟団征伐戦で獲得できる\n各実績ptの確認ができます。",
+      "target": ""
+    },
+    {
+      "index": 36,
+      "source": "猟団征伐戦についての説明を\n表示します。",
+      "target": ""
+    },
+    {
+      "index": 37,
+      "source": "猟団部屋に移動します。\n{c05}※特別猟団部屋が利用可能です{/c}",
+      "target": ""
+    }
+  ]
+}

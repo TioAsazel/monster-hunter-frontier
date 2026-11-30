@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_720",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "Beginner Guide",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "Q&A",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Contact Us",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "Defect Status",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "Payment",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Events",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Game Data",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Guild Rules",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "Bulletin Board",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "Manual",
+      "target": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_268",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "E. Dragon News",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "E. Dragon Atk",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "Event Info",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "E. Dragon News",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "－－－－－",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "Day Time",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "Night Time",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "Day or Night",
+      "target": ""
+    }
+  ]
+}

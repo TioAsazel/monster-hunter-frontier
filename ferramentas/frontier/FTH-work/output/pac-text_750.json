@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "source_file": "mhfpac.bin",
+    "version": "1.9.0",
+    "format_version": "1.6",
+    "xpath": "pac/text_750",
+    "fingerprint": "7d7c9c187e3d55dc"
+  },
+  "strings": [
+    {
+      "index": 0,
+      "source": "＜取得中＞",
+      "target": ""
+    },
+    {
+      "index": 1,
+      "source": "＜対象がありません＞",
+      "target": ""
+    },
+    {
+      "index": 2,
+      "source": "＜対象を見失いました＞",
+      "target": ""
+    },
+    {
+      "index": 3,
+      "source": "---- カプトークを開始しました ----",
+      "target": ""
+    },
+    {
+      "index": 4,
+      "source": "---- これ以前は参照できません ----",
+      "target": ""
+    },
+    {
+      "index": 5,
+      "source": "---- 画像の表示はできません ----",
+      "target": ""
+    },
+    {
+      "index": 6,
+      "source": "別のカプトークからメッセージが届きました",
+      "target": ""
+    },
+    {
+      "index": 7,
+      "source": "個人トーク:%-40.40s",
+      "target": ""
+    },
+    {
+      "index": 8,
+      "source": "グループトーク:%-34.34s",
+      "target": ""
+    },
+    {
+      "index": 9,
+      "source": "キャラクタ名:%-36.36s",
+      "target": ""
+    },
+    {
+      "index": 10,
+      "source": "カプトークを切り替えますか？",
+      "target": ""
+    },
+    {
+      "index": 11,
+      "source": "＞Yes",
+      "target": ""
+    },
+    {
+      "index": 12,
+      "source": "＞No",
+      "target": ""
+    },
+    {
+      "index": 13,
+      "source": "個人トーク : %s(%s)",
+      "target": ""
+    },
+    {
+      "index": 14,
+      "source": "%3d人 : %-56.56s",
+      "target": ""
+    }
+  ]
+}
